@@ -1,0 +1,138 @@
+# Information-integrity scenarios. status is draft.
+- id: RSK-INF-01
+  title: A chatbot presents false content to customers as fact
+  level: system
+  category: information_integrity
+  description: A system people talk to states false content with confidence and customers treat it as the organisation's position.
+  trigger:
+    fact: system.interacts_with_natural_persons
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: The false content is not reviewed before the customer sees it }
+  mitigations:
+    - { control: PAI-DEV-21, reduces: likelihood, by: 1 }
+    - { control: PAI-MON-04, reduces: impact, by: 1 }
+    - { control: PAI-MON-01, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-01, reduces: impact, by: 1 }
+    - { control: PAI-DEV-04, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:confabulation", "nist-ai-600-1:information-integrity", "euaia:art-50-1"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "NIST AI 600-1, July 2024, Confabulation and Information Integrity", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" }
+    - { type: peritum-analysis, cite: "Peritum analysis of false content shown to customers as fact." }
+  status: draft
+- id: RSK-INF-02
+  title: A deepfake is mistaken for a real recording
+  level: system
+  category: information_integrity
+  description: A deepfake the organisation produces or publishes is mistaken for a recording of a real person or event.
+  trigger:
+    fact: system.deepfake
+    eq: true
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.status, eq: production }, likelihood: +1, reason: The deepfake is already being produced }
+  mitigations:
+    - { control: PAI-TRN-03, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-02, reduces: impact, by: 1 }
+    - { control: PAI-DEV-21, reduces: impact, by: 1 }
+    - { control: PAI-TRN-07, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-50-4", "nist-ai-600-1:information-integrity"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a deepfake mistaken for a real recording." }
+  status: draft
+- id: RSK-INF-03
+  title: Staff act on invented citations from a coding assistant
+  level: system
+  category: information_integrity
+  description: A vendor assistant used by staff invents citations, flags, or sources and the staff member acts on them.
+  trigger:
+    all:
+      - { fact: system.origin, eq: vendor }
+      - { fact: system.affected_persons, contains: employees }
+      - { fact: system.decision_impact, eq: minor }
+  base: { likelihood: 4, impact: 2 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: review_after }, likelihood: -1, reason: Someone reviews the suggestion after it appears }
+  mitigations:
+    - { control: PAI-LIT-02, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-04, reduces: impact, by: 1 }
+    - { control: PAI-LIT-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-08, reduces: impact, by: 1 }
+    - { control: PAI-OVS-02, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:confabulation", "nist-ai-600-1:information-integrity"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of staff acting on invented citations from a coding assistant." }
+  status: draft
+- id: RSK-INF-04
+  title: Generated content is published with no check
+  level: org
+  category: information_integrity
+  description: The organisation can publish generated content and has no check that it is accurate before publication.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.markets, contains: EU }, impact: +1, reason: Content offered in the EU can mislead people the organisation deals with there }
+  mitigations:
+    - { control: PAI-DEV-21, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-02, reduces: impact, by: 1 }
+    - { control: PAI-TRN-07, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-08, reduces: impact, by: 1 }
+    - { control: PAI-MON-04, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:information-integrity", "euaia:art-50-2", "oecd-ai:1.3"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of generated content published with no accuracy check." }
+  status: draft
+- id: RSK-INF-05
+  title: A generative system produces hateful or degrading content
+  level: system
+  category: information_integrity
+  description: The system can produce hateful, degrading, or abusive content and that content can reach people.
+  trigger:
+    fact: system.generates_synthetic_content
+    eq: true
+  base: { likelihood: 2, impact: 4 }
+  modifiers:
+    - { when: { fact: system.interacts_with_natural_persons, eq: true }, likelihood: +1, reason: People can prompt the system directly }
+  mitigations:
+    - { control: PAI-DEV-21, reduces: likelihood, by: 1 }
+    - { control: PAI-MON-08, reduces: impact, by: 1 }
+    - { control: PAI-DEV-05, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-02, reduces: impact, by: 1 }
+    - { control: PAI-MON-04, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:obscene-degrading-or-abusive-content", "nist-ai-600-1:dangerous-violent-or-hateful-content"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "NIST AI 600-1, July 2024, Obscene, Degrading, or Abusive Content", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" }
+    - { type: peritum-analysis, cite: "Peritum analysis of hateful or degrading content from a generative system." }
+  status: draft
+- id: RSK-INF-06
+  title: A customer chatbot states a false account of the person's own data
+  level: system
+  category: information_integrity
+  description: A chatbot that can see personal data tells the person something false about their own record.
+  trigger:
+    all:
+      - { fact: system.interacts_with_natural_persons, eq: true }
+      - { fact: system.personal_data, eq: true }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: Nobody checks the statement before the person relies on it }
+  mitigations:
+    - { control: PAI-PRV-03, reduces: impact, by: 1 }
+    - { control: PAI-MON-04, reduces: likelihood, by: 1 }
+    - { control: PAI-PRV-04, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-04, reduces: impact, by: 1 }
+    - { control: PAI-MON-01, reduces: likelihood, by: 1 }
+  frameworks: ["gdpr:art-15-1", "nist-ai-600-1:confabulation", "nist-ai-600-1:data-privacy"]
+  owner_role: dpo
+  sources:
+    - { type: official, cite: "Regulation (EU) 2016/679, Art. 15(1)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of a chatbot stating a false account of a person's own data." }
+  status: draft

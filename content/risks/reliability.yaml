@@ -1,0 +1,136 @@
+# Reliability scenarios. status is draft.
+- id: RSK-REL-01
+  title: Production accuracy drifts away from the stated purpose
+  level: system
+  category: reliability
+  description: A production system's accuracy moves away from the purpose it was approved for and nobody notices.
+  trigger:
+    fact: system.status
+    eq: production
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.decision_impact, in: [significant, consequential] }, impact: +1, reason: Drift changes outcomes for people }
+  mitigations:
+    - { control: PAI-MON-02, reduces: likelihood, by: 1 }
+    - { control: PAI-MON-03, reduces: likelihood, by: 1 }
+    - { control: PAI-MON-01, reduces: likelihood, by: 1 }
+    - { control: PAI-MON-06, reduces: impact, by: 1 }
+    - { control: PAI-DEV-04, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-15", "nist-ai-rmf:MEASURE-2.5", "iso42001:A.6.2.2"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of production accuracy drifting from the stated purpose." }
+  status: draft
+- id: RSK-REL-02
+  title: A production system has no monitoring metric
+  level: system
+  category: reliability
+  description: A production system has no defined metric, so a bad week looks the same as a good one.
+  trigger:
+    fact: system.status
+    eq: production
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.interacts_with_natural_persons, eq: true }, impact: +1, reason: People receive the unmonitored output }
+  mitigations:
+    - { control: PAI-MON-01, reduces: likelihood, by: 1 }
+    - { control: PAI-MON-06, reduces: impact, by: 1 }
+    - { control: PAI-MON-02, reduces: likelihood, by: 1 }
+    - { control: PAI-MON-07, reduces: impact, by: 1 }
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-rmf:MEASURE-2.5", "euaia:art-72", "iso42001:A.6.2.5"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a production system with no monitoring metric." }
+  status: draft
+- id: RSK-REL-03
+  title: A coding assistant states false APIs with confidence
+  level: system
+  category: reliability
+  description: A vendor assistant used by staff states APIs, flags, or facts that are wrong and sounds sure.
+  trigger:
+    all:
+      - { fact: system.origin, eq: vendor }
+      - { fact: system.affected_persons, contains: employees }
+      - { fact: system.decision_impact, eq: minor }
+  base: { likelihood: 4, impact: 2 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: review_after }, likelihood: -1, reason: A person looks at the suggestion after it is shown }
+  mitigations:
+    - { control: PAI-DEV-04, reduces: impact, by: 1 }
+    - { control: PAI-OVS-02, reduces: likelihood, by: 1 }
+    - { control: PAI-MON-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-08, reduces: impact, by: 1 }
+    - { control: PAI-OVS-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:confabulation", "nist-ai-rmf:MEASURE-2.6"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "NIST AI 600-1, July 2024, Confabulation", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" }
+    - { type: peritum-analysis, cite: "Peritum analysis of a coding assistant stating false APIs with confidence." }
+  status: draft
+- id: RSK-REL-04
+  title: A customer chatbot gives a wrong answer as if it were policy
+  level: system
+  category: reliability
+  description: A chatbot tells a customer something false about the organisation's product or policy and the customer relies on it.
+  trigger:
+    fact: system.interacts_with_natural_persons
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: Nobody reviews the answer before the customer sees it }
+  mitigations:
+    - { control: PAI-MON-02, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-05, reduces: impact, by: 1 }
+    - { control: PAI-MON-04, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-01, reduces: impact, by: 1 }
+    - { control: PAI-DEV-04, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:confabulation", "euaia:art-50-1", "nist-ai-rmf:MEASURE-2.6"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a chatbot stating a false policy to a customer." }
+  status: draft
+- id: RSK-REL-05
+  title: The organisation has no shared definition of a good AI output
+  level: org
+  category: reliability
+  description: Teams judge AI output differently because no shared metric says what good means for each system.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 2 }
+  modifiers:
+    - { when: { fact: org.employees, gte: 250 }, likelihood: +1, reason: More teams means more conflicting definitions }
+  mitigations:
+    - { control: PAI-MON-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-02, reduces: impact, by: 1 }
+    - { control: PAI-MON-06, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-04, reduces: impact, by: 1 }
+    - { control: PAI-RSK-03, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-rmf:MEASURE-1.1", "iso42001:A.6.2.2"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of missing shared definitions of a good AI output." }
+  status: draft
+- id: RSK-REL-06
+  title: A planned system goes live without an evaluation
+  level: system
+  category: reliability
+  description: A system that is still planned can be switched on before anyone has evaluated it against its purpose.
+  trigger:
+    fact: system.status
+    eq: planned
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.decision_impact, in: [significant, consequential] }, impact: +1, reason: Going live would affect people's outcomes }
+  mitigations:
+    - { control: PAI-DEV-04, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-01, reduces: impact, by: 1 }
+    - { control: PAI-MON-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-08, reduces: impact, by: 1 }
+    - { control: PAI-RSK-04, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-9", "nist-ai-rmf:MEASURE-2.1", "iso42001:cl-8.1"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a planned system going live without an evaluation." }
+  status: draft

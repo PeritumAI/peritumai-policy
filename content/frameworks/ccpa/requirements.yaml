@@ -1,0 +1,226 @@
+# Thresholds and CPPA ADMT, risk-assessment, and cybersecurity-audit duties. status is draft.
+# Statute: https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf
+# CPI amounts: https://www.cppa.ca.gov/regulations/cpi_adjustment.html
+# Regulations operative 1 January 2026: https://cppa.ca.gov/regulations/ccpa_updates.html
+- id: ccpa:civ-1798-140-d-1
+  ref: "Civ. Code § 1798.140(d)(1)"
+  title: Who is a business
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (d) “Business” means:
+    (1) A sole proprietorship, partnership, limited liability company, corporation, association, or other legal entity that is organized or operated for the profit or financial benefit of its shareholders or other owners, that collects consumers’ personal information, or on the behalf of which such information is collected and that alone, or jointly with others, determines the purposes and means of the processing of consumers’ personal information, that does business in the State of California, and that satisfies one or more of the following thresholds:
+    (A) As of January 1 of the calendar year, had annual gross revenues in excess of twenty-five million dollars ($25,000,000)* in the preceding calendar year, as adjusted pursuant to subdivision (d) of Section 1798.199.95.
+    (B) Alone or in combination, annually buys, sells, or shares the personal information of 100,000 or more consumers or households.
+    (C) Derives 50 percent or more of its annual revenues from selling or sharing consumers’ personal information.
+  summary: A for-profit person that does business in California, determines why and how consumer personal information is processed, and meets a statutory threshold is a business.
+  timeline_group: ccpa_cpra
+  sources:
+    - type: official
+      cite: "Cal. Civ. Code § 1798.140(d)(1), CCPA statute text effective 1 January 2026, published by the CPPA"
+      url: "https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm the chapeau still requires doing business in California and determining the purposes and means of processing. The three thresholds are stored as separate items."
+
+- id: ccpa:civ-1798-140-d-1-a
+  ref: "Civ. Code § 1798.140(d)(1)(A)"
+  title: Annual gross revenue threshold
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (1) A sole proprietorship, partnership, limited liability company, corporation, association, or other legal entity that is organized or operated for the profit or financial benefit of its shareholders or other owners, that collects consumers’ personal information, or on the behalf of which such information is collected and that alone, or jointly with others, determines the purposes and means of the processing of consumers’ personal information, that does business in the State of California, and that satisfies one or more of the following thresholds:
+    (A) As of January 1 of the calendar year, had annual gross revenues in excess of twenty-five million dollars ($25,000,000)* in the preceding calendar year, as adjusted pursuant to subdivision (d) of Section 1798.199.95.
+  summary: One way to be a CCPA business is to have had annual gross revenue over the CPI-adjusted amount in the preceding calendar year. The CPPA figure effective 1 January 2025 is $26,625,000.
+  timeline_group: ccpa_revenue_threshold
+  sources:
+    - type: official
+      cite: "Cal. Civ. Code § 1798.140(d)(1)(A), as adjusted under § 1798.199.95(d); CPPA CPI adjustment effective 1 January 2025"
+      url: "https://www.cppa.ca.gov/regulations/cpi_adjustment.html"
+  status: draft
+  verify: true
+  verify_note: "Confirm $26,625,000 is the gross-revenue amount in force on 2026-10-01. The statute still prints $25,000,000 with a note that the amount is updated. § 1798.199.95(d) adjusts monetary thresholds in odd-numbered years, so confirm the next change is 1 January 2027 and that no later CPPA notice replaced $26,625,000."
+
+- id: ccpa:civ-1798-140-d-1-b
+  ref: "Civ. Code § 1798.140(d)(1)(B)"
+  title: Consumer and household volume threshold
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (1) A sole proprietorship, partnership, limited liability company, corporation, association, or other legal entity that is organized or operated for the profit or financial benefit of its shareholders or other owners, that collects consumers’ personal information, or on the behalf of which such information is collected and that alone, or jointly with others, determines the purposes and means of the processing of consumers’ personal information, that does business in the State of California, and that satisfies one or more of the following thresholds:
+    (B) Alone or in combination, annually buys, sells, or shares the personal information of 100,000 or more consumers or households.
+  summary: One way to be a CCPA business is to buy, sell, or share personal information of 100,000 or more consumers or households a year.
+  timeline_group: ccpa_cpra
+  sources:
+    - type: official
+      cite: "Cal. Civ. Code § 1798.140(d)(1)(B)"
+      url: "https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm the threshold is 100,000 consumers or households, not the earlier 50,000 figure, and that 'alone or in combination' and 'buys, sells, or shares' are the operative verbs. This count is not a CPI-adjusted dollar amount."
+
+- id: ccpa:civ-1798-140-d-1-c
+  ref: "Civ. Code § 1798.140(d)(1)(C)"
+  title: Revenue from selling or sharing
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (1) A sole proprietorship, partnership, limited liability company, corporation, association, or other legal entity that is organized or operated for the profit or financial benefit of its shareholders or other owners, that collects consumers’ personal information, or on the behalf of which such information is collected and that alone, or jointly with others, determines the purposes and means of the processing of consumers’ personal information, that does business in the State of California, and that satisfies one or more of the following thresholds:
+    (C) Derives 50 percent or more of its annual revenues from selling or sharing consumers’ personal information.
+  summary: One way to be a CCPA business is to derive 50 percent or more of annual revenue from selling or sharing consumers' personal information.
+  timeline_group: ccpa_cpra
+  sources:
+    - type: official
+      cite: "Cal. Civ. Code § 1798.140(d)(1)(C)"
+      url: "https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm the 50 percent threshold still covers selling or sharing, and that the percentage is of annual revenues."
+
+- id: ccpa:ccr-7150
+  ref: "11 CCR § 7150"
+  title: When a risk assessment is required
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (a) Every business whose processing of consumers’ personal information presents significant risk to consumers’ privacy as set forth in subsection (b) must conduct a risk assessment before initiating that processing.
+  summary: A business must conduct a risk assessment before it starts a processing activity that section 7150 lists as presenting significant risk.
+  timeline_group: ccpa_admt_regulations
+  sources:
+    - type: official
+      cite: "11 CCR § 7150, CPPA regulations operative 1 January 2026"
+      url: "https://cppa.ca.gov/regulations/ccpa_updates.html"
+  status: draft
+  verify: true
+  verify_note: "No quote is stored yet. Confirm § 7150(b) and paste the processing activities that trigger a risk assessment, including any ADMT, sensitive-information, and training activities, before treating an activity as in scope."
+
+- id: ccpa:ccr-7155
+  ref: "11 CCR § 7155"
+  title: Timing of risk assessments
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (a) A business must comply with the following timing requirements for conducting and updating its risk assessments:
+    (1) A business must conduct and document a risk assessment in accordance with the requirements of this Article before initiating any processing activity identified in section 7150, subsection (b).
+    (2) At least once every three years, a business must review, and update as necessary, its risk assessments to ensure that they remain accurate in accordance with the requirements of this Article.
+    (3) Notwithstanding subsection (a)(2) of this section, a business must update a risk assessment whenever there is a material change relating to the processing activity, as soon as feasibly possible, but no later than 45 calendar days from the date of the material change. A change relating to the processing activity is material if it creates new negative impacts or increases the magnitude or likelihood of previously identified negative impacts as set forth in section 7152, subsection (a)(5), or diminishes the
+    effectiveness of the safeguards as set forth in section 7152, subsection (a)(6).
+    Material changes may include, for example, changes to the purpose of the processing; the minimum personal information necessary to achieve the purpose of the processing; or the risks to consumers’ privacy raised by consumers (e.g., numerous consumers complain to a business about the risks that the business’s processing poses to their privacy).
+  summary: New in-scope processing needs a risk assessment first. Existing processing that continues after 1 January 2026 must be assessed by 31 December 2027. Reviews are at least every three years, and a material change must be reflected within 45 days.
+  timeline_group: ccpa_admt_regulations
+  sources:
+    - type: official
+      cite: "11 CCR § 7155, operative 1 January 2026 (Register 2025, No. 39)"
+      url: "https://govt.westlaw.com/calregs/Document/I0298AEB09FAB11F091968C68B7850296"
+  status: draft
+  verify: true
+  verify_note: "Confirm § 7155(a)(1) to (a)(3) and (b): the three-year review, the 45-calendar-day material-change update, and the 31 December 2027 deadline for processing started before 1 January 2026 and still continuing. Confirm the material-change definition cross-refers to § 7152."
+
+- id: ccpa:ccr-7157
+  ref: "11 CCR § 7157"
+  title: Submission of risk assessments to the Agency
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (a) Timing of Risk Assessment Submissions.
+    (1) For risk assessments conducted in 2026 and 2027, the business must submit to the Agency the information required by subsection (b) no later than April 1, 2028.
+    (2) For risk assessments conducted after 2027, the business must submit to the Agency the information required by subsection (b) no later than April 1 following any year during which the business conducted the risk assessments. For example, for risk assessments conducted in 2028, the
+    business must submit to the Agency the information required by subsection (b) no later than April 1, 2029.
+  summary: Risk assessments done in 2026 and 2027 must be submitted to the Agency by 1 April 2028, and later assessments by 1 April of the following year.
+  timeline_group: ccpa_admt_regulations
+  sources:
+    - type: official
+      cite: "11 CCR § 7157(a), operative 1 January 2026"
+      url: "https://govt.westlaw.com/calregs/Document/I01D97D609FAB11F0AC90B4D2EFB852BC"
+  status: draft
+  verify: true
+  verify_note: "Confirm § 7157(a)(1) and (a)(2), including 1 April 2028 for 2026 and 2027 assessments. Confirm what subsection (b) requires to be submitted. The regulations also allow the Agency or the Attorney General to demand the risk-assessment reports within 30 calendar days. Confirm that demand period before relying on it."
+
+- id: ccpa:ccr-7010-c
+  ref: "11 CCR § 7010(c)"
+  title: Pre-use notice for ADMT
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (c) A business that uses ADMT as set forth in section 7200, subsection (a), must provide consumers with a Pre-use Notice in accordance with section 7220.
+  summary: A business that uses automated decisionmaking technology in the way section 7200(a) describes must give consumers a pre-use notice.
+  timeline_group: ccpa_admt_regulations
+  sources:
+    - type: official
+      cite: "11 CCR § 7010(c), CPPA regulations operative 1 January 2026"
+      url: "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this sentence is § 7010(c). The scope test is § 7200(a) and the notice contents are § 7220. Neither section is fully quoted. Confirm there is no compliance date later than the 1 January 2026 operative date."
+
+- id: ccpa:ccr-7200
+  ref: "11 CCR § 7200"
+  title: When ADMT use is in scope
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (a) A business that uses ADMT to make a significant decision concerning a consumer must comply with the requirements of this Article.
+  summary: Article 11 applies only to the uses of automated decisionmaking technology described in section 7200(a).
+  timeline_group: ccpa_admt_regulations
+  sources:
+    - type: official
+      cite: "11 CCR § 7200, CPPA regulations operative 1 January 2026"
+      url: "https://cppa.ca.gov/regulations/ccpa_updates.html"
+  status: draft
+  verify: true
+  verify_note: "No quote is stored yet. Confirm § 7200(a), including any significant-decision categories and any exceptions, before treating a use as in scope."
+
+- id: ccpa:ccr-7220
+  ref: "11 CCR § 7220"
+  title: Contents of the ADMT pre-use notice
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (a) A business that uses ADMT as set forth in section 7200, subsection (a), must provide consumers with a Pre-use Notice. The Pre-use Notice must inform consumers about the business’s use of ADMT and consumers’ rights to opt-out of ADMT and to access ADMT, as set forth in this section. A business may provide a Pre-use Notice in its Notice at Collection, provided that the Notice at Collection complies with, and includes the information required by, subsections (b) and (c).
+  summary: Section 7220 states what the pre-use notice must tell the consumer before the business uses automated decisionmaking technology.
+  timeline_group: ccpa_admt_regulations
+  sources:
+    - type: official
+      cite: "11 CCR § 7220, CPPA regulations operative 1 January 2026"
+      url: "https://cppa.ca.gov/regulations/ccpa_updates.html"
+  status: draft
+  verify: true
+  verify_note: "No quote is stored yet. Paste § 7220. Do not invent the notice fields."
+
+- id: ccpa:ccr-7010-d
+  ref: "11 CCR § 7010(d)"
+  title: Opt-out of ADMT
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (d) Except as set forth in section 7221, subsection (b), a business that uses ADMT as set forth in section 7200, subsection (a), must include in its Pre-use Notice a link through which consumers can opt-out of the business’s use of ADMT, in accordance with section 7221, subsection (c)(1).
+  summary: Unless section 7221(b) applies, the pre-use notice must include a link for the consumer to opt out of the business's use of ADMT.
+  timeline_group: ccpa_admt_regulations
+  sources:
+    - type: official
+      cite: "11 CCR § 7010(d), CPPA regulations operative 1 January 2026"
+      url: "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this sentence is § 7010(d). The exceptions in § 7221(b) are not quoted. Confirm them before treating an opt-out as unavailable."
+
+- id: ccpa:ccr-7222
+  ref: "11 CCR § 7222"
+  title: Access to information about ADMT
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (a) A business that uses ADMT to make a significant decision must provide a consumer with information about this use when responding to a consumer’s request to access ADMT.
+  summary: A consumer may request access to information about the business's use of automated decisionmaking technology, as section 7222 provides.
+  timeline_group: ccpa_admt_regulations
+  sources:
+    - type: official
+      cite: "11 CCR § 7222, CPPA regulations operative 1 January 2026"
+      url: "https://cppa.ca.gov/regulations/ccpa_updates.html"
+  status: draft
+  verify: true
+  verify_note: "No quote is stored yet. Paste § 7222, including what must be explained and any timing."
+
+- id: ccpa:ccr-7120
+  ref: "11 CCR § 7120"
+  title: Annual cybersecurity audit
+  # text: official wording from content/sources/ccpa (tools/sync_quotes.py)
+  text: |-
+    (a) Every business whose processing of consumers’ personal information presents significant risk to consumers’ security as set forth in subsection (b) must complete a cybersecurity audit.
+  summary: A business whose processing presents significant risk to consumers' security, as section 7120(b) defines it, must complete an annual cybersecurity audit.
+  timeline_group: ccpa_admt_regulations
+  sources:
+    - type: official
+      cite: "CPPA regulations operative 1 January 2026, definition of cybersecurity audit, and 11 CCR § 7120(b)"
+      url: "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm the definition's section number. Confirm the significant-risk test in § 7120(b), including any revenue or volume figure, and the first-audit timing in § 7121. No dollar threshold and no first-due date are stored here."

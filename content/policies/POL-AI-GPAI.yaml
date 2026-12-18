@@ -1,0 +1,263 @@
+# GPAI model provider duties. Conditional on system.gpai_model_provider.
+# status is draft.
+id: POL-AI-GPAI
+title: GPAI Model Provider
+applies_when:
+  fact: system.gpai_model_provider
+  eq: true
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-GPAI-001
+        text: |
+          This policy states the duties of {{org.name}} when it provides a general-purpose AI model.
+        plain: |
+          This policy says the duties of {{org.name}} when it provides a general-purpose AI model.
+        implements: [PAI-DEV-01]
+        sources: ["euaia:art-53", "nist-ai-600-1:value-chain-and-component-integration"]
+        status: draft
+      - id: POL-AI-GPAI-002
+        text: |
+          The model owner shall apply this policy to {{system.name}} for as long as {{org.name}} provides that model.
+        plain: |
+          The model owner must apply this policy to {{system.name}} for as long as {{org.name}} provides that model.
+        implements: [PAI-DEV-01]
+        sources: ["euaia:art-53", "iso42001:A.10.4"]
+        status: draft
+
+  - id: all-models
+    heading: Duties for every general-purpose model
+    clauses:
+      - id: POL-AI-GPAI-003
+        text: |
+          The model owner shall keep technical documentation for {{system.name}} that a downstream provider can use.
+        plain: |
+          The model owner must keep technical documentation for {{system.name}} that a downstream provider can use.
+        implements: [PAI-DEV-06]
+        sources: ["euaia:art-53", "iso42001:A.6.2.7"]
+        status: draft
+      - id: POL-AI-GPAI-004
+        text: |
+          The model owner shall give downstream providers the information they need to use {{system.name}} within its limits.
+        plain: |
+          The model owner must give downstream providers the information they need to use {{system.name}} within its limits.
+        implements: [PAI-TRN-04]
+        sources: ["euaia:art-53", "iso42001:A.8.2"]
+        status: draft
+      - id: POL-AI-GPAI-005
+        text: |
+          The model owner shall keep a record of the data used to train {{system.name}}, including its origin.
+        plain: |
+          The model owner must keep a record of the data used to train {{system.name}}. The record must include where that data came from.
+        implements: [PAI-DAT-10]
+        sources: ["euaia:art-53", "iso42001:A.7.5"]
+        verify: true
+        verify_note: "Art. 53 asks for a copyright policy and a public summary of training content. No control is specific to that summary. PAI-DAT-10 is provenance only."
+        status: draft
+      - id: POL-AI-GPAI-006
+        text: |
+          The {{org.roles.ai_governance_lead}} shall publish a summary of the training content for {{system.name}} in enough detail for the summary duty that applies to general-purpose models.
+        plain: |
+          {{org.roles.ai_governance_lead}} must publish a summary of the training content for {{system.name}}. The summary must meet the detail the general-purpose model duty requires.
+        implements: [PAI-DAT-01]
+        sources: ["euaia:art-53"]
+        verify: true
+        verify_note: "No control requires a public training-content summary. PAI-DAT-01 only records data the system uses. Do not add a control in this milestone."
+        status: draft
+      - id: POL-AI-GPAI-007
+        text: |
+          The {{org.roles.ai_governance_lead}} shall keep a copyright policy for training data used in {{system.name}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must keep a copyright policy for training data used in {{system.name}}.
+        implements: [PAI-DAT-03]
+        sources: ["euaia:art-53", "nist-ai-600-1:intellectual-property"]
+        verify: true
+        verify_note: "No control is a copyright policy for GPAI training. PAI-DAT-03 documents known data gaps and bias, which is only part of that duty."
+        status: draft
+
+  - id: systemic
+    heading: Models with systemic risk
+    when:
+      fact: system.gpai_systemic_risk
+      eq: true
+    clauses:
+      - id: POL-AI-GPAI-008
+        text: |
+          The model owner shall treat {{system.name}} as a general-purpose model with systemic risk while that fact is recorded.
+        plain: |
+          The model owner must treat {{system.name}} as a general-purpose model with systemic risk while that fact is recorded.
+        implements: [PAI-RSK-06]
+        sources: ["euaia:art-51", "euaia:art-55"]
+        status: draft
+      - id: POL-AI-GPAI-009
+        text: |
+          The model owner shall evaluate {{system.name}} for systemic risk, including adversarial testing, before and after material changes.
+        plain: |
+          The model owner must evaluate {{system.name}} for systemic risk before and after material changes. The evaluation must include adversarial testing.
+        implements: [PAI-DEV-05]
+        sources: ["euaia:art-55", "nist-ai-600-1:confabulation"]
+        status: draft
+      - id: POL-AI-GPAI-010
+        text: |
+          The {{org.roles.ciso}} shall record a cybersecurity assessment of {{system.name}} before release.
+        plain: |
+          {{org.roles.ciso}} must record a cybersecurity assessment of {{system.name}} before release.
+        implements: [PAI-SEC-04]
+        sources: ["euaia:art-55", "nist-ai-600-1:information-security"]
+        status: draft
+      - id: POL-AI-GPAI-011
+        text: |
+          The {{org.roles.ai_governance_lead}} shall report a serious incident involving {{system.name}} to the authority the systemic-risk duty names.
+        plain: |
+          {{org.roles.ai_governance_lead}} must report a serious incident involving {{system.name}} to the authority the systemic-risk duty names.
+        implements: [PAI-INC-05]
+        sources: ["euaia:art-55", "euaia:art-73"]
+        verify: true
+        verify_note: "Confirm whether serious-incident reporting for systemic-risk GPAI sits in Art. 55 or only in the high-risk Art. 73 path."
+        status: draft
+      - id: POL-AI-GPAI-012
+        text: |
+          The model owner shall investigate any monitoring metric for {{system.name}} that passes its threshold.
+        plain: |
+          The model owner must investigate any monitoring metric for {{system.name}} that passes its threshold.
+        implements: [PAI-MON-02]
+        sources: ["euaia:art-55", "nist-ai-rmf:MEASURE-2.4"]
+        status: draft
+
+  - id: outside-union
+    heading: Providers established outside the Union
+    when:
+      all:
+        - { fact: org.established_in_eu, eq: false }
+        - { fact: system.eu_nexus, eq: true }
+    clauses:
+      - id: POL-AI-GPAI-013
+        text: |
+          A provider of {{system.name}} established outside the Union shall appoint an authorised representative before making that model available in the Union.
+        plain: |
+          A provider of {{system.name}} established outside the Union must appoint an authorised representative. Appoint one before making that model available in the Union.
+        implements: [PAI-GOV-03]
+        sources: ["euaia:art-54"]
+        verify: true
+        verify_note: "No control appoints an authorised representative. PAI-GOV-03 is decision rights only. Confirm Art. 54 before review."
+        status: draft
+
+  - id: open-source
+    heading: Open-source models
+    clauses:
+      - id: POL-AI-GPAI-014
+        text: |
+          The {{org.roles.ai_governance_lead}} shall record any claim that an open-source exception reduces the duties for {{system.name}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must record any claim that an open-source exception reduces the duties for {{system.name}}.
+        implements: [PAI-TPM-06]
+        sources: ["euaia:art-53"]
+        when:
+          fact: system.open_source_licence
+          eq: true
+        verify: true
+        verify_note: "The open-source exception to GPAI duties is narrow. This clause only requires the claim to be recorded. Confirm the current text before anyone relies on the exception."
+        status: draft
+      - id: POL-AI-GPAI-015
+        text: |
+          The {{org.roles.ai_governance_lead}} shall not apply an open-source exception to {{system.name}} while systemic risk is recorded.
+        plain: |
+          {{org.roles.ai_governance_lead}} must not apply an open-source exception to {{system.name}} while systemic risk is recorded.
+        implements: [PAI-RSK-06]
+        sources: ["euaia:art-51", "euaia:art-53"]
+        when:
+          all:
+            - { fact: system.open_source_licence, eq: true }
+            - { fact: system.gpai_systemic_risk, eq: true }
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-GPAI-016
+        text: |
+          The {{org.roles.ai_governance_lead}} shall own general-purpose model duties for {{org.name}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must own general-purpose model duties for {{org.name}}.
+        implements: [PAI-GOV-02]
+        sources: ["euaia:art-53", "iso42001:A.3.2"]
+        status: draft
+      - id: POL-AI-GPAI-017
+        text: |
+          The model owner shall keep the downstream information pack for {{system.name}} current.
+        plain: |
+          The model owner must keep the downstream information pack for {{system.name}} current.
+        implements: [PAI-TRN-04]
+        sources: ["euaia:art-53", "iso42001:A.10.4"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-GPAI-018
+        text: |
+          The {{org.roles.executive_owner}} shall approve any waiver of a documentation duty in this policy before the model is made available.
+        plain: |
+          {{org.roles.executive_owner}} must approve any waiver of a documentation duty in this policy. Approve it before the model is made available.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "euaia:art-53"]
+        status: draft
+      - id: POL-AI-GPAI-019
+        text: |
+          No waiver shall drop systemic-risk evaluation while {{system.name}} is recorded as having systemic risk.
+        plain: |
+          A waiver must not drop systemic-risk evaluation while {{system.name}} is recorded as having systemic risk.
+        implements: [PAI-RSK-06]
+        sources: ["euaia:art-55", "oecd-ai:1.4"]
+        when:
+          fact: system.gpai_systemic_risk
+          eq: true
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-GPAI-020
+        text: |
+          The {{org.roles.executive_owner}} shall stop distribution of {{system.name}} if a duty in this policy is unmet.
+        plain: |
+          {{org.roles.executive_owner}} must stop distribution of {{system.name}} if a duty in this policy is unmet.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "euaia:art-53"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-GPAI-021
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this policy at least every twelve months and when the model or its risk changes.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this policy at least every twelve months and when the model or its risk changes.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-GPAI-022
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this policy for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "euaia:art-53"]
+        status: draft
+      - id: POL-AI-GPAI-023
+        text: |
+          The model owner shall keep the technical documentation for {{system.name}} with the release record.
+        plain: |
+          The model owner must keep the technical documentation for {{system.name}} with the release record.
+        implements: [PAI-DEV-06]
+        sources: ["iso42001:cl-7.5.2", "euaia:art-53"]
+        status: draft

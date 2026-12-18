@@ -1,0 +1,219 @@
+<Window x:Class="Peritum.Policy.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:views="clr-namespace:Peritum.Policy.App.Views"
+        xmlns:text="clr-namespace:Peritum.Policy.Core.Text;assembly=Peritum.Policy.Core"
+        Title="{x:Static text:OutputCopy.Product}"
+        Width="1180"
+        Height="760"
+        MinWidth="900"
+        MinHeight="600"
+        UseLayoutRounding="True"
+        SizeChanged="OnSizeChanged"
+        Closing="OnClosing">
+  <Window.InputBindings>
+    <KeyBinding Key="S" Modifiers="Control" Command="{Binding SaveCommand}"/>
+    <KeyBinding Key="R" Modifiers="Control" Command="{Binding RunCommand}"/>
+  </Window.InputBindings>
+  <Grid>
+    <Grid.ColumnDefinitions>
+      <ColumnDefinition x:Name="SidebarColumn" Width="240"/>
+      <ColumnDefinition Width="*"/>
+    </Grid.ColumnDefinitions>
+
+    <Border Grid.Column="0" Background="{StaticResource BrandNavy}">
+      <DockPanel>
+        <StackPanel DockPanel.Dock="Top" Margin="16,20,16,12">
+          <StackPanel Orientation="Horizontal">
+            <Image x:Name="Mark" Width="28" Height="28" VerticalAlignment="Center" RenderOptions.BitmapScalingMode="HighQuality"/>
+            <StackPanel Margin="10,0,0,0" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}">
+              <TextBlock Text="PeritumAI" FontFamily="{StaticResource FontWordmark}" FontSize="18" Foreground="{StaticResource SidebarText}"/>
+              <TextBlock Text="Policy" FontFamily="{StaticResource FontWordmark}" FontSize="18" Foreground="{StaticResource SidebarText}"/>
+            </StackPanel>
+          </StackPanel>
+          <TextBlock Text="{x:Static text:OutputCopy.Tagline}"
+                     Foreground="{StaticResource SidebarMuted}"
+                     FontSize="12"
+                     Margin="0,8,0,0"
+                     TextWrapping="Wrap"
+                     Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/>
+          <StackPanel Margin="0,12,0,0" AutomationProperties.Name="Simple or Expert" AutomationProperties.AutomationId="ModeSwitch">
+            <StackPanel.Style>
+              <Style TargetType="StackPanel">
+                <Setter Property="Orientation" Value="Horizontal"/>
+                <Style.Triggers>
+                  <DataTrigger Binding="{Binding SidebarCollapsed}" Value="True">
+                    <Setter Property="Orientation" Value="Vertical"/>
+                  </DataTrigger>
+                </Style.Triggers>
+              </Style>
+            </StackPanel.Style>
+            <Button Command="{Binding SetModeCommand}" CommandParameter="simple" Style="{StaticResource ModeSegment}" Tag="{Binding SimpleSegmentTag}" AutomationProperties.Name="Simple" AutomationProperties.AutomationId="ModeSimple">
+              <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBlock Text="&#xE80F;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" VerticalAlignment="Center"/>
+                <TextBlock Text="Simple" Foreground="{StaticResource SidebarText}" Margin="8,0,0,0" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/>
+              </StackPanel>
+            </Button>
+            <Button Command="{Binding SetModeCommand}" CommandParameter="expert" Style="{StaticResource ModeSegment}" Tag="{Binding ExpertSegmentTag}" AutomationProperties.Name="Expert" AutomationProperties.AutomationId="ModeExpert">
+              <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <TextBlock Text="&#xE9D9;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" VerticalAlignment="Center"/>
+                <TextBlock Text="Expert" Foreground="{StaticResource SidebarText}" Margin="8,0,0,0" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/>
+              </StackPanel>
+            </Button>
+          </StackPanel>
+        </StackPanel>
+
+        <Button DockPanel.Dock="Bottom"
+                Command="{Binding OpenReviewQueueCommand}"
+                Style="{StaticResource SidebarButton}"
+                AutomationProperties.Name="{Binding PackAccess}"
+                AutomationProperties.AutomationId="Pack"
+                Visibility="{Binding IsExpertMode, Converter={StaticResource BoolVis}}">
+          <StackPanel>
+            <TextBlock Text="{Binding PackLine}" FontSize="12" TextWrapping="Wrap" Foreground="{StaticResource SidebarText}"/>
+            <TextBlock Text="{Binding ReviewLine}" FontSize="12" TextWrapping="Wrap" Foreground="{StaticResource SidebarMuted}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/>
+          </StackPanel>
+        </Button>
+        <StackPanel DockPanel.Dock="Bottom" Margin="16,8,16,12" Visibility="{Binding IsSimpleMode, Converter={StaticResource BoolVis}}">
+          <TextBlock Text="{Binding PackLine}" FontSize="12" TextWrapping="Wrap" Foreground="{StaticResource SidebarText}"/>
+          <TextBlock Text="{Binding ReviewLine}" FontSize="12" TextWrapping="Wrap" Foreground="{StaticResource SidebarMuted}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/>
+        </StackPanel>
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+          <StackPanel>
+            <StackPanel Visibility="{Binding IsExpertMode, Converter={StaticResource BoolVis}}">
+            <Button Command="{Binding NavigateCommand}" CommandParameter="companies" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Companies" AutomationProperties.AutomationId="Companies" x:Name="CompaniesNav">
+              <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE80F;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Companies" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+            </Button>
+            <StackPanel Visibility="{Binding HasCompany, Converter={StaticResource BoolVis}}">
+              <Button Command="{Binding NavigateCommand}" CommandParameter="editor" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Edit company" AutomationProperties.AutomationId="Editor" x:Name="EditorNav">
+                <StackPanel Orientation="Horizontal">
+                  <TextBlock Text="&#xE70F;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/>
+                  <TextBlock Foreground="{StaticResource SidebarText}" TextWrapping="Wrap" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}">
+                    <Run Text="{Binding OpenName, Mode=OneWay}"/>
+                    <Run Text=" (open)"/>
+                  </TextBlock>
+                </StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="overview" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Overview" AutomationProperties.AutomationId="Overview" x:Name="OverviewNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE9D2;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Overview" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="systems" Style="{StaticResource SidebarButton}" AutomationProperties.Name="AI systems" AutomationProperties.AutomationId="Systems" x:Name="SystemsNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE99A;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="AI systems" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="frameworks" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Frameworks" AutomationProperties.AutomationId="Frameworks" x:Name="FrameworksNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE8F1;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Frameworks" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="policies" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Policies" AutomationProperties.AutomationId="Policies" x:Name="PoliciesNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE8A5;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Policies" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="controls" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Controls and gaps" AutomationProperties.AutomationId="Controls" x:Name="ControlsNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE9D5;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Controls &amp; gaps" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="risks" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Risks" AutomationProperties.AutomationId="Risks" x:Name="RisksNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE7BA;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Risks" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="review" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Review" AutomationProperties.AutomationId="Review" x:Name="ReviewNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE897;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Review" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+            </StackPanel>
+            <Button Command="{Binding NavigateCommand}" CommandParameter="library" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Library" AutomationProperties.AutomationId="Library" x:Name="LibraryNav">
+              <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE736;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Library" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+            </Button>
+            <Button Command="{Binding NavigateCommand}" CommandParameter="settings" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Settings" AutomationProperties.AutomationId="Settings" x:Name="SettingsNav">
+              <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE713;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Settings" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+            </Button>
+            <Button Command="{Binding NavigateCommand}" CommandParameter="help" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Help" AutomationProperties.AutomationId="Help" x:Name="HelpNav">
+              <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE897;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Help" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+            </Button>
+            </StackPanel>
+            <StackPanel Visibility="{Binding IsSimpleMode, Converter={StaticResource BoolVis}}">
+            <Button Command="{Binding NavigateCommand}" CommandParameter="companies" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Companies" AutomationProperties.AutomationId="SimpleCompanies" x:Name="SimpleCompaniesNav">
+              <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE80F;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Companies" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+            </Button>
+            <StackPanel Visibility="{Binding HasCompany, Converter={StaticResource BoolVis}}">
+              <Button Command="{Binding NavigateCommand}" CommandParameter="questions" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Questions" AutomationProperties.AutomationId="Questions" x:Name="QuestionsNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE8BD;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Questions" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="overview" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Your policy pack" AutomationProperties.AutomationId="PolicyPack" x:Name="PackNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE7B8;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Your policy pack" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="policies" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Policies" AutomationProperties.AutomationId="SimplePolicies" x:Name="SimplePoliciesNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE8A5;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Policies" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="controls" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Controls" AutomationProperties.AutomationId="SimpleControls" x:Name="SimpleControlsNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE9D5;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Controls" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="risks" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Risks" AutomationProperties.AutomationId="SimpleRisks" x:Name="SimpleRisksNav">
+                <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE7BA;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Risks" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+              </Button>
+            </StackPanel>
+            <Button Command="{Binding NavigateCommand}" CommandParameter="help" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Help" AutomationProperties.AutomationId="SimpleHelp" x:Name="SimpleHelpNav">
+              <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE897;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Help" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+            </Button>
+            <Button Command="{Binding NavigateCommand}" CommandParameter="settings" Style="{StaticResource SidebarButton}" AutomationProperties.Name="Settings" AutomationProperties.AutomationId="SimpleSettings" x:Name="SimpleSettingsNav">
+              <StackPanel Orientation="Horizontal"><TextBlock Text="&#xE713;" FontFamily="{StaticResource FontIcon}" Foreground="{StaticResource SidebarText}" Margin="0,0,8,0"/><TextBlock Text="Settings" Foreground="{StaticResource SidebarText}" Visibility="{Binding SidebarCollapsed, Converter={StaticResource BoolHide}}"/></StackPanel>
+            </Button>
+            </StackPanel>
+          </StackPanel>
+        </ScrollViewer>
+      </DockPanel>
+    </Border>
+
+    <Border Grid.Column="1" Background="{DynamicResource Background}">
+      <Grid Margin="24,20,24,16">
+        <Grid.RowDefinitions>
+          <RowDefinition Height="Auto"/>
+          <RowDefinition Height="Auto"/>
+          <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+          </Grid.ColumnDefinitions>
+          <TextBlock x:Name="TitleBlock" Text="{Binding PageTitle}" FontSize="28" FontWeight="SemiBold" TextWrapping="Wrap" Focusable="True" AutomationProperties.Name="{Binding PageTitle}"/>
+          <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+            <Button Content="{Binding ExplanationsToggleText}" Command="{Binding ToggleExplanationsCommand}" Margin="0,0,8,0"
+                    AutomationProperties.Name="{Binding ExplanationsToggleText}" AutomationProperties.AutomationId="Explanations"/>
+            <Button Content="Run" Command="{Binding RunCommand}" Style="{StaticResource PrimaryButton}"
+                    AutomationProperties.Name="Run" AutomationProperties.HelpText="{Binding RunBlockReason}" AutomationProperties.AutomationId="Run"/>
+            <Button Content="Open results folder" Command="{Binding RevealOutputCommand}" Visibility="{Binding HasResult, Converter={StaticResource BoolVis}}" AutomationProperties.Name="Open results folder" AutomationProperties.AutomationId="OpenResults"/>
+            <Button Content="Export" Click="OnExport" AutomationProperties.Name="Export" AutomationProperties.AutomationId="Export">
+              <Button.ContextMenu>
+                <ContextMenu>
+                  <MenuItem Header="Open output folder" Command="{Binding RevealOutputCommand}"/>
+                  <MenuItem Header="Write DOCX" Command="{Binding ExportCommand}" CommandParameter="docx"/>
+                  <MenuItem Header="Write XLSX" Command="{Binding ExportCommand}" CommandParameter="xlsx"/>
+                  <MenuItem Header="Write HTML" Command="{Binding ExportCommand}" CommandParameter="html"/>
+                  <MenuItem Header="Write JSON" Command="{Binding ExportCommand}" CommandParameter="json"/>
+                  <MenuItem Header="Write Markdown" Command="{Binding ExportCommand}" CommandParameter="md"/>
+                </ContextMenu>
+              </Button.ContextMenu>
+            </Button>
+          </StackPanel>
+        </Grid>
+        <StackPanel Grid.Row="1" Margin="0,8,0,12">
+          <TextBlock Text="{Binding ContextLine}" Foreground="{DynamicResource Muted}" FontSize="12" TextWrapping="Wrap"/>
+          <TextBlock Text="{Binding RunBlockReason}" FontSize="12" TextWrapping="Wrap" Visibility="{Binding HasRunBlock, Converter={StaticResource BoolVis}}"/>
+          <TextBlock Text="{Binding RunSummary}" FontSize="13" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" AutomationProperties.Name="{Binding RunSummary}"/>
+        </StackPanel>
+        <Grid Grid.Row="2">
+          <views:CompaniesView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=companies}"/>
+          <views:CompanyEditorView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=editor}"/>
+          <views:QuestionsView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=questions}"/>
+          <views:OverviewView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=overview}"/>
+          <views:SystemsView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=systems}"/>
+          <views:FrameworksView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=frameworks}"/>
+          <views:PoliciesView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=policies}"/>
+          <views:ControlsView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=controls}"/>
+          <views:RisksView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=risks}"/>
+          <views:ReviewView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=review}"/>
+          <views:LibraryView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=library}"/>
+          <views:SettingsView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=settings}"/>
+          <views:HelpView Visibility="{Binding Page, Converter={StaticResource PageVis}, ConverterParameter=help}"/>
+        </Grid>
+      </Grid>
+    </Border>
+  </Grid>
+</Window>

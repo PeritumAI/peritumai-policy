@@ -1,0 +1,201 @@
+# data controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-DAT-01
+  title: "Record the data used by each AI system"
+  objective: "For each AI system, the organisation records which datasets are used to train, evaluate, or operate it, and who is responsible for each dataset."
+  domain: data
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five systems. Confirm each has a dataset list that names the purpose of the dataset and an owner."
+  evidence: [EV-DAT-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MAP function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-DAT-02
+  title: "Check that data fits the intended purpose"
+  objective: "Before a dataset is used to train or evaluate a system, someone records why it is relevant to the intended purpose and where it may fall short."
+  domain: data
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three datasets used in a released model. Confirm a written check of relevance exists and that known shortfalls are listed."
+  evidence: [EV-DAT-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MEASURE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-DAT-03
+  title: "Document known data gaps and bias"
+  objective: "Known gaps, bias, and limits in training or evaluation data are written down and shown to the people who approve the system."
+  domain: data
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the data-limit notes for three production models. Confirm they were shared with the approver before release."
+  evidence: [EV-DAT-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "OECD AI Principles (2019)"
+      url: "https://oecd.ai/en/ai-principles"
+  status: draft
+- id: PAI-DAT-04
+  title: "Control changes to training and evaluation data"
+  objective: "A change to data used for training or evaluation is requested, reviewed, and recorded before the new data is used."
+  domain: data
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three data changes. Confirm each has a request, a reviewer who is not only the requester, and a date before use."
+  evidence: [EV-DAT-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-DAT-05
+  title: "Separate training, evaluation, and live data"
+  objective: "Data used to train a model is kept separate from data used to evaluate it and from data the live system processes."
+  domain: data
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "For two models, inspect the data stores. Confirm training, evaluation, and live data are not held as one undifferentiated set."
+  evidence: [EV-DAT-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MEASURE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-DAT-06
+  title: "Record the purpose before personal data is used in AI"
+  objective: "Personal data is not used to train or operate an AI system until the purpose and the lawful basis are recorded."
+  domain: data
+  type: preventive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Sample three AI uses of personal data. Confirm the purpose and the lawful basis were recorded before that use started."
+  evidence: [EV-DAT-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 6"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-DAT-07
+  title: "Limit personal data used by AI systems"
+  objective: "The personal data used by an AI system is limited to what the stated purpose needs, and fields that are not needed are left out."
+  domain: data
+  type: preventive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Sample three systems that use personal data. Confirm the field list was reviewed against the purpose and that unused fields are excluded."
+  evidence: [EV-DAT-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-DAT-08
+  title: "Restrict special-category data in AI systems"
+  objective: "Special-category data is used in an AI system only where a recorded condition allows it, and that condition is reviewed before use."
+  domain: data
+  type: preventive
+  applies_when:
+    fact: org.data.special_category
+    eq: true
+  test_procedure: "List AI systems that use special-category data. Confirm each has a recorded condition and a review dated before use."
+  evidence: [EV-DAT-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-DAT-09
+  title: "Restrict children's data in AI systems"
+  objective: "Children's data is used in an AI system only for a recorded purpose, with the extra care the organisation has defined for children."
+  domain: data
+  type: preventive
+  applies_when:
+    fact: org.data.children
+    eq: true
+  test_procedure: "List AI systems that use children's data. Confirm each has a recorded purpose and evidence of the extra review."
+  evidence: [EV-DAT-09]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-DAT-10
+  title: "Keep provenance for models the organisation provides"
+  objective: "For a model the organisation places on the market, the origin of the training data is recorded well enough for the technical documentation."
+  domain: data
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two provided models. Confirm the documentation names the origin of the training data or states that the origin is unknown and why."
+  evidence: [EV-DAT-10]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 11"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+# Added in M5b. IDs 20-39 are reserved for that milestone.
+- id: PAI-DAT-20
+  title: "Confirm the right to use data, models, and third-party content"
+  objective: "Before data, a model, or other third-party content is used to build or run an AI system, the organisation records that it has the right to that use, including copyright and other intellectual-property limits."
+  domain: data
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three datasets or models from outside the organisation. Confirm a rights check, naming the source and the permitted use, was recorded before use."
+  evidence: [EV-DAT-20]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 53"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN 6.1"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft

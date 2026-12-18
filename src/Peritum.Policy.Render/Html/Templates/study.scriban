@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ text product }} — {{ text report.company_name }}</title>
+<link rel="stylesheet" href="report.css">
+</head>
+<body>
+<div class="app">
+<aside>
+  <div class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="brand-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs><rect x="4" y="4" width="56" height="56" rx="14" fill="url(#brand-grad)"/><rect x="23" y="11" width="26" height="33" rx="3" fill="#fff" opacity=".5"/><path d="M19 18H35l7 7v24a3 3 0 0 1-3 3H19a3 3 0 0 1-3-3V21a3 3 0 0 1 3-3Z" fill="#fff"/><path d="M35 18v5a2 2 0 0 0 2 2h5Z" fill="#DCE1EC"/><rect x="20" y="28" width="12" height="3" rx="1.5" fill="#9FB3D1"/><rect x="20" y="34" width="18" height="3" rx="1.5" fill="#9FB3D1"/><rect x="20" y="41" width="18" height="6" rx="2" fill="#071329"/></svg>
+    <div class="word">PeritumAI<br>Policy</div>
+  </div>
+  <div class="tag">{{ text tagline }}</div>
+  <nav>
+    <a href="#overview">Overview</a>
+    <a class="sub" href="#systems">AI systems</a>
+    <a class="sub" href="#frameworks">Frameworks</a>
+    <a class="sub" href="#obligations">Obligations</a>
+    <a class="sub" href="#policies">Policies</a>
+    <a class="sub" href="#controls">Controls &amp; gaps</a>
+    <a class="sub" href="#risks">Risks</a>
+    <a class="sub" href="#disagreements">Disagreements</a>
+    <a class="sub" href="#soa">SoA</a>
+    <a class="sub" href="#roadmap">Roadmap</a>
+    <a class="sub" href="#crosswalk">Crosswalk</a>
+    <a class="sub" href="#lawtexts">Law texts</a>
+    <a class="sub" href="#review">Review</a>
+  </nav>
+  <div class="side-foot"><span class="dot"></span><b>Content pack {{ text report.pack_version }}</b><br>{{ report.review_verify }} to verify</div>
+</aside>
+<main>
+<p class="ctx">{{ text report.company_name }} · as of {{ text report.as_of }} · pack <span class="mono">{{ text report.pack_version }} · {{ text report.pack_hash }}</span></p>
+<div class="filters">
+  <label>Search<input id="search" type="search" autocomplete="off"></label>
+</div>
+
+<section id="overview">
+  <h1>Overview</h1>
+  <p class="ctx">{{ text positioning }}</p>
+  <div class="grid">
+    <div class="card">
+      <div class="k">AI systems by tier</div>
+      <div class="big">{{ report.system_count }}</div>
+      <div class="chips" style="margin-top:8px">
+        {{ if report.tier_prohibited > 0 }}<span class="chip c-danger"><i>&#xE733;</i>{{ report.tier_prohibited }} Prohibited</span>{{ end }}
+        {{ if report.tier_high > 0 }}<span class="chip c-warn"><i>&#xE7BA;</i>{{ report.tier_high }} High-risk</span>{{ end }}
+        {{ if report.tier_limited > 0 }}<span class="chip c-sec"><i>&#xE946;</i>{{ report.tier_limited }} Transparency</span>{{ end }}
+        {{ if report.tier_minimal > 0 }}<span class="chip c-neu"><i>&#xE8FB;</i>{{ report.tier_minimal }} Minimal</span>{{ end }}
+        {{ if report.tier_out_of_scope > 0 }}<span class="chip c-neu"><i>&#xE738;</i>{{ report.tier_out_of_scope }} Not applicable</span>{{ end }}
+        {{ if report.tier_review > 0 }}<span class="chip c-acc"><i>&#xE897;</i>{{ report.tier_review }} Needs review</span>{{ end }}
+      </div>
+    </div>
+    <div class="card">
+      <div class="k">Frameworks that apply</div>
+      <div class="big">{{ report.frameworks_mandatory }} apply · {{ report.frameworks_voluntary }} chosen</div>
+      <div class="rd">{{ text report.framework_line }}</div>
+    </div>
+    <div class="card">
+      <div class="k">Obligations in force / upcoming</div>
+      <div class="big">{{ report.obligations_in_force }} in force · {{ report.obligations_upcoming }} upcoming</div>
+      {{ if report.next_date != "" }}<div class="rd">Next date: {{ text report.next_date }} ({{ text report.next_date_label }})</div>{{ end }}
+    </div>
+    <div class="card">
+      <div class="k">Control coverage</div>
+      <div class="bar"><span style="width:{{ report.control_met_width }}%;background:var(--success)"></span><span style="width:{{ report.control_partial_width }}%;background:var(--warning)"></span><span style="width:{{ report.control_gap_width }}%;background:var(--danger)"></span></div>
+      <div class="rd">{{ text report.control_line }}</div>
+    </div>
+    <div class="card">
+      <div class="k">Risks above your appetite</div>
+      <div class="big">{{ report.risks_above_appetite }}</div>
+      {{ if report.risks_above_appetite == 0 }}
+      <div class="rd">No risks above your appetite with the current answers.</div>
+      {{ else }}
+      <div class="chips" style="margin-top:8px">
+        {{ if report.band_critical > 0 }}<span class="chip c-danger">{{ report.band_critical }} Critical</span>{{ end }}
+        {{ if report.band_high > 0 }}<span class="chip c-warn">{{ report.band_high }} High</span>{{ end }}
+        {{ if report.band_medium > 0 }}<span class="chip c-sec">{{ report.band_medium }} Medium</span>{{ end }}
+        {{ if report.band_low > 0 }}<span class="chip c-ok">{{ report.band_low }} Low</span>{{ end }}
+      </div>
+      {{ end }}
+    </div>
+    <div class="card">
+      <div class="k">Needs your review</div>
+      <div class="big">{{ report.review_needs + report.review_verify + report.review_differ }}</div>
+      <div class="rd">{{ report.review_needs }} judgment calls · {{ report.review_verify }} sources to verify · {{ report.review_differ }} where you differ</div>
+    </div>
+  </div>
+  {{ if report.literacy_line != "" }}<p>{{ text report.literacy_line }}</p>{{ end }}
+  <p>{{ text report.gpai_line }}</p>
+  <h2>What to do first (30 days)</h2>
+  <div class="card">
+    {{ if report.first_steps.size == 0 }}
+    <p>Nothing is in the 30-day bucket.</p>
+    {{ else }}
+    <ol class="todo">
+      {{ for item in report.first_steps }}
+      <li><b>{{ text item.title }}</b> {{ text item.system_id }} {{ chip "band" item.band "" }}</li>
+      {{ end }}
+    </ol>
+    {{ end }}
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="systems">
+  <h1>AI systems</h1>
+  <p class="ctx">EU AI Act classification · {{ text report.company_name }} · as of {{ text report.as_of }}</p>
+  <div class="card">
+    {{ for system in report.systems }}
+    <div class="row" data-search="{{ text system.id }} {{ text system.name }} {{ text system.summary }}">
+      <div class="grow">
+        <div class="rt">{{ text system.name }}</div>
+        <div class="rd">{{ text system.description }} {{ text system.role_text }}</div>
+        <div style="margin-top:6px">{{ text system.summary }}
+          {{ if system.why.size > 0 }}<button class="why" type="button" data-t="why-{{ text system.id }}">Why?</button>{{ end }}
+        </div>
+        {{ if system.why.size > 0 }}
+        <ol class="trace" id="why-{{ text system.id }}" hidden>
+          {{ for step in system.why }}
+          <li><span class="mono">{{ text step.rule_id }}</span> {{ text step.result }}{{ if step.reason != "" }} — {{ text step.reason }}{{ end }}</li>
+          {{ end }}
+        </ol>
+        {{ end }}
+        {{ if system.transparency.size > 0 }}<div class="chips" style="margin-top:8px">{{ for duty in system.transparency }}<span class="chip c-sec"><i>&#xE946;</i>{{ text duty }}</span>{{ end }}</div>{{ end }}
+      </div>
+      {{ chip "tier" system.tier system.confidence }}
+    </div>
+    {{ end }}
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="frameworks">
+  <h1>Applicable frameworks</h1>
+  <div class="card">
+    {{ for fw in report.frameworks }}
+    <div class="row" data-search="{{ text fw.id }} {{ text fw.name }} {{ text fw.sentence }}">
+      <div class="grow">
+        <div class="rt">{{ text fw.name }} <span class="mono">{{ text fw.id }}</span></div>
+        <div class="rd">{{ text fw.sentence }}</div>
+        {{ if fw.total > 0 }}
+        <div class="bar"><span style="width:{{ fw.met_width }}%;background:var(--success)"></span><span style="width:{{ fw.partial_width }}%;background:var(--warning)"></span><span style="width:{{ fw.gap_width }}%;background:var(--danger)"></span></div>
+        <div class="rd">{{ fw.met }} met, {{ fw.partial }} partial, {{ fw.gap }} gaps out of {{ fw.total }} requirements. {{ fw.percent }} percent.</div>
+        {{ end }}
+      </div>
+      {{ chip "type" fw.type "" }}
+      {{ chip "applicability" fw.result "" }}
+    </div>
+    {{ end }}
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="obligations">
+  <h1>Obligations</h1>
+  <p class="ctx">In force and upcoming as of {{ text report.as_of }}</p>
+  <div class="filters">
+    <label>When
+      <select id="flt-time">
+        <option value="">In force and upcoming</option>
+        <option value="in_force">In force</option>
+        <option value="upcoming">Upcoming</option>
+      </select>
+    </label>
+  </div>
+  <div class="card table-wrap">
+    <table>
+      <thead><tr><th>ID</th><th>System</th><th>Title</th><th>When</th><th>Gap</th><th>Mapping</th><th>Status</th></tr></thead>
+      <tbody>
+      {{ for item in report.obligations }}
+      <tr data-temporal="{{ text item.temporal }}" data-search="{{ text item.requirement_id }} {{ text item.title }} {{ text item.system_id }} {{ text item.framework_id }}">
+        <td class="mono">{{ text item.requirement_id }}</td>
+        <td class="mono">{{ text item.system_id }}</td>
+        <td>{{ text item.title }} {{ if item.ref != "" }}<span class="mono">{{ text item.ref }}</span>{{ end }}</td>
+        <td>{{ chip "temporal" item.temporal "" }}</td>
+        <td>{{ chip "gap" item.gap "" }}</td>
+        <td>{{ chip "content" item.mapping_status "" }} {{ if item.mapping_verify }}{{ chip "verify" "true" "" }}{{ end }}</td>
+        <td>{{ chip "content" item.content_status "" }} {{ if item.verify }}{{ chip "verify" "true" "" }}{{ end }}</td>
+      </tr>
+      {{ end }}
+      </tbody>
+    </table>
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="policies">
+  <h1>Policies</h1>
+  <div class="policy-layout">
+    <div class="card policy-nav">
+      {{ for policy in report.policies }}
+      <a href="#policy-{{ text policy.id }}">{{ text policy.id }} <span class="rd">{{ policy.clause_count }}</span></a>
+      {{ end }}
+    </div>
+    <div>
+      {{ for policy in report.policies }}
+      <article class="card" id="policy-{{ text policy.id }}" style="margin-bottom:16px" data-search="{{ text policy.id }} {{ text policy.title }}">
+        <h2>{{ text policy.title }}</h2>
+        <p class="rd"><span class="mono">{{ text policy.id }}</span> · Owner {{ text policy.owner }} · {{ chip "content" policy.status "" }} {{ if policy.verify }}{{ chip "verify" "true" "" }}{{ end }}</p>
+        {{ for section in policy.sections }}
+        <h3>{{ text section.heading }}</h3>
+        {{ for clause in section.clauses }}
+        <div class="clause" tabindex="0">
+          <div class="clause-head"><span class="mono">{{ text clause.id }}</span> {{ if clause.system_id != "" }}<span class="rd">{{ text clause.system_id }}</span>{{ end }} {{ chip "content" clause.status "" }} {{ if clause.verify }}{{ chip "verify" "true" "" }}{{ end }}</div>
+          <div class="clause-text">{{ md clause.text }}</div>
+          <div class="hover">
+            <div><b>Controls</b> {{ text (clause.implements | array.join ", ") }}</div>
+            <div><b>Sources</b> {{ text (clause.sources | array.join ", ") }}</div>
+          </div>
+        </div>
+        {{ end }}
+        {{ end }}
+      </article>
+      {{ end }}
+    </div>
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="controls">
+  <h1>Controls &amp; gaps</h1>
+  <div class="filters">
+    <label>Framework
+      <select id="flt-fw"><option value="">All</option>{{ for id in report.control_frameworks }}<option value="{{ text id }}">{{ text id }}</option>{{ end }}</select>
+    </label>
+    <label>Domain
+      <select id="flt-dom"><option value="">All</option>{{ for id in report.control_domains }}<option value="{{ text id }}">{{ text id }}</option>{{ end }}</select>
+    </label>
+    <label>Status
+      <select id="flt-st">
+        <option value="">All</option>
+        <option value="implemented">Met</option>
+        <option value="partial">Partial</option>
+        <option value="none">Gap</option>
+        <option value="needs_review">Needs review</option>
+      </select>
+    </label>
+  </div>
+  <div class="card table-wrap">
+    <table>
+      <thead><tr><th>ID</th><th>Title</th><th>Status</th><th>Frameworks</th><th>Evidence</th><th>Content</th></tr></thead>
+      <tbody>
+      {{ for item in report.controls }}
+      <tr data-fw="{{ text (item.frameworks | array.join " ") }}" data-domain="{{ text item.domain }}" data-status="{{ text item.status }}" data-search="{{ text item.id }} {{ text item.title }} {{ text item.objective }}">
+        <td class="mono">{{ text item.id }}</td>
+        <td>{{ text item.title }}<div class="rd">{{ text item.objective }}</div></td>
+        <td>{{ chip "control" item.status "" }}</td>
+        <td>{{ text (item.frameworks | array.join ", ") }}</td>
+        <td>{{ item.evidence.size }}</td>
+        <td>{{ chip "content" item.content_status "" }} {{ if item.verify }}{{ chip "verify" "true" "" }}{{ end }}</td>
+      </tr>
+      {{ end }}
+      </tbody>
+    </table>
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="risks">
+  <h1>Risks</h1>
+  <p class="ctx">Appetite: {{ text report.risk_appetite }} (treat if {{ report.appetite_threshold }} or more) · {{ report.risks_above_appetite }} above appetite</p>
+  <div class="hm-wrap">
+    <div class="card"><div class="k">Inherent</div>{{ heat report.heat.inherent "inherent" }}<div class="k" style="margin-top:6px">Likelihood → · Impact ↑</div></div>
+    <div class="card"><div class="k">Engine residual</div>{{ heat report.heat.engine_residual "residual" }}<div class="k" style="margin-top:6px">Likelihood → · Impact ↑</div></div>
+    <div class="card"><div class="k">Effective</div>{{ heat report.heat.effective "effective" }}<div class="k" style="margin-top:6px">Likelihood → · Impact ↑</div></div>
+  </div>
+  <h2>Register</h2>
+  <div class="card table-wrap">
+    <table>
+      <thead><tr><th>ID</th><th>Risk</th><th>System</th><th>Inherent</th><th>Engine residual</th><th>Effective</th><th>Treatment</th></tr></thead>
+      <tbody>
+      {{ for item in report.risks }}
+      <tr data-search="{{ text item.risk_id }} {{ text item.title }} {{ text item.system_id }}" data-inherent="{{ item.inherent_likelihood }}x{{ item.inherent_impact }}" data-residual="{{ item.residual_likelihood }}x{{ item.residual_impact }}" data-effective="{{ item.effective_likelihood }}x{{ item.effective_impact }}">
+        <td class="mono">{{ text item.risk_id }}</td>
+        <td>{{ text item.title }}</td>
+        <td class="mono">{{ text item.system_id }}</td>
+        <td>{{ item.inherent_score }}</td>
+        <td>{{ chip "band" item.residual_band "" }} {{ item.residual_score }}</td>
+        <td>{{ chip "band" item.effective_band "" }} {{ item.effective_score }} {{ if item.disagreement }}{{ chip "differ" "true" "" }}{{ end }}</td>
+        <td>{{ text item.proposed_treatment }} {{ text item.proposed_controls }}</td>
+      </tr>
+      {{ end }}
+      </tbody>
+    </table>
+  </div>
+  <p class="rd">Scores rank risks against each other. They are not probabilities.</p>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="disagreements">
+  <h1>Disagreements</h1>
+  <p class="ctx">Engine score beside your score. The engine score stays as calculated.</p>
+  <div class="card table-wrap">
+    <table>
+      <thead><tr><th>ID</th><th>System</th><th>Engine</th><th>Effective</th><th>Difference</th><th>Reason</th></tr></thead>
+      <tbody>
+      {{ for item in report.disagreements }}
+      <tr data-search="{{ text item.risk_id }} {{ text item.system_id }} {{ text item.reviewer_reason }}">
+        <td class="mono">{{ text item.risk_id }}</td>
+        <td class="mono">{{ text item.system_id }}</td>
+        <td>{{ item.residual_score }} {{ chip "band" item.residual_band "" }}</td>
+        <td>{{ item.effective_score }} {{ chip "band" item.effective_band "" }} {{ chip "differ" "true" "" }}</td>
+        <td>{{ item.score_difference }}</td>
+        <td>{{ text item.reviewer_reason }}</td>
+      </tr>
+      {{ end }}
+      </tbody>
+    </table>
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="soa">
+  <h1>Statements of applicability</h1>
+  <h2>ISO 27001</h2>
+  <div class="card table-wrap">
+    <table>
+      <thead><tr><th>ID</th><th>Title</th><th>Applicable</th><th>Implementation</th><th>Status</th></tr></thead>
+      <tbody>
+      {{ for item in report.iso27001_soa }}
+      <tr data-search="{{ text item.requirement_id }} {{ text item.title }}">
+        <td class="mono">{{ text item.requirement_id }}</td>
+        <td>{{ text item.title }}<div class="rd">{{ text item.reason }}</div></td>
+        <td>{{ if item.applicable }}yes{{ else }}no{{ end }}</td>
+        <td>{{ chip "gap" item.implementation "" }}</td>
+        <td>{{ chip "content" item.content_status "" }} {{ if item.verify }}{{ chip "verify" "true" "" }}{{ end }}</td>
+      </tr>
+      {{ end }}
+      </tbody>
+    </table>
+  </div>
+  <h2>ISO 42001</h2>
+  <div class="card table-wrap">
+    <table>
+      <thead><tr><th>ID</th><th>Title</th><th>Applicable</th><th>Implementation</th><th>Status</th></tr></thead>
+      <tbody>
+      {{ for item in report.iso42001_soa }}
+      <tr data-search="{{ text item.requirement_id }} {{ text item.title }}">
+        <td class="mono">{{ text item.requirement_id }}</td>
+        <td>{{ text item.title }}<div class="rd">{{ text item.reason }}</div></td>
+        <td>{{ if item.applicable }}yes{{ else }}no{{ end }}</td>
+        <td>{{ chip "gap" item.implementation "" }}</td>
+        <td>{{ chip "content" item.content_status "" }} {{ if item.verify }}{{ chip "verify" "true" "" }}{{ end }}</td>
+      </tr>
+      {{ end }}
+      </tbody>
+    </table>
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="roadmap">
+  <h1>Roadmap</h1>
+  <div class="card table-wrap">
+    <table>
+      <thead><tr><th>Days</th><th>Risk</th><th>System</th><th>Band</th><th>Treatment</th><th>Owner</th></tr></thead>
+      <tbody>
+      {{ for item in report.roadmap }}
+      <tr data-search="{{ text item.risk_id }} {{ text item.title }} {{ text item.system_id }}">
+        <td>{{ item.days }}</td>
+        <td><span class="mono">{{ text item.risk_id }}</span> {{ text item.title }}</td>
+        <td class="mono">{{ text item.system_id }}</td>
+        <td>{{ chip "band" item.band "" }}</td>
+        <td>{{ text item.treatment }}</td>
+        <td>{{ text item.owner }}</td>
+      </tr>
+      {{ end }}
+      </tbody>
+    </table>
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="crosswalk">
+  <h1>Crosswalk</h1>
+  <p class="ctx">Pick a requirement. See its controls, then requirements in other frameworks that share a control.</p>
+  <div class="filters"><label>Requirement<input id="xw-q" type="search" autocomplete="off"></label></div>
+  <div class="xw">
+    <div class="card"><div class="k">Requirement</div><div id="xw-req"></div></div>
+    <div class="card"><div class="k">Controls</div><div id="xw-controls"></div></div>
+    <div class="card"><div class="k">Other frameworks</div><div id="xw-others"></div></div>
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="lawtexts">
+  <h1>Law texts</h1>
+  <p class="ctx">The official wording of each requirement in this report. The desktop app has the full acts (Library &gt; Law texts).</p>
+  {{- for item in report.law_texts }}
+  <div class="card law" id="law-{{ text item.requirement_id }}" data-search="{{ text item.requirement_id }} {{ text item.title }} {{ text item.ref }} {{ text item.text }}">
+    <div class="rt">{{ text item.title }} <span class="mono">{{ text item.ref }}</span></div>
+    <div class="mono">{{ text item.requirement_id }}</div>
+    <blockquote class="law-text">{{ text item.text }}</blockquote>
+  </div>
+  {{- end }}
+  {{ if report.law_texts.size == 0 }}<div class="card">No official texts are quoted for the frameworks in this report.</div>{{ end }}
+  <h2>Sources</h2>
+  <div class="card">
+    {{- for source in report.law_sources }}
+    <div class="row"><div class="grow"><div class="rt">{{ text source.title }}</div><div class="rd">{{ text source.edition }}</div><div class="rd">{{ text source.attribution }}</div><div class="mono">{{ text source.official_url }}</div></div></div>
+    {{- end }}
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+
+<section id="review">
+  <h1>Review checklist</h1>
+  <h2>Needs review</h2>
+  <div class="card">
+    {{- for item in report.review }}
+    {{- if item.kind == "needs_review" }}
+    <div class="row" data-search="{{ text item.subject }} {{ text item.detail }}">
+      <div class="grow"><div class="rt mono">{{ text item.subject }}</div><div class="rd">{{ text item.detail }}</div>{{ if item.source_file != "" }}<div class="mono">{{ text item.source_file }}</div>{{ end }}</div>
+      {{ chip "tier" "limited" "needs_review" }}
+    </div>
+    {{ end -}}
+    {{ end }}
+  </div>
+  <h2>Verify sources</h2>
+  <div class="card">
+    {{- for item in report.review }}
+    {{- if item.kind == "verify" }}
+    <div class="row" data-search="{{ text item.subject }} {{ text item.detail }}">
+      <div class="grow"><div class="rt mono">{{ text item.subject }}</div><div class="rd">{{ text item.detail }}</div>{{ if item.source_file != "" }}<div class="mono">{{ text item.source_file }}</div>{{ end }}</div>
+      {{ chip "verify" "true" "" }}
+    </div>
+    {{ end -}}
+    {{ end }}
+  </div>
+  <h2>You differ</h2>
+  <div class="card">
+    {{- for item in report.review }}
+    {{- if item.kind == "disagreement" }}
+    <div class="row" data-search="{{ text item.subject }} {{ text item.detail }}">
+      <div class="grow"><div class="rt mono">{{ text item.subject }}</div><div class="rd">{{ text item.detail }}</div></div>
+      {{ chip "differ" "true" "" }}
+    </div>
+    {{ end -}}
+    {{ end }}
+  </div>
+  {{ footer report.disclaimer report.pack_id report.pack_version report.pack_hash report.as_of report.fictional report.any_draft }}
+</section>
+</main>
+</div>
+<button class="btn theme" id="theme" type="button">Dark theme</button>
+<script type="application/json" id="crosswalk-data">{{ crosswalk_json }}</script>
+<script src="report.js"></script>
+</body>
+</html>

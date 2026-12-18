@@ -1,0 +1,337 @@
+# Selected financial-entity duties in Articles 5 to 30. status is draft.
+# Every quote is flagged. Hour limits for major-incident reports are not in the regulation text stored here.
+# https://eur-lex.europa.eu/eli/reg/2022/2554/oj
+- id: dora:art-5
+  ref: "Art. 5"
+  title: Governance and organisation of ICT risk
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. Financial entities shall have in place an internal governance and control framework that ensures an effective and prudent management of ICT risk, in accordance with Article 6(4), in order to achieve a high level of digital operational resilience.
+  summary: A financial entity needs a governance framework for ICT risk, and the management body must define, approve, oversee, and own the ICT risk-management framework.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the Art. 6(4) and Art. 6(1) cross-references and that the management-body sentence is Art. 5(2). Further management-body duties in Art. 5(2), including budget and training, are not quoted."
+
+- id: dora:art-6
+  ref: "Art. 6"
+  title: ICT risk management framework
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. Financial entities shall have a sound, comprehensive and well-documented ICT risk management framework as part of their overall risk management system, which enables them to address ICT risk quickly, efficiently and comprehensively and to ensure a high level of digital operational resilience.
+  summary: A financial entity must keep a documented ICT risk-management framework inside its overall risk management system.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 6"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm this sentence is Art. 6(1). Confirm the paragraph that requires review of the framework, including any yearly review, before adding that limit."
+
+- id: dora:art-7
+  ref: "Art. 7"
+  title: ICT systems, protocols and tools
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    In order to address and manage ICT risk, financial entities shall use and maintain updated ICT systems, protocols and tools that are:
+    (a) appropriate to the magnitude of operations supporting the conduct of their activities, in accordance with the proportionality principle as referred to in Article 4;
+    (b) reliable;
+    (c) equipped with sufficient capacity to accurately process the data necessary for the performance of activities and the timely provision of services, and to deal with peak orders, message or transaction volumes, as needed, including where new technology is introduced;
+    (d) technologically resilient in order to adequately deal with additional information processing needs as required under stressed market conditions or other adverse situations.
+  summary: ICT systems, protocols, and tools must be kept updated and fit for the scale of the entity's operations.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 7"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 7 also requires reliability, sufficient capacity, and technological resilience before adding those words."
+
+- id: dora:art-8
+  ref: "Art. 8"
+  title: Identification of functions, assets and dependencies
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. As part of the ICT risk management framework referred to in Article 6(1), financial entities shall identify, classify and adequately document all ICT supported business functions, roles and responsibilities, the information assets and ICT assets supporting those functions, and their roles and dependencies in relation to ICT risk. Financial entities shall review as needed, and at least yearly, the adequacy of this classification and of any relevant documentation.
+  summary: A financial entity must identify, classify, and document the business functions and ICT assets that carry ICT risk, and the dependencies between them.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 8"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 8 uses 'ICT-supported' and confirm any yearly review of the classification before adding that limit."
+
+- id: dora:art-9
+  ref: "Art. 9"
+  title: Protection and prevention
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. For the purposes of adequately protecting ICT systems and with a view to organising response measures, financial entities shall continuously monitor and control the security and functioning of ICT systems and tools and shall minimise the impact of ICT risk on ICT systems through the deployment of appropriate ICT security tools, policies and procedures.
+  summary: A financial entity must implement ICT security policies and tools aimed at resilience and at the availability, authenticity, integrity, and confidentiality of data.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm this sentence is Art. 9 and not Art. 10. Detection of anomalous activity belongs in Art. 10."
+
+- id: dora:art-10
+  ref: "Art. 10"
+  title: Detection of anomalous activities
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. Financial entities shall have in place mechanisms to promptly detect anomalous activities, in accordance with Article 17, including ICT network performance issues and ICT-related incidents, and to identify potential material single points of failure.
+    All detection mechanisms referred to in the first subparagraph shall be regularly tested in accordance with Article 25.
+  summary: A financial entity must be able to detect anomalous activity promptly, including network performance issues and ICT incidents.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm this sentence is Art. 10. Do not add single-point-of-failure language unless it is in this article."
+
+- id: dora:art-11
+  ref: "Art. 11"
+  title: Response and recovery
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. As part of the ICT risk management framework referred to in Article 6(1) and based on the identification requirements set out in Article 8, financial entities shall put in place a comprehensive ICT business continuity policy, which may be adopted as a dedicated specific policy, forming an integral part of the overall business continuity policy of the financial entity.
+  summary: A financial entity must have an ICT business continuity policy and ICT response and recovery plans.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 11"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the business-continuity policy is Art. 11 and that backup methods are Art. 12, not this article."
+
+- id: dora:art-12
+  ref: "Art. 12"
+  title: Backup and restoration
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. For the purpose of ensuring the restoration of ICT systems and data with minimum downtime, limited disruption and loss, as part of their ICT risk management framework, financial entities shall develop and document:
+    (a) backup policies and procedures specifying the scope of the data that is subject to the backup and the minimum frequency of the backup, based on the criticality of information or the confidentiality level of the data;
+    (b) restoration and recovery procedures and methods.
+  summary: A financial entity must document how it backs up systems and data and how it restores them.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 12. Restoration-time objectives, if any, are not stored until the paragraph is checked."
+
+- id: dora:art-13
+  ref: "Art. 13"
+  title: Learning and evolving
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. Financial entities shall have in place capabilities and staff to gather information on vulnerabilities and cyber threats, ICT-related incidents, in particular cyber-attacks, and analyse the impact they are likely to have on their digital operational resilience.
+  summary: A financial entity must be able to gather information on vulnerabilities, cyber threats, and ICT incidents and analyse the effect on its resilience.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 13"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 13. Post-incident review duties in the same article are not quoted."
+
+- id: dora:art-14
+  ref: "Art. 14"
+  title: Communication of major ICT incidents and vulnerabilities
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. As part of the ICT risk management framework referred to in Article 6(1), financial entities shall have in place crisis communication plans enabling a responsible disclosure of, at least, major ICT-related incidents or vulnerabilities to clients and counterparts as well as to the public, as appropriate.
+  summary: A financial entity needs communication plans for responsible disclosure of major ICT incidents or vulnerabilities to clients, counterparts, and, where appropriate, the public.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 14. Do not treat client communication as a substitute for the Art. 19 report to the competent authority."
+
+- id: dora:art-16
+  ref: "Art. 16"
+  title: Simplified ICT risk management framework
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. Articles 5 to 15 of this Regulation shall not apply to small and non-interconnected investment firms, payment institutions exempted pursuant to Directive (EU) 2015/2366; institutions exempted pursuant to Directive 2013/36/EU in respect of which Member States have decided not to apply the option referred to in Article 2(4) of this Regulation; electronic money institutions exempted pursuant to Directive 2009/110/EC; and small institutions for occupational retirement provision.
+    Without prejudice to the first subparagraph, the entities listed in the first subparagraph shall:
+    (a) put in place and maintain a sound and documented ICT risk management framework that details the mechanisms and measures aimed at a quick, efficient and comprehensive management of ICT risk, including for the protection of relevant physical components and infrastructures;
+    (b) continuously monitor the security and functioning of all ICT systems;
+    (c) minimise the impact of ICT risk through the use of sound, resilient and updated ICT systems, protocols and tools which are appropriate to support the performance of their activities and the provision of services and adequately protect availability, authenticity, integrity and confidentiality of data in the network and information systems;
+    (d) allow sources of ICT risk and anomalies in the network and information systems to be promptly identified and detected and ICT-related incidents to be swiftly handled;
+    (e) identify key dependencies on ICT third-party service providers;
+    (f) ensure the continuity of critical or important functions, through business continuity plans and response and recovery measures, which include, at least, back-up and restoration measures;
+    (g) test, on a regular basis, the plans and measures referred to in point (f), as well as the effectiveness of the controls implemented in accordance with points (a) and (c);
+    (h) implement, as appropriate, relevant operational conclusions resulting from the tests referred to in point (g) and from post-incident analysis into the ICT risk assessment process and develop, according to needs and ICT risk profile, ICT security awareness programmes and digital operational resilience training for staff and management.
+  summary: Specified smaller financial entities may apply a simplified ICT risk-management framework instead of the full Articles 5 to 15 regime.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "No quote is stored yet. Confirm which entities Art. 16(1) lists, including small and non-interconnected investment firms and the exempt payment, credit, and e-money institutions named there, and confirm the simplified duties in the following paragraphs."
+
+- id: dora:art-17
+  ref: "Art. 17"
+  title: ICT-related incident management process
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. Financial entities shall define, establish and implement an ICT-related incident management process to detect, manage and notify ICT-related incidents.
+  summary: A financial entity must have an ICT incident-management process covering detection, management, and notification.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 17. Early-warning indicators and roles in the same article are not quoted."
+
+- id: dora:art-18
+  ref: "Art. 18"
+  title: Classification of ICT-related incidents and cyber threats
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. Financial entities shall classify ICT-related incidents and shall determine their impact based on the following criteria:
+    (a) the number and/or relevance of clients or financial counterparts affected and, where applicable, the amount or number of transactions affected by the ICT-related incident, and whether the ICT-related incident has caused reputational impact;
+    (b) the duration of the ICT-related incident, including the service downtime;
+    (c) the geographical spread with regard to the areas affected by the ICT-related incident, particularly if it affects more than two Member States;
+    (d) the data losses that the ICT-related incident entails, in relation to availability, authenticity, integrity or confidentiality of data;
+    (e) the criticality of the services affected, including the financial entity’s transactions and operations;
+    (f) the economic impact, in particular direct and indirect costs and losses, of the ICT-related incident in both absolute and relative terms.
+  summary: A financial entity must classify ICT incidents and decide which cyber threats are significant using the Article 18 criteria.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 18"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the criterion list before adding it. Check clients affected, duration, geographical spread, data losses, criticality of services, and economic impact. Numeric thresholds belong to the delegated act, not to this sentence."
+
+- id: dora:art-19
+  ref: "Art. 19"
+  title: Reporting of major ICT-related incidents
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. Financial entities shall report major ICT-related incidents to the relevant competent authority as referred to in Article 46 in accordance with paragraph 4 of this Article.
+    Where a financial entity is subject to supervision by more than one national competent authority referred to in Article 46, Member States shall designate a single competent authority as the relevant competent authority responsible for carrying out the functions and duties provided for in this Article.
+    Credit institutions classified as significant, in accordance with Article 6(4) of Regulation (EU) No 1024/2013, shall report major ICT-related incidents to the relevant national competent authority designated in accordance with Article 4 of Directive 2013/36/EU, which shall immediately transmit that report to the ECB.
+    For the purpose of the first subparagraph, financial entities shall produce, after collecting and analysing all relevant information, the initial notification and reports referred to in paragraph 4 of this Article using the templates referred to in Article 20 and submit them to the competent authority. In the event that a technical impossibility prevents the submission of the initial notification using the template, financial entities shall notify the competent authority about it via alternative means.
+    The initial notification and reports referred to in paragraph 4 shall include all information necessary for the competent authority to determine the significance of the major ICT-related incident and assess possible cross-border impacts.
+    Without prejudice to the reporting pursuant to the first subparagraph by the financial entity to the relevant competent authority, Member States may additionally determine that some or all financial entities shall also provide the initial notification and each report referred to in paragraph 4 of this Article using the templates referred to in Article 20 to the competent authorities or the computer security incident response teams (CSIRTs) designated or established in accordance with Directive (EU) 2022/2555.
+  summary: Major ICT incidents must be reported to the competent authority in an initial notification, an intermediate report, and a final report. Significant cyber threats may be notified voluntarily.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 19"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 19 requires those three reports and allows voluntary notification of significant cyber threats. The hour and day limits are not in this article. They are in the delegated act adopted under Art. 20. Confirm that act's CELEX number and the limits before adding any 4-hour, 24-hour, or 72-hour figure."
+
+- id: dora:art-24
+  ref: "Art. 24"
+  title: Digital operational resilience testing programme
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. For the purpose of assessing preparedness for handling ICT-related incidents, of identifying weaknesses, deficiencies and gaps in digital operational resilience, and of promptly implementing corrective measures, financial entities, other than microenterprises, shall, taking into account the criteria set out in Article 4(2), establish, maintain and review a sound and comprehensive digital operational resilience testing programme as an integral part of the ICT risk-management framework referred to in Article 6.
+  summary: Financial entities other than microenterprises must keep a digital operational resilience testing programme inside the ICT risk-management framework.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 24"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the microenterprise exclusion and that 'microenterprise' still has the meaning in Recommendation 2003/361/EC. Confirm the article number is 24, not 25."
+
+- id: dora:art-25
+  ref: "Art. 25"
+  title: Testing of ICT tools and systems
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. The digital operational resilience testing programme referred to in Article 24 shall provide, in accordance with the criteria set out in Article 4(2), for the execution of appropriate tests, such as vulnerability assessments and scans, open source analyses, network security assessments, gap analyses, physical security reviews, questionnaires and scanning software solutions, source code reviews where feasible, scenario-based tests, compatibility testing, performance testing, end-to-end testing and penetration testing.
+  summary: The testing programme must include appropriate tests of ICT tools and systems, of the kinds listed in the testing article.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 25"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm this list sits in Art. 25 and not in Art. 24, and confirm every test type before treating the list as closed."
+
+- id: dora:art-26
+  ref: "Art. 26"
+  title: Threat-led penetration testing
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. Financial entities, other than entities referred to in Article 16(1), first subparagraph, and other than microenterprises, which are identified in accordance with paragraph 8, third subparagraph, of this Article, shall carry out at least every 3 years advanced testing by means of TLPT. Based on the risk profile of the financial entity and taking into account operational circumstances, the competent authority may, where necessary, request the financial entity to reduce or increase this frequency.
+  summary: Financial entities selected for threat-led penetration testing must carry it out at least every three years on critical or important functions.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the three-year interval, who identifies the financial entities, and that the test covers critical or important functions. Tester requirements are Art. 27 and are not stored."
+
+- id: dora:art-28
+  ref: "Art. 28"
+  title: ICT third-party risk principles
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. Financial entities shall manage ICT third-party risk as an integral component of ICT risk within their ICT risk management framework as referred to in Article 6(1), and in accordance with the following principles:
+    (a) financial entities that have in place contractual arrangements for the use of ICT services to run their business operations shall, at all times, remain fully responsible for compliance with, and the discharge of, all obligations under this Regulation and applicable financial services law;
+    (b) financial entities’ management of ICT third-party risk shall be implemented in light of the principle of proportionality, taking into account:
+    (i) the nature, scale, complexity and importance of ICT-related dependencies,
+    (ii) the risks arising from contractual arrangements on the use of ICT services concluded with ICT third-party service providers, taking into account the criticality or importance of the respective service, process or function, and the potential impact on the continuity and availability of financial services and activities, at individual and at group level.
+  summary: ICT third-party risk is part of the ICT risk framework, and the entity must keep a register of its ICT service contracts.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 28"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the register is Art. 28(3) and that it is kept at entity, sub-consolidated, and consolidated level. The strategy and pre-contract assessment principles in the same article are not fully quoted."
+
+- id: dora:art-30
+  ref: "Art. 30"
+  title: Key contractual provisions for ICT services
+  # text: official wording from content/sources/dora (tools/sync_quotes.py)
+  text: |-
+    1. The rights and obligations of the financial entity and of the ICT third-party service provider shall be clearly allocated and set out in writing. The full contract shall include the service level agreements and be documented in one written document which shall be available to the parties on paper, or in a document with another downloadable, durable and accessible format.
+  summary: ICT service contracts must allocate rights and obligations in writing and must include the elements Article 30 requires.
+  timeline_group: dora_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 30"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 30(2) and (3) before listing elements. Check service description, locations of data processing, data protection, access and return of data on exit, service levels, incident assistance, cooperation with authorities, termination rights, and audit rights, plus the extra elements for critical or important functions."

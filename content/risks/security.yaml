@@ -1,0 +1,162 @@
+# Security scenarios. status is draft.
+- id: RSK-SEC-01
+  title: An in-house model or its training data is changed without authority
+  level: system
+  category: security
+  description: Someone changes a model the organisation built, or the data it was trained on, without a recorded approval.
+  trigger:
+    all:
+      - { fact: system.origin, eq: in_house }
+      - { fact: system.status, in: [pilot, production] }
+  base: { likelihood: 2, impact: 4 }
+  modifiers:
+    - { when: { fact: system.personal_data, eq: true }, impact: +1, reason: The model or the data includes personal data }
+  mitigations:
+    - { control: PAI-SEC-02, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-08, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-03, reduces: likelihood, by: 1 }
+    - { control: PAI-ACC-03, reduces: impact, by: 1 }
+    - { control: PAI-SEC-09, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-15", "nist-ai-600-1:information-security", "nist-csf-2:PR.DS-01"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of unauthorised change to an in-house model or its training data." }
+  status: draft
+- id: RSK-SEC-02
+  title: A chatbot follows instructions hidden in a user's message
+  level: system
+  category: security
+  description: A person talking to the system hides instructions in a message and the system follows them.
+  trigger:
+    fact: system.interacts_with_natural_persons
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.personal_data, eq: true }, impact: +1, reason: A successful injection can reach personal data }
+  mitigations:
+    - { control: PAI-SEC-04, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-05, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-21, reduces: impact, by: 1 }
+    - { control: PAI-MON-08, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:information-security", "nist-ai-rmf:MEASURE-2.7", "euaia:art-15"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a chatbot following instructions hidden in a user message." }
+  status: draft
+- id: RSK-SEC-03
+  title: AI systems are not security-tested before use
+  level: org
+  category: security
+  description: The organisation uses AI and does not test the security of those systems before people rely on them.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: org.data.personal_data, eq: true }, impact: +1, reason: Personal data raises the harm of an untested weakness }
+  mitigations:
+    - { control: PAI-SEC-04, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-01, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-10, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-05, reduces: impact, by: 1 }
+    - { control: PAI-SEC-03, reduces: likelihood, by: 1 }
+  frameworks: ["iso27001:A.8.8", "nist-csf-2:ID.RA-01", "euaia:art-15"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of AI systems used without a security test." }
+  status: draft
+- id: RSK-SEC-04
+  title: Training data is poisoned before an in-house model is released
+  level: system
+  category: security
+  description: Training or evaluation data for an in-house model is altered so later outputs favour an attacker.
+  trigger:
+    all:
+      - { fact: system.origin, eq: in_house }
+      - { fact: system.personal_data, eq: true }
+  base: { likelihood: 2, impact: 4 }
+  modifiers:
+    - { when: { fact: system.status, eq: production }, impact: +1, reason: The poisoned model is already in production }
+  mitigations:
+    - { control: PAI-DAT-04, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-02, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-08, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-01, reduces: impact, by: 1 }
+    - { control: PAI-ACC-03, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:information-security", "euaia:art-10", "nist-csf-2:PR.DS-01"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of poisoned training data in an in-house model." }
+  status: draft
+- id: RSK-SEC-05
+  title: A coding assistant is given secrets or private source
+  level: system
+  category: security
+  description: Staff paste secrets or private source into a vendor coding assistant and the vendor keeps them.
+  trigger:
+    all:
+      - { fact: system.origin, eq: vendor }
+      - { fact: system.affected_persons, contains: employees }
+      - { fact: system.decision_impact, eq: minor }
+      - { fact: system.interacts_with_natural_persons, eq: false }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: review_after }, likelihood: +1, reason: Review happens after the secret may already have been sent }
+  mitigations:
+    - { control: PAI-SEC-09, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-03, reduces: impact, by: 1 }
+    - { control: PAI-SEC-42, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-01, reduces: impact, by: 1 }
+    - { control: PAI-SEC-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:information-security", "iso27001:A.5.23", "nist-csf-2:PR.DS-10"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of secrets and private source sent to a coding assistant." }
+  status: draft
+- id: RSK-SEC-06
+  title: Production models are reachable without a role check
+  level: system
+  category: security
+  description: A production model or its training data can be opened by people whose role does not need that access.
+  trigger:
+    all:
+      - { fact: system.status, eq: production }
+      - { fact: system.origin, eq: in_house }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.personal_data, eq: true }, impact: +1, reason: The reachable material includes personal data }
+  mitigations:
+    - { control: PAI-ACC-01, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-03, reduces: likelihood, by: 1 }
+    - { control: PAI-ACC-03, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-09, reduces: impact, by: 1 }
+    - { control: PAI-ACC-05, reduces: likelihood, by: 1 }
+  frameworks: ["iso27001:A.5.15", "nist-csf-2:PR.AA-01", "soc2:CC6.1"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of production models opened without a role check." }
+  status: draft
+- id: RSK-SEC-07
+  title: A vendor model is swapped or tampered with in production
+  level: system
+  category: security
+  description: A vendor changes the production model, or a third party tampers with it, and the organisation does not notice.
+  trigger:
+    all:
+      - { fact: system.origin, eq: vendor }
+      - { fact: system.status, eq: production }
+  base: { likelihood: 2, impact: 4 }
+  modifiers:
+    - { when: { fact: system.interacts_with_natural_persons, eq: true }, impact: +1, reason: People outside the organisation receive the tampered output }
+  mitigations:
+    - { control: PAI-TPM-04, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-08, reduces: likelihood, by: 1 }
+    - { control: PAI-SEC-10, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-01, reduces: impact, by: 1 }
+    - { control: PAI-SEC-02, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:value-chain-and-component-integration", "iso27001:A.5.19", "euaia:art-15"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a vendor model swapped or tampered with in production." }
+  status: draft

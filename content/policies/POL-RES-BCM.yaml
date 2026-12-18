@@ -1,0 +1,222 @@
+# Business continuity and ICT resilience policy. status is draft.
+id: POL-RES-BCM
+title: Business Continuity and ICT Resilience Policy
+owner_role: ciso
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-RES-BCM-001
+        text: |
+          This policy sets how {{org.name}} keeps critical services running, and how it recovers them after a disruption.
+        implements: [PAI-RES-01]
+        sources: ["nis2:art-21-2-c", "iso27001:A.5.29", "nist-csf-2:RC.RP-01", "soc2:CC9.1"]
+        status: draft
+      - id: POL-RES-BCM-002
+        text: |
+          The continuity plan shall name the services {{org.name}} must keep running and the person who leads the response if they fail.
+        implements: [PAI-RES-01]
+        sources: ["iso27001:A.5.29", "nist-csf-2:RC.RP-02"]
+        status: draft
+
+  - id: recovery
+    heading: Recovery
+    clauses:
+      - id: POL-RES-BCM-003
+        text: |
+          {{org.name}} shall test recovery of critical services at least every twelve months.
+        implements: [PAI-RES-06]
+        sources: ["nis2:art-21-2-c", "iso27001:A.5.29", "soc2:A1.3"]
+        status: draft
+      - id: POL-RES-BCM-004
+        text: |
+          {{org.name}} shall give each failed step in a recovery test an owner.
+        implements: [PAI-RES-06]
+        sources: ["soc2:A1.3", "iso27001:cl-10.2"]
+        status: draft
+      - id: POL-RES-BCM-005
+        text: |
+          {{org.name}} shall restore personal data within the recovery time the continuity plan states after a technical incident.
+        implements: [PAI-RES-06]
+        sources: ["gdpr:art-32-1", "iso27001:A.5.30"]
+        when:
+          fact: org.data.personal_data
+          eq: true
+        status: draft
+
+  - id: ai-services
+    heading: AI services
+    clauses:
+      - id: POL-RES-BCM-006
+        text: |
+          {{org.name}} shall set an accepted recovery time and recovery point for each AI service the business depends on.
+        implements: [PAI-RES-02]
+        sources: ["nist-csf-2:RC.RP-02", "iso27001:A.5.30"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-RES-BCM-007
+        text: |
+          {{org.name}} shall keep a written way to continue the work when an AI system the business depends on is unavailable.
+        implements: [PAI-RES-03]
+        sources: ["iso27001:A.5.29", "nist-csf-2:RC.RP-01"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-RES-BCM-008
+        text: |
+          {{org.name}} shall keep a copy of AI logs so that a failure of the primary system does not erase the record.
+        implements: [PAI-RES-04]
+        sources: ["nist-csf-2:RC.RP-03", "iso27001:A.8.13"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-RES-BCM-009
+        text: |
+          Where a business service depends on one AI vendor, the continuity plan shall say how the service continues if that vendor fails.
+        implements: [PAI-RES-05]
+        sources: ["iso27001:A.5.21", "nist-csf-2:GV.SC-04"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-RES-BCM-010
+        text: |
+          {{org.name}} shall test that a known model version and its configuration can be restored.
+        implements: [PAI-RES-07]
+        sources: ["iso27001:A.8.13", "nist-csf-2:RC.RP-05"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-RES-BCM-011
+        text: |
+          {{org.name}} shall check that a model backup is intact before it is restored.
+        implements: [PAI-SEC-07]
+        sources: ["nist-csf-2:RC.RP-03", "iso27001:A.8.13"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-RES-BCM-012
+        text: |
+          {{org.name}} shall state, in a capacity plan, the peak each depended-on AI service is built for.
+        implements: [PAI-RES-08]
+        sources: ["soc2:A1.1", "nist-csf-2:PR.IR-04"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-RES-BCM-013
+        text: |
+          {{org.name}} shall treat use above that peak as an incident signal.
+        implements: [PAI-RES-08]
+        sources: ["soc2:A1.1", "nis2:art-21-2-c"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+
+  - id: financial-entities
+    heading: Financial entities
+    clauses:
+      - id: POL-RES-BCM-014
+        text: |
+          Where {{org.name}} is a financial entity, it shall keep an ICT risk-management framework that covers protection, detection, response, and recovery.
+        implements: [PAI-RES-01]
+        sources: ["dora:art-6", "dora:art-11"]
+        when:
+          fact: org.financial_entity_type
+          ne: none
+        status: draft
+      - id: POL-RES-BCM-015
+        text: |
+          Where {{org.name}} is a financial entity, it shall back up ICT systems and test that they can be restored.
+        implements: [PAI-RES-06]
+        sources: ["dora:art-12", "dora:art-25"]
+        when:
+          fact: org.financial_entity_type
+          ne: none
+        status: draft
+      - id: POL-RES-BCM-016
+        text: |
+          Where {{org.name}} is a financial entity, it shall run a digital operational resilience testing programme.
+        implements: [PAI-RES-06]
+        sources: ["dora:art-24", "dora:art-25"]
+        when:
+          fact: org.financial_entity_type
+          ne: none
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-RES-BCM-017
+        text: |
+          The {{org.roles.ciso}} shall own this policy and the continuity plan.
+        implements: [PAI-RES-01]
+        sources: ["iso27001:cl-5.3", "iso27001:A.5.29"]
+        status: draft
+      - id: POL-RES-BCM-018
+        text: |
+          The {{org.roles.executive_owner}} shall remain accountable for continuity at {{org.name}}.
+        implements: [PAI-RES-01]
+        sources: ["nis2:art-20-1", "iso27001:cl-5.2"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-RES-BCM-019
+        text: |
+          The {{org.roles.executive_owner}} shall approve any waiver of this policy in writing before a critical service is left without a recovery path.
+        implements: [PAI-RES-01]
+        sources: ["nist-csf-2:ID.RA-07", "iso27001:A.5.29"]
+        status: draft
+      - id: POL-RES-BCM-020
+        text: |
+          A waiver shall name an owner, a reason, an expiry date, and a compensating step.
+        implements: [PAI-RES-01]
+        sources: ["nist-csf-2:ID.RA-07", "soc2:CC9.1"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-RES-BCM-021
+        text: |
+          The {{org.roles.executive_owner}} shall require any breach of this policy to be corrected.
+        implements: [PAI-RES-06]
+        sources: ["iso27001:cl-10.2", "soc2:A1.3"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-RES-BCM-022
+        text: |
+          The {{org.roles.ciso}} shall review this policy at least every twelve months, or sooner after a failed recovery test.
+        implements: [PAI-RES-06]
+        sources: ["nist-csf-2:GV.PO-02", "iso27001:cl-9.3.1"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-RES-BCM-023
+        text: |
+          The {{org.roles.ciso}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-RES-01]
+        sources: ["iso27001:cl-7.5.2", "iso27001:A.5.29"]
+        status: draft
+      - id: POL-RES-BCM-024
+        text: |
+          Readers shall treat the copy held by the {{org.roles.ciso}} as the current version of this policy.
+        implements: [PAI-RES-01]
+        sources: ["iso27001:cl-7.5.3", "nist-csf-2:RC.RP-01"]
+        status: draft

@@ -1,0 +1,5 @@
+# Application date of the regulation. verify: true.
+- id: dora_application
+  applies_from: 2025-01-17
+  verify: true
+  verify_note: "Art. 64 of Regulation (EU) 2022/2554: entry into force on the twentieth day after publication in OJ L 333 on 27 December 2022, and application from 17 January 2025. Confirm both dates."

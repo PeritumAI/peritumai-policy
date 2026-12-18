@@ -1,0 +1,24 @@
+PeritumAI Policy
+Copyright 2026 Danilo Stojković (PeritumAI, https://peritumai.com)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Documents that you generate with this product are yours. See "Your documents" in README.md.
+
+This product includes third-party software under its own licenses.
+See THIRD-PARTY-NOTICES.md for the list, the licenses and the copyright notices.
+
+This product includes official legal and framework texts that are not covered by the Apache License.
+They keep their own terms, listed in THIRD-PARTY-NOTICES.md ("Law and framework texts") and in each
+content/sources/<framework>/source.yaml:
+- EU legal texts (AI Act, GDPR, NIS2, DORA): © European Union, https://eur-lex.europa.eu.
+  Reuse authorised under Commission Decision 2011/833/EU. Only the version published in the
+  Official Journal of the European Union is authentic.
+- NIST publications (CSF 2.0, AI RMF 1.0, AI 600-1): works of the U.S. Government, not subject
+  to copyright protection in the United States.
+- California CCPA statute and CPPA regulations, New York City Local Law 144: government edicts,
+  as published by the California Privacy Protection Agency and the City of New York.
+ISO/IEC standards, the AICPA SOC 2 criteria and the OECD AI Principles are referenced by identifier
+only, with short summaries written for this product. No text of those documents is included.
+
+"PeritumAI" and "PeritumAI Policy" are names used by Danilo Stojković.
+The Apache License does not grant permission to use them (section 6). See TRADEMARKS.md.

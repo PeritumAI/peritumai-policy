@@ -1,0 +1,61 @@
+# M5c draft mappings. One row per requirement.
+- requirement: nyc-ll144:aedt-definition
+  controls: [PAI-HR-01, PAI-INV-01]
+  coverage: full
+  rationale: "Automated employment tools are inventoried and assessed before they are used on applicants."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nyc-ll144:bias-audit
+  controls: [PAI-HR-04, PAI-HR-40]
+  coverage: full
+  rationale: "An employment tool is not used without an independent bias audit that is less than a year old, and use stops when that audit expires."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nyc-ll144:bias-audit-definition
+  controls: [PAI-HR-04, PAI-HR-40]
+  coverage: full
+  rationale: "An employment tool is not used without an independent bias audit that is less than a year old, and use stops when that audit expires."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nyc-ll144:notice-data
+  controls: [PAI-DAT-01, PAI-HR-02, PAI-PRV-40]
+  coverage: full
+  rationale: "On request, the type and source of the data and the retention rule are described."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nyc-ll144:notice-qualifications
+  controls: [PAI-HR-02, PAI-TRN-06]
+  coverage: full
+  rationale: "The person is told the qualifications and characteristics the tool uses."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nyc-ll144:notice-use
+  controls: [PAI-HR-02, PAI-HR-40, PAI-TRN-07]
+  coverage: full
+  rationale: "A candidate or employee is told the tool will be used, how to ask for an alternative where one exists, and the notice is kept."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nyc-ll144:publication
+  controls: [PAI-HR-40, PAI-TRN-07]
+  coverage: full
+  rationale: "The bias-audit summary and the distribution date are published, and a copy of the notice is kept."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nyc-ll144:rcny-5-301
+  controls: [PAI-HR-04, PAI-HR-40]
+  coverage: full
+  rationale: "An employment tool is not used without an independent bias audit that is less than a year old, and use stops when that audit expires."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nyc-ll144:rcny-5-304
+  controls: [PAI-HR-02, PAI-HR-40, PAI-TRN-07]
+  coverage: full
+  rationale: "A candidate or employee is told the tool will be used, how to ask for an alternative where one exists, and the notice is kept."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nyc-ll144:rcny-published-results
+  controls: [PAI-HR-40, PAI-TRN-07]
+  coverage: full
+  rationale: "The bias-audit summary and the distribution date are published, and a copy of the notice is kept."
+  source: "peritum-analysis"
+  status: draft

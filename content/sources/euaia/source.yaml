@@ -1,0 +1,11 @@
+# Imported by tools/import_sources.py. Do not edit by hand: re-run the importer.
+id: euaia
+title: "Regulation (EU) 2024/1689 (Artificial Intelligence Act), consolidated text as of 27 July 2026"
+edition: "Consolidated version 2026-07-27 (includes Regulation (EU) 2026/1744)"
+official_url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"
+download_url: "http://publications.europa.eu/resource/celex/02024R1689-20260727"
+retrieved: 2026-10-09
+sha256: 5e7719f77e8a606b257dc25958ee3222c4383300a5a34270a5b850a2ce8b8715
+licence: "eu-reuse-2011-833"
+attribution: "© European Union, https://eur-lex.europa.eu. Reuse authorised under Commission Decision 2011/833/EU. Only the version published in the Official Journal of the European Union is authentic. Consolidated text: a documentation tool of the Publications Office with no legal effect. The EU institutions do not assume any liability for its contents. Only the Official Journal texts are authentic."
+units: 1136

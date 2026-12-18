@@ -1,0 +1,140 @@
+# resilience controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-RES-01
+  title: "Cover critical services in the continuity plan"
+  objective: "The continuity plan names the services the organisation must keep running and who leads the response if they fail."
+  domain: resilience
+  type: directive
+  test_procedure: "Read the continuity plan. Confirm it names critical services and a response lead, and that it was reviewed in the last twelve months."
+  evidence: [EV-RES-01]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Recover function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-RES-02
+  title: "Set recovery objectives for AI services the business depends on"
+  objective: "Each AI service the business depends on has a recovery time and a recovery point that the owner has accepted."
+  domain: resilience
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three depended-on AI services. Confirm each has an accepted recovery time and recovery point."
+  evidence: [EV-RES-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, ICT risk management and digital operational resilience"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Recover function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-RES-03
+  title: "Define a manual path when an AI system is down"
+  objective: "For each AI system the business depends on, there is a written way to continue the work when the system is unavailable."
+  domain: resilience
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three depended-on systems. Confirm a manual or alternative path is written and that the operators know where it is."
+  evidence: [EV-RES-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, ICT risk management and digital operational resilience"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-RES-04
+  title: "Keep logging available for AI systems"
+  objective: "Logging used to explain AI behaviour is included in resilience planning so that a failure does not erase the record."
+  domain: resilience
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the resilience plan. Confirm AI logs are in scope and that a copy survives loss of the primary system."
+  evidence: [EV-RES-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Recover function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-RES-05
+  title: "Plan for failure of a critical AI vendor"
+  objective: "Where a business service depends on one AI vendor, the continuity plan says how the service continues if that vendor fails."
+  domain: resilience
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the plan for one single-vendor AI service. Confirm it describes how the service continues or how it is stopped safely."
+  evidence: [EV-RES-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, ICT risk management and digital operational resilience"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Recover function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-RES-06
+  title: "Test recovery of critical services"
+  objective: "Recovery of critical services is tested, and failed tests produce actions with owners."
+  domain: resilience
+  type: detective
+  test_procedure: "Read the latest recovery test. Confirm it is within the last twelve months and that failed steps have owners."
+  evidence: [EV-RES-06]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "Regulation (EU) 2022/2554, ICT risk management and digital operational resilience"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+- id: PAI-RES-07
+  title: "Test restoration of a model and its configuration"
+  objective: "The organisation tests that a known model version and its configuration can be restored."
+  domain: resilience
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the latest restore test for one production model. Confirm the restored version matched the version that was backed up."
+  evidence: [EV-RES-07]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Recover function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-RES-08
+  title: "Plan capacity for peak use of AI services"
+  objective: "AI services the business depends on have a capacity plan for peak use, and a breach of capacity is treated as an incident signal."
+  domain: resilience
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the capacity plan for one depended-on AI service. Confirm it states the peak it is built for and what happens when that peak is passed."
+  evidence: [EV-RES-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, ICT risk management and digital operational resilience"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft

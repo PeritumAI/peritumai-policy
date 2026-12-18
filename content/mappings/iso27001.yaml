@@ -1,0 +1,727 @@
+# M5c draft mappings. One row per requirement.
+- requirement: iso27001:A.5.1
+  controls: [PAI-GOV-40, PAI-SEC-01]
+  coverage: full
+  rationale: "Information-security rules are approved, published, and reviewed."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.10
+  controls: [PAI-HR-40, PAI-SEC-01]
+  coverage: full
+  rationale: "Acceptable use is set in the security policy and people are bound to those terms."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.11
+  controls: [PAI-ACC-02, PAI-HR-40]
+  coverage: full
+  rationale: "Access and assets are closed off when a person leaves."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.12
+  controls: [PAI-SEC-41]
+  coverage: full
+  rationale: "Information is classified, labelled, and protected when it is transferred."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.13
+  controls: [PAI-SEC-41]
+  coverage: full
+  rationale: "Information is classified, labelled, and protected when it is transferred."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.14
+  controls: [PAI-SEC-41]
+  coverage: full
+  rationale: "Information is classified, labelled, and protected when it is transferred."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.15
+  controls: [PAI-ACC-01, PAI-ACC-02, PAI-ACC-06]
+  coverage: full
+  rationale: "Access is granted by role, identities are managed through joiners and leavers, and reviews are recorded."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.16
+  controls: [PAI-ACC-01, PAI-ACC-02, PAI-ACC-06]
+  coverage: full
+  rationale: "Access is granted by role, identities are managed through joiners and leavers, and reviews are recorded."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.17
+  controls: [PAI-SEC-09, PAI-SEC-41]
+  coverage: partial
+  rationale: "Authentication material is protected with the classification and encryption rules. The secret-store control is written for AI systems."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.18
+  controls: [PAI-ACC-01, PAI-ACC-02, PAI-ACC-06]
+  coverage: full
+  rationale: "Access is granted by role, identities are managed through joiners and leavers, and reviews are recorded."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.19
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Suppliers and cloud services are assessed, contracted, watched, and exited."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.2
+  controls: [PAI-GOV-40, PAI-HR-40]
+  coverage: full
+  rationale: "Security duties are assigned and managers are expected to see that their teams follow them."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.20
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Suppliers and cloud services are assessed, contracted, watched, and exited."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.21
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Suppliers and cloud services are assessed, contracted, watched, and exited."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.22
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Suppliers and cloud services are assessed, contracted, watched, and exited."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.23
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Suppliers and cloud services are assessed, contracted, watched, and exited."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.24
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Incidents are prepared for, judged, handled, learned from, and evidenced."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.25
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Incidents are prepared for, judged, handled, learned from, and evidenced."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.26
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Incidents are prepared for, judged, handled, learned from, and evidenced."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.27
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Incidents are prepared for, judged, handled, learned from, and evidenced."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.28
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Incidents are prepared for, judged, handled, learned from, and evidenced."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.29
+  controls: [PAI-RES-01, PAI-RES-06, PAI-SEC-42]
+  coverage: full
+  rationale: "Continuity planning, restorable backups, and recovery tests keep security and ICT ready during disruption."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.3
+  controls: [PAI-ACC-05, PAI-GOV-07, PAI-GOV-40]
+  coverage: partial
+  rationale: "Conflicting duties are separated for security roles and for who may approve an AI system, which does not yet cover every business process."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.30
+  controls: [PAI-RES-01, PAI-RES-06, PAI-SEC-42]
+  coverage: full
+  rationale: "Continuity planning, restorable backups, and recovery tests keep security and ICT ready during disruption."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.31
+  controls: [PAI-DAT-20, PAI-GOV-40]
+  coverage: partial
+  rationale: "Legal and intellectual-property duties are on the security register. The rights check is written for AI data and models, not every copyrighted work."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.32
+  controls: [PAI-DAT-20, PAI-GOV-40]
+  coverage: partial
+  rationale: "Legal and intellectual-property duties are on the security register. The rights check is written for AI data and models, not every copyrighted work."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.33
+  controls: [PAI-SEC-41, PAI-SEC-42]
+  coverage: full
+  rationale: "Records are classified and protected, and the logs and backups that evidence them are retained."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.34
+  controls: [PAI-PRV-40, PAI-SEC-41]
+  coverage: full
+  rationale: "Personal data is identified, given a basis and a retention rule, and protected with the classification scheme."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.35
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The security system is audited independently of day-to-day operation and checked against its own rules."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.36
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The security system is audited independently of day-to-day operation and checked against its own rules."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.37
+  controls: [PAI-GOV-40, PAI-SEC-01]
+  coverage: full
+  rationale: "Operating rules are documented and available to the people who run them."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.4
+  controls: [PAI-GOV-40, PAI-HR-40]
+  coverage: full
+  rationale: "Security duties are assigned and managers are expected to see that their teams follow them."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.5
+  controls: [PAI-GOV-40, PAI-INC-40]
+  coverage: full
+  rationale: "Contacts with authorities and specialist groups are kept so they can be reached when security matters arise."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.6
+  controls: [PAI-GOV-40, PAI-INC-40]
+  coverage: full
+  rationale: "Contacts with authorities and specialist groups are kept so they can be reached when security matters arise."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.7
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Threat information is collected and used when deciding which weaknesses to act on."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.8
+  controls: [PAI-DEV-01, PAI-SEC-42]
+  coverage: partial
+  rationale: "Security is required on operational changes and on the AI lifecycle. Other project types are not yet named."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.5.9
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Assets inside the security boundary are listed and owned."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.6.1
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "Screening, contractual duties, training, discipline, leaver duties, confidentiality, and remote work are part of workforce security."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.6.2
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "Screening, contractual duties, training, discipline, leaver duties, confidentiality, and remote work are part of workforce security."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.6.3
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "Screening, contractual duties, training, discipline, leaver duties, confidentiality, and remote work are part of workforce security."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.6.4
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "Screening, contractual duties, training, discipline, leaver duties, confidentiality, and remote work are part of workforce security."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.6.5
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "Screening, contractual duties, training, discipline, leaver duties, confidentiality, and remote work are part of workforce security."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.6.6
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "Screening, contractual duties, training, discipline, leaver duties, confidentiality, and remote work are part of workforce security."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.6.7
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "Screening, contractual duties, training, discipline, leaver duties, confidentiality, and remote work are part of workforce security."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.6.8
+  controls: [PAI-HR-40, PAI-INC-40]
+  coverage: full
+  rationale: "People are required to report security events, and the incident process receives them."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.1
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.10
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.11
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.12
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.13
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.14
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.2
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.3
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.4
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.5
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.6
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.7
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.8
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.7.9
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Sites, rooms, equipment, utilities, cabling, and media are physically protected, watched, and disposed of securely."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.1
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Endpoints are protected, malware is blocked, and unauthorised software is not installed."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.10
+  controls: [PAI-PRV-40, PAI-SEC-40]
+  coverage: full
+  rationale: "Information is deleted when due, and media are wiped before disposal."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.11
+  controls: [PAI-DAT-07, PAI-SEC-41]
+  coverage: partial
+  rationale: "Classification limits exposure, and AI fields that are not needed are left out. A general masking technique is not separately required."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.12
+  controls: [PAI-SEC-41, PAI-TPM-40]
+  coverage: full
+  rationale: "Networks, transfers, and cryptography protect information, including network services taken from suppliers."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.13
+  controls: [PAI-RES-06, PAI-SEC-42]
+  coverage: full
+  rationale: "Backups are kept and restoration is tested."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.14
+  controls: [PAI-RES-01, PAI-SEC-42]
+  coverage: partial
+  rationale: "Continuity and backups cover recovery. A separate redundant processing site is not required by these controls."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.15
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Activity is logged and watched for anomalous behaviour."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.16
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Activity is logged and watched for anomalous behaviour."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.17
+  controls: [PAI-SEC-42]
+  coverage: partial
+  rationale: "Logs are kept so events can be ordered. A trusted time source for every system clock is not a separate requirement of this control."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.18
+  controls: [PAI-ACC-05, PAI-SEC-42]
+  coverage: partial
+  rationale: "Administrative access is separated for AI systems, and operational changes are approved. Utility programs on other systems are only partly covered."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.19
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Endpoints are protected, malware is blocked, and unauthorised software is not installed."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.2
+  controls: [PAI-ACC-01, PAI-ACC-03, PAI-ACC-05]
+  coverage: partial
+  rationale: "Privileged access is limited and reviewed for models and training data. The same review is not yet written for every other system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.20
+  controls: [PAI-SEC-41, PAI-TPM-40]
+  coverage: full
+  rationale: "Networks, transfers, and cryptography protect information, including network services taken from suppliers."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.21
+  controls: [PAI-SEC-41, PAI-TPM-40]
+  coverage: full
+  rationale: "Networks, transfers, and cryptography protect information, including network services taken from suppliers."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.22
+  controls: [PAI-SEC-41, PAI-TPM-40]
+  coverage: full
+  rationale: "Networks, transfers, and cryptography protect information, including network services taken from suppliers."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.23
+  controls: [PAI-SEC-41, PAI-TPM-40]
+  coverage: full
+  rationale: "Networks, transfers, and cryptography protect information, including network services taken from suppliers."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.24
+  controls: [PAI-SEC-41, PAI-TPM-40]
+  coverage: full
+  rationale: "Networks, transfers, and cryptography protect information, including network services taken from suppliers."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.25
+  controls: [PAI-DEV-01, PAI-DEV-02, PAI-SEC-04, PAI-SEC-42]
+  coverage: partial
+  rationale: "The AI lifecycle states purpose, tests security before production, and promotes changes through an approved path. General secure-coding rules for non-AI software are only partly covered."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.26
+  controls: [PAI-DEV-01, PAI-DEV-02, PAI-SEC-04, PAI-SEC-42]
+  coverage: partial
+  rationale: "The AI lifecycle states purpose, tests security before production, and promotes changes through an approved path. General secure-coding rules for non-AI software are only partly covered."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.27
+  controls: [PAI-DEV-01, PAI-DEV-02, PAI-SEC-04, PAI-SEC-42]
+  coverage: partial
+  rationale: "The AI lifecycle states purpose, tests security before production, and promotes changes through an approved path. General secure-coding rules for non-AI software are only partly covered."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.28
+  controls: [PAI-DEV-01, PAI-DEV-02, PAI-SEC-04, PAI-SEC-42]
+  coverage: partial
+  rationale: "The AI lifecycle states purpose, tests security before production, and promotes changes through an approved path. General secure-coding rules for non-AI software are only partly covered."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.29
+  controls: [PAI-DEV-01, PAI-DEV-02, PAI-SEC-04, PAI-SEC-42]
+  coverage: partial
+  rationale: "The AI lifecycle states purpose, tests security before production, and promotes changes through an approved path. General secure-coding rules for non-AI software are only partly covered."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.3
+  controls: [PAI-ACC-01, PAI-SEC-41]
+  coverage: full
+  rationale: "Access to information follows the role rule and the classification."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.30
+  controls: [PAI-DEV-01, PAI-TPM-40]
+  coverage: partial
+  rationale: "Outsourced suppliers are assessed and contracted. Direction of outsourced development that is not an AI or ICT service is only partly covered."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.31
+  controls: [PAI-DAT-05, PAI-SEC-06]
+  coverage: partial
+  rationale: "Production AI models and their data are separated from development and test. Other operational systems are not named."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.32
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Configurations and operational changes are approved before they are used."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.33
+  controls: [PAI-DAT-05, PAI-DAT-07]
+  coverage: partial
+  rationale: "Training, evaluation, and live AI data are separated, and unneeded personal fields are left out. Test data for non-AI systems is not named."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.34
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "Audits are planned. The control does not yet say that audit tests on live systems must be scheduled so they do not cause harm."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.4
+  controls: [PAI-ACC-01, PAI-DEV-09]
+  coverage: partial
+  rationale: "Access to the AI build path is limited and logged. Source code that is not on that path is only covered by the general access rule."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.5
+  controls: [PAI-ACC-04, PAI-SEC-41]
+  coverage: partial
+  rationale: "Information access requires authentication matched to classification. The dedicated authentication control is written for production AI services."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.6
+  controls: [PAI-RES-01, PAI-RES-08]
+  coverage: partial
+  rationale: "Capacity is planned for critical services and for AI peaks. Other systems rely on the continuity plan only."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.7
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Endpoints are protected, malware is blocked, and unauthorised software is not installed."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.8
+  controls: [PAI-SEC-05, PAI-SEC-42]
+  coverage: partial
+  rationale: "Vulnerabilities are recorded and fixed within the policy time. The timed-fix control is written for systems that host AI."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:A.8.9
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Configurations and operational changes are approved before they are used."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-10.1
+  controls: [PAI-GOV-40, PAI-INC-40]
+  coverage: full
+  rationale: "Nonconformities are corrected and the system is improved from audits, incidents, and reviews."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-10.2
+  controls: [PAI-GOV-40, PAI-INC-40]
+  coverage: full
+  rationale: "Nonconformities are corrected and the system is improved from audits, incidents, and reviews."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-4.1
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The security management system records context, interested parties, and the boundary it covers, and leadership runs that system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-4.2
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The security management system records context, interested parties, and the boundary it covers, and leadership runs that system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-4.3
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The security management system records context, interested parties, and the boundary it covers, and leadership runs that system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-4.4
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The security management system records context, interested parties, and the boundary it covers, and leadership runs that system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-5.1
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Leadership owns the security system and the roles that report how it is performing."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-5.2
+  controls: [PAI-GOV-40, PAI-SEC-01]
+  coverage: full
+  rationale: "An approved information security policy gives the direction, and the management system keeps that policy current."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-5.3
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Leadership owns the security system and the roles that report how it is performing."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-6.1.1
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "One method identifies, analyses, evaluates, and treats information-security risks, and records which treatments are selected."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-6.1.2
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "One method identifies, analyses, evaluates, and treats information-security risks, and records which treatments are selected."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-6.1.3
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "One method identifies, analyses, evaluates, and treats information-security risks, and records which treatments are selected."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-6.2
+  controls: [PAI-GOV-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Security objectives are set with the policy, and changes to the system and to operations are planned before they are made."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-6.3
+  controls: [PAI-GOV-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Security objectives are set with the policy, and changes to the system and to operations are planned before they are made."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-7.1
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The management system covers resources and what is communicated about security, to whom, and when."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-7.2
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "People whose work affects security are competent and are made aware of the policy and their part in it."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-7.3
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "People whose work affects security are competent and are made aware of the policy and their part in it."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-7.4
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The management system covers resources and what is communicated about security, to whom, and when."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-7.5.1
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Security documents are identified, approved when created or updated, and kept so the current copy is the one in use."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-7.5.2
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Security documents are identified, approved when created or updated, and kept so the current copy is the one in use."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-7.5.3
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Security documents are identified, approved when created or updated, and kept so the current copy is the one in use."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-8.1
+  controls: [PAI-GOV-40, PAI-SEC-42, PAI-TPM-40]
+  coverage: full
+  rationale: "Operational processes, including changes and supplier work, are planned and controlled."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-9.1
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The system is measured and audited on a planned programme."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-9.2.1
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The system is measured and audited on a planned programme."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-9.2.2
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The system is measured and audited on a planned programme."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-9.3.1
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Leadership reviews the system with the required inputs and records the decisions."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-9.3.2
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Leadership reviews the system with the required inputs and records the decisions."
+  source: "peritum-analysis"
+  status: draft
+- requirement: iso27001:cl-9.3.3
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Leadership reviews the system with the required inputs and records the decisions."
+  source: "peritum-analysis"
+  status: draft

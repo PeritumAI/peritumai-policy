@@ -1,0 +1,231 @@
+# Third-party risk policy. status is draft.
+id: POL-SEC-TPRM
+title: Third-Party Risk Policy
+owner_role: ciso
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-SEC-TPRM-001
+        text: |
+          This policy sets how {{org.name}} assesses and contracts suppliers that handle its information or systems.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.19", "nist-csf-2:GV.SC-01", "nis2:art-21-2-d", "soc2:CC9.2"]
+        status: draft
+      - id: POL-SEC-TPRM-002
+        text: |
+          Staff who buy or run a supplier service for {{org.name}} shall follow this policy.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.19", "soc2:CC9.2"]
+        status: draft
+
+  - id: suppliers
+    heading: Suppliers
+    clauses:
+      - id: POL-SEC-TPRM-003
+        text: |
+          {{org.name}} shall assess a supplier's security before that supplier is given access to information or systems.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.19", "nist-csf-2:GV.SC-06", "soc2:CC9.2"]
+        status: draft
+      - id: POL-SEC-TPRM-004
+        text: |
+          {{org.name}} shall put security duties in the supplier contract before the service starts.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.20", "nist-csf-2:GV.SC-05"]
+        status: draft
+      - id: POL-SEC-TPRM-005
+        text: |
+          {{org.name}} shall rank suppliers by how critical their service is, and review that ranking at least every twelve months.
+        implements: [PAI-SEC-01]
+        sources: ["nist-csf-2:GV.SC-04", "iso27001:A.5.22"]
+        status: draft
+      - id: POL-SEC-TPRM-006
+        text: |
+          {{org.name}} shall reassess a supplier when the service changes in a material way.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.22", "nist-csf-2:GV.SC-07"]
+        status: draft
+      - id: POL-SEC-TPRM-007
+        text: |
+          {{org.name}} shall record which security duties stay with {{org.name}} when a service runs in the cloud.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.23", "nist-csf-2:GV.SC-02"]
+        status: draft
+
+  - id: ai-vendors
+    heading: AI vendors
+    clauses:
+      - id: POL-SEC-TPRM-008
+        text: |
+          {{org.name}} shall assess an AI vendor's documentation, incident process, and system limits before purchase.
+        implements: [PAI-TPM-01]
+        sources: ["euaia:art-26", "nist-csf-2:GV.SC-06"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-TPRM-009
+        text: |
+          {{org.name}} shall use a vendor AI system only within the provider's instructions.
+        implements: [PAI-TPM-02]
+        sources: ["euaia:art-26", "euaia:art-13"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-TPRM-010
+        text: |
+          {{org.name}} shall record a departure from those instructions as a change of purpose before the new use starts.
+        implements: [PAI-TPM-02]
+        sources: ["euaia:art-26"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-TPRM-011
+        text: |
+          The contract for an AI system shall require the vendor to give incident notice, relevant logs, and the documentation {{org.name}} needs to meet its duties.
+        implements: [PAI-TPM-03]
+        sources: ["euaia:art-26", "iso27001:A.5.20", "nist-csf-2:GV.SC-05"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-TPRM-012
+        text: |
+          {{org.name}} shall reassess an AI vendor when the model or the use changes in a material way.
+        implements: [PAI-TPM-04]
+        sources: ["euaia:art-26", "nist-csf-2:GV.SC-07"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-TPRM-013
+        text: |
+          {{org.name}} shall list each open-source model it uses, with the project, the version, and the licence.
+        implements: [PAI-TPM-05]
+        sources: ["nist-csf-2:ID.AM-02", "nist-ai-rmf:GOVERN-1.1"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-TPRM-014
+        text: |
+          {{org.name}} shall check that the licence allows the intended use before an open-source model is placed in a product.
+        implements: [PAI-TPM-06]
+        sources: ["nist-ai-rmf:GOVERN-1.1"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-TPRM-015
+        text: |
+          {{org.name}} shall review, at least every twelve months, which business services depend on a single AI vendor.
+        implements: [PAI-TPM-07]
+        sources: ["nist-csf-2:GV.SC-04", "iso27001:A.5.21"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-TPRM-016
+        text: |
+          {{org.name}} shall keep a way to stop relying on an AI vendor that will not provide the documentation, logs, or incident notice this policy requires.
+        implements: [PAI-TPM-08]
+        sources: ["euaia:art-26", "nist-csf-2:GV.SC-07"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+
+  - id: financial-entities
+    heading: Financial entities
+    clauses:
+      - id: POL-SEC-TPRM-017
+        text: |
+          Where {{org.name}} is a financial entity, it shall assess the ICT risk of each critical supplier before relying on that supplier.
+        implements: [PAI-SEC-01]
+        sources: ["dora:art-28", "iso27001:A.5.21"]
+        when:
+          fact: org.financial_entity_type
+          ne: none
+        status: draft
+      - id: POL-SEC-TPRM-018
+        text: |
+          Where {{org.name}} is a financial entity, a contract for an ICT service that supports a critical function shall include the exit, audit, and incident-notice terms the procedure lists.
+        implements: [PAI-SEC-01]
+        sources: ["dora:art-30", "iso27001:A.5.20"]
+        when:
+          fact: org.financial_entity_type
+          ne: none
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-SEC-TPRM-019
+        text: |
+          The {{org.roles.ciso}} shall own this policy and answer questions about supplier security.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-5.3", "nist-csf-2:GV.SC-02"]
+        status: draft
+      - id: POL-SEC-TPRM-020
+        text: |
+          The {{org.roles.executive_owner}} shall remain accountable for supplier risk at {{org.name}}.
+        implements: [PAI-SEC-01]
+        sources: ["nis2:art-20-1", "soc2:CC9.2"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-SEC-TPRM-021
+        text: |
+          The {{org.roles.executive_owner}} shall approve any waiver of this policy in writing before the supplier is given access.
+        implements: [PAI-SEC-01]
+        sources: ["nist-csf-2:ID.RA-07", "iso27001:A.5.19"]
+        status: draft
+      - id: POL-SEC-TPRM-022
+        text: |
+          A waiver shall name an owner, a reason, an expiry date, and a compensating step.
+        implements: [PAI-SEC-01]
+        sources: ["nist-csf-2:ID.RA-07", "iso27001:A.5.20"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-SEC-TPRM-023
+        text: |
+          The {{org.roles.executive_owner}} shall require any breach of this policy to be corrected.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-10.2", "soc2:CC9.2"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-SEC-TPRM-024
+        text: |
+          The {{org.roles.ciso}} shall review this policy at least every twelve months.
+        implements: [PAI-SEC-01]
+        sources: ["nist-csf-2:GV.PO-02", "iso27001:A.5.22"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-SEC-TPRM-025
+        text: |
+          The {{org.roles.ciso}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-7.5.2", "nist-csf-2:GV.SC-01"]
+        status: draft
+      - id: POL-SEC-TPRM-026
+        text: |
+          Readers shall treat the copy held by the {{org.roles.ciso}} as the current version of this policy.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-7.5.3", "iso27001:A.5.19"]
+        status: draft

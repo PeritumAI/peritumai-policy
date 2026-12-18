@@ -1,0 +1,11 @@
+# Imported by tools/import_sources.py. Do not edit by hand: re-run the importer.
+id: nist-csf-2
+title: "NIST Cybersecurity Framework (CSF) 2.0 (NIST CSWP 29)"
+edition: "CSF 2.0, February 26, 2024 (NIST CPRT export)"
+official_url: "https://doi.org/10.6028/NIST.CSWP.29"
+download_url: "https://csrc.nist.gov/extensions/nudp/services/json/nudp/framework/version/csf_2_0_0/export/json?element=all"
+retrieved: 2026-10-09
+sha256: de36759d2f3f70a0f28ab9a95505259e568467923295a13d510a068939773e5a
+licence: "us-government-work"
+attribution: "National Institute of Standards and Technology (NIST), The NIST Cybersecurity Framework (CSF) 2.0, NIST CSWP 29. A work of the United States federal government: not subject to copyright protection in the United States (17 U.S.C. 105). Source: https://doi.org/10.6028/NIST.CSWP.29"
+units: 497

@@ -1,0 +1,206 @@
+# third_party controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-TPM-01
+  title: "Assess an AI vendor before purchase"
+  objective: "Before an AI product is bought, the organisation assesses the vendor's documentation, incidents process, and the limits of the system."
+  domain: third_party
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three AI purchases from the last year. Confirm an assessment of documentation, incidents, and limits was completed before the contract."
+  evidence: [EV-TPM-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-TPM-02
+  title: "Use vendor systems within the instructions"
+  objective: "A vendor AI system is used only within the provider's instructions, and departures are recorded as changes of purpose."
+  domain: third_party
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three vendor systems. Confirm the live use matches the instructions, or that a departure is recorded as a purpose change."
+  evidence: [EV-TPM-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 13"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-TPM-03
+  title: "Contract for notice, logs, and documentation"
+  objective: "Contracts for AI systems require the vendor to give incidents notice, relevant logs, and the documentation the organisation needs to meet its duties."
+  domain: third_party
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three AI contracts. Confirm each requires incident notice, access to relevant logs, and documentation."
+  evidence: [EV-TPM-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 28"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+- id: PAI-TPM-04
+  title: "Reassess a vendor when the model or the use changes"
+  objective: "A material model change, or a change in how the organisation uses the system, triggers a fresh vendor assessment."
+  domain: third_party
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two vendor model changes. Confirm a new assessment was completed before the organisation relied on the new version."
+  evidence: [EV-TPM-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-TPM-05
+  title: "Register open-source models in use"
+  objective: "Open-source models used in a product or an internal system are listed with the project, the version, and the licence."
+  domain: third_party
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Compare build records with the open-source register. Confirm each model in use is listed with project, version, and licence."
+  evidence: [EV-TPM-05]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-TPM-06
+  title: "Check the licence before an open-source model is shipped"
+  objective: "Before an open-source model is placed in a product, someone checks that the licence allows that use and records the result."
+  domain: third_party
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two products that include an open-source model. Confirm a licence check was recorded before release."
+  evidence: [EV-TPM-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-TPM-07
+  title: "Watch concentration in one AI vendor"
+  objective: "The organisation knows which business services depend on a single AI vendor and reviews that concentration at least yearly."
+  domain: third_party
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the latest concentration review. Confirm it lists services that depend on one AI vendor and a decision for each."
+  evidence: [EV-TPM-07]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Regulation (EU) 2022/2554, ICT risk management and digital operational resilience"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft
+- id: PAI-TPM-08
+  title: "Exit a vendor that will not support the duties"
+  objective: "If a vendor will not provide the documentation, logs, or notice the organisation needs, there is a plan to stop relying on that system."
+  domain: third_party
+  type: corrective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the exit criteria. Confirm they name the missing items that trigger an exit, and that one alternative or stop path is described."
+  evidence: [EV-TPM-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+# Added in M5b. IDs 20-39 are reserved for that milestone.
+- id: PAI-TPM-20
+  title: "Appoint a Union representative when the provider is established outside it"
+  objective: "A provider established outside the Union appoints a representative in the Union before placing a high-risk system or a general-purpose model on the Union market, and keeps the appointment."
+  domain: third_party
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "If the organisation is established outside the Union and places systems on the Union market, read the appointment. Confirm the representative, the mandate, and the date are recorded."
+  evidence: [EV-TPM-20]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 54"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Art. 22 and Art. 54 are separate representative duties. Confirm both still apply to the operators named before review."
+- id: PAI-TPM-21
+  title: "Check a high-risk system before import or onward supply"
+  objective: "Before a high-risk system is imported or made available, the organisation checks that the required conformity documentation and instructions are present, and does not supply the system if they are not."
+  domain: third_party
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample high-risk systems the organisation imported or supplied. Confirm a check of conformity documentation and instructions was recorded before supply."
+  evidence: [EV-TPM-21]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 23"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 24"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Importer and distributor checks are different articles. Confirm the recorded check covers the duty that applies to the organisation's role."
+# Added in M5c. IDs 40-59 are reserved for that milestone.
+- id: PAI-TPM-40
+  title: "Manage supplier and cloud security"
+  objective: "Suppliers and cloud services are ranked, assessed before contract, bound by security terms, watched while they are used, included in incident plans, and exited without leaving access or data behind."
+  domain: third_party
+  type: preventive
+  test_procedure: "Sample one critical supplier and one cloud service. Confirm due diligence, contract terms, a recent review, and an exit step for access and data."
+  evidence: [EV-TPM-40]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(d)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 28 and Art. 30"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft

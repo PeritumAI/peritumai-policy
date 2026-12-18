@@ -1,0 +1,140 @@
+# Transparency scenarios. status is draft.
+- id: RSK-TRN-01
+  title: People are not told they are talking to an AI system
+  level: system
+  category: transparency
+  description: A person interacts with the system and is not told that the other party is an AI system.
+  trigger:
+    all:
+      - { fact: system.interacts_with_natural_persons, eq: true }
+      - { fact: system.human_oversight, eq: none }
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.origin, eq: vendor }, likelihood: +1, reason: The vendor interface may not carry the organisation's notice }
+  mitigations:
+    - { control: PAI-TRN-01, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-07, reduces: impact, by: 1 }
+    - { control: PAI-TRN-04, reduces: likelihood, by: 1 }
+    - { control: PAI-LIT-02, reduces: impact, by: 1 }
+    - { control: PAI-PRV-04, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-50-1", "oecd-ai:1.3", "nist-ai-rmf:MAP-3.5"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 50(1)", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of people not being told they are talking to an AI system." }
+  status: draft
+- id: RSK-TRN-02
+  title: A deepfake is published without a label
+  level: system
+  category: transparency
+  description: The organisation publishes a deepfake and does not label it as artificially generated or manipulated.
+  trigger:
+    fact: system.deepfake
+    eq: true
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.interacts_with_natural_persons, eq: true }, likelihood: +1, reason: The deepfake is shown directly to people }
+  mitigations:
+    - { control: PAI-TRN-03, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-02, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-07, reduces: impact, by: 1 }
+    - { control: PAI-DEV-21, reduces: likelihood, by: 1 }
+    - { control: PAI-AUD-01, reduces: impact, by: 1 }
+  frameworks: ["euaia:art-50-4", "nist-ai-600-1:information-integrity"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 50(4)", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of an unlabelled deepfake." }
+  status: draft
+- id: RSK-TRN-03
+  title: Synthetic content is not marked as synthetic
+  level: system
+  category: transparency
+  description: Content the system generates is shared with people and is not marked as synthetic.
+  trigger:
+    fact: system.generates_synthetic_content
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.deepfake, eq: true }, impact: +1, reason: The synthetic content is also a deepfake }
+  mitigations:
+    - { control: PAI-TRN-02, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-07, reduces: impact, by: 1 }
+    - { control: PAI-TRN-03, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-21, reduces: impact, by: 1 }
+    - { control: PAI-TRN-05, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-50-2", "nist-ai-600-1:information-integrity"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 50(2)", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of synthetic content shared without a mark." }
+  status: draft
+- id: RSK-TRN-04
+  title: A consequential decision is not explained
+  level: system
+  category: transparency
+  description: The system supports a consequential decision and the person affected is not told the main factors.
+  trigger:
+    fact: system.decision_impact
+    eq: consequential
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.personal_data, eq: true }, impact: +1, reason: The decision is about a person }
+  mitigations:
+    - { control: PAI-TRN-06, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-08, reduces: impact, by: 1 }
+    - { control: PAI-TRN-04, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-07, reduces: impact, by: 1 }
+    - { control: PAI-PRV-04, reduces: likelihood, by: 1 }
+  frameworks: ["gdpr:art-13-2", "gdpr:art-22-3", "euaia:art-13", "oecd-ai:1.3"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2016/679, Art. 13(2)(f) and Art. 22(3)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of a consequential decision given without the main factors." }
+  status: draft
+- id: RSK-TRN-05
+  title: People are not told they are exposed to emotion recognition
+  level: system
+  category: transparency
+  description: People are exposed to emotion recognition or biometric categorisation and are not informed.
+  trigger:
+    any:
+      - { fact: system.emotion_recognition, eq: true }
+      - { fact: system.biometric, eq: categorisation }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.context, contains: workplace }, impact: +1, reason: Workers are the people exposed }
+  mitigations:
+    - { control: PAI-TRN-20, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-07, reduces: impact, by: 1 }
+    - { control: PAI-TRN-01, reduces: likelihood, by: 1 }
+    - { control: PAI-PRV-04, reduces: impact, by: 1 }
+    - { control: PAI-OVS-01, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-50-3", "nist-ai-rmf:MAP-3.5"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 50(3)", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of people not told they are exposed to emotion recognition." }
+  status: draft
+- id: RSK-TRN-06
+  title: Copies of the notices people were shown are not kept
+  level: org
+  category: transparency
+  description: The organisation uses AI and does not keep a copy of the notices it showed to people.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 2 }
+  modifiers:
+    - { when: { fact: org.markets, contains: EU }, impact: +1, reason: EU transparency duties expect the organisation to be able to show what people were told }
+  mitigations:
+    - { control: PAI-TRN-07, reduces: likelihood, by: 1 }
+    - { control: PAI-AUD-01, reduces: impact, by: 1 }
+    - { control: PAI-AUD-02, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-04, reduces: impact, by: 1 }
+    - { control: PAI-GOV-05, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-50-1", "nist-ai-rmf:GOVERN-1.4"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of notices that were shown and then not kept." }
+  status: draft

@@ -1,0 +1,216 @@
+# AI governance charter and roles. status is draft.
+id: POL-AI-GOV
+title: AI Governance Charter and Roles
+applies_when:
+  fact: org.has_ai_systems
+  eq: true
+owner_role: executive_owner
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-GOV-001
+        text: |
+          This charter states who at {{org.name}} is accountable for AI systems and which decisions that person must take.
+        plain: |
+          This charter says who at {{org.name}} is accountable for AI systems and which decisions that person must take.
+        implements: [PAI-GOV-01]
+        sources: ["nist-ai-rmf:GOVERN-2.1", "iso42001:cl-5.3", "oecd-ai:1.5"]
+        status: draft
+      - id: POL-AI-GOV-002
+        text: |
+          This charter applies to every AI system {{org.name}} builds, buys, or uses.
+        plain: |
+          This charter applies to every AI system {{org.name}} builds, buys, or uses.
+        implements: [PAI-GOV-01]
+        sources: ["iso42001:cl-4.3", "nist-ai-rmf:GOVERN-1.1"]
+        status: draft
+
+  - id: accountability
+    heading: Accountability
+    clauses:
+      - id: POL-AI-GOV-003
+        text: |
+          The {{org.roles.executive_owner}} shall accept accountability for AI use at {{org.name}}, including residual risk.
+        plain: |
+          {{org.roles.executive_owner}} must accept accountability for AI use at {{org.name}}. That includes residual risk.
+        implements: [PAI-GOV-02]
+        sources: ["nist-ai-rmf:GOVERN-2.3", "iso42001:cl-5.1", "euaia:art-17"]
+        status: draft
+      - id: POL-AI-GOV-004
+        text: |
+          The {{org.roles.ai_governance_lead}} shall report unresolved AI issues to the {{org.roles.executive_owner}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must report unresolved AI issues to {{org.roles.executive_owner}}.
+        implements: [PAI-GOV-03]
+        sources: ["nist-ai-rmf:GOVERN-2.1", "iso42001:A.3.2"]
+        status: draft
+      - id: POL-AI-GOV-005
+        text: |
+          The {{org.roles.dpo}} shall advise on AI uses that process personal data before those uses go into production.
+        plain: |
+          {{org.roles.dpo}} must advise on AI uses that process personal data before those uses go into production.
+        implements: [PAI-PRV-07]
+        sources: ["gdpr:art-37-1", "gdpr:art-35-1"]
+        when:
+          fact: org.data.personal_data
+          eq: true
+        status: draft
+      - id: POL-AI-GOV-006
+        text: |
+          The {{org.roles.ciso}} shall set the security conditions an AI system must meet before production.
+        plain: |
+          {{org.roles.ciso}} must set the security conditions an AI system must meet before production.
+        implements: [PAI-SEC-01]
+        sources: ["nist-ai-rmf:MEASURE-2.7", "iso42001:A.6.2.5"]
+        status: draft
+
+  - id: decision-rights
+    heading: Decision rights
+    clauses:
+      - id: POL-AI-GOV-007
+        text: |
+          The {{org.roles.executive_owner}} shall approve the AI policy set before it is issued.
+        plain: |
+          {{org.roles.executive_owner}} must approve the AI policy set before it is issued.
+        implements: [PAI-GOV-04]
+        sources: ["iso42001:cl-5.2", "iso42001:A.2.2"]
+        status: draft
+      - id: POL-AI-GOV-008
+        text: |
+          The {{org.roles.executive_owner}} shall approve the AI risk appetite for {{org.name}}.
+        plain: |
+          {{org.roles.executive_owner}} must approve the AI risk appetite for {{org.name}}.
+        implements: [PAI-GOV-08]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "nist-ai-rmf:MAP-1.5"]
+        status: draft
+      - id: POL-AI-GOV-009
+        text: |
+          A person who builds or changes an AI system shall not be the only person who approves it for production.
+        plain: |
+          You must not be the only person who approves an AI system for production if you built or changed it.
+        implements: [PAI-GOV-07]
+        sources: ["nist-ai-rmf:GOVERN-3.2", "iso42001:A.6.2.5"]
+        status: draft
+      - id: POL-AI-GOV-010
+        text: |
+          The {{org.roles.executive_owner}} shall record each decision to accept residual AI risk.
+        plain: |
+          {{org.roles.executive_owner}} must record each decision to accept residual AI risk.
+        implements: [PAI-GOV-06]
+        sources: ["nist-ai-rmf:GOVERN-4.2", "iso42001:cl-6.1.3"]
+        status: draft
+      - id: POL-AI-GOV-011
+        text: |
+          The {{org.roles.ai_governance_lead}} shall escalate an AI risk that stays above appetite.
+        plain: |
+          {{org.roles.ai_governance_lead}} must escalate an AI risk that stays above the risk appetite.
+        implements: [PAI-GOV-09]
+        sources: ["nist-ai-rmf:MANAGE-1.3", "iso23894:cl-6"]
+        status: draft
+
+  - id: cadence
+    heading: Cadence
+    clauses:
+      - id: POL-AI-GOV-012
+        text: |
+          The {{org.roles.executive_owner}} shall review AI governance at least every twelve months.
+        plain: |
+          {{org.roles.executive_owner}} must review AI governance at least every twelve months.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:cl-9.3.1", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+      - id: POL-AI-GOV-013
+        text: |
+          The {{org.roles.ai_governance_lead}} shall bring material AI incidents to the next governance review.
+        plain: |
+          {{org.roles.ai_governance_lead}} must bring material AI incidents to the next governance review.
+        implements: [PAI-INC-07]
+        sources: ["nist-ai-rmf:GOVERN-4.3", "iso42001:A.8.4"]
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-GOV-014
+        text: |
+          The {{org.roles.executive_owner}} shall keep this charter current when a named role changes.
+        plain: |
+          {{org.roles.executive_owner}} must keep this charter current when a named role changes.
+        implements: [PAI-GOV-01]
+        sources: ["iso42001:A.3.2", "nist-ai-rmf:GOVERN-2.1"]
+        status: draft
+      - id: POL-AI-GOV-015
+        text: |
+          Staff shall direct an AI concern to the {{org.roles.ai_governance_lead}}.
+        plain: |
+          Your staff must direct an AI concern to {{org.roles.ai_governance_lead}}.
+        implements: [PAI-GOV-03]
+        sources: ["iso42001:A.3.3", "nist-ai-rmf:GOVERN-5.1"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-GOV-016
+        text: |
+          The {{org.roles.executive_owner}} shall record every waiver of this charter in the exception register before the waiver takes effect.
+        plain: |
+          {{org.roles.executive_owner}} must record every waiver of this charter in the exception register. Record it before the waiver takes effect.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.4", "iso42001:cl-7.5.1"]
+        status: draft
+      - id: POL-AI-GOV-017
+        text: |
+          A waiver shall name an end date and the person who remains accountable during the waiver.
+        plain: |
+          A waiver must name an end date and the person who remains accountable during the waiver.
+        implements: [PAI-GOV-10]
+        sources: ["iso42001:A.2.2", "oecd-ai:1.5"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-GOV-018
+        text: |
+          The {{org.roles.executive_owner}} shall stop an AI activity that proceeds without the approval this charter requires.
+        plain: |
+          {{org.roles.executive_owner}} must stop an AI activity that proceeds without the approval this charter requires.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "nist-ai-rmf:MANAGE-2.4"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-GOV-019
+        text: |
+          The {{org.roles.executive_owner}} shall review this charter at least every twelve months, or sooner after a serious AI incident.
+        plain: |
+          {{org.roles.executive_owner}} must review this charter at least every twelve months. Review it sooner after a serious AI incident.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "iso42001:cl-9.3.2"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-GOV-020
+        text: |
+          The {{org.roles.executive_owner}} shall issue this charter for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.executive_owner}} must issue this charter for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "nist-ai-rmf:GOVERN-1.4"]
+        status: draft
+      - id: POL-AI-GOV-021
+        text: |
+          The {{org.roles.ai_governance_lead}} shall keep the approval record with the issued charter.
+        plain: |
+          {{org.roles.ai_governance_lead}} must keep the approval record with the issued charter.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.2", "iso42001:cl-5.2"]
+        status: draft

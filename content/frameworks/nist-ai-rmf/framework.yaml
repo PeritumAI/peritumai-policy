@@ -1,0 +1,10 @@
+id: nist-ai-rmf
+name: NIST AI Risk Management Framework (AI RMF 1.0)
+type: framework
+licence: public_domain
+version: "1.0"
+url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
+# All 72 subcategories are in requirements.yaml and mapped in content/mappings/nist-ai-rmf.yaml.
+complete: true
+expected_count: 72
+description: All 72 subcategories of NIST AI 100-1 (AI RMF 1.0, January 2023), Tables 1–4. Subcategory statements are quoted.

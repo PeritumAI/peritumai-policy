@@ -1,0 +1,136 @@
+# Accountability scenarios. status is draft.
+- id: RSK-ACC-01
+  title: AI decisions are not recorded
+  level: org
+  category: accountability
+  description: The organisation uses AI and does not record who decided to deploy a system or to accept its risk.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.public_body, eq: true }, impact: +1, reason: A public body is expected to show who decided }
+  mitigations:
+    - { control: PAI-AUD-01, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-06, reduces: likelihood, by: 1 }
+    - { control: PAI-AUD-02, reduces: likelihood, by: 1 }
+    - { control: PAI-INV-07, reduces: impact, by: 1 }
+    - { control: PAI-GOV-01, reduces: impact, by: 1 }
+  frameworks: ["nist-ai-rmf:GOVERN-1.1", "oecd-ai:1.5", "iso42001:cl-5.1"]
+  owner_role: executive_owner
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of AI decisions that are not recorded." }
+  status: draft
+- id: RSK-ACC-02
+  title: AI risks are not kept in one register
+  level: org
+  category: accountability
+  description: AI risks are discussed in separate documents and nobody can see the open ones in one register.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.employees, gte: 250 }, likelihood: +1, reason: A larger organisation loses track of risks that are not in one register }
+  mitigations:
+    - { control: PAI-RSK-02, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-10, reduces: impact, by: 1 }
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-07, reduces: impact, by: 1 }
+    - { control: PAI-GOV-01, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-9", "iso23894:cl-5", "nist-ai-rmf:MANAGE-1.1"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of AI risks that are not kept in one register." }
+  status: draft
+- id: RSK-ACC-03
+  title: A production system has no named owner
+  level: system
+  category: accountability
+  description: A system in production has no named person who answers for its purpose and its risk.
+  trigger:
+    fact: system.status
+    eq: production
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.decision_impact, in: [significant, consequential] }, impact: +1, reason: The system affects people's outcomes }
+  mitigations:
+    - { control: PAI-INV-02, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-02, reduces: impact, by: 1 }
+    - { control: PAI-INV-01, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-01, reduces: impact, by: 1 }
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-rmf:GOVERN-2.1", "iso42001:A.3.2", "euaia:art-16"]
+  owner_role: executive_owner
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a production system with no named owner." }
+  status: draft
+- id: RSK-ACC-04
+  title: A consequential decision has no accountable person
+  level: system
+  category: accountability
+  description: The system supports a consequential decision and no person is accountable for acting on the output.
+  trigger:
+    all:
+      - { fact: system.decision_impact, eq: consequential }
+      - { fact: system.human_oversight, eq: none }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.personal_data, eq: true }, impact: +1, reason: The decision is about a person }
+  mitigations:
+    - { control: PAI-OVS-01, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-03, reduces: impact, by: 1 }
+    - { control: PAI-OVS-07, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-02, reduces: impact, by: 1 }
+    - { control: PAI-RSK-04, reduces: likelihood, by: 1 }
+  frameworks: ["oecd-ai:1.5", "euaia:art-14", "gdpr:art-22-1"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a consequential decision with no accountable person." }
+  status: draft
+- id: RSK-ACC-05
+  title: Exceptions to AI policy are not recorded
+  level: org
+  category: accountability
+  description: People depart from the AI policies and the exception, the approver, and the end date are not recorded.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.employees, gte: 250 }, likelihood: +1, reason: More people means more unrecorded exceptions }
+  mitigations:
+    - { control: PAI-GOV-10, reduces: likelihood, by: 1 }
+    - { control: PAI-AUD-01, reduces: impact, by: 1 }
+    - { control: PAI-GOV-09, reduces: likelihood, by: 1 }
+    - { control: PAI-AUD-02, reduces: impact, by: 1 }
+    - { control: PAI-GOV-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-rmf:GOVERN-1.3", "iso42001:cl-5.2"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of unrecorded exceptions to AI policy." }
+  status: draft
+- id: RSK-ACC-06
+  title: A provider ships a system without technical documentation
+  level: system
+  category: accountability
+  description: The organisation provides a production system and cannot produce the technical documentation for it.
+  trigger:
+    all:
+      - { fact: system.role, eq: provider }
+      - { fact: system.status, eq: production }
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.annex_iii_listed, eq: true }, impact: +1, reason: A high-risk area expects technical documentation }
+  mitigations:
+    - { control: PAI-DEV-06, reduces: likelihood, by: 1 }
+    - { control: PAI-AUD-07, reduces: impact, by: 1 }
+    - { control: PAI-DEV-10, reduces: likelihood, by: 1 }
+    - { control: PAI-AUD-04, reduces: impact, by: 1 }
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-11", "euaia:art-16", "nist-ai-rmf:GOVERN-1.4"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 11", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of a provided system with no technical documentation." }
+  status: draft

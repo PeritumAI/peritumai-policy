@@ -1,0 +1,14 @@
+<UserControl x:Class="Peritum.Policy.App.Views.RunFirstCard"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Name="Root">
+  <!-- Shown on result pages before the open company has been run. A clear next step, not an empty-looking page. -->
+  <Border Background="{DynamicResource Card}" BorderBrush="{DynamicResource Line}" BorderThickness="1" CornerRadius="8" Padding="24" Margin="0,0,0,12" HorizontalAlignment="Left" MaxWidth="640">
+    <StackPanel>
+      <TextBlock Text="No results yet" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,8"/>
+      <TextBlock Text="{Binding Message, ElementName=Root}" TextWrapping="Wrap" Margin="0,0,0,12"/>
+      <TextBlock Text="{Binding RunBlockReason}" TextWrapping="Wrap" Foreground="{DynamicResource Muted}" FontSize="12" Margin="0,0,0,12" Visibility="{Binding HasRunBlock, Converter={StaticResource BoolVis}}"/>
+      <Button Content="Run this company" Command="{Binding RunCommand}" Style="{StaticResource PrimaryButton}" HorizontalAlignment="Left" AutomationProperties.Name="Run this company"/>
+    </StackPanel>
+  </Border>
+</UserControl>

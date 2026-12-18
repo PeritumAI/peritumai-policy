@@ -1,0 +1,287 @@
+# Data protection policy. status is draft.
+id: POL-PRV-DP
+title: Data Protection Policy
+applies_when:
+  fact: org.data.personal_data
+  eq: true
+owner_role: dpo
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-PRV-DP-001
+        text: |
+          This policy sets the rules for how {{org.name}} processes personal data, including personal data used by an AI system.
+        implements: [PAI-PRV-07]
+        sources: ["gdpr:art-24-1", "gdpr:art-5-2", "iso27001:A.5.34"]
+        status: draft
+
+  - id: records-and-purpose
+    heading: Records and purpose
+    clauses:
+      - id: POL-PRV-DP-002
+        text: |
+          {{org.name}} shall include each AI system that processes personal data in the record of processing, with the purpose, the data, and the recipients.
+        implements: [PAI-PRV-01]
+        sources: ["gdpr:art-30-1"]
+        when:
+          fact: system.personal_data
+          eq: true
+        status: draft
+      - id: POL-PRV-DP-003
+        text: |
+          {{org.name}} shall record the purpose before personal data is used to train a model.
+        implements: [PAI-PRV-08]
+        sources: ["gdpr:art-5-1-b", "gdpr:art-5-1-a"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-PRV-DP-004
+        text: |
+          {{org.name}} shall limit the personal data an AI system uses to what the recorded purpose needs.
+        implements: [PAI-DAT-07]
+        sources: ["gdpr:art-5-1-c"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-PRV-DP-005
+        text: |
+          Where {{org.name}} provides a high-risk AI system, it shall govern that system's data so the data fits the intended purpose.
+        implements: [PAI-DAT-02]
+        sources: ["euaia:art-10"]
+        when:
+          fact: system.role
+          eq: provider
+        status: draft
+
+  - id: sensitive-data
+    heading: Sensitive data
+    clauses:
+      - id: POL-PRV-DP-006
+        text: |
+          {{org.name}} shall use special-category data in an AI system only where a recorded condition allows that use.
+        implements: [PAI-DAT-08]
+        sources: ["gdpr:art-9-1", "gdpr:art-9-2"]
+        when:
+          any:
+            - { fact: org.data.special_category, eq: true }
+            - { fact: system.special_category, eq: true }
+        status: draft
+      - id: POL-PRV-DP-007
+        text: |
+          {{org.name}} shall use children's data in an AI system only for a recorded purpose, and only after the extra review the {{org.roles.dpo}} has defined.
+        implements: [PAI-DAT-09]
+        sources: ["gdpr:art-5-1-b", "gdpr:art-5-1-a"]
+        when:
+          any:
+            - { fact: org.data.children, eq: true }
+            - { fact: system.children, eq: true }
+        status: draft
+
+  - id: assessment-and-design
+    heading: Assessment and design
+    clauses:
+      - id: POL-PRV-DP-008
+        text: |
+          {{org.name}} shall complete a data protection impact assessment before AI processing that is likely to result in a high risk to people.
+        implements: [PAI-PRV-02]
+        sources: ["gdpr:art-35-1", "gdpr:art-35-3"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-PRV-DP-009
+        text: |
+          Where that assessment leaves a high residual risk, {{org.name}} shall consult the supervisory authority before processing starts.
+        implements: [PAI-PRV-02]
+        sources: ["gdpr:art-36-1"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-PRV-DP-010
+        text: |
+          {{org.name}} shall set the purpose, the fields, and the retention of personal data before it builds a new AI system that will use that data.
+        implements: [PAI-PRV-07]
+        sources: ["gdpr:art-25-1", "gdpr:art-25-2"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+
+  - id: people
+    heading: People
+    clauses:
+      - id: POL-PRV-DP-011
+        text: |
+          {{org.name}} shall tell people, in the privacy notice, when an AI system makes or supports a decision about them.
+        implements: [PAI-PRV-04]
+        sources: ["gdpr:art-13-1", "gdpr:art-13-2"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-PRV-DP-012
+        text: |
+          {{org.name}} shall not make a solely automated decision that has a legal or similarly significant effect unless a recorded basis allows it.
+        implements: [PAI-PRV-05]
+        sources: ["gdpr:art-22-1", "gdpr:art-22-2"]
+        status: draft
+      - id: POL-PRV-DP-013
+        text: |
+          {{org.name}} shall give a person a way to obtain human intervention in such a solely automated decision.
+        implements: [PAI-PRV-05]
+        sources: ["gdpr:art-22-3"]
+        status: draft
+      - id: POL-PRV-DP-014
+        text: |
+          {{org.name}} shall answer an access request, including personal data in prompts, outputs, or training extracts that {{org.name}} controls.
+        implements: [PAI-PRV-03]
+        sources: ["gdpr:art-15-1", "gdpr:art-15-3"]
+        status: draft
+      - id: POL-PRV-DP-015
+        text: |
+          {{org.name}} shall correct personal data it controls when that data is inaccurate, including data in an AI store.
+        implements: [PAI-PRV-03]
+        sources: ["gdpr:art-5-1-d", "soc2:P5.2"]
+        status: draft
+
+  - id: processors-and-retention
+    heading: Processors and retention
+    clauses:
+      - id: POL-PRV-DP-016
+        text: |
+          {{org.name}} shall bind a processor that trains or hosts a model on personal data to a contract that sets the purpose and the instructions.
+        implements: [PAI-PRV-06]
+        sources: ["gdpr:art-28-1", "gdpr:art-28-3"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-PRV-DP-017
+        text: |
+          {{org.name}} shall assess and record a transfer of personal data to an AI vendor before the first transfer.
+        implements: [PAI-PRV-09]
+        sources: ["gdpr:art-28-1", "gdpr:art-24-1"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-PRV-DP-018
+        text: |
+          {{org.name}} shall delete personal data it controls, including prompts, outputs, and training extracts, when the retention period ends or a recorded ground requires deletion.
+        implements: [PAI-PRV-10, PAI-PRV-03]
+        sources: ["gdpr:art-5-1-e", "soc2:P4.2", "soc2:P4.3"]
+        status: draft
+
+  - id: california
+    heading: California automated decision-making
+    clauses:
+      - id: POL-PRV-DP-019
+        text: |
+          Where the California consumer privacy rules apply, {{org.name}} shall give a person a pre-use notice before automated decision-making technology makes a significant decision about them.
+        implements: [PAI-PRV-04]
+        sources: ["ccpa:ccr-7010-c", "ccpa:ccr-7220"]
+        when:
+          fact: org.markets
+          contains: US-CA
+        status: draft
+      - id: POL-PRV-DP-020
+        text: |
+          Where those rules require an opt-out, {{org.name}} shall offer a way to opt out of that automated decision-making.
+        implements: [PAI-PRV-05]
+        sources: ["ccpa:ccr-7010-d"]
+        when:
+          fact: org.markets
+          contains: US-CA
+        status: draft
+      - id: POL-PRV-DP-021
+        text: |
+          Where those rules require a risk assessment, {{org.name}} shall finish it before the listed processing starts.
+        implements: [PAI-PRV-02]
+        sources: ["ccpa:ccr-7150", "ccpa:ccr-7155"]
+        when:
+          fact: org.markets
+          contains: US-CA
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-PRV-DP-022
+        text: |
+          The {{org.roles.dpo}} shall own this policy and answer questions about it.
+        implements: [PAI-PRV-02]
+        sources: ["gdpr:art-24-1", "iso27001:cl-5.3"]
+        status: draft
+      - id: POL-PRV-DP-023
+        text: |
+          The {{org.roles.executive_owner}} shall remain accountable for personal-data processing at {{org.name}}.
+        implements: [PAI-PRV-07]
+        sources: ["gdpr:art-24-1", "gdpr:art-5-2"]
+        status: draft
+      - id: POL-PRV-DP-024
+        text: |
+          The {{org.roles.dpo}} shall consult the {{org.roles.ciso}} before a change to how an AI system stores personal data.
+        implements: [PAI-PRV-07]
+        sources: ["gdpr:art-32-1", "gdpr:art-25-1"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-PRV-DP-025
+        text: |
+          The {{org.roles.executive_owner}} shall approve any waiver of this policy in writing before the waived processing starts.
+        implements: [PAI-PRV-07]
+        sources: ["gdpr:art-24-1", "nist-csf-2:ID.RA-07"]
+        status: draft
+      - id: POL-PRV-DP-026
+        text: |
+          No waiver shall authorise processing that this policy requires a recorded legal condition for.
+        implements: [PAI-DAT-08, PAI-PRV-05]
+        sources: ["gdpr:art-9-1", "gdpr:art-22-1"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-PRV-DP-027
+        text: |
+          The {{org.roles.executive_owner}} shall require any breach of this policy to be corrected.
+        implements: [PAI-PRV-07]
+        sources: ["gdpr:art-24-1", "iso27001:cl-10.2"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-PRV-DP-028
+        text: |
+          The {{org.roles.dpo}} shall review this policy at least every twelve months, or sooner after a personal data breach.
+        implements: [PAI-PRV-02]
+        sources: ["gdpr:art-24-1", "gdpr:art-32-1"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-PRV-DP-029
+        text: |
+          The {{org.roles.dpo}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-PRV-07]
+        sources: ["iso27001:cl-7.5.2", "gdpr:art-24-1"]
+        status: draft
+      - id: POL-PRV-DP-030
+        text: |
+          Readers shall treat the copy held by the {{org.roles.dpo}} as the current version of this policy.
+        implements: [PAI-PRV-07]
+        sources: ["iso27001:cl-7.5.3", "gdpr:art-5-2"]
+        status: draft

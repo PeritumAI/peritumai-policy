@@ -1,0 +1,88 @@
+# Pattern for a study company. Values below are examples so the file validates.
+# Replace them. Keep fictional: true until the company is real.
+# Allowed values are the lists in content/vocab.yaml unless a field says otherwise.
+id: template
+name: Example Co GmbH
+fictional: true
+as_of: 2026-10-01
+profile:
+  hq_country: DE # ISO 3166-1 alpha-2
+  employees: 120 # integer headcount
+  annual_turnover_eur: 14000000 # integer euros
+  balance_sheet_eur: 9000000 # integer euros
+  sectors: [software_saas] # allowed: see sectors in content/vocab.yaml (NIS2 sectors first, then others)
+  markets: [EU, US, US-NY] # allowed: EU, UK, CH, US, US-NY, US-CA, US-CO, CA, AU, SG, JP, IN, BR, OTHER
+  establishments: [DE] # ISO 3166-1 alpha-2
+  public_body: false # allowed: true, false
+  provides_public_service: false # allowed: true, false
+  financial_entity_type: none # allowed: none, credit_institution, payment, insurance, investment
+  data:
+    personal_data: true # allowed: true, false
+    special_category: false # allowed: true, false
+    children: false # allowed: true, false
+    data_subjects_in: [EU, US] # allowed: EU, US, US-NY, US-CA, US-CO
+    consumer_records_count: 0 # integer
+  risk_appetite: low # allowed: low, moderate, high
+  voluntary_frameworks: [iso27001, iso42001, nist-ai-rmf] # allowed: framework ids in vocab.yaml
+  roles: # allowed keys: executive_owner, ai_governance_lead, dpo, ciso
+    executive_owner: CEO
+    ai_governance_lead: Head of Product Compliance
+    dpo: External DPO
+    ciso: CISO
+ai_systems:
+  - id: cv-ranker
+    name: Example Rank
+    description: Ranks job applicants against a vacancy profile.
+    status: production # allowed: planned, pilot, production, retired
+    role: provider # allowed: provider, deployer, importer, distributor, product_manufacturer
+    origin: in_house # allowed: in_house, vendor, vendor_finetuned, open_source
+    vendor: null # string, or null when there is no vendor
+    placed_on_market_in: [EU, US] # allowed: EU, US, US-NY, US-CA, US-CO
+    output_used_in: [EU, US-NY] # allowed: EU, US, US-NY, US-CA, US-CO
+    annex_i_product: none # allowed: none, machinery, medical_device, ivd, toys, lifts, radio_equipment
+    third_party_conformity: false # allowed: true, false
+    annex_iii: [employment_recruitment] # allowed: biometrics, critical_infrastructure, education_vocational_training, employment_recruitment, essential_private_public_services, essential_services_credit, essential_services_life_health_insurance, law_enforcement, migration_asylum_border, administration_of_justice
+    art6_3_derogation_claimed: false # allowed: true, false
+    profiling: true # allowed: true, false
+    interacts_with_natural_persons: false # allowed: true, false
+    generates_synthetic_content: false # allowed: true, false
+    deepfake: false # allowed: true, false
+    emotion_recognition: false # allowed: true, false
+    biometric: none # allowed: none, verification, identification_remote, categorisation
+    context: [workplace] # allowed: workplace, education, public_space, law_enforcement, consumer, healthcare
+    gpai_model_provider: false # allowed: true, false
+    gpai_systemic_risk: false # allowed: true, false
+    open_source_licence: false # allowed: true, false
+    affected_persons: [job_applicants] # allowed: job_applicants, employees, customers, consumers, students, patients, children, general_public
+    decision_impact: consequential # allowed: minor, significant, consequential
+    human_oversight: review_before_decision # allowed: none, review_after, review_before_decision, human_decides
+    personal_data: true # allowed: true, false
+    special_category: false # allowed: true, false
+    children: false # allowed: true, false
+    art5_flags: [] # allowed: subliminal_manipulation, exploiting_vulnerabilities, social_scoring, criminal_risk_assessment, untargeted_facial_scraping, emotion_recognition_workplace_education, biometric_categorisation_sensitive, real_time_remote_biometric_identification, omnibus_intimate_or_csam
+    military_defence_or_national_security: false # allowed: true, false
+    scientific_research_only: false # allowed: true, false
+    personal_non_professional: false # allowed: true, false
+    safety_component: false # allowed: true, false
+    ai_is_the_product: false # allowed: true, false
+    substantial_modification: false # allowed: true, false
+    intended_purpose_changed: false # allowed: true, false
+    rebranded: false # allowed: true, false
+    emotion_medical_or_safety: false # allowed: true, false
+controls:
+  default: none # allowed: none, partial, implemented
+  status: # keys match PAI-DOM-NN; values allowed: none, partial, implemented
+    PAI-GOV-01: implemented
+    PAI-SEC-03: partial
+# Reviewer score overrides. See docs/RISK-METHOD.md. Leave the list empty until a person has scored a risk.
+# A system id is required for a system-level risk and omitted for an organisation risk.
+# At least one of inherent or residual is required. A partial pair takes the missing side from the engine.
+# reason, reviewer, and date are required. Scores are integers from 1 to 5.
+# RSK-LEGAL-00 cannot be scored downward, and its decision may only be avoid.
+risk_overrides: []
+# - risk: RSK-FAIR-01
+#   system: hire-rank
+#   residual: { likelihood: 3 }
+#   reason: Training data is skewed and the bias test is only partial in practice.
+#   reviewer: DS
+#   date: 2026-10-02

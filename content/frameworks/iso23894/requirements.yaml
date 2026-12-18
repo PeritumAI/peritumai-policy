@@ -1,0 +1,25 @@
+# Proprietary standard. Identifier, original title, and original summary only. No standard text.
+- id: iso23894:cl-4
+  ref: "Clause 4"
+  title: Principles for managing AI risk
+  summary: Apply risk-management principles to AI, including effects across a whole system and risks that appear because AI is used.
+  sources:
+    - type: official
+      cite: "ISO/IEC 23894:2023, Clause 4"
+  status: draft
+- id: iso23894:cl-5
+  ref: "Clause 5"
+  title: Framework that holds AI risk work
+  summary: Embed AI risk management in leadership, design, resources, communication, day-to-day running, evaluation, and improvement.
+  sources:
+    - type: official
+      cite: "ISO/IEC 23894:2023, Clause 5"
+  status: draft
+- id: iso23894:cl-6
+  ref: "Clause 6"
+  title: Cycle for handling AI risk
+  summary: Run AI risk work as a repeating cycle of context, assessment, treatment, monitoring, and recording.
+  sources:
+    - type: official
+      cite: "ISO/IEC 23894:2023, Clause 6"
+  status: draft

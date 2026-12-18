@@ -1,0 +1,180 @@
+# AI literacy and training. status is draft.
+id: POL-AI-LIT
+title: AI Literacy and Training
+applies_when:
+  fact: org.has_ai_use
+  eq: true
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-LIT-001
+        text: |
+          This policy states the AI literacy {{org.name}} must give to staff and to other people who operate its AI systems.
+        plain: |
+          This policy says what AI literacy {{org.name}} must give your staff. It also covers other people who operate its AI systems.
+        implements: [PAI-LIT-01]
+        sources: ["euaia:art-4", "iso42001:cl-7.2", "oecd-ai:2.4"]
+        status: draft
+      - id: POL-AI-LIT-002
+        text: |
+          The {{org.roles.ai_governance_lead}} shall match training to the person's role and to the AI systems that person deals with.
+        plain: |
+          {{org.roles.ai_governance_lead}} must match training to the person's role and to the AI systems that person deals with.
+        implements: [PAI-LIT-01]
+        sources: ["euaia:art-4", "nist-ai-rmf:GOVERN-2.2"]
+        status: draft
+
+  - id: who
+    heading: Who must be trained
+    clauses:
+      - id: POL-AI-LIT-003
+        text: |
+          The {{org.roles.ai_governance_lead}} shall give AI literacy training to staff who operate {{system.name}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must give AI literacy training to your staff who operate {{system.name}}.
+        implements: [PAI-LIT-02]
+        sources: ["euaia:art-4", "iso42001:cl-7.3"]
+        status: draft
+      - id: POL-AI-LIT-004
+        text: |
+          The {{org.roles.ai_governance_lead}} shall train an overseer of {{system.name}} before that person starts to supervise it.
+        plain: |
+          {{org.roles.ai_governance_lead}} must train an overseer of {{system.name}} before that person starts to supervise it.
+        implements: [PAI-LIT-03]
+        sources: ["euaia:art-14", "nist-ai-rmf:MAP-3.4"]
+        when:
+          fact: system.human_oversight
+          in: [review_after, review_before_decision, human_decides]
+        status: draft
+      - id: POL-AI-LIT-005
+        text: |
+          The {{org.roles.ai_governance_lead}} shall brief the {{org.roles.executive_owner}} on the AI duties that sit with that role.
+        plain: |
+          {{org.roles.ai_governance_lead}} must brief {{org.roles.executive_owner}} on the AI duties that sit with that role.
+        implements: [PAI-LIT-06]
+        sources: ["nist-ai-rmf:GOVERN-2.3", "iso42001:cl-5.1"]
+        status: draft
+      - id: POL-AI-LIT-006
+        text: |
+          The {{org.roles.ai_governance_lead}} shall train people who use {{system.name}} on applicants or workers before that use starts.
+        plain: |
+          {{org.roles.ai_governance_lead}} must train people who use {{system.name}} on applicants or workers before that use starts.
+        implements: [PAI-HR-01]
+        sources: ["euaia:art-4", "euaia:art-26"]
+        when:
+          fact: system.annex_iii
+          contains: employment_recruitment
+        status: draft
+
+  - id: records
+    heading: Records and refresh
+    clauses:
+      - id: POL-AI-LIT-007
+        text: |
+          The {{org.roles.ai_governance_lead}} shall record who completed AI training and which system the training covered.
+        plain: |
+          {{org.roles.ai_governance_lead}} must record who completed AI training and which system the training covered.
+        implements: [PAI-LIT-04]
+        sources: ["iso42001:cl-7.2", "nist-ai-rmf:GOVERN-2.2"]
+        status: draft
+      - id: POL-AI-LIT-008
+        text: |
+          The {{org.roles.ai_governance_lead}} shall refresh training for {{system.name}} when the system or its risk changes.
+        plain: |
+          {{org.roles.ai_governance_lead}} must refresh training for {{system.name}} when the system or its risk changes.
+        implements: [PAI-LIT-05]
+        sources: ["nist-ai-rmf:MEASURE-1.2", "euaia:art-4"]
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-LIT-009
+        text: |
+          The {{org.roles.ai_governance_lead}} shall own the AI literacy programme.
+        plain: |
+          {{org.roles.ai_governance_lead}} must own the AI literacy programme.
+        implements: [PAI-LIT-01]
+        sources: ["iso42001:A.3.2", "nist-ai-rmf:GOVERN-2.1"]
+        status: draft
+      - id: POL-AI-LIT-010
+        text: |
+          Managers shall release staff for the training this policy assigns to them.
+        plain: |
+          Managers must release your staff for the training this policy assigns to them.
+        implements: [PAI-LIT-02]
+        sources: ["iso42001:cl-7.1", "oecd-ai:2.4"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-LIT-011
+        text: |
+          The {{org.roles.executive_owner}} shall approve, with a completion date, any delay in required training.
+        plain: |
+          {{org.roles.executive_owner}} must approve any delay in required training. The approval must name a completion date.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "euaia:art-4"]
+        status: draft
+      - id: POL-AI-LIT-012
+        text: |
+          No exception shall let a person oversee a high-risk system before the training this policy requires.
+        plain: |
+          An exception must not let a person oversee a high-risk AI system before the training this policy requires.
+        implements: [PAI-LIT-03]
+        sources: ["euaia:art-14", "iso42001:cl-7.2"]
+        when:
+          any:
+            - { fact: system.annex_iii_listed, eq: true }
+            - { fact: system.safety_component, eq: true }
+            - { fact: system.annex_i_product, ne: "none" }
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-LIT-013
+        text: |
+          The {{org.roles.ai_governance_lead}} shall remove a person from oversight of {{system.name}} until required training is recorded.
+        plain: |
+          {{org.roles.ai_governance_lead}} must remove a person from oversight of {{system.name}} until required training is recorded.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "euaia:art-4"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-LIT-014
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this policy at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this policy at least every twelve months.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-LIT-015
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this policy for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "euaia:art-4"]
+        status: draft
+      - id: POL-AI-LIT-016
+        text: |
+          The {{org.roles.ai_governance_lead}} shall keep training completion records with the governance file.
+        plain: |
+          {{org.roles.ai_governance_lead}} must keep training completion records with the governance file.
+        implements: [PAI-LIT-04]
+        sources: ["iso42001:cl-7.5.2", "nist-ai-rmf:GOVERN-2.2"]
+        status: draft

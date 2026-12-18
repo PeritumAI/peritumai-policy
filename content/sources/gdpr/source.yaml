@@ -1,0 +1,11 @@
+# Imported by tools/import_sources.py. Do not edit by hand: re-run the importer.
+id: gdpr
+title: "Regulation (EU) 2016/679 (General Data Protection Regulation)"
+edition: "Official Journal L 119, 4.5.2016"
+official_url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+download_url: "http://publications.europa.eu/resource/celex/32016R0679"
+retrieved: 2026-10-09
+sha256: 962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d
+licence: "eu-reuse-2011-833"
+attribution: "© European Union, https://eur-lex.europa.eu. Reuse authorised under Commission Decision 2011/833/EU. Only the version published in the Official Journal of the European Union is authentic."
+units: 1025

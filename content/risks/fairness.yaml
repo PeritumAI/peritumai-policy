@@ -1,0 +1,188 @@
+# Fairness scenarios. status is draft.
+- id: RSK-FAIR-01
+  title: Discriminatory outcomes in automated candidate ranking
+  level: system
+  category: fairness
+  description: A ranking model can systematically disadvantage applicants who share a protected characteristic.
+  trigger:
+    all:
+      - { fact: system.affected_persons, contains: job_applicants }
+      - { fact: system.decision_impact, in: [significant, consequential] }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: No human review of outputs }
+    - { when: { fact: system.origin, eq: vendor }, likelihood: +1, reason: Limited visibility into training data }
+    - { when: { fact: org.markets, contains: US-NY }, impact: +1, reason: Regulated AEDT exposure in New York City }
+    - { when: { fact: system.human_oversight, eq: review_before_decision }, likelihood: -1, reason: A person reviews the ranking before the decision }
+  mitigations:
+    - { control: PAI-HR-04, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-01, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-08, reduces: impact, by: 1 }
+    - { control: PAI-HR-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-23, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:harmful-bias-homogenization", "nist-ai-rmf:MEASURE-2.11", "euaia:art-10", "nyc-ll144:bias-audit"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of discriminatory error in automated candidate ranking." }
+    - { type: official, cite: "NIST AI 600-1, July 2024, Harmful Bias or Homogenization", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" }
+  status: draft
+- id: RSK-FAIR-02
+  title: Employment screening profiles applicants without a bias test
+  level: system
+  category: fairness
+  description: A hiring system profiles applicants and nobody has tested it for discriminatory error.
+  trigger:
+    all:
+      - { fact: system.annex_iii, contains: employment_recruitment }
+      - { fact: system.profiling, eq: true }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: No one reviews the screening result }
+  mitigations:
+    - { control: PAI-HR-04, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-23, reduces: likelihood, by: 1 }
+    - { control: PAI-HR-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-04, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-02, reduces: impact, by: 1 }
+  frameworks: ["nist-ai-rmf:MEASURE-2.11", "euaia:art-10", "nyc-ll144:bias-audit"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of untested bias in employment screening." }
+  status: draft
+- id: RSK-FAIR-03
+  title: Customer decisions follow a proxy for a protected characteristic
+  level: system
+  category: fairness
+  description: A customer-facing decision uses a feature that stands in for a protected characteristic.
+  trigger:
+    all:
+      - { fact: system.affected_persons, contains: customers }
+      - { fact: system.decision_impact, in: [significant, consequential] }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.origin, eq: vendor }, likelihood: +1, reason: The vendor does not show how the feature was chosen }
+  mitigations:
+    - { control: PAI-DAT-03, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-23, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-04, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-07, reduces: impact, by: 1 }
+    - { control: PAI-PRV-05, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:harmful-bias-homogenization", "oecd-ai:1.2", "gdpr:art-22-1"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of proxy features in customer decisions." }
+  status: draft
+- id: RSK-FAIR-04
+  title: Biometric categorisation sorts people by a sensitive trait
+  level: system
+  category: fairness
+  description: The system categorises people from biometrics in a way that can single out a sensitive trait.
+  trigger:
+    fact: system.biometric
+    eq: categorisation
+  base: { likelihood: 3, impact: 5 }
+  modifiers:
+    - { when: { fact: system.context, contains: workplace }, impact: +1, reason: The categorisation is used on people at work }
+  mitigations:
+    - { control: PAI-RSK-05, reduces: likelihood, by: 1 }
+    - { control: PAI-HR-05, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-04, reduces: impact, by: 1 }
+    - { control: PAI-OVS-01, reduces: likelihood, by: 1 }
+    - { control: PAI-PRV-02, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-5-1-g", "nist-ai-600-1:harmful-bias-homogenization"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 5(1)(g)", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of biometric categorisation used to infer a sensitive trait." }
+  status: draft
+- id: RSK-FAIR-05
+  title: Education scoring narrows who is offered a place
+  level: system
+  category: fairness
+  description: A system that scores learners can steer places or support away from a group.
+  trigger:
+    fact: system.annex_iii
+    contains: education_vocational_training
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.profiling, eq: true }, likelihood: +1, reason: The score profiles the learner }
+  mitigations:
+    - { control: PAI-DEV-23, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-02, reduces: impact, by: 1 }
+    - { control: PAI-HR-04, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-07, reduces: impact, by: 1 }
+    - { control: PAI-RSK-04, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-6-2", "nist-ai-rmf:MEASURE-2.11", "oecd-ai:1.2"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of unfair allocation in education scoring." }
+  status: draft
+- id: RSK-FAIR-06
+  title: Credit decisions repeat a historical disadvantage
+  level: system
+  category: fairness
+  description: A credit or insurance decision repeats patterns that already disadvantaged a group.
+  trigger:
+    any:
+      - { fact: system.annex_iii, contains: essential_services_credit }
+      - { fact: system.annex_iii, contains: essential_services_life_health_insurance }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, impact: +1, reason: No person reviews the credit outcome }
+  mitigations:
+    - { control: PAI-DAT-03, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-07, reduces: impact, by: 1 }
+    - { control: PAI-DAT-04, reduces: likelihood, by: 1 }
+    - { control: PAI-PRV-05, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-23, reduces: impact, by: 1 }
+  frameworks: ["euaia:art-6-2", "gdpr:art-22-1", "nist-ai-rmf:MEASURE-2.11"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of historical disadvantage repeated in credit decisions." }
+  status: draft
+- id: RSK-FAIR-07
+  title: No programme tests AI systems for discriminatory error
+  level: org
+  category: fairness
+  description: The organisation uses AI and has no repeatable way to test systems for discriminatory error.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.data.personal_data, eq: true }, impact: +1, reason: Personal data makes discriminatory error more likely to affect people }
+  mitigations:
+    - { control: PAI-DEV-23, reduces: likelihood, by: 1 }
+    - { control: PAI-HR-04, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-04, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-01, reduces: impact, by: 1 }
+  frameworks: ["nist-ai-rmf:MEASURE-2.11", "iso42001:A.6.2.4", "oecd-ai:1.2"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a missing bias-testing programme." }
+  status: draft
+- id: RSK-FAIR-08
+  title: Worker scoring treats a protected group unequally
+  level: system
+  category: fairness
+  description: A workplace system scores workers and the score can fall harder on a protected group.
+  trigger:
+    all:
+      - { fact: system.affected_persons, contains: employees }
+      - { fact: system.decision_impact, in: [significant, consequential] }
+      - { fact: system.context, contains: workplace }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: No person reviews the worker score }
+  mitigations:
+    - { control: PAI-HR-04, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-01, reduces: likelihood, by: 1 }
+    - { control: PAI-HR-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-23, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-07, reduces: impact, by: 1 }
+  frameworks: ["euaia:art-10", "nist-ai-600-1:harmful-bias-homogenization", "oecd-ai:1.2"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of unequal worker scoring." }
+  status: draft

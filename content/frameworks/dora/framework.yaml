@@ -1,0 +1,12 @@
+id: dora
+name: "DORA, Regulation (EU) 2022/2554"
+type: law
+licence: public
+version: "2022/2554"
+url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+complete: true
+description: >
+  Selected financial-entity duties in Regulation (EU) 2022/2554, Articles 5 to 14, 16 to 19
+  and 24 to 26, plus third-party risk in Articles 28 and 30. Reporting hour-limits live in
+  the delegated act under Art. 20 and are not stored here. Every article quote is flagged
+  for a check against OJ L 333, 27 December 2022. Every requirement in this catalogue is mapped.

@@ -1,0 +1,650 @@
+# Quoted from NIST AI 100-1 (AI RMF 1.0), January 2023, Tables 1–4.
+# https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+- id: nist-ai-rmf:GOVERN-1.1
+  ref: GOVERN 1.1
+  title: Legal and regulatory requirements involving AI
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Legal and regulatory requirements involving AI are understood, managed, and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 1.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-1.2
+  ref: GOVERN 1.2
+  title: Trustworthy AI characteristics in organizational policies
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    The characteristics of trustworthy AI are integrated into organizational policies, processes, procedures, and practices.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 1.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-1.3
+  ref: GOVERN 1.3
+  title: Risk management level matched to risk tolerance
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Processes, procedures, and practices are in place to determine the needed level of risk management activities based on the organization’s risk tolerance.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 1.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-1.4
+  ref: GOVERN 1.4
+  title: Transparent risk management policies and controls
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    The risk management process and its outcomes are established through transparent policies, procedures, and other controls based on organizational risk priorities.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 1.4", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-1.5
+  ref: GOVERN 1.5
+  title: Ongoing monitoring and periodic review
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Ongoing monitoring and periodic review of the risk management process and its outcomes are planned and organizational roles and responsibilities clearly defined, including determining the frequency of periodic review.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 1.5", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-1.6
+  ref: GOVERN 1.6
+  title: AI system inventory
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Mechanisms are in place to inventory AI systems and are resourced according to organizational risk priorities.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 1.6", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-1.7
+  ref: GOVERN 1.7
+  title: Safe decommissioning of AI systems
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Processes and procedures are in place for decommissioning and phasing out AI systems safely and in a manner that does not increase risks or decrease the organization’s trustworthiness.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 1.7", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-2.1
+  ref: GOVERN 2.1
+  title: Roles, responsibilities, and communication lines
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Roles and responsibilities and lines of communication related to mapping, measuring, and managing AI risks are documented and are clear to individuals and teams throughout the organization.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 2.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-2.2
+  ref: GOVERN 2.2
+  title: AI risk management training
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    The organization’s personnel and partners receive AI risk management training to enable them to perform their duties and responsibilities consistent with related policies, procedures, and agreements.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 2.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-2.3
+  ref: GOVERN 2.3
+  title: Executive responsibility for AI risks
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Executive leadership of the organization takes responsibility for decisions about risks associated with AI system development and deployment.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 2.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-3.1
+  ref: GOVERN 3.1
+  title: Diverse teams for AI risk decisions
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Decision-making related to mapping, measuring, and managing AI risks throughout the lifecycle is informed by a diverse team (e.g., diversity of demographics, disciplines, experience, expertise, and backgrounds).
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 3.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-3.2
+  ref: GOVERN 3.2
+  title: Human-AI configuration roles and oversight
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Policies and procedures are in place to define and differentiate roles and responsibilities for human-AI configurations and oversight of AI systems.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 3.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-4.1
+  ref: GOVERN 4.1
+  title: Critical thinking and safety-first culture
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Organizational policies and practices are in place to foster a critical thinking and safety-first mindset in the design, development, deployment, and uses of AI systems to minimize potential negative impacts.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 4.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-4.2
+  ref: GOVERN 4.2
+  title: Document and communicate AI risks and impacts
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Organizational teams document the risks and potential impacts of the AI technology they design, develop, deploy, evaluate, and use, and they communicate about the impacts more broadly.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 4.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-4.3
+  ref: GOVERN 4.3
+  title: AI testing, incidents, and information sharing
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Organizational practices are in place to enable AI testing, identification of incidents, and information sharing.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 4.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-5.1
+  ref: GOVERN 5.1
+  title: External feedback on AI impacts
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Organizational policies and practices are in place to collect, consider, prioritize, and integrate feedback from those external to the team that developed or deployed the AI system regarding the potential individual and societal impacts related to AI risks.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 5.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-5.2
+  ref: GOVERN 5.2
+  title: Incorporate adjudicated feedback into design
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Mechanisms are established to enable the team that developed or deployed AI systems to regularly incorporate adjudicated feedback from relevant AI actors into system design and implementation.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 5.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-6.1
+  ref: GOVERN 6.1
+  title: Third-party AI risks, including intellectual property
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Policies and procedures are in place that address AI risks associated with third-party entities, including risks of infringement of a third-party’s intellectual property or other rights.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 6.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:GOVERN-6.2
+  ref: GOVERN 6.2
+  title: Contingency processes for third-party failures
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Contingency processes are in place to handle failures or incidents in third-party data or AI systems deemed to be high-risk.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 1, GOVERN 6.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-1.1
+  ref: MAP 1.1
+  title: Intended purposes, context, and impacts
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Intended purposes, potentially beneficial uses, context-specific laws, norms and expectations, and prospective settings in which the AI system will be deployed are understood and documented. Considerations include: the specific set or types of users along with their expectations; potential positive and negative impacts of system uses to individuals, communities, organizations, society, and the planet; assumptions and related limitations about AI system purposes, uses, and risks across the development or product AI lifecycle; and related TEVV and system metrics.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 1.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-1.2
+  ref: MAP 1.2
+  title: Interdisciplinary context-setting
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Interdisciplinary AI actors, competencies, skills, and capacities for establishing context reflect demographic diversity and broad domain and user experience expertise, and their participation is documented. Opportunities for interdisciplinary collaboration are prioritized.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 1.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-1.3
+  ref: MAP 1.3
+  title: Mission and goals for AI technology
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    The organization’s mission and relevant goals for AI technology are understood and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 1.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-1.4
+  ref: MAP 1.4
+  title: Business value of the AI use
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    The business value or context of business use has been clearly defined or – in the case of assessing existing AI systems – re-evaluated.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 1.4", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-1.5
+  ref: MAP 1.5
+  title: Organizational risk tolerances
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Organizational risk tolerances are determined and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 1.5", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-1.6
+  ref: MAP 1.6
+  title: System requirements and socio-technical design
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    System requirements (e.g., “the system shall respect the privacy of its users”) are elicited from and understood by relevant AI actors. Design decisions take socio-technical implications into account to address AI risks.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 1.6", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-2.1
+  ref: MAP 2.1
+  title: Tasks and methods the AI system supports
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    The specific tasks and methods used to implement the tasks that the AI system will support are defined (e.g., classifiers, generative models, recommenders).
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 2.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-2.2
+  ref: MAP 2.2
+  title: Knowledge limits and human oversight of output
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Information about the AI system’s knowledge limits and how system output may be utilized and overseen by humans is documented. Documentation provides sufficient information to assist relevant AI actors when making decisions and taking subsequent actions.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 2.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-2.3
+  ref: MAP 2.3
+  title: Scientific integrity and TEVV considerations
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Scientific integrity and TEVV considerations are identified and documented, including those related to experimental design, data collection and selection (e.g., availability, representativeness, suitability), system trustworthiness, and construct validation.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 2.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-3.1
+  ref: MAP 3.1
+  title: Potential benefits of intended functionality
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Potential benefits of intended AI system functionality and performance are examined and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 3.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-3.2
+  ref: MAP 3.2
+  title: Potential costs of errors and trustworthiness gaps
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Potential costs, including non-monetary costs, which result from expected or realized AI errors or system functionality and trustworthiness – as connected to organizational risk tolerance – are examined and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 3.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-3.3
+  ref: MAP 3.3
+  title: Targeted application scope
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Targeted application scope is specified and documented based on the system’s capability, established context, and AI system categorization.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 3.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-3.4
+  ref: MAP 3.4
+  title: Operator and practitioner proficiency
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Processes for operator and practitioner proficiency with AI system performance and trustworthiness – and relevant technical standards and certifications – are defined, assessed, and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 3.4", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-3.5
+  ref: MAP 3.5
+  title: Human oversight processes
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Processes for human oversight are defined, assessed, and documented in accordance with organizational policies from the GOVERN function.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 3.5", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-4.1
+  ref: MAP 4.1
+  title: Technology and legal risks of components
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Approaches for mapping AI technology and legal risks of its components – including the use of third-party data or software – are in place, followed, and documented, as are risks of infringement of a third party’s intellectual property or other rights.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 4.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-4.2
+  ref: MAP 4.2
+  title: Internal risk controls for components
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Internal risk controls for components of the AI system, including third-party AI technologies, are identified and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 4.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-5.1
+  ref: MAP 5.1
+  title: Likelihood and magnitude of impacts
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Likelihood and magnitude of each identified impact (both potentially beneficial and harmful) based on expected use, past uses of AI systems in similar contexts, public incident reports, feedback from those external to the team that developed or deployed the AI system, or other data are identified and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 5.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MAP-5.2
+  ref: MAP 5.2
+  title: Engagement and feedback on impacts
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Practices and personnel for supporting regular engagement with relevant AI actors and integrating feedback about positive, negative, and unanticipated impacts are in place and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 2, MAP 5.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-1.1
+  ref: MEASURE 1.1
+  title: Metrics selected for the most significant AI risks
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Approaches and metrics for measurement of AI risks enumerated during the MAP function are selected for implementation starting with the most significant AI risks. The risks or trustworthiness characteristics that will not – or cannot – be measured are properly documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 1.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-1.2
+  ref: MEASURE 1.2
+  title: Metrics and controls regularly reassessed
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Appropriateness of AI metrics and effectiveness of existing controls are regularly assessed and updated, including reports of errors and potential impacts on affected communities.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 1.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-1.3
+  ref: MEASURE 1.3
+  title: Independent assessors and affected communities
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Internal experts who did not serve as front-line developers for the system and/or independent assessors are involved in regular assessments and updates. Domain experts, users, AI actors external to the team that developed or deployed the AI system, and affected communities are consulted in support of assessments as necessary per organizational risk tolerance.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 1.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.1
+  ref: MEASURE 2.1
+  title: TEVV test sets, metrics, and tools documented
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Test sets, metrics, and details about the tools used during TEVV are documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.2
+  ref: MEASURE 2.2
+  title: Human-subject evaluations
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Evaluations involving human subjects meet applicable requirements (including human subject protection) and are representative of the relevant population.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.3
+  ref: MEASURE 2.3
+  title: Performance demonstrated in deployment-like conditions
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    AI system performance or assurance criteria are measured qualitatively or quantitatively and demonstrated for conditions similar to deployment setting(s). Measures are documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.4
+  ref: MEASURE 2.4
+  title: Production monitoring of functionality and behavior
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    The functionality and behavior of the AI system and its components – as identified in the MAP function – are monitored when in production.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.4", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.5
+  ref: MEASURE 2.5
+  title: Validity, reliability, and limits of generalizability
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    The AI system to be deployed is demonstrated to be valid and reliable. Limitations of the generalizability beyond the conditions under which the technology was developed are documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.5", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.6
+  ref: MEASURE 2.6
+  title: Safety evaluation and fail-safe behavior
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    The AI system is evaluated regularly for safety risks – as identified in the MAP function. The AI system to be deployed is demonstrated to be safe, its residual negative risk does not exceed the risk tolerance, and it can fail safely, particularly if made to operate beyond its knowledge limits. Safety metrics reflect system reliability and robustness, real-time monitoring, and response times for AI system failures.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.6", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.7
+  ref: MEASURE 2.7
+  title: Security and resilience evaluation
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    AI system security and resilience – as identified in the MAP function – are evaluated and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.7", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.8
+  ref: MEASURE 2.8
+  title: Transparency and accountability risks
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Risks associated with transparency and accountability – as identified in the MAP function – are examined and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.8", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.9
+  ref: MEASURE 2.9
+  title: Explanation, validation, and output interpretation
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    The AI model is explained, validated, and documented, and AI system output is interpreted within its context – as identified in the MAP function – to inform responsible use and governance.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.9", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.10
+  ref: MEASURE 2.10
+  title: Privacy risk examined and documented
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Privacy risk of the AI system – as identified in the MAP function – is examined and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.10", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.11
+  ref: MEASURE 2.11
+  title: Fairness and bias evaluated and documented
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Fairness and bias – as identified in the MAP function – are evaluated and results are documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.11", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.12
+  ref: MEASURE 2.12
+  title: Environmental impact of training and management
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Environmental impact and sustainability of AI model training and management activities – as identified in the MAP function – are assessed and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.12", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-2.13
+  ref: MEASURE 2.13
+  title: Effectiveness of TEVV metrics and processes
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Effectiveness of the employed TEVV metrics and processes in the MEASURE function are evaluated and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 2.13", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-3.1
+  ref: MEASURE 3.1
+  title: Tracking existing and emergent AI risks
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Approaches, personnel, and documentation are in place to regularly identify and track existing, unanticipated, and emergent AI risks based on factors such as intended and actual performance in deployed contexts.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 3.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-3.2
+  ref: MEASURE 3.2
+  title: Tracking where metrics are not yet available
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Risk tracking approaches are considered for settings where AI risks are difficult to assess using currently available measurement techniques or where metrics are not yet available.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 3.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-3.3
+  ref: MEASURE 3.3
+  title: User feedback, problem reports, and appeals
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Feedback processes for end users and impacted communities to report problems and appeal system outcomes are established and integrated into AI system evaluation metrics.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 3.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-4.1
+  ref: MEASURE 4.1
+  title: Measurement approaches tied to deployment context
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Measurement approaches for identifying AI risks are connected to deployment context(s) and informed through consultation with domain experts and other end users. Approaches are documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 4.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-4.2
+  ref: MEASURE 4.2
+  title: Trustworthiness results checked with domain experts
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Measurement results regarding AI system trustworthiness in deployment context(s) and across the AI lifecycle are informed by input from domain experts and relevant AI actors to validate whether the system is performing consistently as intended. Results are documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 4.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MEASURE-4.3
+  ref: MEASURE 4.3
+  title: Performance changes identified and documented
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Measurable performance improvements or declines based on consultations with relevant AI actors, including affected communities, and field data about contextrelevant risks and trustworthiness characteristics are identified and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 3, MEASURE 4.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-1.1
+  ref: MANAGE 1.1
+  title: Go or no-go on intended purpose
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    A determination is made as to whether the AI system achieves its intended purposes and stated objectives and whether its development or deployment should proceed.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 1.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-1.2
+  ref: MANAGE 1.2
+  title: Prioritize treatment of documented AI risks
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Treatment of documented AI risks is prioritized based on impact, likelihood, and available resources or methods.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 1.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-1.3
+  ref: MANAGE 1.3
+  title: Responses to high-priority AI risks
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Responses to the AI risks deemed high priority, as identified by the MAP function, are developed, planned, and documented. Risk response options can include mitigating, transferring, avoiding, or accepting.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 1.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-1.4
+  ref: MANAGE 1.4
+  title: Negative residual risks documented
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Negative residual risks (defined as the sum of all unmitigated risks) to both downstream acquirers of AI systems and end users are documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 1.4", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-2.1
+  ref: MANAGE 2.1
+  title: Resources and non-AI alternatives
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Resources required to manage AI risks are taken into account – along with viable non-AI alternative systems, approaches, or methods – to reduce the magnitude or likelihood of potential impacts.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 2.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-2.2
+  ref: MANAGE 2.2
+  title: Sustain the value of deployed AI systems
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Mechanisms are in place and applied to sustain the value of deployed AI systems.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 2.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-2.3
+  ref: MANAGE 2.3
+  title: Respond to and recover from unknown risks
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Procedures are followed to respond to and recover from a previously unknown risk when it is identified.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 2.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-2.4
+  ref: MANAGE 2.4
+  title: Supersede, disengage, or deactivate inconsistent systems
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Mechanisms are in place and applied, and responsibilities are assigned and understood, to supersede, disengage, or deactivate AI systems that demonstrate performance or outcomes inconsistent with intended use.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 2.4", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-3.1
+  ref: MANAGE 3.1
+  title: Monitor third-party AI risks and benefits
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    AI risks and benefits from third-party resources are regularly monitored, and risk controls are applied and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 3.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-3.2
+  ref: MANAGE 3.2
+  title: Monitor pre-trained models
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Pre-trained models which are used for development are monitored as part of AI system regular monitoring and maintenance.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 3.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-4.1
+  ref: MANAGE 4.1
+  title: Post-deployment monitoring plans
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Post-deployment AI system monitoring plans are implemented, including mechanisms for capturing and evaluating input from users and other relevant AI actors, appeal and override, decommissioning, incident response, recovery, and change management.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 4.1", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-4.2
+  ref: MANAGE 4.2
+  title: Continual improvement and engagement
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Measurable activities for continual improvements are integrated into AI system updates and include regular engagement with interested parties, including relevant AI actors.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 4.2", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft
+- id: nist-ai-rmf:MANAGE-4.3
+  ref: MANAGE 4.3
+  title: Incident and error communication and recovery
+  # text: official wording from content/sources/nist-ai-rmf (tools/sync_quotes.py)
+  text: |-
+    Incidents and errors are communicated to relevant AI actors, including affected communities. Processes for tracking, responding to, and recovering from incidents and errors are followed and documented.
+  sources:
+    - { type: official, cite: "NIST AI 100-1 (AI RMF 1.0), January 2023, Table 4, MANAGE 4.3", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf" }
+  status: draft

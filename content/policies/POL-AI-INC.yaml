@@ -1,0 +1,199 @@
+# AI incident and serious-incident reporting. status is draft.
+id: POL-AI-INC
+title: AI Incident and Serious Incident Reporting
+applies_when:
+  fact: org.has_ai_systems
+  eq: true
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-INC-001
+        text: |
+          This policy states how {{org.name}} defines, reports, and closes an AI incident, including a serious incident.
+        plain: |
+          This policy says how {{org.name}} defines, reports, and closes an AI incident, including a serious incident.
+        implements: [PAI-INC-01]
+        sources: ["euaia:art-73", "iso42001:A.8.4", "nist-ai-rmf:GOVERN-4.3"]
+        status: draft
+      - id: POL-AI-INC-002
+        text: |
+          The {{org.roles.ai_governance_lead}} shall publish a definition of an AI incident and of a serious incident that staff can apply.
+        plain: |
+          {{org.roles.ai_governance_lead}} must publish definitions of an AI incident and a serious incident that your staff can apply.
+        implements: [PAI-INC-01]
+        sources: ["euaia:art-73", "nist-ai-rmf:MANAGE-4.1"]
+        status: draft
+
+  - id: report
+    heading: Reporting and triage
+    clauses:
+      - id: POL-AI-INC-003
+        text: |
+          Staff shall have a channel to report an AI incident to the {{org.roles.ai_governance_lead}}.
+        plain: |
+          Your staff must have a channel to report an AI incident to {{org.roles.ai_governance_lead}}.
+        implements: [PAI-INC-02]
+        sources: ["iso42001:A.3.3", "nist-ai-rmf:GOVERN-4.3"]
+        status: draft
+      - id: POL-AI-INC-004
+        text: |
+          The {{org.roles.ai_governance_lead}} shall triage each reported AI incident and name an owner.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review each reported AI incident and name who will handle it.
+        implements: [PAI-INC-03]
+        sources: ["nist-ai-rmf:MANAGE-4.1", "iso42001:A.8.4"]
+        status: draft
+      - id: POL-AI-INC-005
+        text: |
+          The incident owner shall preserve logs and other evidence for {{system.name}} after an incident on that system.
+        plain: |
+          The incident owner must preserve logs and other evidence for {{system.name}} after an incident on that system.
+        implements: [PAI-INC-04]
+        sources: ["euaia:art-12", "iso42001:A.6.2.8"]
+        status: draft
+
+  - id: serious
+    heading: Serious incidents
+    clauses:
+      - id: POL-AI-INC-006
+        text: |
+          The {{org.roles.ai_governance_lead}} shall notify the competent authority of a serious incident in {{system.name}} within the time the applicable rule states.
+        plain: |
+          {{org.roles.ai_governance_lead}} must notify the competent authority of a serious incident in {{system.name}}. Send the notice within the time the applicable rule states.
+        implements: [PAI-INC-05]
+        sources: ["euaia:art-73"]
+        when:
+          any:
+            - { fact: system.annex_iii_listed, eq: true }
+            - { fact: system.safety_component, eq: true }
+            - { fact: system.annex_i_product, ne: "none" }
+        verify: true
+        verify_note: "Do not hard-code the Art. 73 clock in this clause. Confirm the current deadline, who reports, and any Omnibus change before review."
+        status: draft
+      - id: POL-AI-INC-007
+        text: |
+          The system owner shall correct or withdraw {{system.name}} when it is causing harm that the incident owner has confirmed.
+        plain: |
+          The system owner must correct or withdraw {{system.name}} when it is causing harm that the incident owner has confirmed.
+        implements: [PAI-INC-06]
+        sources: ["euaia:art-20", "nist-ai-rmf:MANAGE-2.4"]
+        status: draft
+      - id: POL-AI-INC-008
+        text: |
+          The {{org.roles.ai_governance_lead}} shall tell affected people about an incident in {{system.name}} that puts them at risk.
+        plain: |
+          {{org.roles.ai_governance_lead}} must tell affected people about an incident in {{system.name}} that puts them at risk.
+        implements: [PAI-INC-08]
+        sources: ["iso42001:A.8.5", "gdpr:art-34-1"]
+        when:
+          fact: system.personal_data
+          eq: true
+        status: draft
+
+  - id: learning
+    heading: After the incident
+    clauses:
+      - id: POL-AI-INC-009
+        text: |
+          The incident owner shall review the cause of each AI incident and record what will change.
+        plain: |
+          The incident owner must review the cause of each AI incident and record what will change.
+        implements: [PAI-INC-07]
+        sources: ["nist-ai-rmf:MANAGE-4.2", "iso42001:cl-10.2"]
+        status: draft
+      - id: POL-AI-INC-010
+        text: |
+          The {{org.roles.ai_governance_lead}} shall bring serious AI incidents to the {{org.roles.executive_owner}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must bring serious AI incidents to {{org.roles.executive_owner}}.
+        implements: [PAI-GOV-09]
+        sources: ["nist-ai-rmf:GOVERN-2.3", "iso42001:cl-9.3.2"]
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-INC-011
+        text: |
+          The {{org.roles.ai_governance_lead}} shall own the AI incident process.
+        plain: |
+          {{org.roles.ai_governance_lead}} must own the AI incident process.
+        implements: [PAI-INC-03]
+        sources: ["iso42001:A.3.2", "nist-ai-rmf:GOVERN-2.1"]
+        status: draft
+      - id: POL-AI-INC-012
+        text: |
+          The {{org.roles.ciso}} shall support preservation of technical evidence when the incident involves the security of a model or a dataset.
+        plain: |
+          {{org.roles.ciso}} must support preservation of technical evidence when an incident involves model security. Do the same when it involves the security of a dataset.
+        implements: [PAI-SEC-08]
+        sources: ["nist-ai-rmf:MEASURE-2.7", "nist-ai-600-1:information-security"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-INC-013
+        text: |
+          The {{org.roles.executive_owner}} shall approve, with a recorded reason, any delay in a required authority notice.
+        plain: |
+          {{org.roles.executive_owner}} must approve any delay in a required authority notice. The approval must record the reason.
+        implements: [PAI-GOV-10]
+        sources: ["euaia:art-73", "nist-ai-rmf:GOVERN-1.3"]
+        status: draft
+      - id: POL-AI-INC-014
+        text: |
+          No exception shall leave a system in production after the incident owner has confirmed it is causing serious harm.
+        plain: |
+          Once the incident owner confirms serious harm, an exception must not leave that system in production.
+        implements: [PAI-INC-06]
+        sources: ["euaia:art-20", "oecd-ai:1.4"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-INC-015
+        text: |
+          The {{org.roles.executive_owner}} shall require a missed serious-incident report to be sent as soon as the miss is known.
+        plain: |
+          {{org.roles.executive_owner}} must require a missed serious-incident report to be sent as soon as the miss is known.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "euaia:art-73"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-INC-016
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this policy at least every twelve months and after each serious incident.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this policy at least every twelve months and after each serious incident.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-INC-017
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this policy for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "iso42001:A.8.4"]
+        status: draft
+      - id: POL-AI-INC-018
+        text: |
+          The incident owner shall keep the incident record, including preserved logs, with the system file.
+        plain: |
+          The incident owner must keep the incident record, including preserved logs, with the system file.
+        implements: [PAI-AUD-05]
+        sources: ["iso42001:cl-7.5.2", "euaia:art-12"]
+        status: draft

@@ -1,0 +1,217 @@
+# M5c draft mappings. One row per requirement.
+- requirement: gdpr:art-13-1
+  controls: [PAI-PRV-04, PAI-PRV-40, PAI-TRN-06]
+  coverage: full
+  rationale: "At collection, people receive identity, purpose, basis, recipients, retention, rights, and the automated-decision information."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-13-2
+  controls: [PAI-PRV-04, PAI-PRV-40, PAI-TRN-06]
+  coverage: full
+  rationale: "At collection, people receive identity, purpose, basis, recipients, retention, rights, and the automated-decision information."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-14-1
+  controls: [PAI-PRV-04, PAI-PRV-40]
+  coverage: partial
+  rationale: "The notice covers data not collected from the person, including source and rights. The one-month clock is a legal time limit the control records rather than calculates."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-14-2
+  controls: [PAI-PRV-04, PAI-PRV-40]
+  coverage: partial
+  rationale: "The notice covers data not collected from the person, including source and rights. The one-month clock is a legal time limit the control records rather than calculates."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-14-3
+  controls: [PAI-PRV-04, PAI-PRV-40]
+  coverage: partial
+  rationale: "The notice covers data not collected from the person, including source and rights. The one-month clock is a legal time limit the control records rather than calculates."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-15-1
+  controls: [PAI-PRV-03, PAI-PRV-40]
+  coverage: full
+  rationale: "A person can obtain confirmation and a copy of the personal data being processed."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-15-3
+  controls: [PAI-PRV-03, PAI-PRV-40]
+  coverage: full
+  rationale: "A person can obtain confirmation and a copy of the personal data being processed."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-22-1
+  controls: [PAI-OVS-07, PAI-PRV-05]
+  coverage: full
+  rationale: "A solely automated decision with legal or similar effect is not taken unless a recorded basis allows it and a person can intervene."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-22-2
+  controls: [PAI-PRV-05, PAI-PRV-40]
+  coverage: full
+  rationale: "The recorded basis for such a decision is contract, law, or explicit consent, which are the exceptions in the article."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-22-3
+  controls: [PAI-OVS-07, PAI-PRV-05, PAI-TRN-08]
+  coverage: full
+  rationale: "The person can obtain human intervention, state a view, and challenge the decision."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-24-1
+  controls: [PAI-GOV-40, PAI-PRV-40]
+  coverage: full
+  rationale: "Measures that make processing comply are put in place and reviewed."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-25-1
+  controls: [PAI-DAT-07, PAI-PRV-07, PAI-PRV-40]
+  coverage: full
+  rationale: "Purpose, fields, and retention are set before build, and data are not exposed beyond the purpose."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-25-2
+  controls: [PAI-DAT-07, PAI-PRV-07, PAI-PRV-40]
+  coverage: full
+  rationale: "Purpose, fields, and retention are set before build, and data are not exposed beyond the purpose."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-28-1
+  controls: [PAI-PRV-06, PAI-TPM-40]
+  coverage: full
+  rationale: "Only processors that have been assessed and contracted are used."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-28-3
+  controls: [PAI-PRV-06]
+  coverage: full
+  rationale: "The processor contract sets the subject matter, duration, nature, purpose, and the processor duties."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-30-1
+  controls: [PAI-PRV-01, PAI-PRV-40]
+  coverage: full
+  rationale: "The controller keeps a record of processing activities, including AI systems that process personal data."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-30-2
+  controls: [PAI-PRV-01, PAI-PRV-06]
+  coverage: full
+  rationale: "Processing done for another controller is recorded with that controller and the categories of processing."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-30-5
+  controls: [PAI-GOV-40, PAI-PRV-01]
+  coverage: partial
+  rationale: "The record is kept. Whether the organisation is under the employee-count exception is a legal judgment this control does not decide."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-32-1
+  controls: [PAI-ACC-01, PAI-SEC-40, PAI-SEC-41, PAI-SEC-42]
+  coverage: full
+  rationale: "Security measures appropriate to the risk include access control, encryption where required, logging, backup, and endpoint protection."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-33-1
+  controls: [PAI-INC-40]
+  coverage: partial
+  rationale: "A personal-data breach is notified to the authority when the incident rules say notice is required. The 72-hour clock is stated in the incident objective as the statutory clock, and the unlikely-risk exception still needs a recorded judgment."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-33-2
+  controls: [PAI-INC-40, PAI-PRV-06]
+  coverage: full
+  rationale: "A processor must notify the controller, and the contract and the incident process require that notice."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-34-1
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "People are told when a breach is likely to cause a high risk."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-35-1
+  controls: [PAI-PRV-02, PAI-RSK-04]
+  coverage: full
+  rationale: "A data protection impact assessment is completed before high-risk processing, including the cases the article names."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-35-3
+  controls: [PAI-PRV-02, PAI-RSK-04]
+  coverage: full
+  rationale: "A data protection impact assessment is completed before high-risk processing, including the cases the article names."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-36-1
+  controls: [PAI-GOV-40, PAI-INC-40, PAI-PRV-02]
+  coverage: partial
+  rationale: "If the assessment still shows a high residual risk, the incident and governance path is how the authority is consulted. The control does not itself decide that consultation is legally required."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-37-1
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records whether a data protection officer must be designated. The control does not itself make that designation in the three statutory cases."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-5-1-a
+  controls: [PAI-PRV-04, PAI-PRV-40]
+  coverage: full
+  rationale: "Processing has a recorded basis and people are told about it in language they can understand."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-5-1-b
+  controls: [PAI-PRV-08, PAI-PRV-40]
+  coverage: full
+  rationale: "The purpose is recorded before use and later use stays within it."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-5-1-c
+  controls: [PAI-DAT-07, PAI-PRV-40]
+  coverage: full
+  rationale: "Personal data is limited to what the purpose needs."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-5-1-d
+  controls: [PAI-PRV-03, PAI-PRV-40]
+  coverage: full
+  rationale: "Inaccurate data is corrected or erased when a review or a request shows it is wrong."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-5-1-e
+  controls: [PAI-PRV-10, PAI-PRV-40]
+  coverage: full
+  rationale: "Personal data has a retention period and is deleted when that period ends."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-5-1-f
+  controls: [PAI-SEC-40, PAI-SEC-41, PAI-SEC-42]
+  coverage: full
+  rationale: "Confidentiality, integrity, and availability are protected by classification, access, logging, and backup."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-5-2
+  controls: [PAI-GOV-40, PAI-PRV-01, PAI-PRV-40]
+  coverage: full
+  rationale: "The controller can show the basis, the record of processing, and the review of those measures."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-6-1
+  controls: [PAI-DAT-06, PAI-PRV-40]
+  coverage: full
+  rationale: "Processing does not start until a lawful basis is recorded."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-9-1
+  controls: [PAI-DAT-08, PAI-PRV-40]
+  coverage: full
+  rationale: "Special-category data is refused unless a recorded condition allows it."
+  source: "peritum-analysis"
+  status: draft
+- requirement: gdpr:art-9-2
+  controls: [PAI-DAT-08, PAI-PRV-40]
+  coverage: full
+  rationale: "Special-category data is refused unless a recorded condition allows it."
+  source: "peritum-analysis"
+  status: draft

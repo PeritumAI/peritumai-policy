@@ -1,0 +1,369 @@
+# Fictional engine fixture. Facts are set so the classifier hits the branches in docs/TEST-COMPANY.md.
+# Do not treat this file as a study case.
+id: c00-testbed
+name: Testbed Industries Ltd
+fictional: true
+as_of: 2026-10-01
+profile:
+  hq_country: IE
+  employees: 450
+  annual_turnover_eur: 60000000
+  sectors: [retail_ecommerce]
+  markets: [EU, US, US-CA]
+  establishments: [IE]
+  public_body: false
+  provides_public_service: false
+  financial_entity_type: none
+  data:
+    personal_data: true
+    special_category: false
+    children: false
+    data_subjects_in: [EU, US]
+    consumer_records_count: 150000
+  risk_appetite: low
+  voluntary_frameworks: [iso27001, iso42001, nist-ai-rmf]
+  roles:
+    executive_owner: CEO
+    ai_governance_lead: Head of Risk
+    dpo: DPO
+    ciso: CISO
+ai_systems:
+  - id: hire-rank
+    name: Hire Rank
+    description: In-house system that ranks the company's own job applicants. A person reviews the ranking before a decision.
+    status: production
+    role: provider
+    origin: in_house
+    vendor: null
+    placed_on_market_in: []
+    output_used_in: [EU]
+    annex_i_product: none
+    third_party_conformity: false
+    annex_iii: [employment_recruitment]
+    art6_3_derogation_claimed: false
+    profiling: true
+    interacts_with_natural_persons: false
+    generates_synthetic_content: false
+    deepfake: false
+    emotion_recognition: false
+    biometric: none
+    context: [workplace]
+    gpai_model_provider: false
+    gpai_systemic_risk: false
+    open_source_licence: false
+    affected_persons: [job_applicants]
+    decision_impact: consequential
+    human_oversight: review_before_decision
+    personal_data: true
+    special_category: false
+    children: false
+    art5_flags: []
+    military_defence_or_national_security: false
+    scientific_research_only: false
+    personal_non_professional: false
+    safety_component: false
+    ai_is_the_product: false
+    substantial_modification: false
+    intended_purpose_changed: false
+    rebranded: false
+    emotion_medical_or_safety: false
+  - id: cv-parser
+    name: CV Parser
+    description: In-house system that extracts structured fields from CVs in the employment area. An Art. 6(3) derogation is claimed. It does not profile applicants.
+    status: production
+    role: provider
+    origin: in_house
+    vendor: null
+    placed_on_market_in: []
+    output_used_in: [EU]
+    annex_i_product: none
+    third_party_conformity: false
+    annex_iii: [employment_recruitment]
+    art6_3_derogation_claimed: true
+    profiling: false
+    interacts_with_natural_persons: false
+    generates_synthetic_content: false
+    deepfake: false
+    emotion_recognition: false
+    biometric: none
+    context: [workplace]
+    gpai_model_provider: false
+    gpai_systemic_risk: false
+    open_source_licence: false
+    affected_persons: [job_applicants]
+    decision_impact: minor
+    human_oversight: human_decides
+    personal_data: true
+    special_category: false
+    children: false
+    art5_flags: []
+    military_defence_or_national_security: false
+    scientific_research_only: false
+    personal_non_professional: false
+    safety_component: false
+    ai_is_the_product: false
+    substantial_modification: false
+    intended_purpose_changed: false
+    rebranded: false
+    emotion_medical_or_safety: false
+  - id: help-bot
+    name: Help Bot
+    description: Vendor chatbot that customers in the EU and the US talk to directly.
+    status: production
+    role: deployer
+    origin: vendor
+    vendor: Northwind Assist
+    placed_on_market_in: [EU, US]
+    output_used_in: [EU, US]
+    annex_i_product: none
+    third_party_conformity: false
+    annex_iii: []
+    art6_3_derogation_claimed: false
+    profiling: false
+    interacts_with_natural_persons: true
+    generates_synthetic_content: false
+    deepfake: false
+    emotion_recognition: false
+    biometric: none
+    context: [consumer]
+    gpai_model_provider: false
+    gpai_systemic_risk: false
+    open_source_licence: false
+    affected_persons: [customers]
+    decision_impact: minor
+    human_oversight: none
+    personal_data: true
+    special_category: false
+    children: false
+    art5_flags: []
+    military_defence_or_national_security: false
+    scientific_research_only: false
+    personal_non_professional: false
+    safety_component: false
+    ai_is_the_product: false
+    substantial_modification: false
+    intended_purpose_changed: false
+    rebranded: false
+    emotion_medical_or_safety: false
+  - id: mood-monitor
+    name: Mood Monitor
+    description: Planned vendor system that recognises emotions in call-centre staff voices at work.
+    status: planned
+    role: deployer
+    origin: vendor
+    vendor: Northwind Voice
+    placed_on_market_in: []
+    output_used_in: [EU]
+    annex_i_product: none
+    third_party_conformity: false
+    annex_iii: []
+    art6_3_derogation_claimed: false
+    profiling: false
+    interacts_with_natural_persons: false
+    generates_synthetic_content: false
+    deepfake: false
+    emotion_recognition: true
+    biometric: none
+    context: [workplace]
+    gpai_model_provider: false
+    gpai_systemic_risk: false
+    open_source_licence: false
+    affected_persons: [employees]
+    decision_impact: significant
+    human_oversight: none
+    personal_data: true
+    special_category: false
+    children: false
+    art5_flags: []
+    military_defence_or_national_security: false
+    scientific_research_only: false
+    personal_non_professional: false
+    safety_component: false
+    ai_is_the_product: false
+    substantial_modification: false
+    intended_purpose_changed: false
+    rebranded: false
+    emotion_medical_or_safety: false
+  - id: code-assist
+    name: Code Assist
+    description: Vendor coding assistant for internal staff. The interface makes it obvious that the tool is AI, so no separate Art. 50(1) disclosure is recorded.
+    status: production
+    role: deployer
+    origin: vendor
+    vendor: Northwind Code
+    placed_on_market_in: []
+    output_used_in: [EU]
+    annex_i_product: none
+    third_party_conformity: false
+    annex_iii: []
+    art6_3_derogation_claimed: false
+    profiling: false
+    interacts_with_natural_persons: false
+    generates_synthetic_content: false
+    deepfake: false
+    emotion_recognition: false
+    biometric: none
+    context: [workplace]
+    gpai_model_provider: false
+    gpai_systemic_risk: false
+    open_source_licence: false
+    affected_persons: [employees]
+    decision_impact: minor
+    human_oversight: review_after
+    personal_data: false
+    special_category: false
+    children: false
+    art5_flags: []
+    military_defence_or_national_security: false
+    scientific_research_only: false
+    personal_non_professional: false
+    safety_component: false
+    ai_is_the_product: false
+    substantial_modification: false
+    intended_purpose_changed: false
+    rebranded: false
+    emotion_medical_or_safety: false
+controls:
+  # Realistic fixed mix over the whole control library: strong IT security and privacy,
+  # mixed governance and risk, immature AI development, oversight, transparency and literacy.
+  default: none
+  status:
+    PAI-ACC-01: implemented
+    PAI-ACC-02: implemented
+    PAI-ACC-03: partial
+    PAI-ACC-04: implemented
+    PAI-ACC-05: implemented
+    PAI-ACC-06: partial
+    PAI-ACC-07: implemented
+    PAI-ACC-08: implemented
+    PAI-AUD-01: implemented
+    PAI-AUD-02: implemented
+    PAI-AUD-03: partial
+    PAI-AUD-04: implemented
+    PAI-AUD-05: implemented
+    PAI-AUD-06: partial
+    PAI-AUD-07: implemented
+    PAI-AUD-08: implemented
+    PAI-AUD-20: partial
+    PAI-DAT-01: implemented
+    PAI-DAT-02: partial
+    PAI-DAT-04: implemented
+    PAI-DAT-05: partial
+    PAI-DAT-07: implemented
+    PAI-DAT-08: partial
+    PAI-DAT-10: implemented
+    PAI-DAT-20: partial
+    PAI-DEV-01: partial
+    PAI-DEV-04: partial
+    PAI-DEV-07: partial
+    PAI-DEV-10: partial
+    PAI-DEV-22: partial
+    PAI-GOV-01: implemented
+    PAI-GOV-02: partial
+    PAI-GOV-04: implemented
+    PAI-GOV-05: partial
+    PAI-GOV-07: implemented
+    PAI-GOV-08: partial
+    PAI-GOV-10: implemented
+    PAI-GOV-20: partial
+    PAI-GOV-40: implemented
+    PAI-HR-01: implemented
+    PAI-HR-02: implemented
+    PAI-HR-03: partial
+    PAI-HR-04: implemented
+    PAI-HR-05: implemented
+    PAI-HR-06: partial
+    PAI-HR-20: implemented
+    PAI-HR-40: implemented
+    PAI-INC-01: implemented
+    PAI-INC-02: implemented
+    PAI-INC-03: partial
+    PAI-INC-04: implemented
+    PAI-INC-05: implemented
+    PAI-INC-06: partial
+    PAI-INC-07: implemented
+    PAI-INC-08: implemented
+    PAI-INC-40: partial
+    PAI-INV-01: implemented
+    PAI-INV-02: partial
+    PAI-INV-04: implemented
+    PAI-INV-05: partial
+    PAI-INV-07: implemented
+    PAI-INV-08: partial
+    PAI-LIT-01: partial
+    PAI-LIT-04: partial
+    PAI-MON-01: partial
+    PAI-MON-04: partial
+    PAI-MON-07: partial
+    PAI-OVS-01: partial
+    PAI-OVS-04: partial
+    PAI-OVS-07: partial
+    PAI-PRV-01: implemented
+    PAI-PRV-02: implemented
+    PAI-PRV-03: partial
+    PAI-PRV-04: implemented
+    PAI-PRV-05: implemented
+    PAI-PRV-06: partial
+    PAI-PRV-07: implemented
+    PAI-PRV-08: implemented
+    PAI-PRV-09: partial
+    PAI-PRV-10: implemented
+    PAI-PRV-40: implemented
+    PAI-RES-01: implemented
+    PAI-RES-02: implemented
+    PAI-RES-03: partial
+    PAI-RES-04: implemented
+    PAI-RES-05: implemented
+    PAI-RES-06: partial
+    PAI-RES-07: implemented
+    PAI-RES-08: implemented
+    PAI-RSK-01: implemented
+    PAI-RSK-02: partial
+    PAI-RSK-04: implemented
+    PAI-RSK-05: partial
+    PAI-RSK-07: implemented
+    PAI-RSK-08: partial
+    PAI-RSK-10: implemented
+    PAI-RSK-20: partial
+    PAI-RSK-22: implemented
+    PAI-RSK-40: partial
+    PAI-SEC-01: implemented
+    PAI-SEC-02: implemented
+    PAI-SEC-03: partial
+    PAI-SEC-04: implemented
+    PAI-SEC-05: implemented
+    PAI-SEC-06: partial
+    PAI-SEC-07: implemented
+    PAI-SEC-08: implemented
+    PAI-SEC-09: partial
+    PAI-SEC-10: implemented
+    PAI-SEC-40: implemented
+    PAI-SEC-41: partial
+    PAI-SEC-42: implemented
+    PAI-TPM-01: implemented
+    PAI-TPM-02: partial
+    PAI-TPM-04: implemented
+    PAI-TPM-05: partial
+    PAI-TPM-07: implemented
+    PAI-TPM-08: partial
+    PAI-TPM-21: implemented
+    PAI-TPM-40: partial
+    PAI-TRN-01: partial
+    PAI-TRN-04: partial
+    PAI-TRN-07: partial
+risk_overrides:
+  # RSK-FAIR-01 engine residual is likelihood 1, impact 4 (score 4, Low).
+  # Likelihood 3 leaves impact to the engine, so the effective score is 12 (High).
+  - risk: RSK-FAIR-01
+    system: hire-rank
+    residual: { likelihood: 3 }
+    reason: A person reviews the ranking, but the training data is still narrow, so residual likelihood is one step higher than the engine.
+    reviewer: DS
+    date: 2026-10-02
+  # RSK-SAF-01 does not trigger for code-assist. Kept as a reviewer-added risk.
+  - risk: RSK-SAF-01
+    system: code-assist
+    residual: { likelihood: 2, impact: 2 }
+    reason: The coding assistant can suggest changes in safety-related code, and the catalogue trigger only matches an Annex I safety component.
+    reviewer: DS
+    date: 2026-10-02

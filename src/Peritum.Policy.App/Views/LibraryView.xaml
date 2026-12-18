@@ -1,0 +1,180 @@
+<UserControl x:Class="Peritum.Policy.App.Views.LibraryView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <DockPanel>
+    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,12">
+      <Button Content="Frameworks" Click="OnFrameworks" AutomationProperties.Name="Frameworks" AutomationProperties.AutomationId="LibraryFrameworks"/>
+      <Button Content="Controls" Click="OnControls" AutomationProperties.Name="Controls" AutomationProperties.AutomationId="LibraryControls"/>
+      <Button Content="Crosswalk" Click="OnCrosswalk" AutomationProperties.Name="Crosswalk" AutomationProperties.AutomationId="LibraryCrosswalk"/>
+      <Button Content="Risk catalogue" Click="OnRisks" AutomationProperties.Name="Risk catalogue" AutomationProperties.AutomationId="LibraryRisks"/>
+      <Button Content="Review queue" Click="OnQueue" AutomationProperties.Name="Review queue" AutomationProperties.AutomationId="LibraryQueue"/>
+      <Button Content="Law texts" Click="OnLaw" AutomationProperties.Name="Law texts" AutomationProperties.AutomationId="LibraryLaw"/>
+    </StackPanel>
+    <TextBlock DockPanel.Dock="Top" Text="Choose a content pack in Settings." TextWrapping="Wrap" Visibility="{Binding HasPack, Converter={StaticResource BoolHide}}"/>
+    <!-- No outer ScrollViewer: each list scrolls itself. An outer one gives the lists unlimited height and they swallow the mouse wheel. -->
+    <Grid Visibility="{Binding HasPack, Converter={StaticResource BoolVis}}">
+        <ListBox ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.ScrollUnit="Pixel" x:Name="FrameworkList" ItemsSource="{Binding LibraryFrameworks}" BorderThickness="0" Background="Transparent" AutomationProperties.Name="Framework catalogue">
+          <ListBox.ItemTemplate>
+            <DataTemplate>
+              <Grid Margin="0,4">
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="*"/>
+                  <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel>
+                  <TextBlock Text="{Binding Title}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                  <TextBlock Text="{Binding Id}" FontFamily="{StaticResource FontMono}" FontSize="12"/>
+                  <TextBlock Text="{Binding Detail}" FontSize="12" Foreground="{DynamicResource Muted}"/>
+                </StackPanel>
+                <ContentControl Grid.Column="1" Content="{Binding Chip}" ContentTemplate="{StaticResource ChipTemplate}" Visibility="{Binding HasChip, Converter={StaticResource BoolVis}}"/>
+              </Grid>
+            </DataTemplate>
+          </ListBox.ItemTemplate>
+        </ListBox>
+        <ListBox ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.ScrollUnit="Pixel" x:Name="ControlList" ItemsSource="{Binding LibraryControls}" BorderThickness="0" Background="Transparent" Visibility="Collapsed" AutomationProperties.Name="Control catalogue">
+          <ListBox.ItemTemplate>
+            <DataTemplate>
+              <StackPanel Margin="0,4">
+                <TextBlock Text="{Binding Title}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                <TextBlock Text="{Binding Id}" FontFamily="{StaticResource FontMono}" FontSize="12"/>
+                <TextBlock Text="{Binding Detail}" FontSize="12"/>
+                <ContentControl Content="{Binding Chip}" ContentTemplate="{StaticResource ChipTemplate}" Visibility="{Binding HasChip, Converter={StaticResource BoolVis}}"/>
+              </StackPanel>
+            </DataTemplate>
+          </ListBox.ItemTemplate>
+        </ListBox>
+        <Grid x:Name="CrossGrid" Visibility="Collapsed">
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+          </Grid.ColumnDefinitions>
+          <DockPanel Margin="0,0,8,0">
+            <TextBlock DockPanel.Dock="Top" Text="Requirement" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <ListBox ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.ScrollUnit="Pixel" ItemsSource="{Binding CrossRequirements}" SelectedItem="{Binding SelectedCross}" AutomationProperties.Name="Requirements">
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <StackPanel>
+                    <TextBlock Text="{Binding Id}" FontFamily="{StaticResource FontMono}" FontSize="12"/>
+                    <TextBlock Text="{Binding Title}" TextWrapping="Wrap"/>
+                  </StackPanel>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+          </DockPanel>
+          <DockPanel Grid.Column="1" Margin="8,0">
+            <TextBlock DockPanel.Dock="Top" Text="Controls" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <ListBox ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.ScrollUnit="Pixel" ItemsSource="{Binding CrossControls}" AutomationProperties.Name="Controls for the requirement">
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <StackPanel>
+                    <TextBlock Text="{Binding Id}" FontFamily="{StaticResource FontMono}" FontSize="12"/>
+                    <TextBlock Text="{Binding Title}" TextWrapping="Wrap"/>
+                  </StackPanel>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+          </DockPanel>
+          <DockPanel Grid.Column="2" Margin="8,0,0,0">
+            <TextBlock DockPanel.Dock="Top" Text="Other requirements" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <ListBox ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.ScrollUnit="Pixel" ItemsSource="{Binding CrossRelated}" AutomationProperties.Name="Other requirements">
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <StackPanel>
+                    <TextBlock Text="{Binding Id}" FontFamily="{StaticResource FontMono}" FontSize="12"/>
+                    <TextBlock Text="{Binding Title}" TextWrapping="Wrap"/>
+                  </StackPanel>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+          </DockPanel>
+        </Grid>
+        <ListBox ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.ScrollUnit="Pixel" x:Name="RiskList" ItemsSource="{Binding LibraryRisks}" Visibility="Collapsed" BorderThickness="0" Background="Transparent" AutomationProperties.Name="Risk catalogue">
+          <ListBox.ItemTemplate>
+            <DataTemplate>
+              <StackPanel Margin="0,4">
+                <TextBlock Text="{Binding Title}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                <TextBlock Text="{Binding Id}" FontFamily="{StaticResource FontMono}" FontSize="12"/>
+                <TextBlock Text="{Binding Detail}" FontSize="12"/>
+              </StackPanel>
+            </DataTemplate>
+          </ListBox.ItemTemplate>
+        </ListBox>
+        <Grid x:Name="LawPanel" Visibility="Collapsed" DataContext="{Binding LawTexts}">
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+          </Grid.RowDefinitions>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="340"/>
+            <ColumnDefinition Width="*"/>
+          </Grid.ColumnDefinitions>
+          <StackPanel Grid.ColumnSpan="2" Orientation="Horizontal" Margin="0,0,0,8">
+            <ComboBox Width="420" ItemsSource="{Binding Sources}" SelectedItem="{Binding SelectedSource}" DisplayMemberPath="Title" AutomationProperties.Name="Official text"/>
+            <TextBox Width="260" Margin="8,0,0,0" Text="{Binding Search, UpdateSourceTrigger=PropertyChanged, Delay=250}" AutomationProperties.Name="Search the official text"/>
+            <TextBlock Text="{Binding ResultLine}" VerticalAlignment="Center" Margin="8,0,0,0" FontSize="12" Foreground="{DynamicResource Muted}"/>
+          </StackPanel>
+          <ListBox Grid.Row="1" ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.ScrollUnit="Pixel" ItemsSource="{Binding Units}" SelectedItem="{Binding SelectedUnit}" Margin="0,0,12,0" AutomationProperties.Name="Articles and sections">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <StackPanel Margin="0,3">
+                  <TextBlock Text="{Binding Label}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                  <TextBlock Text="{Binding Heading}" FontSize="12" TextWrapping="Wrap" Foreground="{DynamicResource Muted}"/>
+                </StackPanel>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+          <DockPanel Grid.Row="1" Grid.Column="1">
+            <TextBlock DockPanel.Dock="Top" Text="{Binding DetailTitle}" FontSize="20" FontWeight="SemiBold" TextWrapping="Wrap" Margin="0,0,0,8"/>
+            <StackPanel DockPanel.Dock="Bottom" Visibility="{Binding HasQuotedBy, Converter={StaticResource BoolVis}}" Margin="0,8,0,0">
+              <TextBlock Text="Quoted by these requirements" FontWeight="SemiBold" Margin="0,0,0,4"/>
+              <ItemsControl ItemsSource="{Binding QuotedBy}">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate>
+                    <TextBlock TextWrapping="Wrap" FontSize="12"><Run Text="{Binding Id, Mode=OneWay}" FontFamily="{StaticResource FontMono}"/><Run Text="  "/><Run Text="{Binding Title, Mode=OneWay}"/></TextBlock>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </StackPanel>
+            <TextBlock Text="Choose an article, section or risk on the left." Foreground="{DynamicResource Muted}" Visibility="{Binding HasDetail, Converter={StaticResource BoolHide}}"/>
+            <TextBox Text="{Binding DetailText, Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" BorderThickness="0" Background="Transparent" Foreground="{DynamicResource Fg}" FontSize="14" Visibility="{Binding HasDetail, Converter={StaticResource BoolVis}}" AutomationProperties.Name="Official text"/>
+          </DockPanel>
+          <StackPanel Grid.Row="2" Grid.ColumnSpan="2" Margin="0,8,0,0">
+            <TextBlock Text="{Binding Edition}" FontSize="12" TextWrapping="Wrap" Foreground="{DynamicResource Muted}"/>
+            <DockPanel>
+              <Button DockPanel.Dock="Right" Content="Open official page" Command="{Binding OpenOfficialCommand}" AutomationProperties.Name="Open official page" Margin="8,0,0,0"/>
+              <TextBlock Text="{Binding Attribution}" FontSize="12" TextWrapping="Wrap" Foreground="{DynamicResource Muted}" VerticalAlignment="Center"/>
+            </DockPanel>
+          </StackPanel>
+          <TextBlock Grid.Row="1" Grid.ColumnSpan="2" Text="No official texts in this content pack. Run tools/import_sources.py." Visibility="{Binding HasSources, Converter={StaticResource BoolHide}}"/>
+        </Grid>
+        <DockPanel x:Name="QueuePanel" Visibility="Collapsed">
+          <StackPanel DockPanel.Dock="Top" Orientation="Horizontal">
+            <ComboBox Width="160" ItemsSource="{Binding QueueFilters}" SelectedItem="{Binding QueueFilter}" AutomationProperties.Name="Review queue filter"/>
+            <TextBlock Text="Mark reviewed uses the initials and as-of date from Settings." VerticalAlignment="Center" Margin="8,0,0,0" TextWrapping="Wrap" FontSize="12" Foreground="{DynamicResource Muted}"/>
+          </StackPanel>
+          <ListBox ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.ScrollUnit="Pixel" ItemsSource="{Binding Queue}" BorderThickness="0" Background="Transparent" AutomationProperties.Name="Review queue">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <StackPanel Margin="0,6">
+                  <TextBlock Text="{Binding Kind}" FontSize="12" Foreground="{DynamicResource Muted}"/>
+                  <TextBlock Text="{Binding Title}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                  <TextBlock Text="{Binding Id}" FontFamily="{StaticResource FontMono}" FontSize="12"/>
+                  <TextBlock Text="{Binding Note}" TextWrapping="Wrap" FontSize="12"/>
+                  <StackPanel Orientation="Horizontal">
+                    <ContentControl Content="{Binding StatusChip}" ContentTemplate="{StaticResource ChipTemplate}" Visibility="{Binding HasStatus, Converter={StaticResource BoolVis}}"/>
+                    <ContentControl Content="{Binding VerifyChip}" ContentTemplate="{StaticResource ChipTemplate}" Visibility="{Binding HasVerify, Converter={StaticResource BoolVis}}"/>
+                  </StackPanel>
+                  <StackPanel Orientation="Horizontal">
+                    <Button Content="Mark reviewed" Command="{Binding DataContext.MarkReviewedCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}" AutomationProperties.Name="Mark reviewed"/>
+                    <Button Content="Show content file" Command="{Binding DataContext.ShowContentCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding SourceFile}" AutomationProperties.Name="Show content file"/>
+                  </StackPanel>
+                </StackPanel>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </DockPanel>
+    </Grid>
+  </DockPanel>
+</UserControl>

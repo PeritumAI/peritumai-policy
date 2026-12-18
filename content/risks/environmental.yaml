@@ -1,0 +1,91 @@
+# Environmental scenarios. status is draft.
+- id: RSK-ENV-01
+  title: The energy used to train and run models is not measured
+  level: org
+  category: environmental
+  description: The organisation trains or runs models and does not measure the energy that work uses.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 2 }
+  modifiers:
+    - { when: { fact: org.employees, gte: 250 }, likelihood: +1, reason: A larger estate is more likely to hide unmeasured compute }
+  mitigations:
+    - { control: PAI-RSK-21, reduces: likelihood, by: 1 }
+    - { control: PAI-INV-20, reduces: impact, by: 1 }
+    - { control: PAI-INV-07, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-01, reduces: impact, by: 1 }
+    - { control: PAI-DEV-07, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:environmental-impacts", "oecd-ai:1.1", "iso42001:A.5.5"]
+  owner_role: executive_owner
+  sources:
+    - { type: official, cite: "NIST AI 600-1, July 2024, Environmental Impacts", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" }
+    - { type: peritum-analysis, cite: "Peritum analysis of unmeasured energy for training and running models." }
+  status: draft
+- id: RSK-ENV-02
+  title: An in-house production model is retrained without an environmental check
+  level: system
+  category: environmental
+  description: An in-house production model is retrained and nobody records the environmental effect of that run.
+  trigger:
+    all:
+      - { fact: system.origin, eq: in_house }
+      - { fact: system.status, eq: production }
+  base: { likelihood: 2, impact: 2 }
+  modifiers:
+    - { when: { fact: system.personal_data, eq: true }, likelihood: +1, reason: Retraining on live personal data tends to be repeated }
+  mitigations:
+    - { control: PAI-RSK-21, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-07, reduces: impact, by: 1 }
+    - { control: PAI-DEV-10, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-03, reduces: impact, by: 1 }
+    - { control: PAI-INV-20, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:environmental-impacts", "oecd-ai:1.1"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of retraining an in-house model without an environmental check." }
+  status: draft
+- id: RSK-ENV-03
+  title: A production vendor model runs without a record of its footprint
+  level: system
+  category: environmental
+  description: A production vendor model runs continuously and the organisation has no record of the footprint it was told about.
+  trigger:
+    all:
+      - { fact: system.origin, eq: vendor }
+      - { fact: system.status, eq: production }
+  base: { likelihood: 3, impact: 2 }
+  modifiers:
+    - { when: { fact: system.interacts_with_natural_persons, eq: true }, likelihood: +1, reason: Customer traffic keeps the model running }
+  mitigations:
+    - { control: PAI-TPM-03, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-21, reduces: impact, by: 1 }
+    - { control: PAI-TPM-01, reduces: likelihood, by: 1 }
+    - { control: PAI-INV-20, reduces: impact, by: 1 }
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:environmental-impacts", "nist-ai-600-1:value-chain-and-component-integration"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a production vendor model with no recorded footprint." }
+  status: draft
+- id: RSK-ENV-04
+  title: New model work starts with no environmental review
+  level: org
+  category: environmental
+  description: New model training starts without a short review of energy, location, and whether a smaller approach would do.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 2 }
+  modifiers: []
+  mitigations:
+    - { control: PAI-RSK-21, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-03, reduces: impact, by: 1 }
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-01, reduces: impact, by: 1 }
+    - { control: PAI-GOV-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:environmental-impacts", "oecd-ai:1.1", "iso23894:cl-6"]
+  owner_role: executive_owner
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of new model work with no environmental review." }
+  status: draft

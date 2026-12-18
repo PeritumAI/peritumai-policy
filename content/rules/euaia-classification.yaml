@@ -1,0 +1,327 @@
+# EU AI Act classification, SPEC §5.1, in this order. Each matched rule is traced.
+# A prohibited tier is not replaced by a later high, limited, or minimal result.
+# Transparency is not added once the tier is prohibited.
+rules:
+  - id: euaia-scope-military
+    step: scope
+    when:
+      all:
+        - { fact: system.military_defence_or_national_security, exists: true }
+        - { fact: system.military_defence_or_national_security, eq: true }
+    tier: out_of_scope
+    stop: true
+    reason: "Out of scope. The system is used for military, defence, or national security purposes (Art. 2(3))."
+
+  - id: euaia-scope-research
+    step: scope
+    when:
+      all:
+        - { fact: system.scientific_research_only, exists: true }
+        - { fact: system.scientific_research_only, eq: true }
+    tier: out_of_scope
+    stop: true
+    reason: "Out of scope. The system is only for scientific research and development (Art. 2(6))."
+
+  - id: euaia-scope-personal
+    step: scope
+    when:
+      all:
+        - { fact: system.personal_non_professional, exists: true }
+        - { fact: system.personal_non_professional, eq: true }
+    tier: out_of_scope
+    stop: true
+    reason: "Out of scope. The system is used by a natural person only for a personal non-professional activity (Art. 2(10))."
+
+  - id: euaia-scope-no-nexus
+    step: scope
+    when:
+      not: { fact: system.eu_nexus, eq: true }
+    tier: out_of_scope
+    stop: true
+    reason: "Out of scope. The system is not placed on the EU market, the deployer is not established in the EU, and the output is not used in the EU (Art. 2(1))."
+
+  - id: euaia-role-recorded
+    step: role
+    when:
+      all:
+        - { fact: system.role, exists: true }
+    add_role_from_fact: system.role
+    reason: "The role is taken from the company file."
+
+  - id: euaia-role-in-house
+    step: role
+    when:
+      all:
+        - { fact: system.origin, exists: true }
+        - { fact: system.origin, eq: in_house }
+    roles: [provider, deployer]
+    reason: "An in-house system put into service for the organisation's own use makes it both provider (Art. 3(3)) and deployer (Art. 3(4))."
+
+  - id: euaia-role-art25
+    step: role
+    when:
+      all:
+        - any:
+            - all:
+                - { fact: system.substantial_modification, exists: true }
+                - { fact: system.substantial_modification, eq: true }
+            - all:
+                - { fact: system.intended_purpose_changed, exists: true }
+                - { fact: system.intended_purpose_changed, eq: true }
+            - all:
+                - { fact: system.rebranded, exists: true }
+                - { fact: system.rebranded, eq: true }
+        - any:
+            - { fact: system.annex_iii_listed, eq: true }
+            - all:
+                - { fact: system.annex_i_product, exists: true }
+                - { fact: system.annex_i_product, ne: none }
+    confidence: needs_review
+    reason: "Possible Article 25 role shift. Rebranding, a substantial modification, or a change of intended purpose of a high-risk system must be reviewed. The engine does not decide it."
+
+  - id: euaia-prohibited-art5-flag
+    step: prohibited
+    when: { fact: system.art5_flagged, eq: true }
+    tier: prohibited
+    reason: "A prohibited practice is recorded on the system (Art. 5)."
+
+  - id: euaia-prohibited-emotion-workplace-education
+    step: prohibited
+    when:
+      all:
+        - { fact: system.emotion_recognition, exists: true }
+        - { fact: system.emotion_recognition, eq: true }
+        - { fact: system.context, exists: true }
+        - any:
+            - { fact: system.context, contains: workplace }
+            - { fact: system.context, contains: education }
+        - any:
+            - { fact: system.emotion_medical_or_safety, exists: false }
+            - { fact: system.emotion_medical_or_safety, eq: false }
+    tier: prohibited
+    reason: "Prohibited. Emotion recognition in the workplace or in education is banned (Art. 5(1)(f)), and no medical or safety reason is claimed."
+
+  - id: euaia-prohibited-emotion-exception-review
+    step: prohibited
+    when:
+      all:
+        - { fact: system.emotion_recognition, exists: true }
+        - { fact: system.emotion_recognition, eq: true }
+        - { fact: system.context, exists: true }
+        - any:
+            - { fact: system.context, contains: workplace }
+            - { fact: system.context, contains: education }
+        - { fact: system.emotion_medical_or_safety, exists: true }
+        - { fact: system.emotion_medical_or_safety, eq: true }
+    tier: prohibited
+    confidence: needs_review
+    reason: "Emotion recognition in the workplace or in education is claimed to be for medical or safety reasons (Art. 5(1)(f)). The engine does not decide that exception."
+
+  - id: euaia-annex-i-machinery
+    step: annex_i
+    when:
+      all:
+        - { fact: system.annex_i_product, exists: true }
+        - { fact: system.annex_i_product, eq: machinery }
+    confidence: needs_review
+    reason: "AI in machinery: since the Digital Omnibus on AI (Regulation (EU) 2026/1744), machinery is in Annex I Section B, so the AI Act's high-risk requirements likely do not apply to it directly (Art. 2(2)). The Machinery Regulation (EU) 2023/1230 has its own rules for AI safety functions. Check."
+    verify: true
+    verify_note: "Art. 2(2) limits the AI Act for a product in Annex I Section B: only Article 6(1), Article 60a and Articles 102 to 112 apply, and Articles 57 to 59 apply only where those high-risk requirements are built into the product law. Annex I Section B point 21 is Regulation (EU) 2023/1230 on machinery. Confirm this reading before review."
+
+  - id: euaia-annex-i-high
+    step: annex_i
+    when:
+      all:
+        - { fact: system.annex_i_product, exists: true }
+        - { fact: system.annex_i_product, ne: none }
+        - { fact: system.annex_i_product, ne: machinery }
+        - { fact: system.third_party_conformity, exists: true }
+        - { fact: system.third_party_conformity, eq: true }
+        - any:
+            - all:
+                - { fact: system.safety_component, exists: true }
+                - { fact: system.safety_component, eq: true }
+            - all:
+                - { fact: system.ai_is_the_product, exists: true }
+                - { fact: system.ai_is_the_product, eq: true }
+    tier: high
+    reason: "High-risk under Art. 6(1). The AI is a safety component of an Annex I product, or is itself that product, and third-party conformity assessment is required."
+
+  - id: euaia-annex-i-review
+    step: annex_i
+    when:
+      all:
+        - { fact: system.annex_i_product, exists: true }
+        - { fact: system.annex_i_product, ne: none }
+        - { fact: system.annex_i_product, ne: machinery }
+        - { fact: system.third_party_conformity, exists: true }
+        - { fact: system.third_party_conformity, eq: true }
+        - not:
+            any:
+              - all:
+                  - { fact: system.safety_component, exists: true }
+                  - { fact: system.safety_component, eq: true }
+              - all:
+                  - { fact: system.ai_is_the_product, exists: true }
+                  - { fact: system.ai_is_the_product, eq: true }
+    tier: high
+    confidence: needs_review
+    reason: "The product is in Annex I and third-party conformity assessment is required, but it is not recorded whether the AI is a safety component or is itself the product (Art. 6(1)). The engine does not guess."
+
+  - id: euaia-annex-iii-profiling-unknown
+    step: annex_iii
+    when:
+      all:
+        - { fact: system.annex_iii_listed, eq: true }
+        - { fact: system.profiling, exists: false }
+    tier: high
+    confidence: needs_review
+    reason: "The system is in an Annex III area and it is not recorded whether it profiles natural persons. Profiling always makes an Annex III system high-risk (Art. 6(3)). The engine does not guess."
+
+  - id: euaia-annex-iii-profiling
+    step: annex_iii
+    when:
+      all:
+        - { fact: system.annex_iii_listed, eq: true }
+        - { fact: system.profiling, exists: true }
+        - { fact: system.profiling, eq: true }
+    tier: high
+    reason: "High-risk. An Annex III system that profiles natural persons is always high-risk. Profiling blocks an Art. 6(3) derogation."
+
+  - id: euaia-annex-iii-derogation-unknown
+    step: annex_iii
+    when:
+      all:
+        - { fact: system.annex_iii_listed, eq: true }
+        - { fact: system.profiling, exists: true }
+        - { fact: system.profiling, eq: false }
+        - { fact: system.art6_3_derogation_claimed, exists: false }
+    tier: high
+    confidence: needs_review
+    reason: "The system is in an Annex III area, it does not profile natural persons, and it is not recorded whether an Art. 6(3) derogation is claimed."
+
+  - id: euaia-annex-iii-derogation
+    step: annex_iii
+    when:
+      all:
+        - { fact: system.annex_iii_listed, eq: true }
+        - { fact: system.profiling, exists: true }
+        - { fact: system.profiling, eq: false }
+        - { fact: system.art6_3_derogation_claimed, exists: true }
+        - { fact: system.art6_3_derogation_claimed, eq: true }
+    tier: high
+    confidence: needs_review
+    reason: "Needs review. An Art. 6(3) derogation is claimed and the system does not profile natural persons. The derogation must be documented before the system is placed on the market or put into service (Art. 6(4)). The engine does not decide whether the derogation applies."
+
+  - id: euaia-annex-iii-high
+    step: annex_iii
+    when:
+      all:
+        - { fact: system.annex_iii_listed, eq: true }
+        - { fact: system.profiling, exists: true }
+        - { fact: system.profiling, eq: false }
+        - { fact: system.art6_3_derogation_claimed, exists: true }
+        - { fact: system.art6_3_derogation_claimed, eq: false }
+    tier: high
+    reason: "High-risk under Art. 6(2). The system is in an Annex III area and no Art. 6(3) derogation is claimed."
+
+  - id: euaia-transparency-art50-1
+    step: transparency
+    when:
+      all:
+        - { fact: system.interacts_with_natural_persons, exists: true }
+        - { fact: system.interacts_with_natural_persons, eq: true }
+    tier: limited
+    transparency: [art-50-1]
+    reason: "Limited risk. People interact directly with the system, so the Art. 50(1) transparency duty applies."
+
+  - id: euaia-transparency-art50-2
+    step: transparency
+    when:
+      all:
+        - { fact: system.generates_synthetic_content, exists: true }
+        - { fact: system.generates_synthetic_content, eq: true }
+    tier: limited
+    transparency: [art-50-2]
+    reason: "The system generates synthetic content. Art. 50(2) requires that content to be marked as artificial."
+
+  - id: euaia-transparency-art50-3
+    step: transparency
+    when:
+      any:
+        - all:
+            - { fact: system.emotion_recognition, exists: true }
+            - { fact: system.emotion_recognition, eq: true }
+        - all:
+            - { fact: system.biometric, exists: true }
+            - { fact: system.biometric, eq: categorisation }
+    tier: limited
+    transparency: [art-50-3]
+    reason: "Art. 50(3) requires people exposed to emotion recognition or biometric categorisation to be informed."
+
+  - id: euaia-transparency-art50-4
+    step: transparency
+    when:
+      all:
+        - { fact: system.deepfake, exists: true }
+        - { fact: system.deepfake, eq: true }
+    tier: limited
+    transparency: [art-50-4]
+    reason: "The system produces a deepfake. Art. 50(4) requires disclosure."
+
+  - id: euaia-gpai-provider
+    step: gpai
+    when:
+      all:
+        - { fact: system.gpai_model_provider, exists: true }
+        - { fact: system.gpai_model_provider, eq: true }
+    gpai: [art-53]
+    reason: "The organisation provides a general-purpose AI model. Art. 53 duties apply."
+
+  - id: euaia-gpai-systemic
+    step: gpai
+    when:
+      all:
+        - { fact: system.gpai_model_provider, exists: true }
+        - { fact: system.gpai_model_provider, eq: true }
+        - { fact: system.gpai_systemic_risk, exists: true }
+        - { fact: system.gpai_systemic_risk, eq: true }
+    gpai: [art-55]
+    reason: "The general-purpose model is treated as having systemic risk. Art. 55 duties apply in addition to Art. 53."
+
+  - id: euaia-gpai-opensource
+    step: gpai
+    when:
+      all:
+        - { fact: system.gpai_model_provider, exists: true }
+        - { fact: system.gpai_model_provider, eq: true }
+        - { fact: system.open_source_licence, exists: true }
+        - { fact: system.open_source_licence, eq: true }
+        - { fact: system.gpai_systemic_risk, exists: true }
+        - { fact: system.gpai_systemic_risk, eq: false }
+    gpai: [art-53-open-source-partial]
+    reason: "A free and open-source general-purpose model that is not a systemic-risk model has a partial exemption from Art. 53. The exemption does not remove every duty."
+
+  - id: euaia-gpai-opensource-systemic-unknown
+    step: gpai
+    when:
+      all:
+        - { fact: system.gpai_model_provider, exists: true }
+        - { fact: system.gpai_model_provider, eq: true }
+        - { fact: system.open_source_licence, exists: true }
+        - { fact: system.open_source_licence, eq: true }
+        - { fact: system.gpai_systemic_risk, exists: false }
+    gpai: [art-53]
+    confidence: needs_review
+    reason: "The model is open source and it is not recorded whether it has systemic risk. The Art. 53 open-source exemption does not apply to systemic-risk models. The engine does not guess."
+
+  - id: euaia-tier-minimal
+    step: residual
+    tier: minimal
+    reason: "Minimal risk. No prohibited practice, high-risk route, or transparency duty applied."
+
+  - id: euaia-art4-literacy
+    step: literacy
+    level: organisation
+    literacy: true
+    reason: "Art. 4 AI literacy applies to the organisation because at least one system is in scope."

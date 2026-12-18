@@ -1,0 +1,307 @@
+# AI acceptable use. status is draft.
+id: POL-AI-AUP
+title: AI Acceptable Use Policy
+applies_when:
+  fact: org.has_ai_use
+  eq: true
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-AUP-001
+        text: |
+          This policy sets the rules for how {{org.name}} staff and contractors use AI systems and AI tools.
+        plain: |
+          This policy sets the rules for how your staff and contractors use AI systems and AI tools at {{org.name}}.
+        implements: [PAI-GOV-04]
+        sources: ["euaia:art-4", "nist-ai-rmf:GOVERN-1.2", "iso42001:A.2.2"]
+        status: draft
+      - id: POL-AI-AUP-002
+        text: |
+          A person who uses an AI system for {{org.name}}, including a tool the person chose, shall follow this policy.
+        plain: |
+          You must follow this policy when you use an AI system for {{org.name}}. That includes a tool you chose yourself.
+        implements: [PAI-GOV-04]
+        sources: ["oecd-ai:1.5", "iso42001:A.9.2"]
+        status: draft
+
+  - id: permitted-use
+    heading: Permitted use
+    clauses:
+      - id: POL-AI-AUP-003
+        text: |
+          A person shall use an AI system only for the purpose recorded for that system.
+        plain: |
+          You must use an AI system only for the purpose recorded for that system.
+        implements: [PAI-INV-02]
+        sources: ["iso42001:A.9.4", "nist-ai-rmf:MAP-1.1"]
+        status: draft
+      - id: POL-AI-AUP-004
+        text: |
+          A person shall use only AI systems that appear in the {{org.name}} AI inventory.
+        plain: |
+          You must use only AI systems that are in the {{org.name}} AI inventory.
+        implements: [PAI-INV-01]
+        sources: ["nist-ai-rmf:GOVERN-1.6", "iso42001:A.4.4"]
+        status: draft
+      - id: POL-AI-AUP-005
+        text: |
+          The person who accepts an AI output shall remain accountable for the decision that uses it.
+        plain: |
+          You must stay accountable for a decision that uses an AI output you accept.
+        implements: [PAI-OVS-01]
+        sources: ["nist-ai-rmf:MAP-2.2", "oecd-ai:1.5"]
+        status: draft
+      - id: POL-AI-AUP-006
+        text: |
+          A person shall check an AI output before it is sent to a customer, an applicant, or another person outside {{org.name}}.
+        plain: |
+          You must check an AI output before you send it outside {{org.name}}. That includes a customer, an applicant, or another person.
+        implements: [PAI-OVS-02]
+        sources: ["nist-ai-rmf:MAP-3.5", "iso42001:A.9.2"]
+        status: draft
+
+  - id: prohibited-use
+    heading: Prohibited use
+    clauses:
+      - id: POL-AI-AUP-007
+        text: |
+          Staff shall not use an AI system to manipulate a person by a subliminal, deceptive, or similar technique that is likely to cause significant harm.
+        plain: |
+          Your staff must not use an AI system to manipulate a person by a subliminal, deceptive, or similar technique. Use that ban only where the technique is likely to cause significant harm.
+        implements: [PAI-RSK-05]
+        sources: ["euaia:art-5-1-a", "oecd-ai:1.2"]
+        status: draft
+      - id: POL-AI-AUP-008
+        text: |
+          Staff shall not use an AI system to exploit a person's age, disability, or social or economic situation.
+        plain: |
+          Your staff must not use an AI system to exploit a person's age, disability, or social or economic situation.
+        implements: [PAI-RSK-05]
+        sources: ["euaia:art-5-1-b", "oecd-ai:1.2"]
+        status: draft
+      - id: POL-AI-AUP-009
+        text: |
+          Staff shall not use an AI system to score a person from social behaviour or personal traits for an unrelated purpose.
+        plain: |
+          Your staff must not score a person from their social behaviour or personal traits for an unrelated purpose.
+        implements: [PAI-RSK-05]
+        sources: ["euaia:art-5-1-c", "oecd-ai:1.2"]
+        status: draft
+      - id: POL-AI-AUP-010
+        text: |
+          Staff shall not use an AI system to infer emotions of a worker or a student.
+        plain: |
+          Your staff must not use an AI system to infer the emotions of a worker or a student.
+        implements: [PAI-HR-05]
+        sources: ["euaia:art-5-1-f", "nist-ai-rmf:MAP-5.1"]
+        status: draft
+      - id: POL-AI-AUP-011
+        text: |
+          Staff shall not use an AI system for untargeted scraping of facial images from the internet or from camera footage.
+        plain: |
+          Your staff must not use an AI system for untargeted scraping of facial images from the internet. Do not scrape them from camera footage either.
+        implements: [PAI-RSK-05]
+        sources: ["euaia:art-5-1-e", "gdpr:art-5-1-a"]
+        status: draft
+      - id: POL-AI-AUP-012
+        text: |
+          The {{org.roles.ai_governance_lead}} shall stop use of {{system.name}} while an Article 5 flag is recorded against it.
+        plain: |
+          {{org.roles.ai_governance_lead}} must stop use of {{system.name}} while it is recorded as a prohibited practice.
+        implements: [PAI-RSK-05]
+        sources: ["euaia:art-5-1-a", "nist-ai-rmf:MANAGE-2.4"]
+        when:
+          fact: system.art5_flagged
+          eq: true
+        status: draft
+
+  - id: data-in-tools
+    heading: Data entered into AI tools
+    clauses:
+      - id: POL-AI-AUP-013
+        text: |
+          A person shall not enter personal data into an AI tool unless the inventory names that purpose for the tool.
+        plain: |
+          You must not enter personal data into an AI tool unless the inventory names that purpose for the tool.
+        implements: [PAI-DAT-07]
+        sources: ["gdpr:art-5-1-b", "gdpr:art-5-1-c"]
+        when:
+          fact: org.data.personal_data
+          eq: true
+        status: draft
+      - id: POL-AI-AUP-014
+        text: |
+          A person shall not enter special-category data into an AI tool unless {{org.roles.dpo}} has approved that use in writing.
+        plain: |
+          You must not enter health data or other sensitive data into an AI tool unless {{org.roles.dpo}} has approved that use in writing.
+        implements: [PAI-DAT-08]
+        sources: ["gdpr:art-9-1", "nist-ai-rmf:MEASURE-2.10"]
+        when:
+          any:
+            - { fact: org.data.special_category, eq: true }
+            - { fact: system.special_category, eq: true }
+        status: draft
+      - id: POL-AI-AUP-015
+        text: |
+          A person shall not enter data about children into an AI tool.
+        plain: |
+          You must not enter data about children into an AI tool.
+        implements: [PAI-DAT-09]
+        sources: ["gdpr:art-5-1-a", "oecd-ai:1.2"]
+        when:
+          any:
+            - { fact: org.data.children, eq: true }
+            - { fact: system.children, eq: true }
+        status: draft
+
+  - id: people-facing
+    heading: People-facing and generated content
+    clauses:
+      - id: POL-AI-AUP-016
+        text: |
+          A person who lets {{system.name}} interact with a natural person shall tell that person they are dealing with an AI system.
+        plain: |
+          You must tell a person that they are dealing with an AI system. Do this when you let {{system.name}} interact with them.
+        implements: [PAI-TRN-01]
+        sources: ["euaia:art-50-1", "nist-ai-rmf:MAP-3.5"]
+        when:
+          fact: system.interacts_with_natural_persons
+          eq: true
+        status: draft
+      - id: POL-AI-AUP-017
+        text: |
+          A person who publishes output from {{system.name}} shall mark audio, image, video, or text that the system generated.
+        plain: |
+          When you publish output from {{system.name}}, you must mark generated audio, image, video, or text.
+        implements: [PAI-TRN-02]
+        sources: ["euaia:art-50-2", "nist-ai-600-1:information-integrity"]
+        when:
+          fact: system.generates_synthetic_content
+          eq: true
+        status: draft
+      - id: POL-AI-AUP-018
+        text: |
+          A person shall not publish a deepfake from {{system.name}} until it carries a disclosure that people can notice.
+        plain: |
+          You must not publish a deepfake from {{system.name}} until it carries a disclosure that people can notice.
+        implements: [PAI-TRN-03]
+        sources: ["euaia:art-50-4", "nist-ai-600-1:information-integrity"]
+        when:
+          fact: system.deepfake
+          eq: true
+        status: draft
+
+  - id: employment
+    heading: Employment use
+    clauses:
+      - id: POL-AI-AUP-019
+        text: |
+          A person shall not treat a recommendation from {{system.name}} as the final hiring decision.
+        plain: |
+          You must not treat a recommendation from {{system.name}} as the final hiring decision.
+        implements: [PAI-HR-03]
+        sources: ["euaia:art-26", "gdpr:art-22-1"]
+        when:
+          fact: system.annex_iii
+          contains: employment_recruitment
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-AUP-020
+        text: |
+          The {{org.roles.ai_governance_lead}} shall answer questions about what this policy allows.
+        plain: |
+          {{org.roles.ai_governance_lead}} must answer questions about what this policy allows.
+        implements: [PAI-GOV-03]
+        sources: ["nist-ai-rmf:GOVERN-2.1", "iso42001:A.3.2"]
+        status: draft
+      - id: POL-AI-AUP-021
+        text: |
+          Each manager shall refuse work that asks a team member to break this policy.
+        plain: |
+          Each manager must refuse work that asks a team member to break this policy.
+        implements: [PAI-GOV-03]
+        sources: ["iso42001:cl-5.3", "oecd-ai:1.5"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-AUP-022
+        text: |
+          The {{org.roles.executive_owner}} shall approve any waiver of this policy in the exception register before the waived use starts.
+        plain: |
+          {{org.roles.executive_owner}} must approve any waiver of this policy in the exception register. Approve it before the waived use starts.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "iso42001:A.2.2"]
+        status: draft
+      - id: POL-AI-AUP-023
+        text: |
+          No waiver shall authorise a use this policy lists as prohibited.
+        plain: |
+          A waiver must not authorise a use this policy lists as prohibited.
+        implements: [PAI-RSK-05]
+        sources: ["euaia:art-5-1-a", "oecd-ai:1.2"]
+        status: draft
+      - id: POL-AI-AUP-024
+        text: |
+          The {{org.roles.ai_governance_lead}} may record a medical or safety purpose for emotion recognition on {{system.name}} only before that use starts.
+        plain: |
+          {{org.roles.ai_governance_lead}} may record a medical or safety purpose for emotion recognition on {{system.name}}. Record that purpose only before the use starts.
+        implements: [PAI-HR-05]
+        sources: ["euaia:art-5-1-f"]
+        when:
+          all:
+            - { fact: system.emotion_recognition, eq: true }
+            - { fact: system.emotion_medical_or_safety, eq: true }
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-AUP-025
+        text: |
+          The {{org.roles.executive_owner}} shall require any breach of this policy to be corrected.
+        plain: |
+          {{org.roles.executive_owner}} must require any breach of this policy to be corrected.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "nist-ai-rmf:GOVERN-2.3"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-AUP-026
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this policy at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this policy at least every twelve months.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-AUP-027
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this policy for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "iso42001:A.2.2"]
+        status: draft
+      - id: POL-AI-AUP-028
+        text: |
+          Readers shall treat the copy held by the {{org.roles.ai_governance_lead}} as the current version of this policy.
+        plain: |
+          You must treat the copy held by {{org.roles.ai_governance_lead}} as the current version of this policy.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.2", "nist-ai-rmf:GOVERN-1.4"]
+        status: draft

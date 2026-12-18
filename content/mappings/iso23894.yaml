@@ -1,0 +1,25 @@
+# ISO/IEC 23894 clause-level mappings. status is draft. No standard text.
+# Clauses 5 and 6 follow the INCITS/AI crosswalk at function level.
+# Clause 4 is not in that crosswalk.
+- requirement: iso23894:cl-4
+  controls: [PAI-RSK-01, PAI-RSK-04, PAI-GOV-01]
+  coverage: partial
+  rationale: "Risk assessment, impact on people, and a governance charter apply the principles in day-to-day work. A principles clause is wider than those three controls."
+  source: peritum-analysis
+  status: draft
+- requirement: iso23894:cl-5
+  controls: [PAI-GOV-01, PAI-GOV-02, PAI-GOV-04, PAI-GOV-21, PAI-LIT-01]
+  coverage: full
+  rationale: "Leadership, an approved policy, controlled documents, and competence hold the AI risk framework together."
+  source: "peritum-analysis, informed by INCITS/AI, Crosswalk NIST AI RMF (1.0) and ISO/IEC 23894:2023, revised 14 August 2025, https://airc.nist.gov/documents/3/ai-2025-00109_revised_ISO_IEC_23894_Crosswalk_to_the_NIST_AI_RMF.pdf"
+  status: draft
+  verify: true
+  verify_note: "The crosswalk maps the GOVERN function to clause 5 subclauses. Confirm a clause-level control set is still faithful."
+- requirement: iso23894:cl-6
+  controls: [PAI-RSK-01, PAI-RSK-07, PAI-MON-02, PAI-AUD-01, PAI-INC-03]
+  coverage: full
+  rationale: "Context and assessment, treatment, monitoring, recording, and incident response are the repeating risk cycle."
+  source: "peritum-analysis, informed by INCITS/AI, Crosswalk NIST AI RMF (1.0) and ISO/IEC 23894:2023, revised 14 August 2025, https://airc.nist.gov/documents/3/ai-2025-00109_revised_ISO_IEC_23894_Crosswalk_to_the_NIST_AI_RMF.pdf"
+  status: draft
+  verify: true
+  verify_note: "The crosswalk maps MAP, MEASURE, and MANAGE onto clause 6 subclauses. It notes that communication and consultation are not mapped to the AI RMF. Confirm the clause-level set."

@@ -1,0 +1,234 @@
+# Human oversight of AI systems. status is draft.
+id: POL-AI-OVS
+title: Human Oversight
+applies_when:
+  fact: org.has_ai_systems
+  eq: true
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-OVS-001
+        text: |
+          This policy states when a person must oversee an AI system at {{org.name}} and what that person is allowed to do.
+        plain: |
+          This policy says when a person at {{org.name}} must give an AI system human oversight. It also says what that person is allowed to do.
+        implements: [PAI-OVS-01]
+        sources: ["nist-ai-rmf:GOVERN-3.2", "iso42001:A.9.2"]
+        status: draft
+      - id: POL-AI-OVS-002
+        text: |
+          The system owner shall name a human overseer for {{system.name}} before production use.
+        plain: |
+          The system owner must name a human overseer for {{system.name}} before production use.
+        implements: [PAI-OVS-01]
+        sources: ["euaia:art-14", "nist-ai-rmf:MAP-3.5"]
+        when:
+          fact: system.status
+          in: [pilot, production]
+        status: draft
+
+  - id: review-points
+    heading: When a person reviews output
+    clauses:
+      - id: POL-AI-OVS-003
+        text: |
+          The system owner shall define the outputs of {{system.name}} that a person must review before they are used.
+        plain: |
+          The system owner must define the outputs of {{system.name}} that a person must review before they are used.
+        implements: [PAI-OVS-02]
+        sources: ["nist-ai-rmf:MAP-2.2", "iso42001:A.9.3"]
+        status: draft
+      - id: POL-AI-OVS-004
+        text: |
+          A person shall review the output of {{system.name}} before a consequential decision is communicated to the affected person.
+        plain: |
+          You must review the output of {{system.name}} before you tell someone a decision that changes their rights or access.
+        implements: [PAI-OVS-02]
+        sources: ["euaia:art-14", "gdpr:art-22-3"]
+        when:
+          fact: system.decision_impact
+          eq: consequential
+        status: draft
+      - id: POL-AI-OVS-005
+        text: |
+          A person shall be able to change a hiring recommendation from {{system.name}} before it is relied on.
+        plain: |
+          You must be able to change a hiring recommendation from {{system.name}} before it is relied on.
+        implements: [PAI-HR-03]
+        sources: ["euaia:art-26", "gdpr:art-22-3"]
+        when:
+          fact: system.annex_iii
+          contains: employment_recruitment
+        status: draft
+      - id: POL-AI-OVS-006
+        text: |
+          The deployer of {{system.name}} shall assign oversight to a person who can act on the provider's instructions.
+        plain: |
+          The deployer of {{system.name}} must assign human oversight to a person who can act on the provider's instructions.
+        implements: [PAI-OVS-01]
+        sources: ["euaia:art-26", "nist-ai-rmf:MAP-3.4"]
+        when:
+          fact: system.role
+          eq: deployer
+        status: draft
+
+  - id: authority
+    heading: Authority to intervene
+    clauses:
+      - id: POL-AI-OVS-007
+        text: |
+          The overseer of {{system.name}} shall have the authority to stop the system.
+        plain: |
+          The overseer of {{system.name}} must have the authority to stop the system.
+        implements: [PAI-OVS-03]
+        sources: ["euaia:art-14", "nist-ai-rmf:MANAGE-2.4"]
+        status: draft
+      - id: POL-AI-OVS-008
+        text: |
+          The overseer shall record each override of {{system.name}} and the reason for it.
+        plain: |
+          The overseer must record each override of {{system.name}} and the reason for it.
+        implements: [PAI-OVS-05]
+        sources: ["nist-ai-rmf:MEASURE-2.8", "iso42001:A.6.2.8"]
+        status: draft
+      - id: POL-AI-OVS-009
+        text: |
+          A decision the law reserves to a person shall not be left solely to {{system.name}}.
+        plain: |
+          A decision the law reserves to a person must not be left solely to {{system.name}}.
+        implements: [PAI-OVS-07]
+        sources: ["gdpr:art-22-1", "oecd-ai:1.2"]
+        when:
+          fact: system.decision_impact
+          in: [significant, consequential]
+        status: draft
+
+  - id: readiness
+    heading: Readiness of overseers
+    clauses:
+      - id: POL-AI-OVS-010
+        text: |
+          The {{org.roles.ai_governance_lead}} shall confirm that an overseer is prepared before that person supervises {{system.name}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must confirm that an overseer is prepared before that person supervises {{system.name}}.
+        implements: [PAI-OVS-04]
+        sources: ["euaia:art-4", "nist-ai-rmf:MAP-3.4"]
+        status: draft
+      - id: POL-AI-OVS-011
+        text: |
+          The system owner shall retest oversight of {{system.name}} after a model change.
+        plain: |
+          The system owner must retest human oversight of {{system.name}} after a model change.
+        implements: [PAI-OVS-06]
+        sources: ["nist-ai-rmf:MEASURE-1.2", "iso42001:A.6.2.6"]
+        when:
+          any:
+            - { fact: system.substantial_modification, eq: true }
+            - { fact: system.intended_purpose_changed, eq: true }
+        status: draft
+      - id: POL-AI-OVS-012
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review override patterns for {{system.name}} at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review override patterns for {{system.name}} at least every twelve months.
+        implements: [PAI-OVS-08]
+        sources: ["nist-ai-rmf:MEASURE-2.4", "iso42001:cl-9.1"]
+        when:
+          fact: system.status
+          eq: production
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-OVS-013
+        text: |
+          The system owner shall name the overseer in the inventory entry for {{system.name}}.
+        plain: |
+          The system owner must name the overseer in the inventory entry for {{system.name}}.
+        implements: [PAI-OVS-01]
+        sources: ["iso42001:A.3.2", "nist-ai-rmf:GOVERN-2.1"]
+        status: draft
+      - id: POL-AI-OVS-014
+        text: |
+          The overseer shall use the stop authority when the output of {{system.name}} is not fit to use.
+        plain: |
+          The overseer must use the stop authority when the output of {{system.name}} is not fit to use.
+        implements: [PAI-OVS-03]
+        sources: ["euaia:art-14", "nist-ai-rmf:MANAGE-2.4"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-OVS-015
+        text: |
+          The {{org.roles.executive_owner}} shall approve, with a date to name an overseer, any production system that has none.
+        plain: |
+          {{org.roles.executive_owner}} must approve any production system that has no overseer. The approval must set a date to name an overseer.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "iso42001:A.9.2"]
+        status: draft
+      - id: POL-AI-OVS-016
+        text: |
+          No exception shall remove the stop authority from the overseer of a system that makes or supports a consequential decision.
+        plain: |
+          Where a system makes or supports a decision that changes someone's rights or access, an exception must not remove the overseer's stop authority.
+        implements: [PAI-OVS-03]
+        sources: ["euaia:art-14", "gdpr:art-22-3"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-OVS-017
+        text: |
+          The {{org.roles.ai_governance_lead}} shall take {{system.name}} out of production if its overseer cannot stop it.
+        plain: |
+          {{org.roles.ai_governance_lead}} must take {{system.name}} out of production if its overseer cannot stop it.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "nist-ai-rmf:MANAGE-2.4"]
+        when:
+          all:
+            - { fact: system.human_oversight, eq: none }
+            - any:
+                - { fact: system.annex_iii_listed, eq: true }
+                - { fact: system.decision_impact, in: [significant, consequential] }
+                - { fact: system.safety_component, eq: true }
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-OVS-018
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this policy at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this policy at least every twelve months.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-OVS-019
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this policy for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "nist-ai-rmf:GOVERN-3.2"]
+        status: draft
+      - id: POL-AI-OVS-020
+        text: |
+          The system owner shall keep override records for {{system.name}} for the retention period the audit policy sets.
+        plain: |
+          The system owner must keep override records for {{system.name}} for the retention period the audit policy sets.
+        implements: [PAI-AUD-02]
+        sources: ["iso42001:cl-7.5.2", "euaia:art-12"]
+        status: draft

@@ -1,0 +1,232 @@
+# Incident response policy. status is draft.
+id: POL-SEC-IR
+title: Incident Response Policy
+owner_role: ciso
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-SEC-IR-001
+        text: |
+          This policy sets how {{org.name}} prepares for, reports, and handles security incidents.
+        implements: [PAI-SEC-01]
+        sources: ["nis2:art-21-2-b", "iso27001:A.5.24", "soc2:CC7.4", "nist-csf-2:RS.MA-01"]
+        status: draft
+      - id: POL-SEC-IR-002
+        text: |
+          Staff and contractors shall report a suspected security incident through the named channel without delay.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.24", "nist-csf-2:RS.MA-02"]
+        status: draft
+
+  - id: handling
+    heading: Handling
+    clauses:
+      - id: POL-SEC-IR-003
+        text: |
+          The {{org.roles.ciso}} shall triage each reported security incident, assign a severity, and name an owner.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.25", "soc2:CC7.3", "nist-csf-2:RS.MA-03"]
+        status: draft
+      - id: POL-SEC-IR-004
+        text: |
+          {{org.name}} shall contain a confirmed security incident so that it does not spread.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.26", "nist-csf-2:RS.MI-01", "soc2:CC7.4"]
+        status: draft
+      - id: POL-SEC-IR-005
+        text: |
+          {{org.name}} shall protect incident logs from alteration.
+        implements: [PAI-AUD-06]
+        sources: ["iso27001:A.5.28", "nist-csf-2:RS.AN-07"]
+        status: draft
+      - id: POL-SEC-IR-006
+        text: |
+          {{org.name}} shall keep incident records for the period the incident procedure states.
+        implements: [PAI-AUD-02]
+        sources: ["iso27001:A.5.28", "nist-csf-2:RS.AN-06"]
+        status: draft
+      - id: POL-SEC-IR-007
+        text: |
+          After a security incident is closed, {{org.name}} shall record the cause and the change that should stop a repeat.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.27", "nist-csf-2:RS.AN-03", "soc2:CC7.5"]
+        status: draft
+
+  - id: ai-incidents
+    heading: AI incidents
+    clauses:
+      - id: POL-SEC-IR-008
+        text: |
+          {{org.name}} shall define an AI incident and a serious AI incident in words staff can apply.
+        implements: [PAI-INC-01]
+        sources: ["euaia:art-73", "nis2:art-23-3"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-IR-009
+        text: |
+          {{org.name}} shall give staff and contractors a monitored channel for reporting an AI incident.
+        implements: [PAI-INC-02]
+        sources: ["euaia:art-73", "nist-csf-2:RS.MA-02"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-IR-010
+        text: |
+          The {{org.roles.ciso}} shall triage each AI incident, set a severity, and name an owner.
+        implements: [PAI-INC-03]
+        sources: ["nist-csf-2:RS.MA-03", "euaia:art-73"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-IR-011
+        text: |
+          {{org.name}} shall preserve the model version, the relevant logs, and the relevant inputs after an AI incident.
+        implements: [PAI-INC-04]
+        sources: ["euaia:art-73", "iso27001:A.5.28"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-IR-012
+        text: |
+          Where {{org.name}} provides a high-risk AI system, it shall report a serious incident to the market surveillance authority within the time the law states.
+        implements: [PAI-INC-05]
+        sources: ["euaia:art-73"]
+        when:
+          fact: system.role
+          eq: provider
+        status: draft
+      - id: POL-SEC-IR-013
+        text: |
+          {{org.name}} shall correct, suspend, or withdraw an AI system that is causing harm, and record which action it took.
+        implements: [PAI-INC-06]
+        sources: ["euaia:art-73", "nist-csf-2:RS.MI-02"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-IR-014
+        text: |
+          After an AI incident is closed, {{org.name}} shall record the model version that was in use and the change that should stop a repeat.
+        implements: [PAI-INC-07]
+        sources: ["nist-csf-2:RS.AN-03", "iso27001:A.5.27"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-IR-015
+        text: |
+          When an AI incident creates a risk for identifiable people, {{org.name}} shall tell those people where the privacy rules require notice.
+        implements: [PAI-INC-08]
+        sources: ["gdpr:art-34-1", "gdpr:art-33-1"]
+        when:
+          all:
+            - { fact: org.has_ai_systems, eq: true }
+            - { fact: org.data.personal_data, eq: true }
+        status: draft
+
+  - id: notices
+    heading: Notices to authorities
+    clauses:
+      - id: POL-SEC-IR-016
+        text: |
+          Where {{org.name}} is established in the Union and a significant-incident duty applies, it shall send the early warning, the incident notification, and the final report the procedure names.
+        implements: [PAI-SEC-01]
+        sources: ["nis2:art-23-1", "nis2:art-23-4"]
+        when:
+          fact: org.established_in_eu
+          eq: true
+        status: draft
+      - id: POL-SEC-IR-017
+        text: |
+          Where {{org.name}} is a financial entity, it shall report a major ICT-related incident through the channel and the clock the procedure names.
+        implements: [PAI-SEC-01]
+        sources: ["dora:art-19", "dora:art-17", "dora:art-14"]
+        when:
+          fact: org.financial_entity_type
+          ne: none
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-SEC-IR-018
+        text: |
+          The {{org.roles.ciso}} shall own this policy and answer questions about it.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-5.3", "iso27001:A.5.24"]
+        status: draft
+      - id: POL-SEC-IR-019
+        text: |
+          The {{org.roles.executive_owner}} shall remain accountable for incident response at {{org.name}}.
+        implements: [PAI-SEC-01]
+        sources: ["nis2:art-20-1", "iso27001:cl-5.2"]
+        status: draft
+      - id: POL-SEC-IR-020
+        text: |
+          The {{org.roles.ciso}} shall tell the {{org.roles.dpo}} when an incident may involve personal data.
+        implements: [PAI-SEC-01]
+        sources: ["gdpr:art-33-1", "iso27001:A.5.24"]
+        when:
+          fact: org.data.personal_data
+          eq: true
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-SEC-IR-021
+        text: |
+          The {{org.roles.executive_owner}} shall approve any waiver of this policy in writing before the waived step is skipped.
+        implements: [PAI-SEC-01]
+        sources: ["nist-csf-2:ID.RA-07", "iso27001:A.5.24"]
+        status: draft
+      - id: POL-SEC-IR-022
+        text: |
+          No waiver shall delay a notice that the law requires {{org.name}} to send.
+        implements: [PAI-SEC-01]
+        sources: ["euaia:art-73", "nis2:art-23-1"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-SEC-IR-023
+        text: |
+          The {{org.roles.executive_owner}} shall require any breach of this policy to be corrected.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-10.2", "soc2:CC7.4"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-SEC-IR-024
+        text: |
+          The {{org.roles.ciso}} shall review this policy at least every twelve months, or sooner after a material incident.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.27", "nist-csf-2:GV.PO-02"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-SEC-IR-025
+        text: |
+          The {{org.roles.ciso}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-7.5.2", "iso27001:A.5.24"]
+        status: draft
+      - id: POL-SEC-IR-026
+        text: |
+          Readers shall treat the copy held by the {{org.roles.ciso}} as the current version of this policy.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-7.5.3", "nist-csf-2:RS.MA-01"]
+        status: draft

@@ -1,0 +1,21 @@
+<UserControl x:Class="Peritum.Policy.App.Views.QuestionsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <DockPanel>
+    <StackPanel x:Name="Bar" DockPanel.Dock="Bottom" MaxWidth="720" HorizontalAlignment="Left" Margin="0,8,0,0">
+      <TextBlock x:Name="Note" TextWrapping="Wrap" Margin="0,0,0,8" Foreground="{DynamicResource Muted}"
+                 AutomationProperties.AutomationId="WizardNote"/>
+      <StackPanel Orientation="Horizontal">
+        <Button x:Name="BackButton" Content="Back" Click="OnBack" AutomationProperties.Name="Back" AutomationProperties.AutomationId="WizardBack"/>
+        <Button x:Name="SaveButton" Content="Save and continue later" Click="OnSaveLater" AutomationProperties.Name="Save and continue later" AutomationProperties.AutomationId="WizardSave"/>
+        <Button x:Name="NextButton" Content="Next" Click="OnNext" Style="{StaticResource PrimaryButton}" AutomationProperties.Name="Next" AutomationProperties.AutomationId="WizardNext"/>
+        <Button x:Name="CreateButton" Content="Create my policy pack" Click="OnCreatePack" Style="{StaticResource PrimaryButton}" Visibility="Collapsed" AutomationProperties.Name="Create my policy pack" AutomationProperties.AutomationId="WizardCreate"/>
+      </StackPanel>
+    </StackPanel>
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+      <Border Style="{StaticResource StudyCard}" MaxWidth="720" HorizontalAlignment="Left">
+        <StackPanel x:Name="Body"/>
+      </Border>
+    </ScrollViewer>
+  </DockPanel>
+</UserControl>

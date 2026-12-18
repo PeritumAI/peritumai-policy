@@ -1,0 +1,44 @@
+# Application dates. Every date is verify: true. applies_from is the date in force on pack law_as_of.
+# proposed_change records the Digital Omnibus on AI (Regulation (EU) 2026/1744) where it moved a date.
+- id: entry_into_force
+  applies_from: 2024-08-01
+  verify: true
+  verify_note: "Art. 113 of Regulation (EU) 2024/1689: entry into force on the twentieth day after publication in the Official Journal of 12 July 2024. Confirm the consolidated text still states 1 August 2024."
+- id: prohibited_and_literacy
+  applies_from: 2025-02-02
+  verify: true
+  verify_note: "Original Art. 113(3)(a): Chapters I and II, including Art. 4 and Art. 5, apply from 2 February 2025. Confirm Regulation (EU) 2026/1744 did not move this date. New Art. 5 prohibitions have their own group."
+- id: prohibited_omnibus
+  applies_from: 2026-12-02
+  verify: true
+  verify_note: "Regulation (EU) 2026/1744 adds prohibitions on non-consensual intimate or sexual content and on child sexual abuse material. Secondary summaries say they apply from 2 December 2026. Confirm the operative article and the date in CELEX 02024R1689-20260727."
+  proposed_change: "Adopted by Regulation (EU) 2026/1744, not merely proposed. Confirm the article point and that 2 December 2026 is the application date."
+- id: gpai
+  applies_from: 2025-08-02
+  verify: true
+  verify_note: "Original Art. 113(3)(b): Chapter V (general-purpose AI models), Chapter VII, Chapter XII except Art. 101, and Art. 78 apply from 2 August 2025. Confirm the amendment did not move Chapter V."
+- id: transparency
+  applies_from: 2026-08-02
+  verify: true
+  verify_note: "Art. 50 is in Chapter IV and was part of the general application date of 2 August 2026. Confirm it was not moved with Chapter III Sections 1 to 3."
+  proposed_change: "Regulation (EU) 2026/1744 is reported to give systems already on the market before 2 August 2026 until 2 December 2026 to comply with Art. 50(2) marking. Confirm that transitional rule and whether it changes applies_from for new systems."
+- id: high_risk_registration
+  applies_from: 2026-08-02
+  verify: true
+  verify_note: "Art. 49 sits in Chapter III Section 5. Recital 40 of Regulation (EU) 2026/1744 delays Sections 1, 2 and 3, not Section 5. Confirm whether registration stayed on 2 August 2026."
+  proposed_change: "If the consolidated Art. 113 moved Art. 49 with the Annex III delay, replace applies_from with 2027-12-02."
+- id: post_market
+  applies_from: 2026-08-02
+  verify: true
+  verify_note: "Art. 72 and Art. 73 are outside Chapter III Sections 1 to 3. The original general date is 2 August 2026. Confirm they were not moved to the Annex III high-risk date."
+  proposed_change: "If the consolidated text ties post-market monitoring to the delayed high-risk obligations, replace applies_from with 2027-12-02 for Annex III systems."
+- id: high_risk_annex_iii
+  applies_from: 2027-12-02
+  verify: true
+  verify_note: "Regulation (EU) 2026/1744 recital 40 sets Chapter III Sections 1, 2 and 3 to 2 December 2027 for systems that are high-risk under Art. 6(2) and Annex III. Confirm the operative Art. 113 text in CELEX 02024R1689-20260727. One timeline group cannot also express the later Annex I date."
+  proposed_change: "Adopted, not still proposed. The original Art. 113 date for these obligations was 2 August 2026."
+- id: high_risk_annex_i
+  applies_from: 2028-08-02
+  verify: true
+  verify_note: "Regulation (EU) 2026/1744 recital 40 sets Chapter III Sections 1, 2 and 3 to 2 August 2028 for systems that are high-risk under Art. 6(1) and Annex I. The original Art. 113(3)(c) date was 2 August 2027. Confirm the operative article."
+  proposed_change: "Adopted, not still proposed. The original Art. 6(1) application date was 2 August 2027."

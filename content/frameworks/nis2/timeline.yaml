@@ -1,0 +1,5 @@
+# Directive application date. Member State statutes can differ. verify: true.
+- id: nis2_application
+  applies_from: 2024-10-18
+  verify: true
+  verify_note: "Art. 41 of Directive (EU) 2022/2555: Member States adopt transposition measures by 17 October 2024 and apply them from 18 October 2024. Confirm both dates in CELEX 02022L2555-20221227. Do not treat this directive date as the national statute."

@@ -1,0 +1,5 @@
+# Application date. verify: true until checked against Art. 99.
+- id: gdpr_application
+  applies_from: 2018-05-25
+  verify: true
+  verify_note: "Art. 99(2) of Regulation (EU) 2016/679: application from 25 May 2018. Art. 99(1): entry into force on 24 May 2016, the twentieth day after publication in OJ L 119 on 4 May 2016. Confirm Art. 99 in the consolidated text."

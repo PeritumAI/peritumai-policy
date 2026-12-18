@@ -1,0 +1,404 @@
+# Essential and important entity duties. status is draft. Quotes are Directive (EU) 2022/2555.
+# National transposition can differ. https://eur-lex.europa.eu/eli/dir/2022/2555/oj
+- id: nis2:art-2-1
+  ref: "Art. 2(1)"
+  title: Entities in scope from medium size upward
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    1. This Directive applies to public or private entities of a type referred to in Annex I or II which qualify as medium-sized enterprises under Article 2 of the Annex to Recommendation 2003/361/EC, or exceed the ceilings for medium-sized enterprises provided for in paragraph 1 of that Article, and which provide their services or carry out their activities within the Union.
+    Article 3(4) of the Annex to that Recommendation shall not apply for the purposes of this Directive.
+  summary: NIS2 applies to Annex I or II entities in the Union that are at least medium-sized under Recommendation 2003/361/EC, unless a size-independent rule applies.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 2(1)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 2(1). The size test points at Recommendation 2003/361/EC, Annex, Art. 2: check that a medium-sized enterprise still employs fewer than 250 persons and has annual turnover not exceeding EUR 50 million or an annual balance-sheet total not exceeding EUR 43 million. Those figures are not restated in Art. 2(1). Member State transposition may differ."
+
+- id: nis2:art-2-2
+  ref: "Art. 2(2)"
+  title: Entities in scope regardless of size
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. Regardless of their size, this Directive also applies to entities of a type referred to in Annex I or II, where:
+    (a) services are provided by:
+    (i) providers of public electronic communications networks or of publicly available electronic communications services;
+    (ii) trust service providers;
+    (iii) top-level domain name registries and domain name system service providers;
+    (b) the entity is the sole provider in a Member State of a service which is essential for the maintenance of critical societal or economic activities;
+    (c) disruption of the service provided by the entity could have a significant impact on public safety, public security or public health;
+    (d) disruption of the service provided by the entity could induce a significant systemic risk, in particular for sectors where such disruption could have a cross-border impact;
+    (e) the entity is critical because of its specific importance at national or regional level for the particular sector or type of service, or for other interdependent sectors in the Member State;
+    (f) the entity is a public administration entity:
+    (i) of central government as defined by a Member State in accordance with national law; or
+    (ii) at regional level as defined by a Member State in accordance with national law that, following a risk-based assessment, provides services the disruption of which could have a significant impact on critical societal or economic activities.
+  summary: Some Annex I and II entities are in scope whatever their size, including specified communications, trust, DNS, sole-provider, and public-administration cases.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 2(2)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "The point list is not stored. Confirm Art. 2(2) points, including providers of public electronic communications networks or services, trust service providers, TLD name registries, DNS service providers, sole providers of an essential service, systemic-risk and public-safety cases, and public administration. Replace this sentence with the paragraph. National transposition may differ."
+
+- id: nis2:art-3-1
+  ref: "Art. 3(1)"
+  title: Essential entities
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    1. For the purposes of this Directive, the following entities shall be considered to be essential entities:
+    (a) entities of a type referred to in Annex I which exceed the ceilings for medium-sized enterprises provided for in Article 2(1) of the Annex to Recommendation 2003/361/EC;
+    (b) qualified trust service providers and top-level domain name registries as well as DNS service providers, regardless of their size;
+    (c) providers of public electronic communications networks or of publicly available electronic communications services which qualify as medium-sized enterprises under Article 2 of the Annex to Recommendation 2003/361/EC;
+    (d) public administration entities referred to in Article 2(2), point (f)(i);
+    (e) any other entities of a type referred to in Annex I or II that are identified by a Member State as essential entities pursuant to Article 2(2), points (b) to (e);
+    (f) entities identified as critical entities under Directive (EU) 2022/2557, referred to in Article 2(3) of this Directive;
+    (g) if the Member State so provides, entities which that Member State identified before 16 January 2023 as operators of essential services in accordance with Directive (EU) 2016/1148 or national law.
+  summary: Article 3(1) lists which Annex entities are essential entities, including larger Annex I entities and certain trust, DNS, and public-administration entities.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 3(1)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm this is Art. 3(1) and replace the sentence with the paragraph. Check Annex I entities above the medium ceiling, qualified trust service providers, TLD registries, DNS providers, and central-government public administration. Member States also identify entities. Do not treat this directive list as the national list."
+
+- id: nis2:art-3-2
+  ref: "Art. 3(2)"
+  title: Important entities
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. For the purposes of this Directive, entities of a type referred to in Annex I or II which do not qualify as essential entities pursuant to paragraph 1 of this Article shall be considered to be important entities. This includes entities identified by Member States as important entities pursuant to Article 2(2), points (b) to (e).
+  summary: Annex I or II entities that are not essential entities are important entities.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 3(2)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm important entities are Art. 3(2) and that the paragraph is not limited to Annex II. National identification decisions can move an entity."
+
+- id: nis2:annex-i
+  ref: "Annex I"
+  title: Sectors of high criticality
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    ANNEX I
+    SECTORS OF HIGH CRITICALITY
+    Sector Subsector
+    Type of entity
+  summary: Annex I names the highly critical sectors used, with size and type rules, to decide whether an entity is in scope.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Annex I"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm each sector name and point number. Sub-sectors such as electricity, district heating, oil, gas, hydrogen, air, rail, water, and road sit inside the points and are not listed here. Add a sub-sector only after reading the annex table."
+
+- id: nis2:annex-ii
+  ref: "Annex II"
+  title: Other critical sectors
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    ANNEX II
+    OTHER CRITICAL SECTORS
+    Sector Subsector
+    Type of entity
+  summary: Annex II names the other critical sectors used, with size and type rules, to decide whether an entity is in scope.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Annex II"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm each sector name and point number. Manufacturing and digital providers have sub-sectors in the annex table that are not listed here."
+
+- id: nis2:art-20-1
+  ref: "Art. 20(1)"
+  title: Management body approves and oversees cybersecurity measures
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    1. Member States shall ensure that the management bodies of essential and important entities approve the cybersecurity risk-management measures taken by those entities in order to comply with Article 21, oversee its implementation and can be held liable for infringements by the entities of that Article.
+    The application of this paragraph shall be without prejudice to national law as regards the liability rules applicable to public institutions, as well as the liability of public servants and elected or appointed officials.
+  summary: The management body must approve the Article 21 cybersecurity measures, oversee them, and can be held liable for infringements.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 20(1)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 20(1), including management-body liability. Liability is transposed nationally."
+
+- id: nis2:art-20-2
+  ref: "Art. 20(2)"
+  title: Cybersecurity training for the management body
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. Member States shall ensure that the members of the management bodies of essential and important entities are required to follow training, and shall encourage essential and important entities to offer similar training to their employees on a regular basis, in order that they gain sufficient knowledge and skills to enable them to identify risks and assess cybersecurity risk-management practices and their impact on the services provided by the entity.
+  summary: Management-body members must take cybersecurity training, and entities are encouraged to train employees regularly.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 20(2)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 20(2). Employee training in this paragraph is encouraged, while management-body training is required."
+
+- id: nis2:art-21-1
+  ref: "Art. 21(1)"
+  title: Cybersecurity risk-management measures
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    1. Member States shall ensure that essential and important entities take appropriate and proportionate technical, operational and organisational measures to manage the risks posed to the security of network and information systems which those entities use for their operations or for the provision of their services, and to prevent or minimise the impact of incidents on recipients of their services and on other services.
+    Taking into account the state-of-the-art and, where applicable, relevant European and international standards, as well as the cost of implementation, the measures referred to in the first subparagraph shall ensure a level of security of network and information systems appropriate to the risks posed. When assessing the proportionality of those measures, due account shall be taken of the degree of the entity’s exposure to risks, the entity’s size and the likelihood of occurrence of incidents and their severity, including their societal and economic impact.
+  summary: Essential and important entities must take appropriate and proportionate measures to manage network and information system risk and to limit incident impact.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(1)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 21(1). Proportionality is in the paragraph."
+
+- id: nis2:art-21-2-a
+  ref: "Art. 21(2)(a)"
+  title: Policies on risk analysis and information system security
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:
+    (a) policies on risk analysis and information system security;
+  summary: The risk-management measures must include policies on risk analysis and information system security.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(a)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm point (a) is policies on risk analysis and information system security."
+
+- id: nis2:art-21-2-b
+  ref: "Art. 21(2)(b)"
+  title: Incident handling
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:
+    (b) incident handling;
+  summary: The risk-management measures must include incident handling.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(b)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm point (b) is incident handling."
+
+- id: nis2:art-21-2-c
+  ref: "Art. 21(2)(c)"
+  title: Business continuity, backup, disaster recovery and crisis management
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:
+    (c) business continuity, such as backup management and disaster recovery, and crisis management;
+  summary: The risk-management measures must include business continuity, backup and disaster recovery, and crisis management.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(c)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm point (c) wording, including backup management, disaster recovery, and crisis management."
+
+- id: nis2:art-21-2-d
+  ref: "Art. 21(2)(d)"
+  title: Supply chain security
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:
+    (d) supply chain security, including security-related aspects concerning the relationships between each entity and its direct suppliers or service providers;
+  summary: The risk-management measures must include supply-chain security for direct suppliers and service providers.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(d)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Point (d) continues after direct suppliers. Confirm the rest, including product and supplier vulnerability assessment, before adding it."
+
+- id: nis2:art-21-2-e
+  ref: "Art. 21(2)(e)"
+  title: Security in acquisition, development and maintenance
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:
+    (e) security in network and information systems acquisition, development and maintenance, including vulnerability handling and disclosure;
+  summary: The risk-management measures must include security during acquisition, development, and maintenance, including vulnerability handling and disclosure.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(e)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm point (e) includes vulnerability handling and disclosure and does not stop there."
+
+- id: nis2:art-21-2-f
+  ref: "Art. 21(2)(f)"
+  title: Assessing whether the measures work
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:
+    (f) policies and procedures to assess the effectiveness of cybersecurity risk-management measures;
+  summary: The risk-management measures must include policies and procedures to assess whether those measures are effective.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(f)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm point (f)."
+
+- id: nis2:art-21-2-g
+  ref: "Art. 21(2)(g)"
+  title: Basic cyber hygiene and cybersecurity training
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:
+    (g) basic cyber hygiene practices and cybersecurity training;
+  summary: The risk-management measures must include basic cyber hygiene and cybersecurity training.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(g)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm point (g)."
+
+- id: nis2:art-21-2-h
+  ref: "Art. 21(2)(h)"
+  title: Cryptography and encryption
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:
+    (h) policies and procedures regarding the use of cryptography and, where appropriate, encryption;
+  summary: The risk-management measures must include policies on cryptography and, where appropriate, encryption.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(h)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm point (h), including the 'where appropriate' limit on encryption."
+
+- id: nis2:art-21-2-i
+  ref: "Art. 21(2)(i)"
+  title: Human resources security, access control and asset management
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:
+    (i) human resources security, access control policies and asset management;
+  summary: The risk-management measures must include human-resources security, access-control policies, and asset management.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(i)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm point (i)."
+
+- id: nis2:art-21-2-j
+  ref: "Art. 21(2)(j)"
+  title: Multi-factor authentication and secured communications
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    2. The measures referred to in paragraph 1 shall be based on an all-hazards approach that aims to protect network and information systems and the physical environment of those systems from incidents, and shall include at least the following:
+    (j) the use of multi-factor authentication or continuous authentication solutions, secured voice, video and text communications and secured emergency communication systems within the entity, where appropriate.
+  summary: Where appropriate, the measures must include multi-factor or continuous authentication and secured voice, video, text, and emergency communications.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(j)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm point (j) is the last point of Art. 21(2) and that 'where appropriate' qualifies the whole point."
+
+- id: nis2:art-23-1
+  ref: "Art. 23(1)"
+  title: Notify significant incidents
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    1. Each Member State shall ensure that essential and important entities notify, without undue delay, its CSIRT or, where applicable, its competent authority in accordance with paragraph 4 of any incident that has a significant impact on the provision of their services as referred to in paragraph 3 (significant incident). Where appropriate, entities concerned shall notify, without undue delay, the recipients of their services of significant incidents that are likely to adversely affect the provision of those services. Each Member State shall ensure that those entities report, inter alia, any information enabling the CSIRT or, where applicable, the competent authority to determine any cross-border impact of the incident. The mere act of notification shall not subject the notifying entity to increased liability.
+    Where the entities concerned notify the competent authority of a significant incident under the first subparagraph, the Member State shall ensure that that competent authority forwards the notification to the CSIRT upon receipt.
+    In the case of a cross-border or cross-sectoral significant incident, Member States shall ensure that their single points of contact are provided in due time with relevant information notified in accordance with paragraph 4.
+  summary: Essential and important entities must notify the CSIRT or competent authority of a significant incident, and where appropriate notify service recipients.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 23(1)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 23(1) cross-refers to paragraph 3 for what is significant and to paragraph 4 for the notification steps."
+
+- id: nis2:art-23-3
+  ref: "Art. 23(3)"
+  title: When an incident is significant
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    3. An incident shall be considered to be significant if:
+    (a) it has caused or is capable of causing severe operational disruption of the services or financial loss for the entity concerned;
+    (b) it has affected or is capable of affecting other natural or legal persons by causing considerable material or non-material damage.
+  summary: An incident is significant if it causes or can cause severe operational disruption or financial loss, or considerable damage to other persons.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 23(3)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm this is Art. 23(3) and that the two limbs are separate points. Do not add numeric loss thresholds; they are not in this sentence."
+
+- id: nis2:art-23-4
+  ref: "Art. 23(4)"
+  title: Early warning, incident notification and final report
+  # text: official wording from content/sources/nis2 (tools/sync_quotes.py)
+  text: |-
+    4. Member States shall ensure that, for the purpose of notification under paragraph 1, the entities concerned submit to the CSIRT or, where applicable, the competent authority:
+    (a) without undue delay and in any event within 24 hours of becoming aware of the significant incident, an early warning, which, where applicable, shall indicate whether the significant incident is suspected of being caused by unlawful or malicious acts or could have a cross-border impact;
+    (b) without undue delay and in any event within 72 hours of becoming aware of the significant incident, an incident notification, which, where applicable, shall update the information referred to in point (a) and indicate an initial assessment of the significant incident, including its severity and impact, as well as, where available, the indicators of compromise;
+    (c) upon the request of a CSIRT or, where applicable, the competent authority, an intermediate report on relevant status updates;
+    (d) a final report not later than one month after the submission of the incident notification under point (b), including the following:
+    (i) a detailed description of the incident, including its severity and impact;
+    (ii) the type of threat or root cause that is likely to have triggered the incident;
+    (iii) applied and ongoing mitigation measures;
+    (iv) where applicable, the cross-border impact of the incident;
+    (e) in the event of an ongoing incident at the time of the submission of the final report referred to in point (d), Member States shall ensure that entities concerned provide a progress report at that time and a final report within one month of their handling of the incident.
+    By way of derogation from the first subparagraph, point (b), a trust service provider shall, with regard to significant incidents that have an impact on the provision of its trust services, notify the CSIRT or, where applicable, the competent authority, without undue delay and in any event within 24 hours of becoming aware of the significant incident.
+  summary: A significant incident requires an early warning within 24 hours, an incident notification within 72 hours, an intermediate report on request, and a final report within one month.
+  timeline_group: nis2_application
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 23(4)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the 24-hour early warning, the 72-hour incident notification, the on-request intermediate report, and the one-month final report are Art. 23(4)(a) to (d). Confirm what the early warning and the notification must contain, and whether the final report deadline moves if the incident is still ongoing."

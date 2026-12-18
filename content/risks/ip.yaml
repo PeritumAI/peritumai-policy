@@ -1,0 +1,111 @@
+# Intellectual-property scenarios. status is draft. Descriptions are Peritum's own words.
+- id: RSK-IP-01
+  title: Training data for an in-house model is used without the right to do so
+  level: system
+  category: ip
+  description: An in-house model is trained or evaluated on material the organisation has not checked it has the right to use.
+  trigger:
+    fact: system.origin
+    eq: in_house
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.status, eq: production }, impact: +1, reason: The model is already in use }
+  mitigations:
+    - { control: PAI-DAT-20, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-10, reduces: impact, by: 1 }
+    - { control: PAI-DAT-01, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-06, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-06, reduces: impact, by: 1 }
+  frameworks: ["nist-ai-600-1:intellectual-property", "euaia:art-10"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "NIST AI 600-1, July 2024, Intellectual Property", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" }
+    - { type: peritum-analysis, cite: "Peritum analysis of training data used without a recorded right." }
+  status: draft
+- id: RSK-IP-02
+  title: Generated output reproduces a protected work
+  level: system
+  category: ip
+  description: Output the system generates reproduces a protected work closely enough to create a rights dispute.
+  trigger:
+    fact: system.generates_synthetic_content
+    eq: true
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.interacts_with_natural_persons, eq: true }, likelihood: +1, reason: People can ask the system to imitate a specific work }
+  mitigations:
+    - { control: PAI-DEV-21, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-20, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-10, reduces: impact, by: 1 }
+    - { control: PAI-TRN-02, reduces: impact, by: 1 }
+    - { control: PAI-DEV-05, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:intellectual-property", "euaia:art-53"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of generated output that reproduces a protected work." }
+  status: draft
+- id: RSK-IP-03
+  title: A vendor licence does not allow the organisation's use
+  level: system
+  category: ip
+  description: The organisation uses a vendor system in a way the licence or the contract does not allow.
+  trigger:
+    fact: system.origin
+    eq: vendor
+  base: { likelihood: 2, impact: 3 }
+  modifiers:
+    - { when: { fact: system.status, eq: production }, likelihood: +1, reason: The use is already in production }
+  mitigations:
+    - { control: PAI-TPM-03, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-20, reduces: impact, by: 1 }
+    - { control: PAI-TPM-01, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-06, reduces: impact, by: 1 }
+    - { control: PAI-DAT-10, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:intellectual-property", "nist-ai-600-1:value-chain-and-component-integration"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a vendor system used outside its licence." }
+  status: draft
+- id: RSK-IP-04
+  title: Models are adopted before anyone checks the right to use them
+  level: org
+  category: ip
+  description: The organisation adopts models and content without a check that it has the right to use them.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers: []
+  mitigations:
+    - { control: PAI-DAT-20, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-06, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-10, reduces: impact, by: 1 }
+    - { control: PAI-GOV-04, reduces: impact, by: 1 }
+  frameworks: ["nist-ai-600-1:intellectual-property", "euaia:art-53"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of models adopted before a rights check. The EU general-purpose copyright duty is cited only as a reference, not as a finding that this organisation provides a general-purpose model." }
+  status: draft
+- id: RSK-IP-05
+  title: An open-source model is shipped under the wrong licence
+  level: system
+  category: ip
+  description: An open-source model is placed on the market under a licence that does not match the upstream terms.
+  trigger:
+    fact: system.origin
+    eq: open_source
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.role, eq: provider }, impact: +1, reason: The organisation is the one placing the model on the market }
+  mitigations:
+    - { control: PAI-TPM-06, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-20, reduces: impact, by: 1 }
+    - { control: PAI-TPM-05, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-10, reduces: impact, by: 1 }
+    - { control: PAI-DEV-06, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:intellectual-property", "euaia:art-53"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of an open-source model shipped under the wrong licence." }
+  status: draft

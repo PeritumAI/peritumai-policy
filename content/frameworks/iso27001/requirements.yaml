@@ -1,0 +1,969 @@
+# Proprietary standard. Identifier, original title, and original summary only. No standard text.
+- id: iso27001:cl-4.1
+  ref: "Clause 4.1"
+  title: Factors that shape security
+  summary: Identify outside pressures and internal conditions that affect the security management system's results.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 4.1"
+  status: draft
+- id: iso27001:cl-4.2
+  ref: "Clause 4.2"
+  title: Parties with security expectations
+  summary: Identify parties relevant to information security and decide which of their needs the system will address.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 4.2"
+  status: draft
+- id: iso27001:cl-4.3
+  ref: "Clause 4.3"
+  title: Boundary of the security system
+  summary: Define and document which parts of the organisation the information-security management system covers.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 4.3"
+  status: draft
+- id: iso27001:cl-4.4
+  ref: "Clause 4.4"
+  title: Run the security management system
+  summary: Establish, run, maintain, and improve a documented information-security management system and its processes.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 4.4"
+  status: draft
+- id: iso27001:cl-5.1
+  ref: "Clause 5.1"
+  title: Leaders own information security
+  summary: Top management demonstrates commitment by directing, resourcing, and promoting the security programme.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 5.1"
+  status: draft
+- id: iso27001:cl-5.2
+  ref: "Clause 5.2"
+  title: Written security direction
+  summary: Adopt an information-security policy that gives direction and is available as documented information.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 5.2"
+  status: draft
+- id: iso27001:cl-5.3
+  ref: "Clause 5.3"
+  title: Security roles and authority
+  summary: Assign and communicate security responsibilities and authority, including who reports performance.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 5.3"
+  status: draft
+- id: iso27001:cl-6.1.1
+  ref: "Clause 6.1.1"
+  title: Plan for security risk and opportunity
+  summary: Plan actions that address information-security risks and opportunities and fold them into the system.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 6.1.1"
+  status: draft
+- id: iso27001:cl-6.1.2
+  ref: "Clause 6.1.2"
+  title: Assess information-security risk
+  summary: Define and apply a repeatable method to identify, analyse, and evaluate information-security risks.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 6.1.2"
+  status: draft
+- id: iso27001:cl-6.1.3
+  ref: "Clause 6.1.3"
+  title: Treat information-security risk
+  summary: Select treatments for security risks and record which Annex A controls are included or left out.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 6.1.3"
+  status: draft
+- id: iso27001:cl-6.2
+  ref: "Clause 6.2"
+  title: Security objectives
+  summary: Set information-security objectives that align with the policy and plan how they will be achieved.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 6.2"
+  status: draft
+- id: iso27001:cl-6.3
+  ref: "Clause 6.3"
+  title: Plan security-system changes
+  summary: Carry out changes to the security management system in a planned way.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 6.3"
+  status: draft
+- id: iso27001:cl-7.1
+  ref: "Clause 7.1"
+  title: Resources for security
+  summary: Provide the resources needed to establish, run, and improve the security management system.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 7.1"
+  status: draft
+- id: iso27001:cl-7.2
+  ref: "Clause 7.2"
+  title: Competent security people
+  summary: Ensure people whose work affects information security are competent, and close gaps that appear.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 7.2"
+  status: draft
+- id: iso27001:cl-7.3
+  ref: "Clause 7.3"
+  title: Security awareness
+  summary: Make people aware of the security policy, their part in it, and the consequences of ignoring it.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 7.3"
+  status: draft
+- id: iso27001:cl-7.4
+  ref: "Clause 7.4"
+  title: Security communication
+  summary: Decide what is communicated about the security system, to whom, when, and by what means.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 7.4"
+  status: draft
+- id: iso27001:cl-7.5.1
+  ref: "Clause 7.5.1"
+  title: Security documented information
+  summary: Include the documented information the standard requires and whatever else the system needs to work.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 7.5.1"
+  status: draft
+- id: iso27001:cl-7.5.2
+  ref: "Clause 7.5.2"
+  title: Creating security documents
+  summary: Identify and approve documented information when it is created or updated.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 7.5.2"
+  status: draft
+- id: iso27001:cl-7.5.3
+  ref: "Clause 7.5.3"
+  title: Controlling security documents
+  summary: Control documented information so the right version is available and protected.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 7.5.3"
+  status: draft
+- id: iso27001:cl-8.1
+  ref: "Clause 8.1"
+  title: Run security operations
+  summary: Plan and control the processes needed to meet security requirements, including outsourced processes.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 8.1"
+  status: draft
+- id: iso27001:cl-9.1
+  ref: "Clause 9.1"
+  title: Measure security performance
+  summary: Monitor and measure the security management system and evaluate whether it is effective.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 9.1"
+  status: draft
+- id: iso27001:cl-9.2.1
+  ref: "Clause 9.2.1"
+  title: Internal security audits
+  summary: Conduct internal audits at planned intervals to test conformity and effectiveness.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 9.2.1"
+  status: draft
+- id: iso27001:cl-9.2.2
+  ref: "Clause 9.2.2"
+  title: Security audit programme
+  summary: Plan and maintain an audit programme covering frequency, methods, responsibilities, and results.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 9.2.2"
+  status: draft
+- id: iso27001:cl-9.3.1
+  ref: "Clause 9.3.1"
+  title: Management reviews security
+  summary: Top management reviews the security management system at planned intervals.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 9.3.1"
+  status: draft
+- id: iso27001:cl-9.3.2
+  ref: "Clause 9.3.2"
+  title: Inputs to the security review
+  summary: Feed the review with audit results, performance, stakeholder feedback, risks, and opportunities.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 9.3.2"
+  status: draft
+- id: iso27001:cl-9.3.3
+  ref: "Clause 9.3.3"
+  title: Results of the security review
+  summary: Record review decisions on improvement opportunities and any changes or resource needs.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 9.3.3"
+  status: draft
+- id: iso27001:cl-10.1
+  ref: "Clause 10.1"
+  title: Continual security improvement
+  summary: Continually improve the suitability, adequacy, and effectiveness of the security management system.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 10.1"
+  status: draft
+- id: iso27001:cl-10.2
+  ref: "Clause 10.2"
+  title: Security nonconformity and correction
+  summary: Deal with security nonconformities, remove their causes, and confirm the correction worked.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Clause 10.2"
+  status: draft
+- id: iso27001:A.5.1
+  ref: A.5.1
+  title: Security rules approved by management
+  summary: Define, approve, and publish information-security rules, then review them so they stay fit for purpose.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.1"
+  status: draft
+- id: iso27001:A.5.2
+  ref: A.5.2
+  title: Security duties are assigned
+  summary: Assign information-security responsibilities and tell people what they are expected to do.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.2"
+  status: draft
+- id: iso27001:A.5.3
+  ref: A.5.3
+  title: Separate conflicting duties
+  summary: Separate duties that would let one person both create and hide a security failure.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.3"
+  status: draft
+- id: iso27001:A.5.4
+  ref: A.5.4
+  title: Managers enforce security
+  summary: Require managers to make sure their teams follow the information-security rules.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.4"
+  status: draft
+- id: iso27001:A.5.5
+  ref: A.5.5
+  title: Links to authorities
+  summary: Keep contacts with relevant authorities so the organisation can reach them when security matters arise.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.5"
+  status: draft
+- id: iso27001:A.5.6
+  ref: A.5.6
+  title: Links to specialist groups
+  summary: Keep contacts with specialist groups that share useful security knowledge.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.6"
+  status: draft
+- id: iso27001:A.5.7
+  ref: A.5.7
+  title: Use threat information
+  summary: Collect and analyse information about information-security threats and act on what is relevant.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.7"
+  status: draft
+- id: iso27001:A.5.8
+  ref: A.5.8
+  title: Security inside projects
+  summary: Address information security in project management, whatever the project is about.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.8"
+  status: draft
+- id: iso27001:A.5.9
+  ref: A.5.9
+  title: List information assets
+  summary: Identify information and related assets, record them, and name an owner for each.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.9"
+  status: draft
+- id: iso27001:A.5.10
+  ref: A.5.10
+  title: Rules for using assets
+  summary: Set and communicate rules for acceptable use of information and associated assets.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.10"
+  status: draft
+- id: iso27001:A.5.11
+  ref: A.5.11
+  title: Return assets when people leave
+  summary: Make sure assets are returned when employment, a contract, or an agreement ends.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.11"
+  status: draft
+- id: iso27001:A.5.12
+  ref: A.5.12
+  title: Classify information
+  summary: Classify information according to the organisation's needs for confidentiality, integrity, and availability.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.12"
+  status: draft
+- id: iso27001:A.5.13
+  ref: A.5.13
+  title: Label information
+  summary: Label information in line with the classification scheme the organisation adopts.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.13"
+  status: draft
+- id: iso27001:A.5.14
+  ref: A.5.14
+  title: Transfer information safely
+  summary: Apply rules so information stays protected when it moves inside or outside the organisation.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.14"
+  status: draft
+- id: iso27001:A.5.15
+  ref: A.5.15
+  title: Control who can access what
+  summary: Limit access to information and assets according to business and security requirements.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.15"
+  status: draft
+- id: iso27001:A.5.16
+  ref: A.5.16
+  title: Manage identities
+  summary: Manage the full life of identities used to access the organisation's information.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.16"
+  status: draft
+- id: iso27001:A.5.17
+  ref: A.5.17
+  title: Protect authentication secrets
+  summary: Control how authentication information is allocated, kept secret, and changed.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.17"
+  status: draft
+- id: iso27001:A.5.18
+  ref: A.5.18
+  title: Grant and review access
+  summary: Provision, review, and remove access rights so they match current roles.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.18"
+  status: draft
+- id: iso27001:A.5.19
+  ref: A.5.19
+  title: Security with suppliers
+  summary: Define how information security is managed in relationships with suppliers.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.19"
+  status: draft
+- id: iso27001:A.5.20
+  ref: A.5.20
+  title: Security terms in supplier contracts
+  summary: Put relevant information-security requirements into agreements with suppliers.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.20"
+  status: draft
+- id: iso27001:A.5.21
+  ref: A.5.21
+  title: Security along the ICT supply chain
+  summary: Address information-security risks in the ICT products and services supply chain.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.21"
+  status: draft
+- id: iso27001:A.5.22
+  ref: A.5.22
+  title: Watch supplier services
+  summary: Monitor, review, and manage changes to supplier services that affect information security.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.22"
+  status: draft
+- id: iso27001:A.5.23
+  ref: A.5.23
+  title: Security when using cloud
+  summary: Set security requirements for acquiring, using, and leaving cloud services.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.23"
+  status: draft
+- id: iso27001:A.5.24
+  ref: A.5.24
+  title: Prepare for security incidents
+  summary: Plan and prepare how information-security incidents will be managed.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.24"
+  status: draft
+- id: iso27001:A.5.25
+  ref: A.5.25
+  title: Judge security events
+  summary: Assess information-security events and decide whether each one is an incident.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.25"
+  status: draft
+- id: iso27001:A.5.26
+  ref: A.5.26
+  title: Respond to security incidents
+  summary: Respond to information-security incidents according to documented procedures.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.26"
+  status: draft
+- id: iso27001:A.5.27
+  ref: A.5.27
+  title: Learn from security incidents
+  summary: Use knowledge from incidents to reduce the chance or impact of repeats.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.27"
+  status: draft
+- id: iso27001:A.5.28
+  ref: A.5.28
+  title: Collect evidence
+  summary: Set procedures to identify, collect, and preserve evidence related to security events.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.28"
+  status: draft
+- id: iso27001:A.5.29
+  ref: A.5.29
+  title: Security during disruption
+  summary: Plan how information security is maintained when the organisation is disrupted.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.29"
+  status: draft
+- id: iso27001:A.5.30
+  ref: A.5.30
+  title: ICT ready for continuity
+  summary: Plan, implement, and test ICT readiness so continuity requirements can be met.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.30"
+  status: draft
+- id: iso27001:A.5.31
+  ref: A.5.31
+  title: Meet legal and contractual duties
+  summary: Identify and meet legal, statutory, regulatory, and contractual requirements relevant to security.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.31"
+  status: draft
+- id: iso27001:A.5.32
+  ref: A.5.32
+  title: Respect intellectual property
+  summary: Put procedures in place that protect intellectual property rights.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.32"
+  status: draft
+- id: iso27001:A.5.33
+  ref: A.5.33
+  title: Protect records
+  summary: Protect records from loss, unauthorised access, and unauthorised change.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.33"
+  status: draft
+- id: iso27001:A.5.34
+  ref: A.5.34
+  title: Protect personal data
+  summary: Identify and meet requirements for privacy and protection of personal information.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.34"
+  status: draft
+- id: iso27001:A.5.35
+  ref: A.5.35
+  title: Independent security review
+  summary: Review the organisation's approach to information security independently at planned intervals.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.35"
+  status: draft
+- id: iso27001:A.5.36
+  ref: A.5.36
+  title: Comply with security rules
+  summary: Check regularly that security policies, rules, and standards are being followed.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.36"
+  status: draft
+- id: iso27001:A.5.37
+  ref: A.5.37
+  title: Document how operations run
+  summary: Document operating procedures and make them available to the people who need them.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.5.37"
+  status: draft
+- id: iso27001:A.6.1
+  ref: A.6.1
+  title: Screen people before access
+  summary: Carry out background checks on candidates before they join, scaled to the role and the law.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.6.1"
+  status: draft
+- id: iso27001:A.6.2
+  ref: A.6.2
+  title: Security duties in contracts
+  summary: State information-security responsibilities in employment and contractor terms.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.6.2"
+  status: draft
+- id: iso27001:A.6.3
+  ref: A.6.3
+  title: Security awareness and training
+  summary: Give personnel awareness, education, and training suited to their security responsibilities.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.6.3"
+  status: draft
+- id: iso27001:A.6.4
+  ref: A.6.4
+  title: Discipline for security breaches
+  summary: Run a formal process when people violate information-security rules.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.6.4"
+  status: draft
+- id: iso27001:A.6.5
+  ref: A.6.5
+  title: Duties after someone leaves
+  summary: Define security responsibilities that continue after employment or a role change ends.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.6.5"
+  status: draft
+- id: iso27001:A.6.6
+  ref: A.6.6
+  title: Confidentiality agreements
+  summary: Require confidentiality or non-disclosure agreements where people will see sensitive information.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.6.6"
+  status: draft
+- id: iso27001:A.6.7
+  ref: A.6.7
+  title: Security for remote work
+  summary: Set security measures for people who work away from the organisation's sites.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.6.7"
+  status: draft
+- id: iso27001:A.6.8
+  ref: A.6.8
+  title: People report security events
+  summary: Require personnel to report observed or suspected information-security events promptly.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.6.8"
+  status: draft
+- id: iso27001:A.7.1
+  ref: A.7.1
+  title: Physical boundaries
+  summary: Define security perimeters that protect areas holding sensitive information or equipment.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.1"
+  status: draft
+- id: iso27001:A.7.2
+  ref: A.7.2
+  title: Control physical entry
+  summary: Protect secure areas with entry controls so only authorised people get in.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.2"
+  status: draft
+- id: iso27001:A.7.3
+  ref: A.7.3
+  title: Secure rooms and offices
+  summary: Design and apply physical security for offices, rooms, and facilities.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.3"
+  status: draft
+- id: iso27001:A.7.4
+  ref: A.7.4
+  title: Watch premises for intrusion
+  summary: Monitor premises so unauthorised physical access can be detected.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.4"
+  status: draft
+- id: iso27001:A.7.5
+  ref: A.7.5
+  title: Guard against physical threats
+  summary: Protect against physical and environmental threats such as fire, flood, and similar hazards.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.5"
+  status: draft
+- id: iso27001:A.7.6
+  ref: A.7.6
+  title: Rules inside secure areas
+  summary: Define how people work inside secure areas so information stays protected.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.6"
+  status: draft
+- id: iso27001:A.7.7
+  ref: A.7.7
+  title: Clear desk and clear screen
+  summary: Require clear desks and locked screens for information and assets left unattended.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.7"
+  status: draft
+- id: iso27001:A.7.8
+  ref: A.7.8
+  title: Place and protect equipment
+  summary: Site and protect equipment so environmental and unauthorised-access risks are reduced.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.8"
+  status: draft
+- id: iso27001:A.7.9
+  ref: A.7.9
+  title: Assets away from the site
+  summary: Protect assets taken off the organisation's premises.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.9"
+  status: draft
+- id: iso27001:A.7.10
+  ref: A.7.10
+  title: Manage storage media
+  summary: Manage storage media through its life, including transfer and disposal.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.10"
+  status: draft
+- id: iso27001:A.7.11
+  ref: A.7.11
+  title: Supporting utilities
+  summary: Protect equipment from failures of power and other supporting utilities.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.11"
+  status: draft
+- id: iso27001:A.7.12
+  ref: A.7.12
+  title: Protect cabling
+  summary: Protect power and network cables from interception, damage, and interference.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.12"
+  status: draft
+- id: iso27001:A.7.13
+  ref: A.7.13
+  title: Maintain equipment
+  summary: Maintain equipment so it stays available and its security properties are preserved.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.13"
+  status: draft
+- id: iso27001:A.7.14
+  ref: A.7.14
+  title: Dispose of equipment securely
+  summary: Verify that sensitive data is removed before equipment is reused or discarded.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.7.14"
+  status: draft
+- id: iso27001:A.8.1
+  ref: A.8.1
+  title: Protect user devices
+  summary: Protect information on user endpoint devices with rules and technical measures.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.1"
+  status: draft
+- id: iso27001:A.8.2
+  ref: A.8.2
+  title: Limit privileged access
+  summary: Restrict and manage privileged access rights so they are granted only when justified.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.2"
+  status: draft
+- id: iso27001:A.8.3
+  ref: A.8.3
+  title: Restrict access to information
+  summary: Restrict access to information and system functions according to the access rules.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.3"
+  status: draft
+- id: iso27001:A.8.4
+  ref: A.8.4
+  title: Control access to source code
+  summary: Manage read and write access to source code and development tools.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.4"
+  status: draft
+- id: iso27001:A.8.5
+  ref: A.8.5
+  title: Authenticate users securely
+  summary: Use secure authentication techniques matched to the sensitivity of the access.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.5"
+  status: draft
+- id: iso27001:A.8.6
+  ref: A.8.6
+  title: Manage capacity
+  summary: Monitor and adjust capacity so systems meet current and expected demand.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.6"
+  status: draft
+- id: iso27001:A.8.7
+  ref: A.8.7
+  title: Protect against malware
+  summary: Protect against malware with prevention, detection, and recovery measures.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.7"
+  status: draft
+- id: iso27001:A.8.8
+  ref: A.8.8
+  title: Handle technical weaknesses
+  summary: Obtain information about technical vulnerabilities and act on those that matter.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.8"
+  status: draft
+- id: iso27001:A.8.9
+  ref: A.8.9
+  title: Manage configurations
+  summary: Establish, document, and control security configurations of hardware and software.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.9"
+  status: draft
+- id: iso27001:A.8.10
+  ref: A.8.10
+  title: Delete information when due
+  summary: Delete information when it is no longer required, so it cannot be recovered improperly.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.10"
+  status: draft
+- id: iso27001:A.8.11
+  ref: A.8.11
+  title: Mask sensitive values
+  summary: Use data masking where needed so sensitive values are not exposed in full.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.11"
+  status: draft
+- id: iso27001:A.8.12
+  ref: A.8.12
+  title: Prevent data leakage
+  summary: Apply measures that detect and reduce unauthorised leakage of information.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.12"
+  status: draft
+- id: iso27001:A.8.13
+  ref: A.8.13
+  title: Back up information
+  summary: Keep backup copies of information, software, and systems, and test that they restore.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.13"
+  status: draft
+- id: iso27001:A.8.14
+  ref: A.8.14
+  title: Redundant processing facilities
+  summary: Provide enough redundancy for processing facilities to meet availability requirements.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.14"
+  status: draft
+- id: iso27001:A.8.15
+  ref: A.8.15
+  title: Produce logs
+  summary: Produce, store, and protect logs that record relevant system and user activity.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.15"
+  status: draft
+- id: iso27001:A.8.16
+  ref: A.8.16
+  title: Monitor for anomalies
+  summary: Monitor networks, systems, and applications for anomalous behaviour and act on it.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.16"
+  status: draft
+- id: iso27001:A.8.17
+  ref: A.8.17
+  title: Synchronise clocks
+  summary: Synchronise clocks of relevant systems to a trusted time source.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.17"
+  status: draft
+- id: iso27001:A.8.18
+  ref: A.8.18
+  title: Control utility programs
+  summary: Restrict utility programs that can override system and application controls.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.18"
+  status: draft
+- id: iso27001:A.8.19
+  ref: A.8.19
+  title: Control software installation
+  summary: Control installation of software on operational systems so unauthorised software is blocked.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.19"
+  status: draft
+- id: iso27001:A.8.20
+  ref: A.8.20
+  title: Secure the networks
+  summary: Secure and manage networks so the systems and applications they carry stay protected.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.20"
+  status: draft
+- id: iso27001:A.8.21
+  ref: A.8.21
+  title: Security of network services
+  summary: Identify and include security requirements in network services, including those from suppliers.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.21"
+  status: draft
+- id: iso27001:A.8.22
+  ref: A.8.22
+  title: Separate networks
+  summary: Separate groups of services, users, and systems on networks where the risk requires it.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.22"
+  status: draft
+- id: iso27001:A.8.23
+  ref: A.8.23
+  title: Filter web access
+  summary: Manage access to external websites so exposure to malicious content is reduced.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.23"
+  status: draft
+- id: iso27001:A.8.24
+  ref: A.8.24
+  title: Use cryptography properly
+  summary: Define and apply rules for cryptography, including how keys are managed.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.24"
+  status: draft
+- id: iso27001:A.8.25
+  ref: A.8.25
+  title: Secure development life cycle
+  summary: Apply rules for secure development to software and systems the organisation builds.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.25"
+  status: draft
+- id: iso27001:A.8.26
+  ref: A.8.26
+  title: Security requirements for applications
+  summary: Identify and specify information-security requirements when developing or acquiring applications.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.26"
+  status: draft
+- id: iso27001:A.8.27
+  ref: A.8.27
+  title: Secure architecture principles
+  summary: Establish and apply principles for engineering systems so they are secure by design.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.27"
+  status: draft
+- id: iso27001:A.8.28
+  ref: A.8.28
+  title: Secure coding practice
+  summary: Apply secure-coding principles to software development so common weaknesses are avoided.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.28"
+  status: draft
+- id: iso27001:A.8.29
+  ref: A.8.29
+  title: Security testing
+  summary: Define and carry out security testing during development and before acceptance.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.29"
+  status: draft
+- id: iso27001:A.8.30
+  ref: A.8.30
+  title: Outsourced development
+  summary: Direct, monitor, and review development that is outsourced to other parties.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.30"
+  status: draft
+- id: iso27001:A.8.31
+  ref: A.8.31
+  title: Separate dev, test, and live
+  summary: Separate development, test, and production environments so changes do not hit live systems unchecked.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.31"
+  status: draft
+- id: iso27001:A.8.32
+  ref: A.8.32
+  title: Manage changes
+  summary: Control changes to systems and processing facilities so security is considered before they go live.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.32"
+  status: draft
+- id: iso27001:A.8.33
+  ref: A.8.33
+  title: Protect test data
+  summary: Select, protect, and manage test information so it does not expose sensitive data.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.33"
+  status: draft
+- id: iso27001:A.8.34
+  ref: A.8.34
+  title: Protect systems during audits
+  summary: Plan audit tests on operational systems so the tests themselves do not cause harm.
+  sources:
+    - type: official
+      cite: "ISO/IEC 27001:2022, Annex A.8.34"
+  status: draft

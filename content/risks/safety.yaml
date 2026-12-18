@@ -1,0 +1,113 @@
+# Safety scenarios. status is draft.
+- id: RSK-SAF-01
+  title: A safety component in a regulated product fails
+  level: system
+  category: safety
+  description: An AI safety component in a regulated product no longer performs the safety function the product relies on.
+  trigger:
+    all:
+      - { fact: system.safety_component, eq: true }
+      - { fact: system.annex_i_product, ne: none }
+  base: { likelihood: 2, impact: 5 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: Nobody can stop the product when the safety function fails }
+  mitigations:
+    - { control: PAI-DEV-05, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-06, reduces: impact, by: 1 }
+    - { control: PAI-RSK-04, reduces: impact, by: 1 }
+    - { control: PAI-INC-06, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-03, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-6-1", "euaia:art-15", "nist-ai-rmf:MEASURE-2.6"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a failed safety component in a regulated product." }
+  status: draft
+- id: RSK-SAF-02
+  title: A generative system helps produce dangerous or violent content
+  level: system
+  category: safety
+  description: The system makes it easier to produce content that recommends violence, self-harm, or another dangerous act.
+  trigger:
+    fact: system.generates_synthetic_content
+    eq: true
+  base: { likelihood: 2, impact: 5 }
+  modifiers:
+    - { when: { fact: system.interacts_with_natural_persons, eq: true }, likelihood: +1, reason: People can ask for the content directly }
+  mitigations:
+    - { control: PAI-DEV-21, reduces: likelihood, by: 1 }
+    - { control: PAI-MON-08, reduces: impact, by: 1 }
+    - { control: PAI-DEV-05, reduces: likelihood, by: 1 }
+    - { control: PAI-INC-06, reduces: impact, by: 1 }
+    - { control: PAI-RSK-04, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:dangerous-violent-or-hateful-content", "nist-ai-600-1:cbrn-information-or-capabilities", "oecd-ai:1.4"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "NIST AI 600-1, July 2024, Dangerous, Violent, or Hateful Content", url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf" }
+    - { type: peritum-analysis, cite: "Peritum analysis of a generative system used to produce dangerous content." }
+  status: draft
+- id: RSK-SAF-04
+  title: An AI system that runs critical infrastructure fails unsafe
+  level: system
+  category: safety
+  description: A system used on critical infrastructure fails in a way that puts the service, and the people who depend on it, at risk.
+  trigger:
+    fact: system.annex_iii
+    contains: critical_infrastructure
+  base: { likelihood: 2, impact: 5 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: No person can intervene when the system fails }
+  mitigations:
+    - { control: PAI-RES-03, reduces: impact, by: 1 }
+    - { control: PAI-MON-08, reduces: likelihood, by: 1 }
+    - { control: PAI-RES-01, reduces: likelihood, by: 1 }
+    - { control: PAI-INC-01, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-04, reduces: impact, by: 1 }
+  frameworks: ["euaia:art-6-2", "euaia:art-15", "nist-csf-2:ID.RA-05"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of an unsafe failure in critical infrastructure." }
+  status: draft
+- id: RSK-SAF-05
+  title: There is no way to stop a system that is causing harm
+  level: org
+  category: safety
+  description: The organisation uses AI and has no practised way to stop a system that is harming people.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: org.public_body, eq: true }, impact: +1, reason: A public body may not be free to withdraw a service quickly }
+  mitigations:
+    - { control: PAI-MON-08, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-05, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-03, reduces: likelihood, by: 1 }
+    - { control: PAI-INC-06, reduces: impact, by: 1 }
+    - { control: PAI-RSK-04, reduces: likelihood, by: 1 }
+  frameworks: ["oecd-ai:1.4", "euaia:art-9", "nist-ai-rmf:MANAGE-2.4"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a missing way to stop a system that is causing harm." }
+  status: draft
+- id: RSK-SAF-06
+  title: A healthcare system gives advice without a clinical check
+  level: system
+  category: safety
+  description: A system used in healthcare gives advice that can affect a patient and no clinician checks it first.
+  trigger:
+    fact: system.context
+    contains: healthcare
+  base: { likelihood: 3, impact: 5 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: No clinician reviews the advice }
+  mitigations:
+    - { control: PAI-OVS-02, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-04, reduces: impact, by: 1 }
+    - { control: PAI-OVS-01, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-04, reduces: likelihood, by: 1 }
+    - { control: PAI-INC-08, reduces: impact, by: 1 }
+  frameworks: ["euaia:art-6-2", "nist-ai-rmf:MAP-1.1", "oecd-ai:1.4"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of healthcare advice given without a clinical check." }
+  status: draft

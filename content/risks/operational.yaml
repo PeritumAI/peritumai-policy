@@ -1,0 +1,137 @@
+# Operational scenarios. status is draft.
+- id: RSK-OPS-01
+  title: AI systems in use are missing from the inventory
+  level: org
+  category: operational
+  description: The organisation uses AI and cannot show a complete inventory of the systems in use or in development.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.employees, gte: 250 }, likelihood: +1, reason: A larger organisation is more likely to miss a system }
+  mitigations:
+    - { control: PAI-INV-01, reduces: likelihood, by: 1 }
+    - { control: PAI-INV-05, reduces: likelihood, by: 1 }
+    - { control: PAI-INV-04, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-01, reduces: impact, by: 1 }
+    - { control: PAI-TPM-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-csf-2:ID.AM-01", "iso42001:A.4.2", "euaia:art-49"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of AI systems missing from the inventory." }
+  status: draft
+- id: RSK-OPS-02
+  title: Operators are not trained for the system they run
+  level: org
+  category: operational
+  description: People who operate AI systems have not been trained for that system before they start.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.established_in_eu, eq: true }, impact: +1, reason: The literacy duty applies to this organisation's providers and deployers in the EU }
+  mitigations:
+    - { control: PAI-LIT-02, reduces: likelihood, by: 1 }
+    - { control: PAI-LIT-04, reduces: impact, by: 1 }
+    - { control: PAI-LIT-01, reduces: likelihood, by: 1 }
+    - { control: PAI-LIT-05, reduces: impact, by: 1 }
+    - { control: PAI-OVS-04, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-4", "nist-ai-rmf:GOVERN-2.2", "iso42001:cl-7.2"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 4", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of operators who are not trained for the system they run." }
+  status: draft
+- id: RSK-OPS-03
+  title: A consequential system has no manual path when it is down
+  level: system
+  category: operational
+  description: A production system that affects people's outcomes has no written way to continue the work when it is down.
+  trigger:
+    all:
+      - { fact: system.status, eq: production }
+      - { fact: system.decision_impact, in: [significant, consequential] }
+  base: { likelihood: 2, impact: 4 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: There is no person already in the loop who can take over }
+  mitigations:
+    - { control: PAI-RES-03, reduces: impact, by: 1 }
+    - { control: PAI-OVS-02, reduces: likelihood, by: 1 }
+    - { control: PAI-RES-01, reduces: likelihood, by: 1 }
+    - { control: PAI-RES-02, reduces: impact, by: 1 }
+    - { control: PAI-OVS-03, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-15", "nist-csf-2:RC.RP-01", "iso27001:A.5.29"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a consequential system with no manual path." }
+  status: draft
+- id: RSK-OPS-04
+  title: The continuity plan does not cover AI services people rely on
+  level: org
+  category: operational
+  description: The continuity plan names business services and leaves out the AI systems those services now depend on.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.employees, gte: 250 }, impact: +1, reason: More of the operation is likely to depend on the systems }
+  mitigations:
+    - { control: PAI-RES-01, reduces: likelihood, by: 1 }
+    - { control: PAI-RES-02, reduces: impact, by: 1 }
+    - { control: PAI-RES-04, reduces: likelihood, by: 1 }
+    - { control: PAI-RES-03, reduces: impact, by: 1 }
+    - { control: PAI-INV-01, reduces: likelihood, by: 1 }
+  frameworks: ["iso27001:A.5.30", "nist-csf-2:RC.RP-01", "dora:art-11"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a continuity plan that omits AI services. DORA Art. 11 is a reference for ICT response and recovery, not a finding that this organisation is a financial entity." }
+  status: draft
+- id: RSK-OPS-05
+  title: Work stops when a vendor assistant used by staff is unavailable
+  level: system
+  category: operational
+  description: Staff depend on a vendor assistant for day-to-day work and have no fallback when it is unavailable.
+  trigger:
+    all:
+      - { fact: system.origin, eq: vendor }
+      - { fact: system.affected_persons, contains: employees }
+      - { fact: system.interacts_with_natural_persons, eq: false }
+  base: { likelihood: 3, impact: 2 }
+  modifiers:
+    - { when: { fact: system.status, eq: production }, likelihood: +1, reason: The assistant is already part of daily work }
+  mitigations:
+    - { control: PAI-RES-03, reduces: impact, by: 1 }
+    - { control: PAI-TPM-08, reduces: likelihood, by: 1 }
+    - { control: PAI-RES-01, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-07, reduces: impact, by: 1 }
+    - { control: PAI-RES-05, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:value-chain-and-component-integration", "iso27001:A.5.30"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of work stopping when a vendor assistant is unavailable." }
+  status: draft
+- id: RSK-OPS-06
+  title: Executives are not briefed on the AI duties they own
+  level: org
+  category: operational
+  description: The executive owner is named and has not been briefed on the AI duties attached to that role.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.public_body, eq: true }, impact: +1, reason: A public body has additional duties its executives must know }
+  mitigations:
+    - { control: PAI-LIT-06, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-02, reduces: impact, by: 1 }
+    - { control: PAI-GOV-01, reduces: likelihood, by: 1 }
+    - { control: PAI-LIT-01, reduces: impact, by: 1 }
+    - { control: PAI-GOV-08, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-4", "nist-ai-rmf:GOVERN-2.3", "oecd-ai:1.5"]
+  owner_role: executive_owner
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of executives who have not been briefed on the AI duties they own." }
+  status: draft

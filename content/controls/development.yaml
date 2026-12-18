@@ -1,0 +1,250 @@
+# development controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-DEV-01
+  title: "Define the AI lifecycle"
+  objective: "The organisation writes the stages from idea to retirement for an AI system, and who may move a system from one stage to the next."
+  domain: development
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the lifecycle description. Confirm it covers design, build, test, release, operation, and retirement, and names who approves each move."
+  evidence: [EV-DEV-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+  status: draft
+- id: PAI-DEV-02
+  title: "Write the intended purpose before build"
+  objective: "Build does not start until the intended purpose, the users, and the known limits are written down."
+  domain: development
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three systems that are in build or later. Confirm a purpose statement exists and is dated before the first build record."
+  evidence: [EV-DEV-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MAP function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-DEV-03
+  title: "Review changes that alter the intended purpose"
+  objective: "A change that alters the intended purpose is reviewed as a new use, not as a routine fix."
+  domain: development
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two purpose changes. Confirm they were reviewed as a new use, with a new risk check, before release."
+  evidence: [EV-DEV-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MAP function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-DEV-04
+  title: "Test accuracy against the stated purpose"
+  objective: "Before release, accuracy is measured against the intended purpose and the result is recorded with the metric and the data used."
+  domain: development
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three released systems. Confirm a pre-release accuracy result names the metric, the data, and the date."
+  evidence: [EV-DEV-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MEASURE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-DEV-05
+  title: "Test behaviour under foreseeable misuse"
+  objective: "Before release, the team tests how the system behaves under misuse that the purpose statement says is foreseeable, and records the result."
+  domain: development
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three released systems. Confirm a misuse test exists and that failures were either fixed or accepted in writing."
+  evidence: [EV-DEV-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-DEV-06
+  title: "Keep technical documentation for systems placed on the market"
+  objective: "A system placed on the market has technical documentation that describes its purpose, its limits, and how it was tested."
+  domain: development
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two systems placed on the market. Confirm the technical documentation covers purpose, limits, and testing, and that it matches the released version."
+  evidence: [EV-DEV-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 11"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-DEV-07
+  title: "Version models and record what changed"
+  objective: "Each model release has a version identifier and a note of what changed from the previous version."
+  domain: development
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three releases. Confirm each has a version identifier and a change note, and that the live system runs the version it claims."
+  evidence: [EV-DEV-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 11"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-DEV-08
+  title: "Have a person review evaluation results before production"
+  objective: "A person other than the only author of the test reviews the evaluation results before the system is approved for production."
+  domain: development
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three production approvals. Confirm a reviewer who did not solely author the tests signed the evaluation results."
+  evidence: [EV-DEV-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MEASURE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-DEV-09
+  title: "Protect the path from build to release"
+  objective: "Only authorised people can change the build or promote a model to production, and those actions are logged."
+  domain: development
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Inspect the release path for one production model. Confirm promotion requires authorisation and that the last promotion is logged."
+  evidence: [EV-DEV-09]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-DEV-10
+  title: "Log design decisions that affect risk"
+  objective: "Design choices that change risk, such as a metric, a data exclusion, or a human-review point, are written down with the reason."
+  domain: development
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three design choices that the risk assessment relies on. Confirm each has a written reason and a date."
+  evidence: [EV-DEV-10]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 11"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MAP function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+# Added in M5b. IDs 20-39 are reserved for that milestone.
+- id: PAI-DEV-20
+  title: "Decommission an AI system without raising risk"
+  objective: "Retiring an AI system includes a written plan for data, access, downstream users, and the model, so shutdown does not leave an unowned risk."
+  domain: development
+  type: corrective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two systems marked retired. Confirm a decommission record names what happened to the model, the data, access, and anyone still depending on the output."
+  evidence: [EV-DEV-20]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN 1.7"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+  status: draft
+- id: PAI-DEV-21
+  title: "Screen generative systems for dangerous, illegal, or abusive output"
+  objective: "Before a generative system is released, the organisation tests whether it will produce chemical, biological, radiological, or nuclear weapon assistance, violent or hateful instructions, or illegal sexual images, and records the block or the rejection."
+  domain: development
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "For each generative system in production, read the latest screen. Confirm it covers weapon assistance, violent or hateful content, and illegal sexual imagery, and that a failure blocks release."
+  evidence: [EV-DEV-21]
+  sources:
+    - type: official
+      cite: "NIST AI 600-1, July 2024, Section 2"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-DEV-22
+  title: "Protect people who take part in AI evaluations"
+  objective: "An evaluation that uses people follows the applicable human-subject rules, and the people included are representative of the intended users."
+  domain: development
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample evaluations that used people. Confirm consent or another recorded lawful basis, and that the write-up says who was included and who was not."
+  evidence: [EV-DEV-22]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MEASURE 2.2"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-DEV-23
+  title: "Evaluate fairness and bias before release"
+  objective: "Before release, the organisation evaluates whether the system treats groups differently in a way that matters for its purpose, and keeps the metric, the groups, and the result."
+  domain: development
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three production systems. Confirm a bias evaluation predates release and names the metric, the groups compared, and the result."
+  evidence: [EV-DEV-23]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MEASURE 2.11"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "NIST AI 600-1, July 2024, Harmful Bias or Homogenization"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft

@@ -1,0 +1,10 @@
+bin/
+obj/
+out/
+.vs/
+*.user
+*.received.*
+TestResults/
+.claude/
+dist/
+artifacts/

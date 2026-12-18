@@ -1,0 +1,164 @@
+# transparency controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-TRN-01
+  title: "Tell people when they are interacting with an AI system"
+  objective: "Where a person interacts with an AI system, they are told they are interacting with AI, unless it is obvious."
+  domain: transparency
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three user-facing systems. Confirm the notice is present in the interface, or that a written reason says it is obvious."
+  evidence: [EV-TRN-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "OECD AI Principles (2019)"
+      url: "https://oecd.ai/en/ai-principles"
+  status: draft
+- id: PAI-TRN-02
+  title: "Disclose synthetic content"
+  objective: "Content generated or substantially manipulated by AI is marked as synthetic when it is made available to people."
+  domain: transparency
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three published synthetic outputs. Confirm each carries a disclosure that a person can see."
+  evidence: [EV-TRN-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 600-1, Generative Artificial Intelligence Profile"
+      url: "https://doi.org/10.6028/NIST.AI.600-1"
+  status: draft
+- id: PAI-TRN-03
+  title: "Label deepfakes before publication"
+  objective: "A deepfake is labelled as artificially generated or manipulated before it is published."
+  domain: transparency
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Ask for deepfakes the organisation published. If any exist, confirm the label was present at publication. If none exist, confirm the rule is written."
+  evidence: [EV-TRN-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 600-1, Generative Artificial Intelligence Profile"
+      url: "https://doi.org/10.6028/NIST.AI.600-1"
+  status: draft
+- id: PAI-TRN-04
+  title: "Give deployers instructions for use"
+  objective: "A system placed on the market is accompanied by instructions that state the intended purpose, the limits, and how a person oversees it."
+  domain: transparency
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two systems provided to others. Confirm the instructions cover purpose, limits, and oversight, and match the released version."
+  evidence: [EV-TRN-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 13"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-TRN-05
+  title: "State purpose and limits in language users can read"
+  objective: "User-facing text states what the system is for, what it must not be used for, and the level of accuracy the organisation claims."
+  domain: transparency
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the user-facing text for three systems. Confirm it states the purpose, a prohibited or unsuitable use, and any accuracy claim the organisation makes."
+  evidence: [EV-TRN-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 13"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "OECD AI Principles (2019)"
+      url: "https://oecd.ai/en/ai-principles"
+  status: draft
+- id: PAI-TRN-06
+  title: "Explain the main factors in a consequential decision"
+  objective: "When an AI system supports a decision with a serious effect on a person, the organisation can explain the main factors in plain language."
+  domain: transparency
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two consequential decisions. Confirm a plain-language explanation of the main factors can be produced from the records."
+  evidence: [EV-TRN-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 13"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-TRN-07
+  title: "Keep a copy of the notices people were shown"
+  objective: "The organisation keeps the text of AI notices and the period in which each text was shown."
+  domain: transparency
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Ask for the notice log. Confirm it stores the text and the dates each version was in use."
+  evidence: [EV-TRN-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+- id: PAI-TRN-08
+  title: "Tell people how to challenge an AI-assisted decision"
+  objective: "A person affected by an AI-assisted decision is told how to ask for a review by a person."
+  domain: transparency
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the challenge path for two systems that affect people. Confirm it names how to ask, and who responds."
+  evidence: [EV-TRN-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "OECD AI Principles (2019)"
+      url: "https://oecd.ai/en/ai-principles"
+  status: draft
+# Added in M5b. IDs 20-39 are reserved for that milestone.
+- id: PAI-TRN-20
+  title: "Tell people exposed to emotion recognition or biometric categorisation"
+  objective: "People exposed to emotion recognition or biometric categorisation are told that the system is operating, before or at the time of exposure."
+  domain: transparency
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "For each such system, read the notice. Confirm it tells the exposed person that the system is operating and that a copy of the notice is kept."
+  evidence: [EV-TRN-20]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50(3)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 50(3) still places this duty on the deployer and still covers both emotion recognition and biometric categorisation."

@@ -1,0 +1,280 @@
+# EU AI Act requirement to control mappings. status is draft.
+# No NIST crosswalk covers Regulation (EU) 2024/1689. Source is peritum-analysis.
+- requirement: euaia:art-10
+  controls: [PAI-DAT-01, PAI-DAT-02, PAI-DAT-03, PAI-DAT-04, PAI-DAT-09, PAI-DAT-20]
+  coverage: full
+  rationale: "Dataset records, fitness checks, known bias, change control, a limit on children's data, and a rights check are the data-governance duties for a high-risk system."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-11
+  controls: [PAI-DEV-06, PAI-AUD-07]
+  coverage: full
+  rationale: "Technical documentation is written before a system is placed on the market, and the organisation can produce it for an authority."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-12
+  controls: [PAI-AUD-02, PAI-AUD-04, PAI-SEC-03]
+  coverage: full
+  rationale: "Automatic logs are retained, protected enough to trace a decision to a model version, and access to them is recorded."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-13
+  controls: [PAI-TRN-04, PAI-TRN-05]
+  coverage: full
+  rationale: "Deployers receive instructions, and those instructions state the purpose and the limits in language a user can read."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-14
+  controls: [PAI-OVS-01, PAI-OVS-02, PAI-OVS-03, PAI-OVS-04, PAI-OVS-06, PAI-LIT-03, PAI-HR-03]
+  coverage: full
+  rationale: "A named person oversees the system, is trained before starting, can stop it, and oversight is retested after a model change. A person can also change a hiring recommendation."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-15
+  controls: [PAI-DEV-04, PAI-DEV-05, PAI-SEC-04, PAI-RES-03]
+  coverage: full
+  rationale: "Accuracy, foreseeable misuse, security testing, and a manual path when the system is down cover accuracy, robustness, and cybersecurity."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-16
+  controls: [PAI-GOV-02, PAI-DEV-06, PAI-RSK-01, PAI-AUD-20]
+  coverage: partial
+  rationale: "Article 16 lists provider duties that other articles specify. These controls cover ownership, documentation, risk assessment, and registration, not every listed duty on its own."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-17
+  controls: [PAI-GOV-01, PAI-GOV-04, PAI-GOV-21, PAI-AUD-03]
+  coverage: full
+  rationale: "A charter, approved policies, controlled documents, and an audit of the controls are the quality-management system for AI."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-18
+  controls: [PAI-AUD-07, PAI-AUD-02, PAI-GOV-21]
+  coverage: full
+  rationale: "Technical documentation and the logs an authority may ask for are kept under document control for the required period."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-19
+  controls: [PAI-AUD-02, PAI-SEC-03, PAI-AUD-06]
+  coverage: full
+  rationale: "Providers keep automatically generated logs for the required period and protect them from silent alteration."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-20
+  controls: [PAI-INC-06, PAI-INC-07]
+  coverage: full
+  rationale: "A system that is not in conformity is corrected, suspended, or withdrawn, and the cause is recorded."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-21
+  controls: [PAI-AUD-07, PAI-DEV-06]
+  coverage: partial
+  rationale: "The organisation can hand over technical documentation. Showing conformity can also require records this pair does not list."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-22
+  controls: [PAI-TPM-20]
+  coverage: full
+  rationale: "A provider established outside the Union appoints a representative before placing a high-risk system on the Union market."
+  source: peritum-analysis
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 22 still requires the appointment before placement on the Union market."
+- requirement: euaia:art-23
+  controls: [PAI-TPM-21]
+  coverage: full
+  rationale: "An importer checks conformity documentation and instructions before a high-risk system is placed on the market."
+  source: peritum-analysis
+  status: draft
+  verify: true
+  verify_note: "Confirm the importer checks in Art. 23 are the ones this control records."
+- requirement: euaia:art-24
+  controls: [PAI-TPM-21]
+  coverage: full
+  rationale: "A distributor checks conformity documentation and instructions before making a high-risk system available."
+  source: peritum-analysis
+  status: draft
+  verify: true
+  verify_note: "Confirm the distributor checks in Art. 24 are the ones this control records. They are not identical to the importer checks."
+- requirement: euaia:art-25
+  controls: [PAI-DEV-03, PAI-INV-03, PAI-RSK-03]
+  coverage: partial
+  rationale: "A change of purpose, a substantial modification, or a rebrand is reviewed and the role is recorded. That does not by itself carry every provider duty that follows."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-26
+  controls: [PAI-TPM-02, PAI-OVS-01, PAI-OVS-04, PAI-DAT-02, PAI-MON-02, PAI-AUD-02, PAI-HR-02]
+  coverage: partial
+  rationale: "Instructions, oversight, input fitness, monitoring, logs, and worker notice cover the operational core of the deployer duties. Not every paragraph is a separate control."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-27
+  controls: [PAI-RSK-09]
+  coverage: full
+  rationale: "Where a fundamental-rights impact assessment is required, it is completed before first use and kept with the system record."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-4
+  controls: [PAI-LIT-01, PAI-LIT-02, PAI-LIT-06]
+  coverage: full
+  rationale: "Providers and deployers give role-based AI literacy, including to people who operate systems and to the executives accountable for them."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-49
+  controls: [PAI-AUD-20]
+  coverage: full
+  rationale: "A high-risk system is registered in the official database, and the receipt is kept, before it is placed on the market or put into service."
+  source: peritum-analysis
+  status: draft
+  verify: true
+  verify_note: "Registration duties differ by operator. Confirm Art. 49 still matches this control before review."
+- requirement: euaia:art-5-1-a
+  controls: [PAI-RSK-05]
+  coverage: full
+  rationale: "Staff can recognise a prohibited manipulative practice, and a confirmed case is stopped rather than accepted as a risk."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-5-1-b
+  controls: [PAI-RSK-05]
+  coverage: full
+  rationale: "Exploitation of a person's vulnerability is on the prohibited-practice list, and a confirmed case is stopped."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-5-1-c
+  controls: [PAI-RSK-05]
+  coverage: full
+  rationale: "Social scoring is on the prohibited-practice list, and a confirmed case is stopped."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-5-1-d
+  controls: [PAI-RSK-05]
+  coverage: full
+  rationale: "Criminal-risk assessment based only on profiling is on the prohibited-practice list, and a confirmed case is stopped."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-5-1-e
+  controls: [PAI-RSK-05, PAI-DAT-08]
+  coverage: full
+  rationale: "Untargeted scraping of facial images is prohibited, and special-category biometric data is already restricted in AI systems."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-5-1-f
+  controls: [PAI-RSK-05, PAI-HR-05]
+  coverage: full
+  rationale: "Emotion recognition in the workplace or in education is prohibited, with a documented exception only where the control allows one."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-5-1-g
+  controls: [PAI-RSK-05, PAI-DAT-08]
+  coverage: full
+  rationale: "Biometric categorisation of sensitive attributes is prohibited, and special-category data is restricted."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-5-1-h
+  controls: [PAI-RSK-05]
+  coverage: full
+  rationale: "Real-time remote biometric identification in public spaces for law enforcement is on the prohibited-practice list, and a confirmed case is stopped."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-5-omnibus
+  controls: [PAI-RSK-05]
+  coverage: partial
+  rationale: "The prohibited-practice procedure can stop a newly banned use, but the 2026 additions are not yet written into the recognition guide."
+  source: peritum-analysis
+  status: draft
+  verify: true
+  verify_note: "The 2026 amendment added practices. Confirm the list before treating PAI-RSK-05 as enough."
+- requirement: euaia:art-50-1
+  controls: [PAI-TRN-01, PAI-TRN-07]
+  coverage: full
+  rationale: "People who interact with a system are told they are dealing with AI, unless that is obvious, and the notice is kept."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-50-2
+  controls: [PAI-TRN-02, PAI-TRN-07]
+  coverage: full
+  rationale: "Synthetic audio, image, video, and text are marked as artificial, and a copy of the marking approach is kept."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-50-3
+  controls: [PAI-TRN-20, PAI-TRN-07]
+  coverage: full
+  rationale: "People exposed to emotion recognition or biometric categorisation are told the system is operating, and the notice is kept."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-50-4
+  controls: [PAI-TRN-03, PAI-TRN-02, PAI-TRN-07]
+  coverage: full
+  rationale: "Deepfakes are labelled before publication, and other synthetic content is disclosed, with the notice kept."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-51
+  controls: [PAI-RSK-22]
+  coverage: full
+  rationale: "A general-purpose model provider records training compute and whether it meets the systemic-risk threshold."
+  source: peritum-analysis
+  status: draft
+  verify: true
+  verify_note: "The threshold value is flagged on the requirement. Confirm it before treating this mapping as sufficient."
+- requirement: euaia:art-53
+  controls: [PAI-DEV-06, PAI-DAT-10, PAI-DAT-20, PAI-TRN-04]
+  coverage: partial
+  rationale: "Technical documentation, training-data provenance, a rights check, and downstream instructions cover three of the four provider duties. A public summary of training content is not a separate control."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-54
+  controls: [PAI-TPM-20]
+  coverage: full
+  rationale: "A general-purpose model provider established outside the Union appoints a representative before placing the model on the Union market."
+  source: peritum-analysis
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 54 is still the representative duty for general-purpose model providers."
+- requirement: euaia:art-55
+  controls: [PAI-DEV-04, PAI-RSK-01, PAI-RSK-07, PAI-INC-05, PAI-SEC-04]
+  coverage: full
+  rationale: "Model evaluation, systemic-risk assessment and treatment, serious-incident reporting, and a security test are the extra duties for a systemic-risk model."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-6-1
+  controls: [PAI-RSK-06, PAI-INV-03]
+  coverage: full
+  rationale: "The organisation records whether the system is an Annex I product or its safety component, and records its role."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-6-2
+  controls: [PAI-RSK-06, PAI-INV-02]
+  coverage: full
+  rationale: "The organisation records whether the intended purpose falls in an Annex III area before release."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-6-3
+  controls: [PAI-RSK-06]
+  coverage: partial
+  rationale: "A claimed derogation is recorded. The control does not decide whether the legal conditions of the derogation are met."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-6-4
+  controls: [PAI-RSK-06, PAI-AUD-01]
+  coverage: full
+  rationale: "A claimed Annex III derogation is written down and kept with the governance record."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-72
+  controls: [PAI-MON-05, PAI-MON-01, PAI-MON-02]
+  coverage: full
+  rationale: "A post-market monitoring plan exists before release, with metrics that are collected while the system is in use."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-73
+  controls: [PAI-INC-01, PAI-INC-05, PAI-INC-04]
+  coverage: full
+  rationale: "A serious incident is defined, reported to the authority within the required time, and the logs needed to explain it are preserved."
+  source: peritum-analysis
+  status: draft
+- requirement: euaia:art-9
+  controls: [PAI-RSK-01, PAI-RSK-02, PAI-RSK-03, PAI-RSK-07, PAI-RSK-10]
+  coverage: full
+  rationale: "High-risk systems are risk-assessed before use, recorded, reassessed when the context changes, treated, and tracked to closure."
+  source: peritum-analysis
+  status: draft

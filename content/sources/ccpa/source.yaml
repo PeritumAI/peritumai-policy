@@ -1,0 +1,11 @@
+# Imported by tools/import_sources.py. Do not edit by hand: re-run the importer.
+id: ccpa
+title: "California Consumer Privacy Act (Civil Code 1798.100 et seq.) and CPPA regulations (11 CCR 7000 et seq.)"
+edition: "CPPA statute compilation of 2026-01-01; CPPA regulations text as approved by the Agency (cybersecurity audit, risk assessment and ADMT updates). This text still has [OAL to fill in ...] date placeholders: check effective dates in the California Code of Regulations."
+official_url: "https://cppa.ca.gov/regulations/"
+download_url: "https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf ; https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf"
+retrieved: 2026-10-09
+sha256: fd389eca19da890d3c3c01b6add3fe0802ac06ec82455340e224f4cea430493b
+licence: "us-government-edict"
+attribution: "California Privacy Protection Agency (cppa.ca.gov): text of the California Consumer Privacy Act as published by the Agency, and the Agency's regulations text. Government edicts are not subject to copyright. The official statute is the California Civil Code; the official regulations are in the California Code of Regulations."
+units: 1435

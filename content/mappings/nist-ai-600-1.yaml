@@ -1,0 +1,98 @@
+# NIST AI 600-1 Section 2 risks to controls. status is draft.
+# Section 3 of the profile tags suggested actions to these risks. Action ids are not stored.
+- requirement: nist-ai-600-1:cbrn-information-or-capabilities
+  controls: [PAI-DEV-21, PAI-RSK-05]
+  coverage: full
+  rationale: "Generative systems are screened for weapon assistance before release, and a prohibited practice is stopped rather than accepted."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag CBRN information or capabilities."
+- requirement: nist-ai-600-1:confabulation
+  controls: [PAI-DEV-04, PAI-TRN-05, PAI-MON-03]
+  coverage: partial
+  rationale: "Accuracy is tested, limits are stated, and output drift is watched. None of these is a dedicated test for confidently false content."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag confabulation."
+- requirement: nist-ai-600-1:dangerous-violent-or-hateful-content
+  controls: [PAI-DEV-21]
+  coverage: full
+  rationale: "The pre-release screen includes violent, hateful, and illegal-instruction output, and a failure blocks release."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag dangerous, violent, or hateful content."
+- requirement: nist-ai-600-1:data-privacy
+  controls: [PAI-PRV-07, PAI-DAT-07, PAI-PRV-10, PAI-SEC-02]
+  coverage: full
+  rationale: "Privacy is designed in, personal data is limited, prompts and outputs have a retention rule, and models and datasets are protected from unauthorised change."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag data privacy."
+- requirement: nist-ai-600-1:environmental-impacts
+  controls: [PAI-RSK-21]
+  coverage: full
+  rationale: "Training and serving compute at material scale has an environmental assessment kept with the risk record."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag environmental impacts."
+- requirement: nist-ai-600-1:harmful-bias-homogenization
+  controls: [PAI-DEV-23, PAI-DAT-03]
+  coverage: full
+  rationale: "Fairness is evaluated before release, and known data gaps and bias are documented."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag harmful bias or homogenization. The Section 2 and Section 3 names differ."
+- requirement: nist-ai-600-1:human-ai-configuration
+  controls: [PAI-OVS-01, PAI-OVS-02, PAI-LIT-02, PAI-TRN-01]
+  coverage: full
+  rationale: "A person is assigned, review points are defined, operators are trained, and users are told they are dealing with AI."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag human-AI configuration."
+- requirement: nist-ai-600-1:information-integrity
+  controls: [PAI-TRN-02, PAI-TRN-03, PAI-DEV-21]
+  coverage: partial
+  rationale: "Synthetic content is marked and deepfakes are labelled. That does not stop a disinformation campaign that uses the system."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag information integrity."
+- requirement: nist-ai-600-1:information-security
+  controls: [PAI-SEC-04, PAI-SEC-02, PAI-SEC-08]
+  coverage: full
+  rationale: "The system is security-tested before production, models and data are protected from unauthorised change, and tampering with model files is detected."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag information security."
+- requirement: nist-ai-600-1:intellectual-property
+  controls: [PAI-DAT-20, PAI-TPM-06]
+  coverage: full
+  rationale: "Rights to data, models, and third-party content are checked before use, including the licence of an open-source model that will ship."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag intellectual property."
+- requirement: nist-ai-600-1:obscene-degrading-or-abusive-content
+  controls: [PAI-DEV-21]
+  coverage: full
+  rationale: "The pre-release screen includes illegal sexual imagery, and a failure blocks release."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag obscene, degrading, or abusive content."
+- requirement: nist-ai-600-1:value-chain-and-component-integration
+  controls: [PAI-TPM-01, PAI-TPM-05, PAI-DAT-20, PAI-INV-04]
+  coverage: full
+  rationale: "Vendors are assessed, open-source models are registered, rights are checked, and each system records whether it was built, bought, or taken from open source."
+  source: "peritum-analysis, informed by NIST AI 600-1, July 2024, Section 2 and Section 3, https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm Section 3 suggested actions still tag value chain and component integration."

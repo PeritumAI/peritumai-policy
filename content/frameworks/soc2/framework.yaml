@@ -1,0 +1,8 @@
+id: soc2
+name: AICPA Trust Services Criteria (SOC 2)
+type: criteria
+licence: proprietary
+version: "2017"
+# Identifiers and original summaries only. Every criterion is mapped.
+complete: true
+description: Common criteria CC1-CC9 plus availability, confidentiality, processing integrity, and privacy. Identifiers and original summaries only. Criterion identifiers are those of the 2017 criteria.

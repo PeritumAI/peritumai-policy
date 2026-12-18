@@ -1,0 +1,79 @@
+# M5c draft mappings. One row per requirement.
+- requirement: ccpa:ccr-7010-c
+  controls: [PAI-PRV-04, PAI-TRN-01, PAI-TRN-06]
+  coverage: full
+  rationale: "A pre-use notice tells the person that automated decision technology is used and what the main factors are."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:ccr-7010-d
+  controls: [PAI-PRV-05, PAI-PRV-40]
+  coverage: partial
+  rationale: "The person is offered a choice about solely automated decisions. A specific opt-out link for every ADMT use is not separately specified where the statute allows an exception."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:ccr-7120
+  controls: [PAI-GOV-40, PAI-SEC-42]
+  coverage: partial
+  rationale: "The security system is audited and technical controls are tested. An annual cybersecurity audit in the form the regulation prescribes is only partly specified."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:ccr-7150
+  controls: [PAI-PRV-02, PAI-RSK-01, PAI-RSK-40]
+  coverage: partial
+  rationale: "Risk assessments are done before high-risk processing and repeated when the use changes. The regulation timing, including the 2027 and 45-day clocks, is a legal schedule the control does not calculate."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:ccr-7155
+  controls: [PAI-PRV-02, PAI-RSK-01, PAI-RSK-40]
+  coverage: partial
+  rationale: "Risk assessments are done before high-risk processing and repeated when the use changes. The regulation timing, including the 2027 and 45-day clocks, is a legal schedule the control does not calculate."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:ccr-7157
+  controls: [PAI-GOV-40, PAI-PRV-02]
+  coverage: partial
+  rationale: "Completed assessments are retained so they can be submitted. Submission to the Agency on the statutory date is an action the register must schedule, not a result this control performs by itself."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:ccr-7200
+  controls: [PAI-INV-01, PAI-RSK-06]
+  coverage: full
+  rationale: "Systems that use automated decision technology are inventoried and assessed for whether the use is in scope."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:ccr-7220
+  controls: [PAI-PRV-04, PAI-TRN-01, PAI-TRN-06]
+  coverage: full
+  rationale: "A pre-use notice tells the person that automated decision technology is used and what the main factors are."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:ccr-7222
+  controls: [PAI-PRV-03, PAI-PRV-40, PAI-TRN-06]
+  coverage: full
+  rationale: "A person can request information about the use of automated decision technology and receive what the access process holds."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:civ-1798-140-d-1
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records whether the organisation meets a business threshold. The control does not itself calculate revenue or volume."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:civ-1798-140-d-1-a
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records whether the organisation meets a business threshold. The control does not itself calculate revenue or volume."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:civ-1798-140-d-1-b
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records whether the organisation meets a business threshold. The control does not itself calculate revenue or volume."
+  source: "peritum-analysis"
+  status: draft
+- requirement: ccpa:civ-1798-140-d-1-c
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records whether the organisation meets a business threshold. The control does not itself calculate revenue or volume."
+  source: "peritum-analysis"
+  status: draft

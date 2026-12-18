@@ -1,0 +1,115 @@
+# M5c draft mappings. One row per requirement.
+- requirement: dora:art-10
+  controls: [PAI-INC-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Anomalous activity is detected and can be declared an incident."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-11
+  controls: [PAI-INC-40, PAI-RES-01]
+  coverage: full
+  rationale: "ICT continuity and response plans exist."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-12
+  controls: [PAI-RES-06, PAI-SEC-42]
+  coverage: full
+  rationale: "Backup and restoration are documented and tested."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-13
+  controls: [PAI-GOV-40, PAI-INC-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Vulnerabilities, threats, and incidents are gathered and used to improve the system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-14
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Communication of major ICT incidents and vulnerabilities to clients and, where required, the public is part of incident handling."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-16
+  controls: [PAI-GOV-40, PAI-RSK-40]
+  coverage: partial
+  rationale: "The same framework can be scaled down. Whether the organisation may use the simplified regime is a legal judgment."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-17
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Detection, management, and notification of ICT incidents are one process."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-18
+  controls: [PAI-INC-40, PAI-RSK-40]
+  coverage: full
+  rationale: "Incidents are classified so major ones can be told apart from the rest."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-19
+  controls: [PAI-INC-40]
+  coverage: partial
+  rationale: "Major incidents are reported to the authority in stages. The hour limits live in the delegated act and are not stored as facts in this control."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-24
+  controls: [PAI-GOV-40, PAI-RES-06, PAI-SEC-04]
+  coverage: partial
+  rationale: "Testing sits inside the management system, including recovery tests and AI security tests. A full digital operational resilience testing programme for every ICT tool is only partly specified."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-25
+  controls: [PAI-RES-06, PAI-SEC-04, PAI-SEC-42]
+  coverage: partial
+  rationale: "Security tests, recovery tests, and vulnerability handling cover the listed kinds in part, not every test type the article names."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-26
+  controls: [PAI-SEC-04, PAI-TPM-40]
+  coverage: partial
+  rationale: "Security testing and supplier assessment do not by themselves schedule a threat-led penetration test every three years."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-28
+  controls: [PAI-RSK-40, PAI-TPM-40]
+  coverage: full
+  rationale: "ICT third-party risk is part of the risk framework and the supplier register."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-30
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "ICT contracts allocate rights and obligations in writing, including exit."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-5
+  controls: [PAI-GOV-40, PAI-RSK-40]
+  coverage: full
+  rationale: "The management body approves and oversees the ICT risk framework."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-6
+  controls: [PAI-GOV-40, PAI-RSK-40]
+  coverage: full
+  rationale: "A documented ICT risk framework sits inside the security and risk system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-7
+  controls: [PAI-GOV-40, PAI-SEC-42]
+  coverage: full
+  rationale: "ICT systems are kept updated through change control and the asset scope."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-8
+  controls: [PAI-GOV-40, PAI-TPM-40]
+  coverage: full
+  rationale: "Functions, assets, and dependencies, including suppliers, are identified and documented."
+  source: "peritum-analysis"
+  status: draft
+- requirement: dora:art-9
+  controls: [PAI-SEC-01, PAI-SEC-40, PAI-SEC-41, PAI-SEC-42]
+  coverage: full
+  rationale: "Protection and prevention cover policy, sites and devices, information protection, and technical change."
+  source: "peritum-analysis"
+  status: draft

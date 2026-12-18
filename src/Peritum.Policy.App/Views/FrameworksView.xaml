@@ -1,0 +1,63 @@
+<UserControl x:Class="Peritum.Policy.App.Views.FrameworksView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:views="clr-namespace:Peritum.Policy.App.Views">
+  <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+    <StackPanel>
+      <views:RunFirstCard Message="Run this company to see which laws and frameworks apply to it, and why." Visibility="{Binding HasResult, Converter={StaticResource BoolHide}}"/>
+      <ItemsControl ItemsSource="{Binding Frameworks}" Visibility="{Binding HasResult, Converter={StaticResource BoolVis}}">
+        <ItemsControl.ItemTemplate>
+          <DataTemplate>
+            <Border Style="{StaticResource StudyCard}">
+              <StackPanel>
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                  </Grid.ColumnDefinitions>
+                  <StackPanel>
+                    <TextBlock Text="{Binding Item.Name}" FontSize="15" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                    <TextBlock Text="{Binding Item.Sentence}" TextWrapping="Wrap" Margin="0,4,0,8" AutomationProperties.AutomationId="Explanation"
+                               Visibility="{Binding DataContext.ShowExplanations, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BoolVis}}"/>
+                    <Border Background="{DynamicResource NeutralSurface}" Height="8" CornerRadius="4" Margin="0,0,0,4">
+                      <Grid>
+                        <Grid.ColumnDefinitions>
+                          <ColumnDefinition Width="{Binding Item.MetWidth, Converter={StaticResource Star}}"/>
+                          <ColumnDefinition Width="{Binding Item.PartialWidth, Converter={StaticResource Star}}"/>
+                          <ColumnDefinition Width="{Binding Item.GapWidth, Converter={StaticResource Star}}"/>
+                        </Grid.ColumnDefinitions>
+                        <Border Grid.Column="0" Background="{DynamicResource Success}"/>
+                        <Border Grid.Column="1" Background="{DynamicResource Warning}"/>
+                        <Border Grid.Column="2" Background="{DynamicResource Danger}"/>
+                      </Grid>
+                    </Border>
+                    <TextBlock Text="{Binding Coverage}" TextWrapping="Wrap" FontSize="12" Foreground="{DynamicResource Muted}"/>
+                  </StackPanel>
+                  <StackPanel Grid.Column="1">
+                    <ContentControl Content="{Binding Type}" ContentTemplate="{StaticResource ChipTemplate}"/>
+                    <ContentControl Content="{Binding Chip}" ContentTemplate="{StaticResource ChipTemplate}"/>
+                  </StackPanel>
+                </Grid>
+                <Button Content="Requirements" Command="{Binding DataContext.ToggleRowCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}" HorizontalAlignment="Left" AutomationProperties.Name="Requirements"/>
+                <ItemsControl ItemsSource="{Binding Obligations}" Visibility="{Binding Open, Converter={StaticResource BoolVis}}" Margin="0,8,0,0">
+                  <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                      <StackPanel Margin="0,0,0,8">
+                        <TextBlock TextWrapping="Wrap"><Run Text="{Binding Ref}" FontFamily="{StaticResource FontMono}"/><Run Text=" "/><Run Text="{Binding Item.Title}"/></TextBlock>
+                        <StackPanel Orientation="Horizontal">
+                          <ContentControl Content="{Binding Gap}" ContentTemplate="{StaticResource ChipTemplate}"/>
+                          <ContentControl Content="{Binding Content}" ContentTemplate="{StaticResource ChipTemplate}"/>
+                          <ContentControl Content="{Binding Verify}" ContentTemplate="{StaticResource ChipTemplate}" Visibility="{Binding HasVerify, Converter={StaticResource BoolVis}}"/>
+                        </StackPanel>
+                      </StackPanel>
+                    </DataTemplate>
+                  </ItemsControl.ItemTemplate>
+                </ItemsControl>
+              </StackPanel>
+            </Border>
+          </DataTemplate>
+        </ItemsControl.ItemTemplate>
+      </ItemsControl>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

@@ -1,0 +1,73 @@
+# OECD AI Principles to control mappings. status is draft.
+# Sections 1.1-1.5 cite the January 2023 NIST illustration of trustworthiness characteristics.
+# Sections 2.1-2.5 are recommendations to governments. An organisation can cover only its own slice.
+- requirement: oecd-ai:1.1
+  controls: [PAI-RSK-04, PAI-RSK-21]
+  coverage: partial
+  rationale: "Impact on people and the environmental effect of compute are recorded. Inclusive growth and well-being are wider than those two assessments."
+  source: "peritum-analysis, informed by NIST, Crosswalk AI RMF 1.0 and OECD Recommendation on AI, 26 January 2023, https://www.nist.gov/system/files/documents/2023/01/26/crosswalk_AI_RMF_1_0_OECD_EO_AIA_BoR.pdf"
+  status: draft
+  verify: true
+  verify_note: "The crosswalk is at trustworthiness-characteristic level and predates the 3 May 2024 amendment of OECD/LEGAL/0449."
+- requirement: oecd-ai:1.2
+  controls: [PAI-RSK-05, PAI-PRV-07, PAI-DEV-23, PAI-DAT-08, PAI-HR-06]
+  coverage: full
+  rationale: "Prohibited practices are stopped, privacy is designed in, fairness is evaluated, and special-category data is restricted."
+  source: "peritum-analysis, informed by NIST, Crosswalk AI RMF 1.0 and OECD Recommendation on AI, 26 January 2023, https://www.nist.gov/system/files/documents/2023/01/26/crosswalk_AI_RMF_1_0_OECD_EO_AIA_BoR.pdf"
+  status: draft
+  verify: true
+  verify_note: "The crosswalk is at trustworthiness-characteristic level and predates the 3 May 2024 amendment of OECD/LEGAL/0449."
+- requirement: oecd-ai:1.3
+  controls: [PAI-TRN-01, PAI-TRN-05, PAI-TRN-06]
+  coverage: full
+  rationale: "People are told when they are dealing with AI, the purpose and limits are stated, and the main factors in a consequential decision are explained."
+  source: "peritum-analysis, informed by NIST, Crosswalk AI RMF 1.0 and OECD Recommendation on AI, 26 January 2023, https://www.nist.gov/system/files/documents/2023/01/26/crosswalk_AI_RMF_1_0_OECD_EO_AIA_BoR.pdf"
+  status: draft
+  verify: true
+  verify_note: "The crosswalk is at trustworthiness-characteristic level and predates the 3 May 2024 amendment of OECD/LEGAL/0449."
+- requirement: oecd-ai:1.4
+  controls: [PAI-SEC-04, PAI-DEV-05, PAI-OVS-03, PAI-RES-03]
+  coverage: full
+  rationale: "Security testing, misuse testing, a person who can stop the system, and a manual path address robustness, security, and safety."
+  source: "peritum-analysis, informed by NIST, Crosswalk AI RMF 1.0 and OECD Recommendation on AI, 26 January 2023, https://www.nist.gov/system/files/documents/2023/01/26/crosswalk_AI_RMF_1_0_OECD_EO_AIA_BoR.pdf"
+  status: draft
+  verify: true
+  verify_note: "The crosswalk is at trustworthiness-characteristic level and predates the 3 May 2024 amendment of OECD/LEGAL/0449."
+- requirement: oecd-ai:1.5
+  controls: [PAI-GOV-02, PAI-AUD-04, PAI-RSK-02]
+  coverage: full
+  rationale: "An executive owns AI risk, a production decision can be traced to a model version, and risks stay on one register."
+  source: "peritum-analysis, informed by NIST, Crosswalk AI RMF 1.0 and OECD Recommendation on AI, 26 January 2023, https://www.nist.gov/system/files/documents/2023/01/26/crosswalk_AI_RMF_1_0_OECD_EO_AIA_BoR.pdf"
+  status: draft
+  verify: true
+  verify_note: "The crosswalk is at trustworthiness-characteristic level and predates the 3 May 2024 amendment of OECD/LEGAL/0449."
+- requirement: oecd-ai:2.1
+  controls: [PAI-DEV-01, PAI-LIT-01]
+  coverage: partial
+  rationale: "The recommendation is addressed to governments. The organisation can only define its own lifecycle and train its own people."
+  source: peritum-analysis
+  status: draft
+- requirement: oecd-ai:2.2
+  controls: [PAI-TPM-05, PAI-DAT-20]
+  coverage: partial
+  rationale: "The recommendation is addressed to governments. The organisation can only record open-source models it uses and the rights it has to shared data."
+  source: peritum-analysis
+  status: draft
+- requirement: oecd-ai:2.3
+  controls: [PAI-GOV-04, PAI-GOV-05]
+  coverage: partial
+  rationale: "The recommendation is addressed to governments. The organisation can only approve and periodically review its own AI policy."
+  source: peritum-analysis
+  status: draft
+- requirement: oecd-ai:2.4
+  controls: [PAI-LIT-01, PAI-LIT-05]
+  coverage: partial
+  rationale: "The recommendation is addressed to governments. The organisation can train staff and refresh that training, not run labour-market policy."
+  source: peritum-analysis
+  status: draft
+- requirement: oecd-ai:2.5
+  controls: [PAI-INC-05, PAI-GOV-05]
+  coverage: partial
+  rationale: "The recommendation is addressed to governments. The organisation can report serious incidents to authorities and review governance. It does not conduct intergovernmental cooperation."
+  source: peritum-analysis
+  status: draft

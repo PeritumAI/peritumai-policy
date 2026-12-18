@@ -1,0 +1,272 @@
+# Transparency and disclosure for AI systems. status is draft.
+id: POL-AI-TRN
+title: Transparency and Disclosure
+applies_when:
+  fact: org.has_ai_use
+  eq: true
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-TRN-001
+        text: |
+          This policy states what {{org.name}} must tell people about its AI systems, in language those people can read.
+        plain: |
+          This policy says what {{org.name}} must tell people about its AI systems, in language those people can read.
+        implements: [PAI-TRN-05]
+        sources: ["oecd-ai:1.3", "iso42001:A.8.2", "nist-ai-rmf:MEASURE-2.8"]
+        status: draft
+      - id: POL-AI-TRN-002
+        text: |
+          The system owner shall state the purpose and the limits of {{system.name}} in the notice or instructions for that system.
+        plain: |
+          The system owner must state the purpose and the limits of {{system.name}}. Put that in the notice or the instructions for that system.
+        implements: [PAI-TRN-05]
+        sources: ["iso42001:A.8.5", "nist-ai-rmf:MAP-1.1"]
+        status: draft
+
+  - id: interaction
+    heading: Interaction, synthetic content, and biometrics
+    clauses:
+      - id: POL-AI-TRN-003
+        text: |
+          The operator of {{system.name}} shall tell a natural person that they are interacting with an AI system, unless it is obvious from the context.
+        plain: |
+          Whoever runs {{system.name}} must tell a person they are interacting with an AI system. Skip this only when it is obvious from the context.
+        implements: [PAI-TRN-01]
+        sources: ["euaia:art-50-1", "nist-ai-rmf:MAP-3.5"]
+        when:
+          fact: system.interacts_with_natural_persons
+          eq: true
+        status: draft
+      - id: POL-AI-TRN-004
+        text: |
+          The operator of {{system.name}} shall mark synthetic audio, image, video, and text as artificially generated.
+        plain: |
+          The operator of {{system.name}} must mark synthetic audio, image, video, and text as artificially generated.
+        implements: [PAI-TRN-02]
+        sources: ["euaia:art-50-2", "nist-ai-600-1:information-integrity"]
+        when:
+          fact: system.generates_synthetic_content
+          eq: true
+        status: draft
+      - id: POL-AI-TRN-005
+        text: |
+          The operator of {{system.name}} shall disclose a deepfake before people are exposed to it.
+        plain: |
+          The operator of {{system.name}} must disclose a deepfake before people are exposed to it.
+        implements: [PAI-TRN-03]
+        sources: ["euaia:art-50-4", "nist-ai-600-1:information-integrity"]
+        when:
+          fact: system.deepfake
+          eq: true
+        status: draft
+      - id: POL-AI-TRN-006
+        text: |
+          The operator of {{system.name}} shall inform people who are exposed to emotion recognition or biometric categorisation.
+        plain: |
+          The operator of {{system.name}} must inform people who are exposed to emotion recognition or biometric categorisation.
+        implements: [PAI-TRN-01]
+        sources: ["euaia:art-50-3"]
+        when:
+          any:
+            - { fact: system.emotion_recognition, eq: true }
+            - { fact: system.biometric, in: [categorisation, identification_remote] }
+        status: draft
+
+  - id: decisions
+    heading: Decisions that affect people
+    clauses:
+      - id: POL-AI-TRN-007
+        text: |
+          The system owner shall explain the main factors in a consequential decision that {{system.name}} supports.
+        plain: |
+          When {{system.name}} supports a decision that changes someone's rights or access, the system owner must explain the main factors.
+        implements: [PAI-TRN-06]
+        sources: ["gdpr:art-15-1", "oecd-ai:1.3"]
+        when:
+          fact: system.decision_impact
+          eq: consequential
+        status: draft
+      - id: POL-AI-TRN-008
+        text: |
+          The system owner shall tell people how to challenge a decision that {{system.name}} made or supported.
+        plain: |
+          The system owner must tell people how to challenge a decision that {{system.name}} made or supported.
+        implements: [PAI-TRN-08]
+        sources: ["gdpr:art-22-3", "nist-ai-rmf:MAP-5.2"]
+        when:
+          fact: system.decision_impact
+          in: [significant, consequential]
+        status: draft
+      - id: POL-AI-TRN-009
+        text: |
+          The {{org.roles.dpo}} shall say in the privacy notice when {{system.name}} makes or supports a decision about a person.
+        plain: |
+          {{org.roles.dpo}} must say in the privacy notice when {{system.name}} makes or supports a decision about a person.
+        implements: [PAI-PRV-04]
+        sources: ["gdpr:art-13-2", "gdpr:art-14-2"]
+        when:
+          all:
+            - { fact: system.personal_data, eq: true }
+            - { fact: system.decision_impact, in: [significant, consequential] }
+        status: draft
+      - id: POL-AI-TRN-010
+        text: |
+          Where California pre-use notice rules apply to {{system.name}}, the system owner shall give that notice before the system is used on a person.
+        plain: |
+          Where California pre-use notice rules apply to {{system.name}}, the system owner must give that notice. Give it before the system is used on a person.
+        implements: [PAI-TRN-01]
+        sources: ["ccpa:ccr-7010-c", "ccpa:ccr-7220"]
+        when:
+          all:
+            - { fact: org.markets, contains: US-CA }
+            - any:
+                - { fact: system.decision_impact, in: [significant, consequential] }
+                - { fact: system.profiling, eq: true }
+        verify: true
+        verify_note: "The when-clause is a proxy for ADMT scope. Confirm the pre-use notice trigger in the current CCPA regulations."
+        status: draft
+      - id: POL-AI-TRN-011
+        text: |
+          Where New York City employment-tool notice rules apply to {{system.name}}, the system owner shall publish the required notice before the tool is used.
+        plain: |
+          Where New York City employment-tool notice rules apply to {{system.name}}, the system owner must publish the required notice. Publish it before the tool is used.
+        implements: [PAI-HR-02]
+        sources: ["nyc-ll144:notice-use", "nyc-ll144:bias-audit"]
+        when:
+          all:
+            - { fact: org.markets, contains: US-NY }
+            - { fact: system.annex_iii, contains: employment_recruitment }
+        verify: true
+        verify_note: "Confirm Local Law 144 still requires a bias audit and a notice before use of an automated employment decision tool."
+        status: draft
+
+  - id: deployers
+    heading: Instructions for deployers
+    clauses:
+      - id: POL-AI-TRN-012
+        text: |
+          The provider of {{system.name}} shall give deployers instructions for use before the deployer relies on the system.
+        plain: |
+          The provider of {{system.name}} must give deployers instructions for use before the deployer relies on the system.
+        implements: [PAI-TRN-04]
+        sources: ["euaia:art-13", "iso42001:A.8.2"]
+        when:
+          all:
+            - { fact: system.role, eq: provider }
+            - any:
+                - { fact: system.annex_iii_listed, eq: true }
+                - { fact: system.safety_component, eq: true }
+                - { fact: system.annex_i_product, ne: "none" }
+        status: draft
+      - id: POL-AI-TRN-013
+        text: |
+          The deployer of {{system.name}} shall use the system within the provider's instructions.
+        plain: |
+          The deployer of {{system.name}} must use the system within the provider's instructions.
+        implements: [PAI-TPM-02]
+        sources: ["euaia:art-26", "iso42001:A.9.4"]
+        when:
+          fact: system.role
+          eq: deployer
+        status: draft
+
+  - id: records
+    heading: Records of notices
+    clauses:
+      - id: POL-AI-TRN-014
+        text: |
+          The system owner shall keep a copy of the notices people were shown for {{system.name}}.
+        plain: |
+          The system owner must keep a copy of the notices people were shown for {{system.name}}.
+        implements: [PAI-TRN-07]
+        sources: ["iso42001:A.8.5", "nist-ai-rmf:MEASURE-2.9"]
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-TRN-015
+        text: |
+          The {{org.roles.ai_governance_lead}} shall approve the notices for {{system.name}} before they are used.
+        plain: |
+          {{org.roles.ai_governance_lead}} must approve the notices for {{system.name}} before they are used.
+        implements: [PAI-TRN-05]
+        sources: ["iso42001:A.3.2", "nist-ai-rmf:GOVERN-2.1"]
+        status: draft
+      - id: POL-AI-TRN-016
+        text: |
+          The system owner shall update a notice when the purpose or the limits of {{system.name}} change.
+        plain: |
+          The system owner must update a notice when the purpose or the limits of {{system.name}} change.
+        implements: [PAI-TRN-05]
+        sources: ["iso42001:cl-6.3", "oecd-ai:1.3"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-TRN-017
+        text: |
+          The {{org.roles.executive_owner}} shall approve any decision not to show a notice this policy requires.
+        plain: |
+          {{org.roles.executive_owner}} must approve any decision not to show a notice this policy requires.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "iso42001:A.8.3"]
+        status: draft
+      - id: POL-AI-TRN-018
+        text: |
+          No exception shall hide the fact that a person is interacting with an AI system where this policy requires that disclosure.
+        plain: |
+          Where this policy requires the disclosure, an exception must not hide that a person is interacting with an AI system.
+        implements: [PAI-TRN-01]
+        sources: ["euaia:art-50-1", "oecd-ai:1.3"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-TRN-019
+        text: |
+          The {{org.roles.ai_governance_lead}} shall pause use of {{system.name}} until a missing required notice is in place.
+        plain: |
+          {{org.roles.ai_governance_lead}} must pause use of {{system.name}} until a missing required notice is in place.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "nist-ai-rmf:MANAGE-2.4"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-TRN-020
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this policy at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this policy at least every twelve months.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-TRN-021
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this policy for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "iso42001:A.8.2"]
+        status: draft
+      - id: POL-AI-TRN-022
+        text: |
+          The system owner shall file each issued notice with the record for {{system.name}}.
+        plain: |
+          The system owner must file each issued notice with the record for {{system.name}}.
+        implements: [PAI-TRN-07]
+        sources: ["iso42001:cl-7.5.2", "nist-ai-rmf:GOVERN-4.2"]
+        status: draft

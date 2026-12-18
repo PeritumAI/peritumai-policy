@@ -1,0 +1,8 @@
+id: iso42001
+name: ISO/IEC 42001:2023
+type: standard
+licence: proprietary
+version: "2023"
+url: https://www.iso.org/standard/81230.html
+complete: true
+description: Requirements for an AI management system, clauses 4 to 10 at sub-clause level plus Annex A controls.

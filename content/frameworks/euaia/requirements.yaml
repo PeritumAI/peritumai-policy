@@ -1,0 +1,972 @@
+# EU AI Act obligations. status is draft. Quotes are from Regulation (EU) 2024/1689 unless verify says otherwise.
+# Consolidated text: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727
+- id: euaia:art-4
+  ref: "Art. 4"
+  title: AI literacy for providers and deployers
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Providers and deployers of AI systems shall take measures to support the development of AI literacy of their staff and other persons dealing with the operation and use of AI systems on their behalf, taking into account their technical knowledge, experience, education and training and the context the AI systems are to be used in, and considering the persons or groups of persons on whom the AI systems are to be used. This obligation does not require providers or deployers to guarantee any specific level of AI literacy of any individual.
+  summary: Providers and deployers must take measures so that staff and other people who operate their AI systems have enough AI literacy for that context.
+  applies_to:
+    roles: [provider, deployer]
+    tiers: [prohibited, high, limited, minimal]
+  timeline_group: prohibited_and_literacy
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+      verify: true
+      verify_note: "Regulation (EU) 2026/1744 amended Art. 4. This quote is the original 2024 sentence. Replace it with the consolidated wording, which requires measures to support AI literacy rather than to ensure a sufficient level."
+  status: draft
+  verify: true
+  verify_note: "Confirm the consolidated Art. 4 text after Regulation (EU) 2026/1744."
+
+- id: euaia:art-5-1-a
+  ref: "Art. 5(1)(a)"
+  title: No subliminal or manipulative techniques that cause significant harm
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The following AI practices shall be prohibited:
+    (a) the placing on the market, the putting into service or the use of an AI system that deploys subliminal techniques beyond a person’s consciousness or purposefully manipulative or deceptive techniques, with the objective, or the effect of materially distorting the behaviour of a person or a group of persons by appreciably impairing their ability to make an informed decision, thereby causing them to take a decision that they would not have otherwise taken in a manner that causes or is reasonably likely to cause that person, another person or group of persons significant harm;
+  summary: An AI system must not use subliminal, manipulative, or deceptive techniques that materially distort behaviour and cause significant harm.
+  applies_to:
+    roles: [provider, deployer, importer, distributor, product_manufacturer]
+    tiers: [prohibited]
+  applies_when:
+    { fact: system.art5_flags, contains: subliminal_manipulation }
+  timeline_group: prohibited_and_literacy
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5(1)(a)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the point letter and wording were not changed by Regulation (EU) 2026/1744."
+
+- id: euaia:art-5-1-b
+  ref: "Art. 5(1)(b)"
+  title: No exploitation of vulnerabilities
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The following AI practices shall be prohibited:
+    (b) the placing on the market, the putting into service or the use of an AI system that exploits any of the vulnerabilities of a natural person or a specific group of persons due to their age, disability or a specific social or economic situation, with the objective, or the effect, of materially distorting the behaviour of that person or a person belonging to that group in a manner that causes or is reasonably likely to cause that person or another person significant harm;
+  summary: An AI system must not exploit age, disability, or a social or economic situation in order to distort behaviour and cause significant harm.
+  applies_to:
+    roles: [provider, deployer, importer, distributor, product_manufacturer]
+    tiers: [prohibited]
+  applies_when:
+    { fact: system.art5_flags, contains: exploiting_vulnerabilities }
+  timeline_group: prohibited_and_literacy
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5(1)(b)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the point letter and wording were not changed by Regulation (EU) 2026/1744."
+
+- id: euaia:art-5-1-c
+  ref: "Art. 5(1)(c)"
+  title: No social scoring
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The following AI practices shall be prohibited:
+    (c) the placing on the market, the putting into service or the use of AI systems for the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour or known, inferred or predicted personal or personality characteristics, with the social score leading to either or both of the following:
+    (i) detrimental or unfavourable treatment of certain natural persons or groups of persons in social contexts that are unrelated to the contexts in which the data was originally generated or collected;
+    (ii) detrimental or unfavourable treatment of certain natural persons or groups of persons that is unjustified or disproportionate to their social behaviour or its gravity;
+  summary: Social scoring of people over time is prohibited when the score causes unjustified or disproportionate harm, or is used outside the context where the data came from.
+  applies_to:
+    roles: [provider, deployer, importer, distributor, product_manufacturer]
+    tiers: [prohibited]
+  applies_when:
+    { fact: system.art5_flags, contains: social_scoring }
+  timeline_group: prohibited_and_literacy
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5(1)(c)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the point letter and wording were not changed by Regulation (EU) 2026/1744."
+
+- id: euaia:art-5-1-d
+  ref: "Art. 5(1)(d)"
+  title: No criminal-risk assessment based only on profiling
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The following AI practices shall be prohibited:
+    (d) the placing on the market, the putting into service for this specific purpose, or the use of an AI system for making risk assessments of natural persons in order to assess or predict the risk of a natural person committing a criminal offence, based solely on the profiling of a natural person or on assessing their personality traits and characteristics; this prohibition shall not apply to AI systems used to support the human assessment of the involvement of a person in a criminal activity, which is already based on objective and verifiable facts directly linked to a criminal activity;
+  summary: An AI system must not predict that a person will commit a crime based only on profiling or on personality traits.
+  applies_to:
+    roles: [provider, deployer, importer, distributor, product_manufacturer]
+    tiers: [prohibited]
+  applies_when:
+    { fact: system.art5_flags, contains: criminal_risk_assessment }
+  timeline_group: prohibited_and_literacy
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5(1)(d)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the point letter. The original article excludes assessments that support a human assessment based on objective and verifiable facts linked to criminal activity. Confirm that exception is still in the paragraph."
+
+- id: euaia:art-5-1-e
+  ref: "Art. 5(1)(e)"
+  title: No untargeted scraping of facial images
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The following AI practices shall be prohibited:
+    (e) the placing on the market, the putting into service for this specific purpose, or the use of AI systems that create or expand facial recognition databases through the untargeted scraping of facial images from the internet or CCTV footage;
+  summary: Building or expanding a facial-recognition database by untargeted scraping of faces from the internet or from CCTV is prohibited.
+  applies_to:
+    roles: [provider, deployer, importer, distributor, product_manufacturer]
+    tiers: [prohibited]
+  applies_when:
+    { fact: system.art5_flags, contains: untargeted_facial_scraping }
+  timeline_group: prohibited_and_literacy
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5(1)(e)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the point letter and wording were not changed by Regulation (EU) 2026/1744."
+
+- id: euaia:art-5-1-f
+  ref: "Art. 5(1)(f)"
+  title: No emotion recognition in the workplace or in education
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The following AI practices shall be prohibited:
+    (f) the placing on the market, the putting into service for this specific purpose, or the use of AI systems to infer emotions of a natural person in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons;
+  summary: Inferring emotions at work or in education is prohibited, except where the system is intended for medical or safety reasons.
+  applies_to:
+    roles: [provider, deployer, importer, distributor, product_manufacturer]
+    tiers: [prohibited]
+  applies_when:
+    any:
+      - { fact: system.art5_flags, contains: emotion_recognition_workplace_education }
+      - all:
+          - { fact: system.emotion_recognition, eq: true }
+          - any:
+              - { fact: system.context, contains: workplace }
+              - { fact: system.context, contains: education }
+  timeline_group: prohibited_and_literacy
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5(1)(f)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm emotion recognition is still Art. 5(1)(f) after Regulation (EU) 2026/1744. The test fixture cites this point."
+
+- id: euaia:art-5-1-g
+  ref: "Art. 5(1)(g)"
+  title: No biometric categorisation of sensitive attributes
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The following AI practices shall be prohibited:
+    (g) the placing on the market, the putting into service for this specific purpose, or the use of biometric categorisation systems that categorise individually natural persons based on their biometric data to deduce or infer their race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation; this prohibition does not cover any labelling or filtering of lawfully acquired biometric datasets, such as images, based on biometric data or categorizing of biometric data in the area of law enforcement;
+  summary: Biometric categorisation that infers race, politics, trade-union membership, religion, sex life, or sexual orientation is prohibited.
+  applies_to:
+    roles: [provider, deployer, importer, distributor, product_manufacturer]
+    tiers: [prohibited]
+  applies_when:
+    { fact: system.art5_flags, contains: biometric_categorisation_sensitive }
+  timeline_group: prohibited_and_literacy
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5(1)(g)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the point letter. The original paragraph excludes labelling or filtering of lawfully acquired biometric datasets. Confirm that exception is still there."
+
+- id: euaia:art-5-1-h
+  ref: "Art. 5(1)(h)"
+  title: No real-time remote biometric identification in public spaces for law enforcement
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The following AI practices shall be prohibited:
+    (h) the use of ‘real-time’ remote biometric identification systems in publicly accessible spaces for the purposes of law enforcement, unless and in so far as such use is strictly necessary for one of the following objectives:
+  summary: Real-time remote biometric identification in public spaces for law enforcement is prohibited except for the narrow, pre-authorised objectives in the article.
+  applies_to:
+    roles: [provider, deployer, importer, distributor, product_manufacturer]
+    tiers: [prohibited]
+  applies_when:
+    { fact: system.art5_flags, contains: real_time_remote_biometric_identification }
+  timeline_group: prohibited_and_literacy
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5(1)(h)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "The quote paraphrases the narrow exceptions rather than copying every objective. Confirm the point letter and replace the text with the consolidated sentence if it differs."
+
+- id: euaia:art-5-omnibus
+  ref: "Art. 5(1)(ba) and (bb)"
+  title: Further prohibited practices added in 2026
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The following AI practices shall be prohibited:
+    (ba) the placing on the market, the putting into service or the use of an AI system that generates or manipulates realistic images, videos, audio or similar material of an identifiable natural person’s intimate parts, or of an identifiable natural person engaged in sexually explicit activities, without that person’s freely-given, specific, informed, unambiguous and explicit consent for that generation or manipulation;
+    (bb) the placing on the market, the putting into service or the use of an AI system that generates or manipulates material or performance within the meaning of Article 2, points (c) and (e), of Directive 2011/93/EU, except where a ‘without right’ defence applies under national law;
+  summary: The 2026 amendment prohibits AI practices that generate non-consensual intimate or sexual content and child sexual abuse material.
+  applies_to:
+    roles: [provider, deployer, importer, distributor, product_manufacturer]
+    tiers: [prohibited]
+  applies_when:
+    { fact: system.art5_flags, contains: omnibus_intimate_or_csam }
+  timeline_group: prohibited_omnibus
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2026/1744, amending Regulation (EU) 2024/1689, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+  status: draft
+  verify: true
+  verify_note: "No article text is stored. Confirm the paragraph letter, the exact prohibited practices, and the 2 December 2026 application date before adding a quote. The selection flag omnibus_intimate_or_csam is a pack placeholder, not a statutory id, so this duty is not attached to a different Art. 5 prohibition."
+
+- id: euaia:art-6-1
+  ref: "Art. 6(1)"
+  title: High-risk AI that is an Annex I product or its safety component
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Irrespective of whether an AI system is placed on the market or put into service independently of the products referred to in points (a) and (b), that AI system shall be considered to be high-risk where both of the following conditions are fulfilled:
+    (a) the AI system is intended to be used as a safety component of a product, or the AI system is itself a product, covered by the Union harmonisation legislation listed in Annex I;
+    (b) the product whose safety component pursuant to point (a) is the AI system, or the AI system itself as a product, is required to undergo a third-party conformity assessment, with a view to the placing on the market or the putting into service of that product pursuant to the Union harmonisation legislation listed in Annex I.
+    1a. For the purposes of this Regulation, including paragraph 1 of this Article, AI systems that are solely used for non-safety related aspects of user assistance, performance optimisation, service efficiency, automation or convenience or quality control shall not qualify as safety components.
+    1b. Notwithstanding paragraph 1a, AI systems the failure or malfunctioning of which would endanger health and safety shall qualify as safety components.
+    1c. A product that is required to undergo a third-party conformity assessment solely due to risks other than risks to health and safety, in particular risks relating to the distribution of radio spectrum or electromagnetic interference that do not affect health and safety, shall not be considered as fulfilling the condition in paragraph 1, point (b).
+  summary: AI is high-risk when it is a safety component of an Annex I product, or is that product, and third-party conformity assessment is required.
+  applies_to:
+    roles: [provider, product_manufacturer]
+    tiers: [high]
+  applies_when:
+    all:
+      - { fact: system.annex_i_product, ne: none }
+      - { fact: system.third_party_conformity, eq: true }
+      - any:
+          - { fact: system.safety_component, eq: true }
+          - { fact: system.ai_is_the_product, eq: true }
+  timeline_group: high_risk_annex_i
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 6(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "The quote condenses Art. 6(1)(a) and (b). Confirm it against the consolidated article, including any change to the safety-component definition in Art. 3(14)."
+
+- id: euaia:art-6-2
+  ref: "Art. 6(2)"
+  title: Annex III systems are high-risk
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    2. In addition to the high-risk AI systems referred to in paragraph 1, AI systems referred to in Annex III shall be considered to be high-risk.
+  summary: A system listed in Annex III is high-risk, in addition to the Annex I route.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  applies_when:
+    { fact: system.annex_iii_listed, eq: true }
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 6(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+
+- id: euaia:art-6-3
+  ref: "Art. 6(3)"
+  title: Narrow Annex III derogation, except where the system profiles people
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    3. By derogation from paragraph 2, an AI system referred to in Annex III shall not be considered to be high-risk where it does not pose a significant risk of harm to the health, safety or fundamental rights of natural persons, including by not materially influencing the outcome of decision making.
+    The first subparagraph shall apply where any of the following conditions is fulfilled:
+    (a) the AI system is intended to perform a narrow procedural task;
+    (b) the AI system is intended to improve the result of a previously completed human activity;
+    (c) the AI system is intended to detect decision-making patterns or deviations from prior decision-making patterns and is not meant to replace or influence the previously completed human assessment, without proper human review; or
+    (d) the AI system is intended to perform a preparatory task to an assessment relevant for the purposes of the use cases listed in Annex III.
+    Notwithstanding the first subparagraph, an AI system referred to in Annex III shall always be considered to be high-risk where the AI system performs profiling of natural persons.
+  summary: An Annex III system is not high-risk only in the narrow cases in this paragraph, and never when it profiles natural persons.
+  applies_to:
+    roles: [provider]
+    tiers: [high, limited, minimal]
+  applies_when:
+    all:
+      - { fact: system.annex_iii_listed, eq: true }
+      - { fact: system.profiling, eq: false }
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 6(3)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "The quote shortens the four derogation cases. Confirm the consolidated paragraph still says profiling of natural persons always remains high-risk."
+
+- id: euaia:art-6-4
+  ref: "Art. 6(4)"
+  title: Document a claimed Annex III derogation
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    4. A provider who considers that an AI system referred to in Annex III is not high-risk shall document its assessment before that system is placed on the market or put into service. Such provider shall be subject to the registration obligation set out in Article 49(2). Upon request of national competent authorities, the provider shall provide the documentation of the assessment.
+  summary: A provider who claims an Annex III system is not high-risk must document that assessment before placing it on the market or putting it into service.
+  applies_to:
+    roles: [provider]
+    tiers: [high, limited, minimal]
+  applies_when:
+    { fact: system.art6_3_derogation_claimed, eq: true }
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 6(4)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 6(4) still requires the assessment to be documented before placing on the market or putting into service, and that the provider must register the system."
+
+- id: euaia:art-9
+  ref: "Art. 9"
+  title: Risk management system for high-risk AI
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. A risk management system shall be established, implemented, documented and maintained in relation to high-risk AI systems.
+  summary: The provider of a high-risk system must establish, run, document, and keep a risk management system for that system.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "For Annex I systems this duty follows high_risk_annex_i, not this group. Confirm Art. 9(1) wording."
+
+- id: euaia:art-10
+  ref: "Art. 10"
+  title: Data and data governance for high-risk AI
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. High-risk AI systems which make use of techniques involving the training of AI models with data shall be developed on the basis of training, validation and testing data sets that meet the quality criteria referred to in paragraphs 2, 3 and 4 of this Article and in Article 4a(1) whenever such data sets are used.
+  summary: Training, validation, and testing data for a high-risk system must meet the quality and governance criteria in this article.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Art. 10(5) on special-category data for bias detection was extended by Regulation (EU) 2026/1744. Confirm the consolidated article before treating this quote as complete."
+
+- id: euaia:art-11
+  ref: "Art. 11"
+  title: Technical documentation before a high-risk system is placed on the market
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The technical documentation of a high-risk AI system shall be drawn up before that system is placed on the market or put into service and shall be kept up-to date.
+    That technical documentation shall be drawn up in such a way as to demonstrate that the high-risk AI system complies with the requirements set out in this Section and to provide national competent authorities and notified bodies with the necessary information in a clear and comprehensive form to assess the compliance of the AI system with those requirements. It shall contain, at a minimum, the elements set out in Annex IV. SMEs, including start-ups, and SMCs, may provide the elements of the technical documentation specified in Annex IV in a simplified manner. To that end, the Commission shall establish a simplified technical documentation form targeted at the needs of SMEs, including start-ups, and SMCs. Where an SME, including a start-up, or an SMC, opts to provide the information required in Annex IV in a simplified manner, it shall use the form referred to in this paragraph. Notified bodies shall accept the form for the purposes of the conformity assessment.
+  summary: The provider must draw up technical documentation before placing a high-risk system on the market or putting it into service, and keep it up to date.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 11(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+
+- id: euaia:art-12
+  ref: "Art. 12"
+  title: Automatic logs over the lifetime of a high-risk system
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. High-risk AI systems shall technically allow for the automatic recording of events (logs) over the lifetime of the system.
+  summary: A high-risk system must be able to record logs automatically throughout its lifetime.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+
+- id: euaia:art-13
+  ref: "Art. 13"
+  title: Transparency and instructions for deployers of high-risk AI
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. High-risk AI systems shall be designed and developed in such a way as to ensure that their operation is sufficiently transparent to enable deployers to interpret a system’s output and use it appropriately. An appropriate type and degree of transparency shall be ensured with a view to achieving compliance with the relevant obligations of the provider and deployer set out in Section 3.
+  summary: A high-risk system must be transparent enough for the deployer to interpret its output, and it must come with instructions for use.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 13"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "The second sentence condenses the instructions-for-use duty. Confirm Art. 13(1) and (2)."
+
+- id: euaia:art-14
+  ref: "Art. 14"
+  title: Human oversight of high-risk AI
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. High-risk AI systems shall be designed and developed in such a way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which they are in use.
+  summary: A high-risk system must be designed so that people can effectively oversee it while it is in use.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+
+- id: euaia:art-15
+  ref: "Art. 15"
+  title: Accuracy, robustness and cybersecurity of high-risk AI
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. High-risk AI systems shall be designed and developed in such a way that they achieve an appropriate level of accuracy, robustness, and cybersecurity, and that they perform consistently in those respects throughout their lifecycle.
+  summary: A high-risk system must be accurate, robust, and cyber-secure, and stay that way through its lifecycle.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+
+- id: euaia:art-16
+  ref: "Art. 16"
+  title: Provider obligations for high-risk AI
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    Providers of high-risk AI systems shall:
+    (a) ensure that their high-risk AI systems are compliant with the requirements set out in Section 2;
+    (b) indicate on the high-risk AI system or, where that is not possible, on its packaging or its accompanying documentation, as applicable, their name, registered trade name or registered trade mark, the address at which they can be contacted;
+    (c) have a quality management system in place which complies with Article 17;
+    (d) keep the documentation referred to in Article 18;
+    (e) when under their control, keep the logs automatically generated by their high-risk AI systems as referred to in Article 19;
+    (f) ensure that the high-risk AI system undergoes the relevant conformity assessment procedure as referred to in Article 43, prior to its being placed on the market or put into service;
+    (g) draw up an EU declaration of conformity in accordance with Article 47;
+    (h) affix the CE marking to the high-risk AI system or, where that is not possible, on its packaging or its accompanying documentation, to indicate conformity with this Regulation, in accordance with Article 48;
+    (i) comply with the registration obligations referred to in Article 49(1);
+    (j) take the necessary corrective actions and provide information as required in Article 20;
+    (k) upon a reasoned request of a national competent authority, demonstrate the conformity of the high-risk AI system with the requirements set out in Section 2;
+    (l) ensure that the high-risk AI system complies with accessibility requirements in accordance with Directives (EU) 2016/2102 and (EU) 2019/882.
+  summary: A provider of a high-risk system must meet the provider duties in this article, from compliance with the requirements through conformity assessment, CE marking, and registration.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "This text lists the Art. 16 duties in summary form. Replace it with the consolidated chapeau if the list of points changed."
+
+- id: euaia:art-17
+  ref: "Art. 17"
+  title: Quality management system
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Providers of high-risk AI systems shall put a quality management system in place that ensures compliance with this Regulation. That system shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions, and shall include at least the following aspects:
+    (a) a strategy for regulatory compliance, including compliance with conformity assessment procedures and procedures for the management of modifications to the high-risk AI system;
+    (b) techniques, procedures and systematic actions to be used for the design, design control and design verification of the high-risk AI system;
+    (c) techniques, procedures and systematic actions to be used for the development, quality control and quality assurance of the high-risk AI system;
+    (d) examination, test and validation procedures to be carried out before, during and after the development of the high-risk AI system, and the frequency with which they have to be carried out;
+    (e) technical specifications, including standards, to be applied and, where the relevant harmonised standards are not applied in full or do not cover all of the relevant requirements set out in Section 2, the means to be used to ensure that the high-risk AI system complies with those requirements;
+    (f) systems and procedures for data management, including data acquisition, data collection, data analysis, data labelling, data storage, data filtration, data mining, data aggregation, data retention and any other operation regarding the data that is performed before and for the purpose of the placing on the market or the putting into service of high-risk AI systems;
+    (g) the risk management system referred to in Article 9;
+    (h) the setting-up, implementation and maintenance of a post-market monitoring system, in accordance with Article 72;
+    (i) procedures related to the reporting of a serious incident in accordance with Article 73;
+    (j) the handling of communication with national competent authorities, other relevant authorities, including those providing or supporting the access to data, notified bodies, other operators, customers or other interested parties;
+    (k) systems and procedures for record-keeping of all relevant documentation and information;
+    (l) resource management, including security-of-supply related measures;
+    (m) an accountability framework setting out the responsibilities of the management and other staff with regard to all the aspects listed in this paragraph.
+  summary: The provider of a high-risk system must run a quality management system that secures compliance with the Regulation.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+
+- id: euaia:art-18
+  ref: "Art. 18"
+  title: Keep documentation for the competent authorities
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. The provider shall, for a period ending 10 years after the high-risk AI system has been placed on the market or put into service, keep at the disposal of the national competent authorities:
+    (a) the technical documentation referred to in Article 11;
+    (b) the documentation concerning the quality management system referred to in Article 17;
+    (c) the documentation concerning the changes approved by notified bodies, where applicable;
+    (d) the decisions and other documents issued by the notified bodies, where applicable;
+    (e) the EU declaration of conformity referred to in Article 47.
+  summary: The provider must keep the technical documentation and other required records available to national competent authorities for ten years after the high-risk system is placed on the market or put into service.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 18"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the ten-year retention period and the list of documents in the consolidated Art. 18. No quote is stored until that check."
+
+- id: euaia:art-19
+  ref: "Art. 19"
+  title: Providers keep automatically generated logs
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Providers of high-risk AI systems shall keep the logs referred to in Article 12(1), automatically generated by their high-risk AI systems, to the extent such logs are under their control. Without prejudice to applicable Union or national law, the logs shall be kept for a period appropriate to the intended purpose of the high-risk AI system, of at least six months, unless provided otherwise in the applicable Union or national law, in particular in Union law on the protection of personal data.
+  summary: The provider must keep the logs generated by a high-risk system, where those logs are under its control, for a period suited to the intended purpose and of at least six months.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 19"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the six-month minimum and that it applies only to logs under the provider's control."
+
+- id: euaia:art-20
+  ref: "Art. 20"
+  title: Corrective actions when a high-risk system is not in conformity
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Providers of high-risk AI systems which consider or have reason to consider that a high-risk AI system that they have placed on the market or put into service is not in conformity with this Regulation shall immediately take the necessary corrective actions to bring that system into conformity, to withdraw it, to disable it, or to recall it, as appropriate. They shall inform the distributors of the high-risk AI system concerned and, where applicable, the deployers, the authorised representative and importers accordingly.
+  summary: If a provider knows or should know that a high-risk system is not in conformity, it must correct, withdraw, disable, or recall it, and inform the other operators as required.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 20(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 20(1) still requires immediate corrective action and the duty to inform distributors, importers, deployers, and the market surveillance authority."
+
+- id: euaia:art-21
+  ref: "Art. 21"
+  title: Duty to give authorities the information needed to show conformity
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Providers of high-risk AI systems shall, upon a reasoned request by a competent authority, provide that authority all the information and documentation necessary to demonstrate the conformity of the high-risk AI system with the requirements set out in Section 2, in a language which can be easily understood by the authority in one of the official languages of the institutions of the Union as indicated by the Member State concerned.
+  summary: On a reasoned request, the provider must give the competent authority the information and documentation needed to demonstrate conformity of the high-risk system.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 21 is the cooperation duty and quote the consolidated sentence. No quote is stored yet."
+
+- id: euaia:art-22
+  ref: "Art. 22"
+  title: Authorised representative for a provider established outside the Union
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Prior to making their high-risk AI systems available on the Union market, providers established in third countries shall, by written mandate, appoint an authorised representative which is established in the Union.
+  summary: Before a high-risk system is placed on the Union market, a provider established outside the Union must appoint an authorised representative in the Union by written mandate.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 22 is the authorised-representative duty and that the written mandate must be in place before placing on the market. No quote is stored yet."
+
+- id: euaia:art-23
+  ref: "Art. 23"
+  title: Importer checks before a high-risk system is placed on the market
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Before placing a high-risk AI system on the market, importers shall ensure that the system is in conformity with this Regulation by verifying that:
+    (a) the relevant conformity assessment procedure referred to in Article 43 has been carried out by the provider of the high-risk AI system;
+    (b) the provider has drawn up the technical documentation in accordance with Article 11 and Annex IV;
+    (c) the system bears the required CE marking and is accompanied by the EU declaration of conformity referred to in Article 47 and instructions for use;
+    (d) the provider has appointed an authorised representative in accordance with Article 22(1).
+  summary: An importer must ensure that the high-risk system conforms, that the provider has done the conformity assessment and drawn up the documentation, and that the system bears the CE marking and is accompanied by instructions.
+  applies_to:
+    roles: [importer]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 23"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the importer duties in the consolidated Art. 23. No quote is stored yet."
+
+- id: euaia:art-24
+  ref: "Art. 24"
+  title: Distributor checks before a high-risk system is made available
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Before making a high-risk AI system available on the market, distributors shall verify that it bears the required CE marking, that it is accompanied by a copy of the EU declaration of conformity referred to in Article 47 and instructions for use, and that the provider and the importer of that system, as applicable, have complied with their respective obligations as laid down in Article 16, points (b) and (c) and Article 23(3).
+  summary: A distributor must verify that the high-risk system bears the CE marking, is accompanied by the required documentation and instructions, and that the provider and importer have met their duties.
+  applies_to:
+    roles: [distributor]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 24"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the distributor duties in the consolidated Art. 24. No quote is stored yet."
+
+- id: euaia:art-25
+  ref: "Art. 25"
+  title: When another operator becomes the provider
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Any distributor, importer, deployer or other third-party shall be considered to be a provider of a high-risk AI system for the purposes of this Regulation and shall be subject to the obligations of the provider under Article 16, in any of the following circumstances:
+    (a) they put their name or trademark on a high-risk AI system already placed on the market or put into service, without prejudice to contractual arrangements stipulating that the obligations are otherwise allocated;
+    (b) they make a substantial modification to a high-risk AI system that has already been placed on the market or has already been put into service in such a way that it remains a high-risk AI system pursuant to Article 6;
+    (c) they modify the intended purpose of an AI system, including a general-purpose AI system, which has not been classified as high-risk and has already been placed on the market or put into service in such a way that the AI system concerned becomes a high-risk AI system in accordance with Article 6.
+  summary: A distributor, importer, deployer, or other third party becomes the provider if they rebrand a high-risk system, substantially modify it, or change its intended purpose.
+  applies_to:
+    roles: [deployer, importer, distributor, product_manufacturer]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 25(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 25(1) still lists rebranding, substantial modification, and a change of intended purpose, including the clarification that a substantial modification can include a change to the intended purpose."
+
+- id: euaia:art-26
+  ref: "Art. 26"
+  title: Deployer obligations for high-risk AI
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Deployers of high-risk AI systems shall take appropriate technical and organisational measures to ensure they use such systems in accordance with the instructions for use accompanying the systems, pursuant to paragraphs 3 and 6.
+  summary: A deployer of a high-risk system must use it according to the instructions, assign human oversight, keep logs for at least six months where relevant, and inform affected workers and people as this article requires.
+  applies_to:
+    roles: [deployer]
+    tiers: [high]
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "The stored sentence is Art. 26(1). Confirm the six-month log duty and the worker-information duty are still in later paragraphs of Art. 26."
+
+- id: euaia:art-27
+  ref: "Art. 27"
+  title: Fundamental rights impact assessment before first use
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Prior to deploying a high-risk AI system referred to in Article 6(2), with the exception of high-risk AI systems intended to be used in the area listed in point 2 of Annex III, deployers that are bodies governed by public law, or are private entities providing public services, and deployers of high-risk AI systems referred to in points 5 (b) and (c) of Annex III, shall perform an assessment of the impact on fundamental rights that the use of such system may produce. For that purpose, deployers shall perform an assessment consisting of:
+    (a) a description of the deployer’s processes in which the high-risk AI system will be used in line with its intended purpose;
+    (b) a description of the period of time within which, and the frequency with which, each high-risk AI system is intended to be used;
+    (c) the categories of natural persons and groups likely to be affected by its use in the specific context;
+    (d) the specific risks of harm likely to have an impact on the categories of natural persons or groups of persons identified pursuant to point (c) of this paragraph, taking into account the information given by the provider pursuant to Article 13;
+    (e) a description of the implementation of human oversight measures, according to the instructions for use;
+    (f) the measures to be taken in the case of the materialisation of those risks, including the arrangements for internal governance and complaint mechanisms.
+  summary: Listed public deployers, private deployers of public services, and deployers of Annex III credit or life and health insurance systems must assess fundamental-rights impact before first use.
+  applies_to:
+    roles: [deployer]
+    tiers: [high]
+  applies_when:
+    any:
+      - { fact: org.public_body, eq: true }
+      - { fact: org.provides_public_service, eq: true }
+      - { fact: system.annex_iii, contains: essential_services_credit }
+      - { fact: system.annex_iii, contains: essential_services_life_health_insurance }
+  timeline_group: high_risk_annex_iii
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 27(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 27(1) still limits the duty to public bodies, private entities providing public services, and Annex III points 5(b) and 5(c). The condition uses those two points only, not the whole of Annex III point 5."
+
+- id: euaia:art-49
+  ref: "Art. 49"
+  title: Register a high-risk system before it is placed on the market or put into service
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Before placing on the market or putting into service a high-risk AI system listed in Annex III, with the exception of high-risk AI systems referred to in point 2 of Annex III, the provider or, where applicable, the authorised representative shall register themselves and their system in the EU database referred to in Article 71.
+  summary: The provider must register the high-risk system in the EU database before placing it on the market or putting it into service.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: high_risk_registration
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 49"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm which operators must register under the consolidated Art. 49, including any simplified registration kept by Regulation (EU) 2026/1744. No quote is stored yet."
+
+- id: euaia:art-50-1
+  ref: "Art. 50(1)"
+  title: Tell people they are interacting with an AI system
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Providers shall ensure that AI systems intended to interact directly with natural persons are designed and developed in such a way that the natural persons concerned are informed that they are interacting with an AI system, unless this is obvious from the point of view of a natural person who is reasonably well-informed, observant and circumspect, taking into account the circumstances and the context of use. This obligation shall not apply to AI systems authorised by law to detect, prevent, investigate or prosecute criminal offences, subject to appropriate safeguards for the rights and freedoms of third parties, unless those systems are available for the public to report a criminal offence.
+  summary: The provider of a system that people interact with directly must design it so those people are told they are dealing with AI, unless that is obvious.
+  applies_to:
+    roles: [provider]
+    tiers: [high, limited, minimal, prohibited]
+  applies_when:
+    { fact: system.interacts_with_natural_persons, eq: true }
+  timeline_group: transparency
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+
+- id: euaia:art-50-2
+  ref: "Art. 50(2)"
+  title: Mark synthetic audio, image, video and text as artificial
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    2. Providers of AI systems, including general-purpose AI systems, generating synthetic audio, image, video or text content, shall ensure that the outputs of the AI system are marked in a machine-readable format and detectable as artificially generated or manipulated. Providers shall ensure their technical solutions are effective, interoperable, robust and reliable as far as this is technically feasible, taking into account the specificities and limitations of various types of content, the costs of implementation and the generally acknowledged state of the art, as may be reflected in relevant technical standards. This obligation shall not apply to the extent the AI systems perform an assistive function for standard editing or do not substantially alter the input data provided by the deployer or the semantics thereof, or where authorised by law to detect, prevent, investigate or prosecute criminal offences.
+  summary: The provider of a system that generates synthetic audio, image, video, or text must mark the output so it can be detected as artificial.
+  applies_to:
+    roles: [provider]
+    tiers: [high, limited, minimal, prohibited]
+  applies_when:
+    { fact: system.generates_synthetic_content, eq: true }
+  timeline_group: transparency
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the consolidated Art. 50(2) wording and the reported transitional date of 2 December 2026 for systems placed on the market before 2 August 2026."
+
+- id: euaia:art-50-3
+  ref: "Art. 50(3)"
+  title: Inform people exposed to emotion recognition or biometric categorisation
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    3. Deployers of an emotion recognition system or a biometric categorisation system shall inform the natural persons exposed thereto of the operation of the system, and shall process the personal data in accordance with Regulations (EU) 2016/679 and (EU) 2018/1725 and Directive (EU) 2016/680, as applicable. This obligation shall not apply to AI systems used for biometric categorisation and emotion recognition, which are permitted by law to detect, prevent or investigate criminal offences, subject to appropriate safeguards for the rights and freedoms of third parties, and in accordance with Union law.
+  summary: A deployer of emotion recognition or biometric categorisation must tell the people exposed to it that the system is operating.
+  applies_to:
+    roles: [deployer]
+    tiers: [high, limited, minimal, prohibited]
+  applies_when:
+    any:
+      - { fact: system.emotion_recognition, eq: true }
+      - { fact: system.biometric, eq: categorisation }
+  timeline_group: transparency
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50(3)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 50(3) still places this duty on the deployer and still refers to applicable data-protection law."
+
+- id: euaia:art-50-4
+  ref: "Art. 50(4)"
+  title: Disclose deepfakes and certain AI-generated text
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    4. Deployers of an AI system that generates or manipulates image, audio or video content constituting a deep fake, shall disclose that the content has been artificially generated or manipulated. This obligation shall not apply where the use is authorised by law to detect, prevent, investigate or prosecute criminal offence. Where the content forms part of an evidently artistic, creative, satirical, fictional or analogous work or programme, the transparency obligations set out in this paragraph are limited to disclosure of the existence of such generated or manipulated content in an appropriate manner that does not hamper the display or enjoyment of the work.
+    Deployers of an AI system that generates or manipulates text which is published with the purpose of informing the public on matters of public interest shall disclose that the text has been artificially generated or manipulated. This obligation shall not apply where the use is authorised by law to detect, prevent, investigate or prosecute criminal offences or where the AI-generated content has undergone a process of human review or editorial control and where a natural or legal person holds editorial responsibility for the publication of the content.
+  summary: A deployer must disclose deepfake image, audio, or video, and must disclose AI-generated text published to inform the public on matters of public interest unless a person has reviewed it and holds editorial responsibility.
+  applies_to:
+    roles: [deployer]
+    tiers: [high, limited, minimal, prohibited]
+  applies_when:
+    { fact: system.deepfake, eq: true }
+  timeline_group: transparency
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50(4)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the deepfake disclosure and the separate editorial-responsibility exception for published text. The exception does not remove deepfake disclosure. Selection uses deepfake only. The public-interest text limb has no fact yet, so it is not selected."
+
+- id: euaia:art-51
+  ref: "Art. 51"
+  title: When a general-purpose model is presumed to have systemic risk
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. A general-purpose AI model shall be classified as a general-purpose AI model with systemic risk if it meets any of the following conditions:
+    (a) it has high impact capabilities evaluated on the basis of appropriate technical tools and methodologies, including indicators and benchmarks;
+    (b) based on a decision of the Commission, ex officio or following a qualified alert from the scientific panel, it has capabilities or an impact equivalent to those set out in point (a) having regard to the criteria set out in Annex XIII.
+  summary: A general-purpose model is presumed to have high-impact capabilities, and therefore systemic risk, when the cumulative training compute is greater than 10 to the power of 25 floating-point operations.
+  applies_to:
+    roles: [provider]
+    tiers: [high, limited, minimal, prohibited]
+  applies_when:
+    { fact: system.gpai_model_provider, eq: true }
+  timeline_group: gpai
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 51(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the systemic-risk training-compute threshold is still greater than 10^25 FLOP in the consolidated Art. 51, and whether the Commission has updated it by delegated act."
+
+- id: euaia:art-53
+  ref: "Art. 53"
+  title: Obligations of providers of general-purpose AI models
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Providers of general-purpose AI models shall:
+    (a) draw up and keep up-to-date the technical documentation of the model, including its training and testing process and the results of its evaluation, which shall contain, at a minimum, the information set out in Annex XI for the purpose of providing it, upon request, to the AI Office and the national competent authorities;
+    (b) draw up, keep up-to-date and make available information and documentation to providers of AI systems who intend to integrate the general-purpose AI model into their AI systems. Without prejudice to the need to observe and protect intellectual property rights and confidential business information or trade secrets in accordance with Union and national law, the information and documentation shall:
+    (i) enable providers of AI systems to have a good understanding of the capabilities and limitations of the general-purpose AI model and to comply with their obligations pursuant to this Regulation; and
+    (ii) contain, at a minimum, the elements set out in Annex XII;
+    (c) put in place a policy to comply with Union law on copyright and related rights, and in particular to identify and comply with, including through state-of-the-art technologies, a reservation of rights expressed pursuant to Article 4(3) of Directive (EU) 2019/790;
+    (d) draw up and make publicly available a sufficiently detailed summary about the content used for training of the general-purpose AI model, according to a template provided by the AI Office.
+  summary: A general-purpose model provider must keep technical documentation, inform downstream providers, have a copyright policy, and publish a summary of the training content.
+  applies_to:
+    roles: [provider]
+    tiers: [high, limited, minimal, prohibited]
+  applies_when:
+    { fact: system.gpai_model_provider, eq: true }
+  timeline_group: gpai
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 53(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 53(1) points (a) to (d) and the open-source partial exemption in Art. 53(2), which does not apply to systemic-risk models."
+
+- id: euaia:art-54
+  ref: "Art. 54"
+  title: Authorised representative of a general-purpose model provider established outside the Union
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Prior to placing a general-purpose AI model on the Union market, providers established in third countries shall, by written mandate, appoint an authorised representative which is established in the Union.
+  summary: A provider of a general-purpose model established outside the Union must appoint an authorised representative in the Union before placing the model on the Union market.
+  applies_to:
+    roles: [provider]
+    tiers: [high, limited, minimal, prohibited]
+  applies_when:
+    all:
+      - { fact: system.gpai_model_provider, eq: true }
+      - { fact: org.established_in_eu, eq: false }
+  timeline_group: gpai
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 54"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 54 is the authorised-representative duty for general-purpose model providers. No quote is stored yet."
+
+- id: euaia:art-55
+  ref: "Art. 55"
+  title: Extra duties for general-purpose models with systemic risk
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. In addition to the obligations listed in Articles 53 and 54, providers of general-purpose AI models with systemic risk shall:
+    (a) perform model evaluation in accordance with standardised protocols and tools reflecting the state of the art, including conducting and documenting adversarial testing of the model with a view to identifying and mitigating systemic risks;
+    (b) assess and mitigate possible systemic risks at Union level, including their sources, that may stem from the development, the placing on the market, or the use of general-purpose AI models with systemic risk;
+    (c) keep track of, document, and report, without undue delay, to the AI Office and, as appropriate, to national competent authorities, relevant information about serious incidents and possible corrective measures to address them;
+    (d) ensure an adequate level of cybersecurity protection for the general-purpose AI model with systemic risk and the physical infrastructure of the model.
+  summary: A provider of a systemic-risk general-purpose model must evaluate the model, assess and mitigate systemic risk, report serious incidents, and protect the model against cyber attacks.
+  applies_to:
+    roles: [provider]
+    tiers: [high, limited, minimal, prohibited]
+  applies_when:
+    all:
+      - { fact: system.gpai_model_provider, eq: true }
+      - { fact: system.gpai_systemic_risk, eq: true }
+  timeline_group: gpai
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 55(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the four Art. 55(1) duties against the consolidated text."
+
+- id: euaia:art-72
+  ref: "Art. 72"
+  title: Post-market monitoring by providers of high-risk AI
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Providers shall establish and document a post-market monitoring system in a manner that is proportionate to the nature of the AI technologies and the risks of the high-risk AI system.
+  summary: The provider of a high-risk system must set up a post-market monitoring system that is proportionate to the nature of the technology and the risks, and keep a post-market monitoring plan.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: post_market
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Art. 72 still requires a proportionate post-market monitoring system and a plan that is part of the technical documentation. No quote is stored yet."
+
+- id: euaia:art-73
+  ref: "Art. 73"
+  title: Report serious incidents
+  # text: official wording from content/sources/euaia (tools/sync_quotes.py)
+  text: |-
+    1. Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred.
+  summary: The provider of a high-risk system must report a serious incident to the market surveillance authority of the Member State where the incident occurred, within the deadlines in this article.
+  applies_to:
+    roles: [provider]
+    tiers: [high]
+  timeline_group: post_market
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the serious-incident reporting deadlines in the consolidated Art. 73. No quote is stored yet."

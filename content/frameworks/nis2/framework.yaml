@@ -1,0 +1,12 @@
+id: nis2
+name: "NIS2, Directive (EU) 2022/2555"
+type: law
+licence: public
+version: "2022/2555"
+url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+complete: true
+description: >
+  Directive (EU) 2022/2555 duties for essential and important entities: governance (Art. 20),
+  cybersecurity risk-management measures (Art. 21(2)(a) to (j)), incident reporting (Art. 23),
+  and scope (Art. 2 and 3 and Annexes I and II). This is the directive, not a Member State
+  transposition. National differences stay flagged for review. Every requirement in this catalogue is mapped.

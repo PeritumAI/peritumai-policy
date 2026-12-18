@@ -1,0 +1,145 @@
+# hr controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-HR-01
+  title: "Assess recruitment AI before it is used on applicants"
+  objective: "An AI system used to rank, screen, or select applicants is risk-assessed before it is used on a real application."
+  domain: hr
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample the recruitment systems in the inventory. Confirm each assessment is dated before the first real application."
+  evidence: [EV-HR-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "New York City Local Law 144 of 2021, automated employment decision tools"
+      url: "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+  status: draft
+- id: PAI-HR-02
+  title: "Tell applicants when AI is used in hiring"
+  objective: "Applicants are told when an AI system is used to screen or rank them, before that use affects their application."
+  domain: hr
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the applicant notice for each hiring system. Confirm it is shown before screening and that it names the use."
+  evidence: [EV-HR-02]
+  sources:
+    - type: official
+      cite: "New York City Local Law 144 of 2021, automated employment decision tools"
+      url: "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-HR-03
+  title: "Let a person change a hiring recommendation"
+  objective: "A person can review an AI hiring recommendation and change the outcome before it becomes the decision."
+  domain: hr
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Walk through one hiring case. Confirm a person can see the recommendation and record a different outcome."
+  evidence: [EV-HR-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+- id: PAI-HR-04
+  title: "Test employment AI for bias before and after deployment"
+  objective: "Employment AI is tested for unjustified differences in outcome before deployment and on a set cadence afterwards."
+  domain: hr
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the latest bias test for each employment system. Confirm one test predates deployment and that a later test exists on the stated cadence."
+  evidence: [EV-HR-04]
+  sources:
+    - type: official
+      cite: "New York City Local Law 144 of 2021, automated employment decision tools"
+      url: "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+    - type: official
+      cite: "OECD AI Principles (2019)"
+      url: "https://oecd.ai/en/ai-principles"
+  status: draft
+- id: PAI-HR-05
+  title: "Do not use emotion recognition on workers without a documented exception"
+  objective: "Emotion recognition is not used on workers unless a documented exception is approved, and a workplace case is treated as prohibited unless that exception is in force."
+  domain: hr
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Search the inventory for emotion recognition in a workplace context. Confirm there is no such system, or that an approved exception is in force and not expired."
+  evidence: [EV-HR-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-HR-06
+  title: "Record the basis for employee-monitoring tools"
+  objective: "Tools that monitor workers and process personal data have a recorded purpose and lawful basis before they are switched on."
+  domain: hr
+  type: preventive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Sample two monitoring tools. Confirm purpose and lawful basis were recorded before the tool was enabled."
+  evidence: [EV-HR-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 6"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+# Added in M5b. IDs 20-39 are reserved for that milestone.
+- id: PAI-HR-20
+  title: "Include diverse expertise in AI risk decisions"
+  objective: "Decisions that map, measure, or treat AI risk record who took part, and that group is not limited to one discipline or one background."
+  domain: hr
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the last two risk decisions that approved a system. Confirm the record names the disciplines present and is not a single author."
+  evidence: [EV-HR-20]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN 3.1"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+# Added in M5c. IDs 40-59 are reserved for that milestone.
+- id: PAI-HR-40
+  title: "Screen, bind, and train people, and audit hiring tools"
+  objective: "People are screened where the law allows, bound by security and confidentiality terms, trained for their duties, and their access ends when they leave. An employment tool that the law says must have an independent bias audit is not used without that audit, a published summary, and notice to the person."
+  domain: hr
+  type: preventive
+  test_procedure: "Sample one joiner and one leaver. Confirm screening, terms, training, and access removal. If an automated employment tool is in use in New York City, confirm an independent bias audit less than a year old, a published summary, and the candidate notice."
+  evidence: [EV-HR-40]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(g) and Art. 21(2)(i)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "New York City Local Law 144 of 2021"
+      url: "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+  status: draft

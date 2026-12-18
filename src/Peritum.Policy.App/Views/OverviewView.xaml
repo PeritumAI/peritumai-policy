@@ -1,0 +1,165 @@
+<UserControl x:Class="Peritum.Policy.App.Views.OverviewView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:text="clr-namespace:Peritum.Policy.Core.Text;assembly=Peritum.Policy.Core">
+  <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+    <StackPanel>
+      <TextBlock Text="Open a company, then run." TextWrapping="Wrap" Visibility="{Binding HasCompany, Converter={StaticResource BoolHide}}"/>
+      <TextBlock Text="Run to fill this page." TextWrapping="Wrap">
+        <TextBlock.Style>
+          <Style TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+            <Setter Property="Visibility" Value="Collapsed"/>
+            <Style.Triggers>
+              <MultiDataTrigger>
+                <MultiDataTrigger.Conditions>
+                  <Condition Binding="{Binding HasCompany}" Value="True"/>
+                  <Condition Binding="{Binding HasResult}" Value="False"/>
+                </MultiDataTrigger.Conditions>
+                <Setter Property="Visibility" Value="Visible"/>
+              </MultiDataTrigger>
+            </Style.Triggers>
+          </Style>
+        </TextBlock.Style>
+      </TextBlock>
+      <StackPanel Visibility="{Binding HasResult, Converter={StaticResource BoolVis}}">
+        <TextBlock Text="{x:Static text:OutputCopy.Draft}" TextWrapping="Wrap" Margin="0,0,0,12">
+          <TextBlock.Style>
+            <Style TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+              <Setter Property="Visibility" Value="Collapsed"/>
+              <Style.Triggers>
+                <DataTrigger Binding="{Binding Result.AnyDraft}" Value="True">
+                  <Setter Property="Visibility" Value="Visible"/>
+                </DataTrigger>
+              </Style.Triggers>
+            </Style>
+          </TextBlock.Style>
+        </TextBlock>
+        <UniformGrid Columns="2">
+          <Border Style="{StaticResource StudyCard}">
+            <StackPanel>
+              <TextBlock Text="AI systems by tier" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,8"/>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.TierProhibited, Mode=OneWay}"/><Run Text=" prohibited"/></TextBlock>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.TierHigh, Mode=OneWay}"/><Run Text=" high-risk"/></TextBlock>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.TierLimited, Mode=OneWay}"/><Run Text=" transparency"/></TextBlock>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.TierMinimal, Mode=OneWay}"/><Run Text=" minimal"/></TextBlock>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.TierOutOfScope, Mode=OneWay}"/><Run Text=" not applicable"/></TextBlock>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.TierReview, Mode=OneWay}"/><Run Text=" need review"/></TextBlock>
+            </StackPanel>
+          </Border>
+          <Border Style="{StaticResource StudyCard}">
+            <StackPanel>
+              <TextBlock Text="Frameworks that apply" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,8"/>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.FrameworksMandatory, Mode=OneWay}"/><Run Text=" apply"/></TextBlock>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.FrameworksVoluntary, Mode=OneWay}"/><Run Text=" chosen"/></TextBlock>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.FrameworksReview, Mode=OneWay}"/><Run Text=" need review"/></TextBlock>
+              <TextBlock Text="{Binding Result.FrameworkLine}" TextWrapping="Wrap" Margin="0,8,0,0" Foreground="{DynamicResource Muted}" FontSize="12" AutomationProperties.AutomationId="Explanation"
+                         Visibility="{Binding ShowExplanations, Converter={StaticResource BoolVis}}"/>
+            </StackPanel>
+          </Border>
+          <Border Style="{StaticResource StudyCard}">
+            <StackPanel>
+              <TextBlock Text="Obligations in force / upcoming" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,8"/>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.ObligationsInForce, Mode=OneWay}"/><Run Text=" in force"/></TextBlock>
+              <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.ObligationsUpcoming, Mode=OneWay}"/><Run Text=" upcoming"/></TextBlock>
+              <TextBlock Text="{Binding Result.NextDate}" FontFamily="{StaticResource FontMono}" FontSize="12" Margin="0,8,0,0"/>
+              <TextBlock Text="{Binding Result.NextDateLabel}" TextWrapping="Wrap" Foreground="{DynamicResource Muted}" FontSize="12" AutomationProperties.AutomationId="Explanation"
+                         Visibility="{Binding ShowExplanations, Converter={StaticResource BoolVis}}"/>
+            </StackPanel>
+          </Border>
+          <Border Style="{StaticResource StudyCard}">
+            <StackPanel>
+              <TextBlock Text="Control coverage" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,8"/>
+              <Border Background="{DynamicResource NeutralSurface}" Height="8" CornerRadius="4" Margin="0,0,0,8">
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="{Binding Result.ControlMetWidth, Converter={StaticResource Star}}"/>
+                    <ColumnDefinition Width="{Binding Result.ControlPartialWidth, Converter={StaticResource Star}}"/>
+                    <ColumnDefinition Width="{Binding Result.ControlGapWidth, Converter={StaticResource Star}}"/>
+                  </Grid.ColumnDefinitions>
+                  <Border Grid.Column="0" Background="{DynamicResource Success}"/>
+                  <Border Grid.Column="1" Background="{DynamicResource Warning}"/>
+                  <Border Grid.Column="2" Background="{DynamicResource Danger}"/>
+                </Grid>
+              </Border>
+              <TextBlock Text="{Binding Result.ControlLine}" TextWrapping="Wrap"/>
+            </StackPanel>
+          </Border>
+          <Border Style="{StaticResource StudyCard}">
+            <StackPanel>
+              <TextBlock Text="Risks above appetite" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,8"/>
+              <TextBlock Text="{x:Static text:OutputCopy.NoRisksAbove}" TextWrapping="Wrap">
+                <TextBlock.Style>
+                  <Style TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+                    <Setter Property="Visibility" Value="Collapsed"/>
+                    <Style.Triggers>
+                      <DataTrigger Binding="{Binding Result.RisksAboveAppetite}" Value="0">
+                        <Setter Property="Visibility" Value="Visible"/>
+                      </DataTrigger>
+                    </Style.Triggers>
+                  </Style>
+                </TextBlock.Style>
+              </TextBlock>
+              <StackPanel>
+                <StackPanel.Style>
+                  <Style TargetType="StackPanel">
+                    <Setter Property="Visibility" Value="Visible"/>
+                    <Style.Triggers>
+                      <DataTrigger Binding="{Binding Result.RisksAboveAppetite}" Value="0">
+                        <Setter Property="Visibility" Value="Collapsed"/>
+                      </DataTrigger>
+                    </Style.Triggers>
+                  </Style>
+                </StackPanel.Style>
+                <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.RisksAboveAppetite, Mode=OneWay}"/><Run Text=" above appetite"/></TextBlock>
+                <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.BandCritical, Mode=OneWay}"/><Run Text=" critical"/></TextBlock>
+                <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.BandHigh, Mode=OneWay}"/><Run Text=" high"/></TextBlock>
+                <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.BandMedium, Mode=OneWay}"/><Run Text=" medium"/></TextBlock>
+                <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.BandLow, Mode=OneWay}"/><Run Text=" low"/></TextBlock>
+              </StackPanel>
+            </StackPanel>
+          </Border>
+          <Border Style="{StaticResource StudyCard}">
+            <StackPanel>
+              <TextBlock Text="Needs your review" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,8"/>
+              <Button Command="{Binding NavigateCommand}" CommandParameter="review" HorizontalContentAlignment="Left" AutomationProperties.Name="Open review"
+                      Visibility="{Binding IsExpertMode, Converter={StaticResource BoolVis}}">
+                <TextBlock TextWrapping="Wrap"><Run Text="{Binding Result.ReviewNeeds, Mode=OneWay}"/><Run Text=" need your review"/></TextBlock>
+              </Button>
+              <TextBlock TextWrapping="Wrap" Visibility="{Binding IsExpertMode, Converter={StaticResource BoolHide}}">
+                <Run Text="{Binding Result.ReviewNeeds, Mode=OneWay}"/><Run Text=" need your review"/>
+              </TextBlock>
+              <TextBlock TextWrapping="Wrap" Foreground="{DynamicResource Muted}" FontSize="12" AutomationProperties.AutomationId="Explanation"
+                         Visibility="{Binding ShowExplanations, Converter={StaticResource BoolVis}}"><Run Text="{Binding Result.ReviewVerify, Mode=OneWay}"/><Run Text=" sources to verify"/></TextBlock>
+              <TextBlock TextWrapping="Wrap" Foreground="{DynamicResource Muted}" FontSize="12" AutomationProperties.AutomationId="Explanation"
+                         Visibility="{Binding ShowExplanations, Converter={StaticResource BoolVis}}"><Run Text="{Binding Result.ReviewDiffer, Mode=OneWay}"/><Run Text=" where you differ"/></TextBlock>
+            </StackPanel>
+          </Border>
+        </UniformGrid>
+        <TextBlock Text="What to do first" Style="{StaticResource SectionTitle}"/>
+        <ItemsControl ItemsSource="{Binding Result.FirstSteps}">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <TextBlock TextWrapping="Wrap" Margin="0,0,0,6">
+                <Run Text="{Binding Days, Mode=OneWay}"/><Run Text=" days · "/>
+                <Run Text="{Binding Title, Mode=OneWay}"/><Run Text=" · "/>
+                <Run Text="{Binding Band, Mode=OneWay}"/>
+              </TextBlock>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+        <TextBlock Text="{Binding Result.LiteracyLine}" TextWrapping="Wrap" Margin="0,8,0,0" AutomationProperties.AutomationId="Explanation"
+                   Visibility="{Binding ShowExplanations, Converter={StaticResource BoolVis}}"/>
+        <TextBlock Text="{Binding Result.GpaiLine}" TextWrapping="Wrap" AutomationProperties.AutomationId="Explanation"
+                   Visibility="{Binding ShowExplanations, Converter={StaticResource BoolVis}}"/>
+        <TextBlock Text="{x:Static text:OutputCopy.Disclaimer}" TextWrapping="Wrap" Margin="0,16,0,4" Foreground="{DynamicResource Muted}" FontSize="12"/>
+        <TextBlock TextWrapping="Wrap" FontSize="12" Foreground="{DynamicResource Muted}">
+          <Run Text="{Binding Result.PackVersion, Mode=OneWay}"/>
+          <Run Text=" · "/>
+          <Run Text="{Binding Result.PackHash, Mode=OneWay}" FontFamily="{StaticResource FontMono}"/>
+          <Run Text=" · as of "/>
+          <Run Text="{Binding Result.AsOf, Mode=OneWay}"/>
+        </TextBlock>
+      </StackPanel>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

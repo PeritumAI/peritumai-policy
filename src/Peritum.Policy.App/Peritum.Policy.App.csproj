@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Peritum.Policy.App</RootNamespace>
+    <AssemblyName>Peritum.Policy.App</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Version>0.1.0</Version>
+    <Product>PeritumAI Policy</Product>
+    <Description>Facts in. Policy out.</Description>
+    <ApplicationIcon Condition="Exists('PeritumAIPolicy.ico')">PeritumAIPolicy.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Peritum.Policy.Content\Peritum.Policy.Content.csproj" />
+    <ProjectReference Include="..\Peritum.Policy.Render\Peritum.Policy.Render.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="PeritumAIPolicy.ico" Condition="Exists('PeritumAIPolicy.ico')" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- Release builds only (build\publish-release.ps1 sets ReleaseLayout=true): ship content\, the company template and the
+       licence files next to the exe. Without it, a publish keeps finding content\ by walking up to the repo, as before. -->
+  <ItemGroup Condition="'$(ReleaseLayout)' == 'true'">
+    <None Include="..\..\content\**\*" Link="content\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\companies\_template.yaml" Link="companies\_template.yaml" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\LICENSE" Link="LICENSE" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\NOTICE" Link="NOTICE" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\THIRD-PARTY-NOTICES.md" Link="THIRD-PARTY-NOTICES.md" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\PRIVACY.md" Link="PRIVACY.md" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\DISCLAIMER.md" Link="DISCLAIMER.md" CopyToOutputDirectory="Never" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

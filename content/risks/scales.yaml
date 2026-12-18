@@ -1,0 +1,33 @@
+# Likelihood and impact scales for docs/RISK-METHOD.md. Scores are integers 1 to 5.
+likelihood:
+  - score: 1
+    name: Rare
+    description: Could happen only in unusual conditions, and not more than once in five years of this use.
+  - score: 2
+    name: Unlikely
+    description: Could happen, but it is not expected during a typical year of this use.
+  - score: 3
+    name: Possible
+    description: Can be expected about once a year if the use and the controls stay as they are.
+  - score: 4
+    name: Likely
+    description: Expected several times a year if nothing in the use or the controls changes.
+  - score: 5
+    name: Almost certain
+    description: Expected often, or it is already happening in this use.
+impact:
+  - score: 1
+    name: Negligible
+    description: Annoyance or a small fix, with no real effect on people, rights, or the business.
+  - score: 2
+    name: Minor
+    description: Limited harm to a small group, or a short disruption that can be reversed.
+  - score: 3
+    name: Moderate
+    description: Clear harm to people or to a business process, needing real work to repair.
+  - score: 4
+    name: Major
+    description: Serious harm to rights, safety, or operations, or a duty the organisation would have to report.
+  - score: 5
+    name: Severe
+    description: Widespread or irreversible harm, a prohibited practice, or a threat to the organisation's ability to operate.

@@ -1,0 +1,8 @@
+id: iso23894
+name: ISO/IEC 23894:2023
+type: standard
+licence: proprietary
+version: "2023"
+url: https://www.iso.org/standard/77304.html
+complete: true
+description: Guidance on managing risk that comes from developing or using AI. Catalogue is clause-level only.

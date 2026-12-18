@@ -1,0 +1,272 @@
+# AI impact assessment, including FRIA and the link to a DPIA. status is draft.
+id: POL-AI-IA
+title: AI Impact Assessment
+applies_when:
+  fact: org.has_ai_systems
+  eq: true
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-IA-001
+        text: |
+          This policy states when {{org.name}} must assess how an AI system affects people before use, and who must record that assessment.
+        plain: |
+          This policy says when {{org.name}} must assess how an AI system affects people before use. It also says who must record that assessment.
+        implements: [PAI-RSK-04]
+        sources: ["iso42001:A.5.2", "iso42001:cl-6.1.4", "nist-ai-rmf:MAP-5.1"]
+        status: draft
+      - id: POL-AI-IA-002
+        text: |
+          The system owner shall complete an impact assessment for {{system.name}} before its first production use.
+        plain: |
+          The system owner must complete an impact assessment for {{system.name}} before its first production use.
+        implements: [PAI-RSK-04]
+        sources: ["iso42001:cl-8.4", "nist-ai-rmf:MAP-5.2"]
+        when:
+          fact: system.status
+          in: [pilot, production]
+        status: draft
+
+  - id: people
+    heading: Effects on people
+    clauses:
+      - id: POL-AI-IA-003
+        text: |
+          The impact assessment for {{system.name}} shall name the groups of people the system can affect.
+        plain: |
+          The impact assessment for {{system.name}} must name the groups of people the system can affect.
+        implements: [PAI-RSK-04]
+        sources: ["iso42001:A.5.4", "nist-ai-rmf:MAP-5.1"]
+        status: draft
+      - id: POL-AI-IA-004
+        text: |
+          The impact assessment for {{system.name}} shall describe the harm a wrong or missing output can cause those people.
+        plain: |
+          The impact assessment for {{system.name}} must describe the harm a wrong or missing output can cause those people.
+        implements: [PAI-RSK-04]
+        sources: ["iso42001:A.5.4", "nist-ai-rmf:MAP-3.2"]
+        status: draft
+      - id: POL-AI-IA-005
+        text: |
+          The system owner shall record wider social effects of {{system.name}} when the assessment finds them.
+        plain: |
+          The system owner must record wider social effects of {{system.name}} when the assessment finds them.
+        implements: [PAI-RSK-04]
+        sources: ["iso42001:A.5.5", "oecd-ai:1.1"]
+        status: draft
+      - id: POL-AI-IA-006
+        text: |
+          The {{org.roles.ai_governance_lead}} shall keep the impact-assessment record for {{system.name}} with the inventory entry.
+        plain: |
+          {{org.roles.ai_governance_lead}} must keep the impact-assessment record for {{system.name}} with the inventory entry.
+        implements: [PAI-INV-08]
+        sources: ["iso42001:A.5.3", "nist-ai-rmf:GOVERN-4.2"]
+        status: draft
+
+  - id: dpia
+    heading: Data protection impact assessment
+    clauses:
+      - id: POL-AI-IA-007
+        text: |
+          The {{org.roles.dpo}} shall decide whether {{system.name}} needs a data protection impact assessment before production use.
+        plain: |
+          {{org.roles.dpo}} must decide whether {{system.name}} needs a DPIA before production use.
+        implements: [PAI-PRV-02]
+        sources: ["gdpr:art-35-1", "gdpr:art-35-3"]
+        when:
+          all:
+            - any:
+                - { fact: org.data.personal_data, eq: true }
+                - { fact: system.personal_data, eq: true }
+            - any:
+                - { fact: system.decision_impact, in: [significant, consequential] }
+                - { fact: system.profiling, eq: true }
+        status: draft
+      - id: POL-AI-IA-008
+        text: |
+          The system owner shall not start production use of {{system.name}} while a required data protection impact assessment is unfinished.
+        plain: |
+          The system owner must not start production use of {{system.name}} while a required DPIA is unfinished.
+        implements: [PAI-PRV-02]
+        sources: ["gdpr:art-35-1", "gdpr:art-36-1"]
+        when:
+          all:
+            - any:
+                - { fact: org.data.personal_data, eq: true }
+                - { fact: system.personal_data, eq: true }
+            - any:
+                - { fact: system.decision_impact, in: [significant, consequential] }
+                - { fact: system.profiling, eq: true }
+        status: draft
+
+  - id: fria
+    heading: Fundamental rights impact assessment
+    when:
+      all:
+        - { fact: system.role, eq: deployer }
+        - { fact: system.annex_iii_listed, eq: true }
+        - not: { fact: system.annex_iii, contains: critical_infrastructure }
+        - any:
+            - { fact: org.public_body, eq: true }
+            - { fact: org.provides_public_service, eq: true }
+            - { fact: system.annex_iii, contains: essential_services_credit }
+            - { fact: system.annex_iii, contains: essential_services_life_health_insurance }
+    clauses:
+      - id: POL-AI-IA-009
+        text: |
+          The deployer of {{system.name}} shall complete a fundamental rights impact assessment before the first use of that system.
+        plain: |
+          The deployer of {{system.name}} must complete a FRIA before the first use of that system.
+        implements: [PAI-RSK-09]
+        sources: ["euaia:art-27", "iso42001:cl-8.4"]
+        status: draft
+      - id: POL-AI-IA-010
+        text: |
+          The deployer of {{system.name}} shall notify the market surveillance authority of the fundamental rights impact assessment where the law requires that notice.
+        plain: |
+          The deployer of {{system.name}} must notify the market surveillance authority of the FRIA where the law requires that notice.
+        implements: [PAI-RSK-09]
+        sources: ["euaia:art-27"]
+        verify: true
+        verify_note: "Confirm which deployers must notify the market surveillance authority and whether the Digital Omnibus changed Art. 27 notice."
+        status: draft
+
+  - id: local-assessments
+    heading: Local assessment duties
+    clauses:
+      - id: POL-AI-IA-011
+        text: |
+          Where Colorado high-risk AI duties apply to {{system.name}}, the system owner shall complete the impact assessment those duties require before the system is used.
+        plain: |
+          Where Colorado high-risk AI duties apply to {{system.name}}, the system owner must complete the impact assessment those duties require. Complete it before the system is used.
+        implements: [PAI-RSK-04]
+        sources: ["co-aia:sb26-189-deployer", "co-aia:crs-6-1-1703-1"]
+        when:
+          all:
+            - { fact: org.markets, contains: US-CO }
+            - { fact: system.annex_iii_listed, eq: true }
+        verify: true
+        verify_note: "Confirm that SB26-189 and CRS 6-1-1703 still require a deployer impact assessment for this class of system."
+        status: draft
+      - id: POL-AI-IA-012
+        text: |
+          Where California automated-decision rules apply to {{system.name}}, the system owner shall complete the risk assessment those rules require before use.
+        plain: |
+          Where California automated-decision rules apply to {{system.name}}, the system owner must complete the risk assessment those rules require. Complete it before use.
+        implements: [PAI-RSK-04]
+        sources: ["ccpa:ccr-7150", "ccpa:ccr-7155"]
+        when:
+          all:
+            - { fact: org.markets, contains: US-CA }
+            - any:
+                - { fact: system.decision_impact, in: [significant, consequential] }
+                - { fact: system.profiling, eq: true }
+        verify: true
+        verify_note: "The when-clause is a proxy. Confirm ADMT scope against the current CCPA regulations before treating decision impact or profiling as enough."
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-IA-013
+        text: |
+          The {{org.roles.ai_governance_lead}} shall decide that an impact assessment is complete.
+        plain: |
+          {{org.roles.ai_governance_lead}} must decide that an impact assessment is complete.
+        implements: [PAI-GOV-07]
+        sources: ["iso42001:A.5.2", "nist-ai-rmf:GOVERN-2.1"]
+        status: draft
+      - id: POL-AI-IA-014
+        text: |
+          The system owner shall gather the facts the impact assessment uses.
+        plain: |
+          The system owner must gather the facts the impact assessment uses.
+        implements: [PAI-RSK-04]
+        sources: ["iso42001:A.5.4", "nist-ai-rmf:MAP-1.1"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-IA-015
+        text: |
+          The {{org.roles.executive_owner}} shall approve, with a finish date, any production use that starts with an unfinished impact assessment.
+        plain: |
+          {{org.roles.executive_owner}} must approve any production use that starts with an unfinished impact assessment. The approval must name a finish date.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "iso42001:cl-8.4"]
+        status: draft
+      - id: POL-AI-IA-016
+        text: |
+          No exception shall waive a fundamental rights impact assessment where this policy requires one.
+        plain: |
+          An exception must not waive a FRIA where this policy requires one.
+        implements: [PAI-RSK-09]
+        sources: ["euaia:art-27", "oecd-ai:1.2"]
+        when:
+          all:
+            - { fact: system.role, eq: deployer }
+            - { fact: system.annex_iii_listed, eq: true }
+            - not: { fact: system.annex_iii, contains: critical_infrastructure }
+            - any:
+                - { fact: org.public_body, eq: true }
+                - { fact: org.provides_public_service, eq: true }
+                - { fact: system.annex_iii, contains: essential_services_credit }
+                - { fact: system.annex_iii, contains: essential_services_life_health_insurance }
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-IA-017
+        text: |
+          The {{org.roles.ai_governance_lead}} shall stop production use of a system whose required impact assessment is missing.
+        plain: |
+          {{org.roles.ai_governance_lead}} must stop production use of a system whose required impact assessment is missing.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "nist-ai-rmf:MANAGE-2.4"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-IA-018
+        text: |
+          The system owner shall repeat the impact assessment for {{system.name}} when the purpose or the affected groups change.
+        plain: |
+          The system owner must repeat the impact assessment for {{system.name}} when the purpose or the affected groups change.
+        implements: [PAI-RSK-03]
+        sources: ["iso42001:cl-6.3", "nist-ai-rmf:MEASURE-1.2"]
+        status: draft
+      - id: POL-AI-IA-019
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this policy at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this policy at least every twelve months.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-IA-020
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this policy for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "iso42001:A.5.3"]
+        status: draft
+      - id: POL-AI-IA-021
+        text: |
+          The {{org.roles.ai_governance_lead}} shall keep each signed impact assessment with the system record.
+        plain: |
+          {{org.roles.ai_governance_lead}} must keep each signed impact assessment with the system record.
+        implements: [PAI-AUD-05]
+        sources: ["iso42001:cl-7.5.2", "nist-ai-rmf:GOVERN-4.2"]
+        status: draft

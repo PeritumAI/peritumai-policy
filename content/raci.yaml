@@ -1,0 +1,79 @@
+# RACI by control domain. Role keys match profile.roles.
+- domain: governance
+  responsible: ai_governance_lead
+  accountable: executive_owner
+  consulted: [ciso, dpo]
+- domain: risk
+  responsible: ai_governance_lead
+  accountable: executive_owner
+  consulted: [ciso, dpo]
+- domain: inventory
+  responsible: ai_governance_lead
+  accountable: executive_owner
+  consulted: [ciso]
+  informed: [dpo]
+- domain: data
+  responsible: ai_governance_lead
+  accountable: dpo
+  consulted: [ciso]
+  informed: [executive_owner]
+- domain: development
+  responsible: ai_governance_lead
+  accountable: executive_owner
+  consulted: [ciso]
+  informed: [dpo]
+- domain: oversight
+  responsible: ai_governance_lead
+  accountable: executive_owner
+  consulted: [dpo]
+  informed: [ciso]
+- domain: transparency
+  responsible: ai_governance_lead
+  accountable: executive_owner
+  consulted: [dpo]
+  informed: [ciso]
+- domain: third_party
+  responsible: ciso
+  accountable: executive_owner
+  consulted: [ai_governance_lead, dpo]
+- domain: incident
+  responsible: ciso
+  accountable: executive_owner
+  consulted: [ai_governance_lead, dpo]
+- domain: literacy
+  responsible: ai_governance_lead
+  accountable: executive_owner
+  consulted: [ciso, dpo]
+- domain: monitoring
+  responsible: ai_governance_lead
+  accountable: executive_owner
+  consulted: [ciso]
+  informed: [dpo]
+- domain: security
+  responsible: ciso
+  accountable: executive_owner
+  consulted: [ai_governance_lead]
+  informed: [dpo]
+- domain: privacy
+  responsible: dpo
+  accountable: executive_owner
+  consulted: [ai_governance_lead, ciso]
+- domain: resilience
+  responsible: ciso
+  accountable: executive_owner
+  consulted: [ai_governance_lead]
+  informed: [dpo]
+- domain: access
+  responsible: ciso
+  accountable: executive_owner
+  consulted: [ai_governance_lead]
+  informed: [dpo]
+- domain: audit
+  responsible: ai_governance_lead
+  accountable: executive_owner
+  consulted: [ciso, dpo]
+- domain: hr
+  responsible: ai_governance_lead
+  accountable: executive_owner
+  consulted: [dpo]
+  informed: [ciso]

@@ -1,0 +1,12 @@
+id: oecd-ai
+name: OECD AI Principles
+type: principles
+licence: summary_only
+version: "2024-05-03"
+url: "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449"
+# Five values-based principles and five recommendations, mapped in content/mappings/oecd-ai.yaml.
+complete: true
+expected_count: 10
+description: >
+  OECD Recommendation of the Council on Artificial Intelligence, OECD/LEGAL/0449,
+  adopted 22 May 2019 and amended 3 May 2024. Summaries only; the recommendation text is not stored.

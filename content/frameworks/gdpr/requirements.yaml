@@ -1,0 +1,632 @@
+# Controller and processor duties. status is draft. Quotes are the English text of Regulation (EU) 2016/679
+# unless a verify_note says the consolidated text must be checked.
+# https://eur-lex.europa.eu/eli/reg/2016/679/oj
+- id: gdpr:art-5-1-a
+  ref: "Art. 5(1)(a)"
+  title: Lawfulness, fairness and transparency
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Personal data shall be:
+    (a) processed lawfully, fairly and in a transparent manner in relation to the data subject (‘lawfulness, fairness and transparency’);
+  summary: Personal data must be processed lawfully, fairly, and in a way the person can understand.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5(1)(a)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-5-1-b
+  ref: "Art. 5(1)(b)"
+  title: Purpose limitation
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Personal data shall be:
+    (b) collected for specified, explicit and legitimate purposes and not further processed in a manner that is incompatible with those purposes; further processing for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes shall, in accordance with Article 89(1), not be considered to be incompatible with the initial purposes (‘purpose limitation’);
+  summary: Personal data must be collected for stated, legitimate purposes and not reused in a way that clashes with those purposes.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5(1)(b)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-5-1-c
+  ref: "Art. 5(1)(c)"
+  title: Data minimisation
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Personal data shall be:
+    (c) adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed (‘data minimisation’);
+  summary: A controller must keep personal data adequate, relevant, and limited to what the purpose needs.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5(1)(c)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-5-1-d
+  ref: "Art. 5(1)(d)"
+  title: Accuracy
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Personal data shall be:
+    (d) accurate and, where necessary, kept up to date; every reasonable step must be taken to ensure that personal data that are inaccurate, having regard to the purposes for which they are processed, are erased or rectified without delay (‘accuracy’);
+  summary: Personal data must be accurate and, where needed, kept up to date, and inaccurate data must be erased or corrected without delay.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5(1)(d)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-5-1-e
+  ref: "Art. 5(1)(e)"
+  title: Storage limitation
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Personal data shall be:
+    (e) kept in a form which permits identification of data subjects for no longer than is necessary for the purposes for which the personal data are processed; personal data may be stored for longer periods insofar as the personal data will be processed solely for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes in accordance with Article 89(1) subject to implementation of the appropriate technical and organisational measures required by this Regulation in order to safeguard the rights and freedoms of the data subject (‘storage limitation’);
+  summary: Personal data that can identify someone must not be kept longer than the purpose requires, aside from the archiving and research exception.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5(1)(e)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-5-1-f
+  ref: "Art. 5(1)(f)"
+  title: Integrity and confidentiality
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Personal data shall be:
+    (f) processed in a manner that ensures appropriate security of the personal data, including protection against unauthorised or unlawful processing and against accidental loss, destruction or damage, using appropriate technical or organisational measures (‘integrity and confidentiality’).
+  summary: Personal data must be secured against unauthorised processing and against accidental loss, destruction, or damage.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5(1)(f)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-5-2
+  ref: "Art. 5(2)"
+  title: Accountability
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    2. The controller shall be responsible for, and be able to demonstrate compliance with, paragraph 1 (‘accountability’).
+  summary: The controller is responsible for the Article 5 principles and must be able to show that it complies with them.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-6-1
+  ref: "Art. 6(1)"
+  title: Lawful basis for processing
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Processing shall be lawful only if and to the extent that at least one of the following applies:
+    (a) the data subject has given consent to the processing of his or her personal data for one or more specific purposes;
+    (b) processing is necessary for the performance of a contract to which the data subject is party or in order to take steps at the request of the data subject prior to entering into a contract;
+    (c) processing is necessary for compliance with a legal obligation to which the controller is subject;
+    (d) processing is necessary in order to protect the vital interests of the data subject or of another natural person;
+    (e) processing is necessary for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller;
+    (f) processing is necessary for the purposes of the legitimate interests pursued by the controller or by a third party, except where such interests are overridden by the interests or fundamental rights and freedoms of the data subject which require protection of personal data, in particular where the data subject is a child.
+    Point (f) of the first subparagraph shall not apply to processing carried out by public authorities in the performance of their tasks.
+  summary: Processing is lawful only when at least one of the six Article 6(1) bases applies.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 6(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-9-1
+  ref: "Art. 9(1)"
+  title: Prohibition on special-category data
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Processing of personal data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership, and the processing of genetic data, biometric data for the purpose of uniquely identifying a natural person, data concerning health or data concerning a natural person's sex life or sexual orientation shall be prohibited.
+  summary: Processing special-category data, including health and biometric identification data, is prohibited unless an Article 9(2) condition applies.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 9(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-9-2
+  ref: "Art. 9(2)"
+  title: Conditions that lift the special-category prohibition
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    2. Paragraph 1 shall not apply if one of the following applies:
+    (a) the data subject has given explicit consent to the processing of those personal data for one or more specified purposes, except where Union or Member State law provide that the prohibition referred to in paragraph 1 may not be lifted by the data subject;
+    (b) processing is necessary for the purposes of carrying out the obligations and exercising specific rights of the controller or of the data subject in the field of employment and social security and social protection law in so far as it is authorised by Union or Member State law or a collective agreement pursuant to Member State law providing for appropriate safeguards for the fundamental rights and the interests of the data subject;
+    (c) processing is necessary to protect the vital interests of the data subject or of another natural person where the data subject is physically or legally incapable of giving consent;
+    (d) processing is carried out in the course of its legitimate activities with appropriate safeguards by a foundation, association or any other not-for-profit body with a political, philosophical, religious or trade union aim and on condition that the processing relates solely to the members or to former members of the body or to persons who have regular contact with it in connection with its purposes and that the personal data are not disclosed outside that body without the consent of the data subjects;
+    (e) processing relates to personal data which are manifestly made public by the data subject;
+    (f) processing is necessary for the establishment, exercise or defence of legal claims or whenever courts are acting in their judicial capacity;
+    (g) processing is necessary for reasons of substantial public interest, on the basis of Union or Member State law which shall be proportionate to the aim pursued, respect the essence of the right to data protection and provide for suitable and specific measures to safeguard the fundamental rights and the interests of the data subject;
+    (h) processing is necessary for the purposes of preventive or occupational medicine, for the assessment of the working capacity of the employee, medical diagnosis, the provision of health or social care or treatment or the management of health or social care systems and services on the basis of Union or Member State law or pursuant to contract with a health professional and subject to the conditions and safeguards referred to in paragraph 3;
+    (i) processing is necessary for reasons of public interest in the area of public health, such as protecting against serious cross-border threats to health or ensuring high standards of quality and safety of health care and of medicinal products or medical devices, on the basis of Union or Member State law which provides for suitable and specific measures to safeguard the rights and freedoms of the data subject, in particular professional secrecy;
+    (j) processing is necessary for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes in accordance with Article 89(1) based on Union or Member State law which shall be proportionate to the aim pursued, respect the essence of the right to data protection and provide for suitable and specific measures to safeguard the fundamental rights and the interests of the data subject.
+  summary: Special-category data may be processed only when one of the Article 9(2) conditions is met.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 9(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm points (a) to (j) and their order in the English consolidated text on pack law_as_of. This quote is the 2016 regulation wording."
+
+- id: gdpr:art-13-1
+  ref: "Art. 13(1)"
+  title: Information when data are collected from the person
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Where personal data relating to a data subject are collected from the data subject, the controller shall, at the time when personal data are obtained, provide the data subject with all of the following information:
+    (a) the identity and the contact details of the controller and, where applicable, of the controller's representative;
+    (b) the contact details of the data protection officer, where applicable;
+    (c) the purposes of the processing for which the personal data are intended as well as the legal basis for the processing;
+    (d) where the processing is based on point (f) of Article 6(1), the legitimate interests pursued by the controller or by a third party;
+    (e) the recipients or categories of recipients of the personal data, if any;
+    (f) where applicable, the fact that the controller intends to transfer personal data to a third country or international organisation and the existence or absence of an adequacy decision by the Commission, or in the case of transfers referred to in Article 46 or 47, or the second subparagraph of Article 49(1), reference to the appropriate or suitable safeguards and the means by which to obtain a copy of them or where they have been made available.
+  summary: When data are collected from the person, the controller must give the Article 13(1) identity, purpose, basis, and recipient information at that time.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 13(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm points (a) to (f) were not amended before pack law_as_of, including the transfer wording in point (f)."
+
+- id: gdpr:art-13-2
+  ref: "Art. 13(2)"
+  title: Further information for fair and transparent collection
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    2. In addition to the information referred to in paragraph 1, the controller shall, at the time when personal data are obtained, provide the data subject with the following further information necessary to ensure fair and transparent processing:
+    (a) the period for which the personal data will be stored, or if that is not possible, the criteria used to determine that period;
+    (b) the existence of the right to request from the controller access to and rectification or erasure of personal data or restriction of processing concerning the data subject or to object to processing as well as the right to data portability;
+    (c) where the processing is based on point (a) of Article 6(1) or point (a) of Article 9(2), the existence of the right to withdraw consent at any time, without affecting the lawfulness of processing based on consent before its withdrawal;
+    (d) the right to lodge a complaint with a supervisory authority;
+    (e) whether the provision of personal data is a statutory or contractual requirement, or a requirement necessary to enter into a contract, as well as whether the data subject is obliged to provide the personal data and of the possible consequences of failure to provide such data;
+    (f) the existence of automated decision-making, including profiling, referred to in Article 22(1) and (4) and, at least in those cases, meaningful information about the logic involved, as well as the significance and the envisaged consequences of such processing for the data subject.
+  summary: At collection, the controller must also give the storage, rights, complaint, and automated-decision information in Article 13(2).
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 13(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm point (f) still cross-refers to Article 22(1) and (4). An amendment of Article 22 would change this notice."
+
+- id: gdpr:art-14-1
+  ref: "Art. 14(1)"
+  title: Information when data are not collected from the person
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Where personal data have not been obtained from the data subject, the controller shall provide the data subject with the following information:
+    (a) the identity and the contact details of the controller and, where applicable, of the controller's representative;
+    (b) the contact details of the data protection officer, where applicable;
+    (c) the purposes of the processing for which the personal data are intended as well as the legal basis for the processing;
+    (d) the categories of personal data concerned;
+    (e) the recipients or categories of recipients of the personal data, if any;
+    (f) where applicable, that the controller intends to transfer personal data to a recipient in a third country or international organisation and the existence or absence of an adequacy decision by the Commission, or in the case of transfers referred to in Article 46 or 47, or the second subparagraph of Article 49(1), reference to the appropriate or suitable safeguards and the means to obtain a copy of them or where they have been made available.
+  summary: When data come from someone else, the controller must give the Article 14(1) identity, purpose, category, and recipient information.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 14(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm points (a) to (f), especially point (d) on categories of data, which is not in Article 13(1)."
+
+- id: gdpr:art-14-2
+  ref: "Art. 14(2)"
+  title: Further information when data are not obtained from the person
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    2. In addition to the information referred to in paragraph 1, the controller shall provide the data subject with the following information necessary to ensure fair and transparent processing in respect of the data subject:
+    (a) the period for which the personal data will be stored, or if that is not possible, the criteria used to determine that period;
+    (b) where the processing is based on point (f) of Article 6(1), the legitimate interests pursued by the controller or by a third party;
+    (c) the existence of the right to request from the controller access to and rectification or erasure of personal data or restriction of processing concerning the data subject and to object to processing as well as the right to data portability;
+    (d) where processing is based on point (a) of Article 6(1) or point (a) of Article 9(2), the existence of the right to withdraw consent at any time, without affecting the lawfulness of processing based on consent before its withdrawal;
+    (e) the right to lodge a complaint with a supervisory authority;
+    (f) from which source the personal data originate, and if applicable, whether it came from publicly accessible sources;
+    (g) the existence of automated decision-making, including profiling, referred to in Article 22(1) and (4) and, at least in those cases, meaningful information about the logic involved, as well as the significance and the envisaged consequences of such processing for the data subject.
+  summary: The controller must also state the source of the data and the Article 14(2) rights and automated-decision information.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 14(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the point letters. Point (e) is the source of the data in this quote. Do not assume the letters match Article 13(2)."
+
+- id: gdpr:art-14-3
+  ref: "Art. 14(3)"
+  title: When the Article 14 information must be given
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    3. The controller shall provide the information referred to in paragraphs 1 and 2:
+    (a) within a reasonable period after obtaining the personal data, but at the latest within one month, having regard to the specific circumstances in which the personal data are processed;
+    (b) if the personal data are to be used for communication with the data subject, at the latest at the time of the first communication to that data subject; or
+    (c) if a disclosure to another recipient is envisaged, at the latest when the personal data are first disclosed.
+  summary: Article 14 information is due within one month of obtaining the data, or earlier if the controller communicates with the person or discloses the data.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 14(3)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the one-month limit and points (a) to (c). This is a time limit in the article."
+
+- id: gdpr:art-15-1
+  ref: "Art. 15(1)"
+  title: Right of access
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. The data subject shall have the right to obtain from the controller confirmation as to whether or not personal data concerning him or her are being processed, and, where that is the case, access to the personal data and the following information:
+    (a) the purposes of the processing;
+    (b) the categories of personal data concerned;
+    (c) the recipients or categories of recipient to whom the personal data have been or will be disclosed, in particular recipients in third countries or international organisations;
+    (d) where possible, the envisaged period for which the personal data will be stored, or, if not possible, the criteria used to determine that period;
+    (e) the existence of the right to request from the controller rectification or erasure of personal data or restriction of processing of personal data concerning the data subject or to object to such processing;
+    (f) the right to lodge a complaint with a supervisory authority;
+    (g) where the personal data are not collected from the data subject, any available information as to their source;
+    (h) the existence of automated decision-making, including profiling, referred to in Article 22(1) and (4) and, at least in those cases, meaningful information about the logic involved, as well as the significance and the envisaged consequences of such processing for the data subject.
+  summary: A person may ask the controller whether their data are processed and may obtain the data plus the Article 15(1) information.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 15(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm points (a) to (h). Point (h) depends on Article 22(1) and (4)."
+
+- id: gdpr:art-15-3
+  ref: "Art. 15(3)"
+  title: Copy of the personal data
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    3. The controller shall provide a copy of the personal data undergoing processing. For any further copies requested by the data subject, the controller may charge a reasonable fee based on administrative costs. Where the data subject makes the request by electronic means, and unless otherwise requested by the data subject, the information shall be provided in a commonly used electronic form.
+  summary: The controller must provide a copy of the personal data being processed, in a common electronic form when the request was electronic.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 15(3)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-22-1
+  ref: "Art. 22(1)"
+  title: Right not to be subject to solely automated decisions
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her or similarly significantly affects him or her.
+  summary: A person has the right not to be subject to a solely automated decision that has legal effects or a similarly significant effect.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Article 22(1) is unchanged on pack law_as_of. Automated-decision rules are a likely target of later amendment."
+
+- id: gdpr:art-22-2
+  ref: "Art. 22(2)"
+  title: Exceptions to the automated-decision right
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    2. Paragraph 1 shall not apply if the decision:
+    (a) is necessary for entering into, or performance of, a contract between the data subject and a data controller;
+    (b) is authorised by Union or Member State law to which the controller is subject and which also lays down suitable measures to safeguard the data subject's rights and freedoms and legitimate interests; or
+    (c) is based on the data subject's explicit consent.
+  summary: The Article 22(1) right does not apply to a decision that is necessary for a contract, authorised by law with safeguards, or based on explicit consent.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm points (a) to (c) were not amended before pack law_as_of."
+
+- id: gdpr:art-22-3
+  ref: "Art. 22(3)"
+  title: Safeguards for contract and consent decisions
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    3. In the cases referred to in points (a) and (c) of paragraph 2, the data controller shall implement suitable measures to safeguard the data subject's rights and freedoms and legitimate interests, at least the right to obtain human intervention on the part of the controller, to express his or her point of view and to contest the decision.
+  summary: Where a solely automated decision rests on a contract or on explicit consent, the controller must at least allow human intervention, a point of view, and a challenge.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22(3)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm Article 22(3) still applies only to points (a) and (c) of paragraph 2, and that the three safeguards are unchanged."
+
+- id: gdpr:art-24-1
+  ref: "Art. 24(1)"
+  title: Responsibility of the controller
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Taking into account the nature, scope, context and purposes of processing as well as the risks of varying likelihood and severity for the rights and freedoms of natural persons, the controller shall implement appropriate technical and organisational measures to ensure and to be able to demonstrate that processing is performed in accordance with this Regulation. Those measures shall be reviewed and updated where necessary.
+  summary: The controller must put in place measures that make processing comply with the Regulation and must be able to demonstrate that, and must review those measures.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 24(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-25-1
+  ref: "Art. 25(1)"
+  title: Data protection by design
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Taking into account the state of the art, the cost of implementation and the nature, scope, context and purposes of processing as well as the risks of varying likelihood and severity for rights and freedoms of natural persons posed by the processing, the controller shall, both at the time of the determination of the means for processing and at the time of the processing itself, implement appropriate technical and organisational measures, such as pseudonymisation, which are designed to implement data-protection principles, such as data minimisation, in an effective manner and to integrate the necessary safeguards into the processing in order to meet the requirements of this Regulation and protect the rights of data subjects.
+  summary: The controller must build data-protection principles into the processing both when choosing the means and while processing.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 25(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-25-2
+  ref: "Art. 25(2)"
+  title: Data protection by default
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    2. The controller shall implement appropriate technical and organisational measures for ensuring that, by default, only personal data which are necessary for each specific purpose of the processing are processed. That obligation applies to the amount of personal data collected, the extent of their processing, the period of their storage and their accessibility. In particular, such measures shall ensure that by default personal data are not made accessible without the individual's intervention to an indefinite number of natural persons.
+  summary: By default, the controller must process only the personal data each purpose needs, and must not expose data to an indefinite audience.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 25(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-28-1
+  ref: "Art. 28(1)"
+  title: Use only processors who give sufficient guarantees
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Where processing is to be carried out on behalf of a controller, the controller shall use only processors providing sufficient guarantees to implement appropriate technical and organisational measures in such a manner that processing will meet the requirements of this Regulation and ensure the protection of the rights of the data subject.
+  summary: A controller may use only processors that give sufficient guarantees that processing will meet the Regulation and protect people.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 28(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-28-3
+  ref: "Art. 28(3)"
+  title: Processor contract
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    3. Processing by a processor shall be governed by a contract or other legal act under Union or Member State law, that is binding on the processor with regard to the controller and that sets out the subject-matter and duration of the processing, the nature and purpose of the processing, the type of personal data and categories of data subjects and the obligations and rights of the controller. That contract or other legal act shall stipulate, in particular, that the processor:
+    (a) processes the personal data only on documented instructions from the controller, including with regard to transfers of personal data to a third country or an international organisation, unless required to do so by Union or Member State law to which the processor is subject; in such a case, the processor shall inform the controller of that legal requirement before processing, unless that law prohibits such information on important grounds of public interest;
+    (b) ensures that persons authorised to process the personal data have committed themselves to confidentiality or are under an appropriate statutory obligation of confidentiality;
+    (c) takes all measures required pursuant to Article 32;
+    (d) respects the conditions referred to in paragraphs 2 and 4 for engaging another processor;
+    (e) taking into account the nature of the processing, assists the controller by appropriate technical and organisational measures, insofar as this is possible, for the fulfilment of the controller's obligation to respond to requests for exercising the data subject's rights laid down in Chapter III;
+    (f) assists the controller in ensuring compliance with the obligations pursuant to Articles 32 to 36 taking into account the nature of processing and the information available to the processor;
+    (g) at the choice of the controller, deletes or returns all the personal data to the controller after the end of the provision of services relating to processing, and deletes existing copies unless Union or Member State law requires storage of the personal data;
+    (h) makes available to the controller all information necessary to demonstrate compliance with the obligations laid down in this Article and allow for and contribute to audits, including inspections, conducted by the controller or another auditor mandated by the controller.
+    With regard to point (h) of the first subparagraph, the processor shall immediately inform the controller if, in its opinion, an instruction infringes this Regulation or other Union or Member State data protection provisions.
+  summary: Processing by a processor must be governed by a contract that sets the processing details and the Article 28(3) duties.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 28(3)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm points (a) to (h) and the instruction, confidentiality, security, sub-processor, assistance, deletion, and audit duties."
+
+- id: gdpr:art-30-1
+  ref: "Art. 30(1)"
+  title: Controller record of processing activities
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Each controller and, where applicable, the controller's representative, shall maintain a record of processing activities under its responsibility. That record shall contain all of the following information:
+    (a) the name and contact details of the controller and, where applicable, the joint controller, the controller's representative and the data protection officer;
+    (b) the purposes of the processing;
+    (c) a description of the categories of data subjects and of the categories of personal data;
+    (d) the categories of recipients to whom the personal data have been or will be disclosed including recipients in third countries or international organisations;
+    (e) where applicable, transfers of personal data to a third country or an international organisation, including the identification of that third country or international organisation and, in the case of transfers referred to in the second subparagraph of Article 49(1), the documentation of suitable safeguards;
+    (f) where possible, the envisaged time limits for erasure of the different categories of data;
+    (g) where possible, a general description of the technical and organisational security measures referred to in Article 32(1).
+  summary: Each controller must keep a record of processing activities containing the Article 30(1) particulars.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 30(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm points (a) to (g) in the consolidated text."
+
+- id: gdpr:art-30-2
+  ref: "Art. 30(2)"
+  title: Processor record of processing activities
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    2. Each processor and, where applicable, the processor's representative shall maintain a record of all categories of processing activities carried out on behalf of a controller, containing:
+    (a) the name and contact details of the processor or processors and of each controller on behalf of which the processor is acting, and, where applicable, of the controller's or the processor's representative, and the data protection officer;
+    (b) the categories of processing carried out on behalf of each controller;
+    (c) where applicable, transfers of personal data to a third country or an international organisation, including the identification of that third country or international organisation and, in the case of transfers referred to in the second subparagraph of Article 49(1), the documentation of suitable safeguards;
+    (d) where possible, a general description of the technical and organisational security measures referred to in Article 32(1).
+  summary: Each processor must keep a record of the categories of processing it carries out for each controller.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 30(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm points (a) to (d) in the consolidated text."
+
+- id: gdpr:art-30-5
+  ref: "Art. 30(5)"
+  title: Record-keeping exception below 250 employees
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    5. The obligations referred to in paragraphs 1 and 2 shall not apply to an enterprise or an organisation employing fewer than 250 persons unless the processing it carries out is likely to result in a risk to the rights and freedoms of data subjects, the processing is not occasional, or the processing includes special categories of data as referred to in Article 9(1) or personal data relating to criminal convictions and offences referred to in Article 10.
+  summary: Organisations with fewer than 250 employees need not keep Article 30 records unless the processing is risky, not occasional, or covers special-category or criminal-offence data.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 30(5)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the fewer-than-250-persons threshold and the three cases that remove the exception. The exception is narrow where processing is not occasional."
+
+- id: gdpr:art-32-1
+  ref: "Art. 32(1)"
+  title: Security of processing
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Taking into account the state of the art, the costs of implementation and the nature, scope, context and purposes of processing as well as the risk of varying likelihood and severity for the rights and freedoms of natural persons, the controller and the processor shall implement appropriate technical and organisational measures to ensure a level of security appropriate to the risk, including inter alia as appropriate:
+    (a) the pseudonymisation and encryption of personal data;
+    (b) the ability to ensure the ongoing confidentiality, integrity, availability and resilience of processing systems and services;
+    (c) the ability to restore the availability and access to personal data in a timely manner in the event of a physical or technical incident;
+    (d) a process for regularly testing, assessing and evaluating the effectiveness of technical and organisational measures for ensuring the security of the processing.
+  summary: The controller and the processor must implement security measures appropriate to the risk, including the four examples in Article 32(1).
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 32(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-33-1
+  ref: "Art. 33(1)"
+  title: Notify the supervisory authority of a personal data breach
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. In the case of a personal data breach, the controller shall without undue delay and, where feasible, not later than 72 hours after having become aware of it, notify the personal data breach to the supervisory authority competent in accordance with Article 55, unless the personal data breach is unlikely to result in a risk to the rights and freedoms of natural persons. Where the notification to the supervisory authority is not made within 72 hours, it shall be accompanied by reasons for the delay.
+  summary: The controller must notify a personal data breach to the supervisory authority within 72 hours of becoming aware of it, unless the breach is unlikely to risk people's rights.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 33(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm the 72-hour limit, the 'where feasible' qualifier, and the exception where the breach is unlikely to result in a risk."
+
+- id: gdpr:art-33-2
+  ref: "Art. 33(2)"
+  title: Processor notifies the controller of a breach
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    2. The processor shall notify the controller without undue delay after becoming aware of a personal data breach.
+  summary: A processor must notify the controller without undue delay after becoming aware of a personal data breach.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 33(2)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-34-1
+  ref: "Art. 34(1)"
+  title: Communicate a high-risk breach to the person
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. When the personal data breach is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall communicate the personal data breach to the data subject without undue delay.
+  summary: If a breach is likely to cause a high risk to people, the controller must tell the person without undue delay.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 34(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-35-1
+  ref: "Art. 35(1)"
+  title: Data protection impact assessment
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. Where a type of processing in particular using new technologies, and taking into account the nature, scope, context and purposes of the processing, is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall, prior to the processing, carry out an assessment of the impact of the envisaged processing operations on the protection of personal data. A single assessment may address a set of similar processing operations that present similar high risks.
+  summary: Before processing that is likely to result in a high risk, the controller must assess the impact on data protection.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 35(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-35-3
+  ref: "Art. 35(3)"
+  title: Cases where a data protection impact assessment is required
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    3. A data protection impact assessment referred to in paragraph 1 shall in particular be required in the case of:
+    (a) a systematic and extensive evaluation of personal aspects relating to natural persons which is based on automated processing, including profiling, and on which decisions are based that produce legal effects concerning the natural person or similarly significantly affect the natural person;
+    (b) processing on a large scale of special categories of data referred to in Article 9(1), or of personal data relating to criminal convictions and offences referred to in Article 10; or
+    (c) a systematic monitoring of a publicly accessible area on a large scale.
+  summary: A data protection impact assessment is required in particular for the three Article 35(3) cases, including solely evaluative automated decisions and large-scale special-category processing.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 35(3)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm points (a) to (c). Point (a) is tied to decisions with legal or similarly significant effects."
+
+- id: gdpr:art-36-1
+  ref: "Art. 36(1)"
+  title: Prior consultation of the supervisory authority
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. The controller shall consult the supervisory authority prior to processing where a data protection impact assessment under Article 35 indicates that the processing would result in a high risk in the absence of measures taken by the controller to mitigate the risk.
+  summary: The controller must consult the supervisory authority before processing if the impact assessment still shows a high risk without mitigation.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 36(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+
+- id: gdpr:art-37-1
+  ref: "Art. 37(1)"
+  title: Designation of a data protection officer
+  # text: official wording from content/sources/gdpr (tools/sync_quotes.py)
+  text: |-
+    1. The controller and the processor shall designate a data protection officer in any case where:
+    (a) the processing is carried out by a public authority or body, except for courts acting in their judicial capacity;
+    (b) the core activities of the controller or the processor consist of processing operations which, by virtue of their nature, their scope and/or their purposes, require regular and systematic monitoring of data subjects on a large scale; or
+    (c) the core activities of the controller or the processor consist of processing on a large scale of special categories of data pursuant to Article 9 and personal data relating to criminal convictions and offences referred to in Article 10.
+  summary: A controller or processor must designate a data protection officer in the three Article 37(1) cases.
+  timeline_group: gdpr_application
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 37(1)"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+  verify: true
+  verify_note: "Confirm points (a) to (c). 'Large scale' and 'core activities' are not numeric thresholds in the article."

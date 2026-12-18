@@ -1,0 +1,81 @@
+# Derived facts for SPEC §5. The classifier reads these before the EU AI Act rules.
+# EU membership uses ISO 3166-1 alpha-2. Greece is GR.
+derived:
+  - id: derive-org-established-in-eu
+    fact: org.established_in_eu
+    description: True when an establishment is in an EU Member State.
+    when:
+      all:
+        - { fact: org.establishments, exists: true }
+        - any:
+            - { fact: org.establishments, contains: AT }
+            - { fact: org.establishments, contains: BE }
+            - { fact: org.establishments, contains: BG }
+            - { fact: org.establishments, contains: HR }
+            - { fact: org.establishments, contains: CY }
+            - { fact: org.establishments, contains: CZ }
+            - { fact: org.establishments, contains: DK }
+            - { fact: org.establishments, contains: EE }
+            - { fact: org.establishments, contains: FI }
+            - { fact: org.establishments, contains: FR }
+            - { fact: org.establishments, contains: DE }
+            - { fact: org.establishments, contains: GR }
+            - { fact: org.establishments, contains: HU }
+            - { fact: org.establishments, contains: IE }
+            - { fact: org.establishments, contains: IT }
+            - { fact: org.establishments, contains: LV }
+            - { fact: org.establishments, contains: LT }
+            - { fact: org.establishments, contains: LU }
+            - { fact: org.establishments, contains: MT }
+            - { fact: org.establishments, contains: NL }
+            - { fact: org.establishments, contains: PL }
+            - { fact: org.establishments, contains: PT }
+            - { fact: org.establishments, contains: RO }
+            - { fact: org.establishments, contains: SK }
+            - { fact: org.establishments, contains: SI }
+            - { fact: org.establishments, contains: ES }
+            - { fact: org.establishments, contains: SE }
+    value: true
+    otherwise: false
+
+  - id: derive-org-has-ai-systems
+    fact: org.has_ai_systems
+    compute: any_ai_system
+    description: The company file lists at least one AI system.
+
+  - id: derive-org-has-ai-use
+    fact: org.has_ai_use
+    compute: any_non_retired_system
+    description: At least one listed AI system is not retired.
+
+  - id: derive-system-annex-iii-listed
+    fact: system.annex_iii_listed
+    compute: list_nonempty
+    source: system.annex_iii
+    description: The system is recorded in at least one Annex III area.
+
+  - id: derive-system-art5-flagged
+    fact: system.art5_flagged
+    compute: list_nonempty
+    source: system.art5_flags
+    description: At least one Article 5 flag is recorded.
+
+  - id: derive-system-eu-nexus
+    fact: system.eu_nexus
+    description: Placed on the EU market, output used in the EU, or the deployer is established in the EU.
+    when:
+      any:
+        - all:
+            - { fact: system.placed_on_market_in, exists: true }
+            - { fact: system.placed_on_market_in, contains: EU }
+        - all:
+            - { fact: system.output_used_in, exists: true }
+            - { fact: system.output_used_in, contains: EU }
+        - { fact: org.established_in_eu, eq: true }
+    value: true
+    otherwise: false
+
+  - id: derive-org-eu-nexus
+    fact: org.eu_nexus
+    compute: org_eu_nexus
+    description: The organisation is established in the EU, offers on the EU market, or any system has an EU nexus.

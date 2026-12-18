@@ -1,0 +1,89 @@
+<UserControl x:Class="Peritum.Policy.App.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <UserControl.Resources>
+    <Style x:Key="Hint" TargetType="TextBlock">
+      <Setter Property="FontSize" Value="12"/>
+      <Setter Property="Foreground" Value="{DynamicResource Muted}"/>
+      <Setter Property="Margin" Value="0,0,0,4"/>
+      <Setter Property="TextWrapping" Value="Wrap"/>
+      <Setter Property="Visibility" Value="{Binding ShowExplanations, Converter={StaticResource BoolVis}}"/>
+    </Style>
+  </UserControl.Resources>
+  <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+    <StackPanel>
+      <Border Style="{StaticResource StudyCard}">
+        <StackPanel>
+          <TextBlock Text="Workspace" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,8"/>
+          <TextBlock Text="Companies folder" FontWeight="SemiBold"/>
+          <TextBlock Text="Folder of company YAML files." Style="{StaticResource Hint}"/>
+          <DockPanel Margin="0,0,0,8">
+            <Button DockPanel.Dock="Right" Content="Browse" Command="{Binding BrowseCompaniesCommand}" AutomationProperties.Name="Browse companies folder"/>
+            <TextBox Text="{Binding CompaniesFolder, UpdateSourceTrigger=LostFocus}" AutomationProperties.Name="Companies folder"/>
+          </DockPanel>
+          <TextBlock Text="Output folder" FontWeight="SemiBold"/>
+          <TextBlock Text="Where runs write the policy pack." Style="{StaticResource Hint}"/>
+          <DockPanel>
+            <Button DockPanel.Dock="Right" Content="Browse" Command="{Binding BrowseOutputCommand}" AutomationProperties.Name="Browse output folder"/>
+            <TextBox Text="{Binding OutputFolder, UpdateSourceTrigger=LostFocus}" AutomationProperties.Name="Output folder"/>
+          </DockPanel>
+        </StackPanel>
+      </Border>
+      <Border Style="{StaticResource StudyCard}">
+        <StackPanel>
+          <TextBlock Text="Defaults" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,8"/>
+          <TextBlock Text="As-of date" FontWeight="SemiBold"/>
+          <TextBlock Text="The date passed into the run. Today uses this PC's date. Fixed uses the date below." Style="{StaticResource Hint}"/>
+          <RadioButton Content="Today" IsChecked="{Binding AsOfToday}" AutomationProperties.Name="As-of date today"/>
+          <RadioButton Content="Fixed date" IsChecked="{Binding AsOfFixed}" AutomationProperties.Name="As-of date fixed"/>
+          <TextBox Text="{Binding FixedAsOf, UpdateSourceTrigger=LostFocus}" AutomationProperties.Name="Fixed as-of date" AutomationProperties.HelpText="YYYY-MM-DD"/>
+          <TextBlock Text="Reviewer initials" FontWeight="SemiBold" Margin="0,8,0,0"/>
+          <TextBlock Text="Written on a risk override and when you mark content reviewed." Style="{StaticResource Hint}"/>
+          <TextBox Text="{Binding ReviewerInitials, UpdateSourceTrigger=LostFocus}" AutomationProperties.Name="Reviewer initials"/>
+        </StackPanel>
+      </Border>
+      <Border Style="{StaticResource StudyCard}">
+        <StackPanel>
+          <TextBlock Text="Outputs" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,8"/>
+          <TextBlock Text="Formats written into the specialist folder. The printable pack is always Word." Style="{StaticResource Hint}"/>
+          <CheckBox Content="Specialist folder only" IsChecked="{Binding SpecialistOnly}" Visibility="{Binding IsExpertMode, Converter={StaticResource BoolVis}}" AutomationProperties.Name="Specialist folder only" AutomationProperties.AutomationId="SettingsSpecialistOnly"/>
+          <CheckBox Content="DOCX" IsChecked="{Binding WriteDocx}" AutomationProperties.Name="Write DOCX"/>
+          <CheckBox Content="XLSX" IsChecked="{Binding WriteXlsx}" AutomationProperties.Name="Write XLSX"/>
+          <CheckBox Content="HTML" IsChecked="{Binding WriteHtml}" AutomationProperties.Name="Write HTML"/>
+          <CheckBox Content="JSON" IsChecked="{Binding WriteJson}" AutomationProperties.Name="Write JSON"/>
+          <CheckBox Content="Markdown" IsChecked="{Binding WriteMarkdown}" AutomationProperties.Name="Write Markdown"/>
+        </StackPanel>
+      </Border>
+      <Border Style="{StaticResource StudyCard}">
+        <StackPanel>
+          <TextBlock Text="Appearance" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,8"/>
+          <RadioButton Content="System" IsChecked="{Binding ThemeSystem}" AutomationProperties.Name="System theme"/>
+          <RadioButton Content="Light" IsChecked="{Binding ThemeLight}" AutomationProperties.Name="Light theme"/>
+          <RadioButton Content="Dark" IsChecked="{Binding ThemeDark}" AutomationProperties.Name="Dark theme"/>
+          <TextBlock Text="Mode" FontWeight="SemiBold" Margin="0,12,0,0"/>
+          <TextBlock Text="Simple is the short path. Expert keeps the full study screens." Style="{StaticResource Hint}"/>
+          <RadioButton Content="Simple" IsChecked="{Binding ModeSimple}" AutomationProperties.Name="Simple mode" AutomationProperties.AutomationId="SettingsModeSimple"/>
+          <RadioButton Content="Expert" IsChecked="{Binding ModeExpert}" AutomationProperties.Name="Expert mode" AutomationProperties.AutomationId="SettingsModeExpert"/>
+          <TextBlock Text="Explanations" FontWeight="SemiBold" Margin="0,12,0,0"/>
+          <TextBlock Text="Reasons, help under each field, and why-boxes in the policy pack." Style="{StaticResource Hint}"/>
+          <CheckBox Content="Show explanations" IsChecked="{Binding ExplanationsOn}" AutomationProperties.Name="Show explanations" AutomationProperties.AutomationId="SettingsExplanations"/>
+        </StackPanel>
+      </Border>
+      <Border Style="{StaticResource StudyCard}">
+        <StackPanel>
+          <TextBlock Text="Content" FontSize="20" FontWeight="SemiBold" Margin="0,0,0,8"/>
+          <TextBlock Text="Pack path" FontWeight="SemiBold"/>
+          <DockPanel Margin="0,4,0,8">
+            <Button DockPanel.Dock="Right" Content="Browse" Command="{Binding BrowseContentCommand}" AutomationProperties.Name="Browse content pack"/>
+            <TextBox Text="{Binding ContentFolder, UpdateSourceTrigger=LostFocus}" AutomationProperties.Name="Content pack path"/>
+          </DockPanel>
+          <StackPanel Orientation="Horizontal">
+            <Button Content="Open content folder" Command="{Binding OpenContentFolderCommand}" AutomationProperties.Name="Open content folder"/>
+            <Button Content="Run validate" Command="{Binding ValidateCommand}" AutomationProperties.Name="Run validate"/>
+          </StackPanel>
+          <TextBox Text="{Binding ValidateOutput, Mode=OneWay}" IsReadOnly="True" TextWrapping="Wrap" AcceptsReturn="True" MinHeight="80" FontFamily="{StaticResource FontMono}" FontSize="12" AutomationProperties.Name="Validate output"/>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

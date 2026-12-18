@@ -1,0 +1,228 @@
+# security controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-SEC-01
+  title: "Approve an information security policy"
+  objective: "The organisation has an approved information security policy that states how information and systems are protected."
+  domain: security
+  type: directive
+  test_procedure: "Read the policy. Confirm it is approved, names an owner, and has a review date that has not passed."
+  evidence: [EV-SEC-01]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "ISO/IEC 27001:2022"
+  status: draft
+- id: PAI-SEC-02
+  title: "Protect models and datasets from unauthorised change"
+  objective: "Production models and the datasets they depend on are protected so that an unauthorised person cannot change them."
+  domain: security
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Inspect access to one production model and its training data store. Confirm change rights are limited to named roles."
+  evidence: [EV-SEC-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-SEC-03
+  title: "Log access to production models and training data"
+  objective: "Access to production models and training data is logged, and the logs are kept for the period the security policy states."
+  domain: security
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample access from the last month. Confirm the log shows who accessed the model or the data, and that the retention period is stated."
+  evidence: [EV-SEC-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Detect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-SEC-04
+  title: "Test the security of an AI system before production"
+  objective: "Before production, the AI system is tested for security weaknesses that could change its behaviour or expose its data."
+  domain: security
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three production systems. Confirm a security test was completed before release and that open findings have owners."
+  evidence: [EV-SEC-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+- id: PAI-SEC-05
+  title: "Fix vulnerabilities within the time the policy states"
+  objective: "Vulnerabilities in systems that host or serve AI are fixed or mitigated within the time the security policy sets for that severity."
+  domain: security
+  type: corrective
+  test_procedure: "Sample five vulnerabilities from the last two quarters. Confirm each was fixed or mitigated inside the policy time, or has an approved exception."
+  evidence: [EV-SEC-05]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-SEC-06
+  title: "Separate production models from development"
+  objective: "Production models and data are separated from development and test environments."
+  domain: security
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Inspect the environment design for one production model. Confirm development cannot write to the production model or the production data."
+  evidence: [EV-SEC-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-SEC-07
+  title: "Back up model artefacts and configuration"
+  objective: "Model artefacts, configuration, and the points needed to restore a known version are backed up."
+  domain: security
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Confirm the latest backup of one production model includes the artefact and the configuration, and that the backup date is within the policy window."
+  evidence: [EV-SEC-07]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Recover function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-SEC-08
+  title: "Detect tampering with model files"
+  objective: "The organisation can detect an unauthorised change to a production model file."
+  domain: security
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Ask for the detection method. Confirm it would show a change to the production model file, and that alerts go to a named role."
+  evidence: [EV-SEC-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Detect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-SEC-09
+  title: "Manage secrets used by AI systems"
+  objective: "Keys and other secrets used by AI systems are stored in the approved secret store, not in source code or prompts."
+  domain: security
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Search one AI code base and its deployment config for embedded secrets. Confirm secrets in use are referenced from the approved store."
+  evidence: [EV-SEC-09]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+- id: PAI-SEC-10
+  title: "Review security after a material AI change"
+  objective: "A material change to a model or its hosting is followed by a security review before the change stays in production."
+  domain: security
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two material changes. Confirm a security review was completed before the change remained in production."
+  evidence: [EV-SEC-10]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+# Added in M5c. IDs 40-59 are reserved for that milestone.
+- id: PAI-SEC-40
+  title: "Protect sites, devices, and media"
+  objective: "Premises, equipment, and cabling are protected against intrusion and environmental harm, user devices are protected against malware, and media and equipment are wiped or destroyed before reuse or disposal."
+  domain: security
+  type: preventive
+  test_procedure: "Walk one site and one endpoint build. Confirm entry is limited, malware protection is on, and a disposal record shows data was removed before the asset left."
+  evidence: [EV-SEC-40]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect and Detect functions"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "ISO/IEC 27001:2022"
+  status: draft
+- id: PAI-SEC-41
+  title: "Classify information and protect it in storage, use, and transit"
+  objective: "Information is classified and labelled, encrypted where the classification requires it, authenticated before access, and kept protected on the network and when it is transferred."
+  domain: security
+  type: preventive
+  test_procedure: "Sample one classified data store and one transfer. Confirm the label, the encryption or equivalent protection, and that network access follows the written rule."
+  evidence: [EV-SEC-41]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 32"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(h)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+- id: PAI-SEC-42
+  title: "Control change, logging, backup, and technical weaknesses"
+  objective: "Configurations and operational changes are approved before use, activity is logged and watched, backups are restorable, and vulnerabilities and threat information are acted on within the time the policy sets."
+  domain: security
+  type: preventive
+  test_procedure: "Sample one change, one log source, one restore test, and one vulnerability. Confirm each was approved, retained, restored, or fixed inside the policy time."
+  evidence: [EV-SEC-42]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect, Detect, and Recover functions"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 9 to Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: official
+      cite: "ISO/IEC 27001:2022"
+  status: draft

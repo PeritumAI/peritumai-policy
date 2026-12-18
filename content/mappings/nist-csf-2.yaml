@@ -1,0 +1,637 @@
+# M5c draft mappings. One row per requirement.
+- requirement: nist-csf-2:DE.AE-02
+  controls: [PAI-INC-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Adverse events are analysed and judged as incidents when the criteria say so. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AU-06, CA-07, IR-04, SI-04 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:DE.AE-03
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Logs from more than one source are available for the same analysis. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AU-06, CA-07, PM-16, IR-04 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:DE.AE-04
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Incident handling records the impact and the scope of the event. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, PM-11, PM-18, PM-28 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:DE.AE-06
+  controls: [PAI-INC-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Event information reaches the people and the tools named in the incident procedure. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, PM-15, PM-16, RA-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:DE.AE-07
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Threat information is used when events are analysed. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-16, RA-03, RA-10 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:DE.AE-08
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Incidents are declared against written criteria. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, IR-08 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:DE.CM-01
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Networks and systems are watched for adverse events. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-02, AU-12, CA-07, CM-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:DE.CM-02
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Premises are watched for unauthorised physical access. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CA-07, PE-03, PE-06, PE-20 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:DE.CM-03
+  controls: [PAI-HR-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Technology use is logged, and people are required to follow and report against the security rules. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-02, AU-12, AU-13, CA-07 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:DE.CM-06
+  controls: [PAI-SEC-42, PAI-TPM-40]
+  coverage: full
+  rationale: "External providers are reviewed, and their services are in the monitoring scope. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CA-07, PS-07, SA-04, SA-09 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:DE.CM-09
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Computing environments are logged and watched. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-04, AC-09, AU-12, CA-07 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.OC-01
+  controls: [PAI-GOV-40, PAI-RSK-40]
+  coverage: full
+  rationale: "The security system is scoped from the organisation mission, and security risk is assessed inside that scope. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-11 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.OC-02
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Interested parties and their security expectations are recorded in the management system. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, PM-18, PM-30, SR-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.OC-03
+  controls: [PAI-GOV-40, PAI-PRV-40]
+  coverage: full
+  rationale: "Legal, regulatory, and contractual duties, including privacy duties, are identified and recorded. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-01, AT-01, AU-01, CA-01 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.OC-04
+  controls: [PAI-GOV-40, PAI-RES-01]
+  coverage: full
+  rationale: "Services others depend on are named in the scope and in the continuity plan. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-08, PM-11, CP-02, PM-30 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.OC-05
+  controls: [PAI-GOV-40, PAI-TPM-40]
+  coverage: full
+  rationale: "Services the organisation depends on are listed with the suppliers that provide them. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-11, PM-30, RA-07, SA-09 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.OV-01
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Leadership reviews whether the security system is achieving what it set out to do. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-01, AT-01, AU-01, CA-01 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.OV-02
+  controls: [PAI-GOV-40, PAI-RSK-40]
+  coverage: full
+  rationale: "The review looks at duties and at the risks the method has recorded. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, PM-19, PM-30, PM-31 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.OV-03
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Performance of the security system is reviewed on the planned cycle. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-04, PM-06, RA-07, SR-06 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.PO-01
+  controls: [PAI-HR-40, PAI-SEC-01]
+  coverage: full
+  rationale: "The security policy is approved and people are bound to follow it. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-01, AT-01, AU-01, CA-01 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.PO-02
+  controls: [PAI-GOV-40, PAI-SEC-01]
+  coverage: full
+  rationale: "The policy is reviewed with the management system so it stays current. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-01, AT-01, AU-01, CA-01 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RM-01
+  controls: [PAI-GOV-40, PAI-RSK-40]
+  coverage: full
+  rationale: "Risk objectives are agreed and the assessment method is the way those objectives are pursued. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, RA-07, SR-02 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RM-02
+  controls: [PAI-GOV-08, PAI-RSK-40]
+  coverage: partial
+  rationale: "Residual security risk is compared with appetite. The written appetite statement is the AI appetite, not a separate cyber statement. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RM-03
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "Information-security risk is assessed as part of how the organisation treats risk, not as a side list. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-03, PM-09, PM-30, RA-07 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RM-04
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "Treatments are chosen and tracked, which is the direction for how risk is responded to. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, PM-28, PM-30, SR-02 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RM-05
+  controls: [PAI-GOV-40, PAI-RSK-40]
+  coverage: full
+  rationale: "The management review and the risk method say who is told about security risk and when. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, PM-30 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RM-06
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "One method is used to analyse and compare information-security risks. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, PM-18, PM-28, PM-30 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RM-07
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "The method includes opportunities as well as threats. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, PM-18, PM-28, PM-30 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RR-01
+  controls: [PAI-GOV-40, PAI-HR-40]
+  coverage: full
+  rationale: "Leadership runs the security system and people are trained and held to the rules. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-02, PM-19, PM-23, PM-24 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RR-02
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Security roles and authority are assigned. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-02, PM-13, PM-19, PM-23 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RR-03
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The management system includes the resources needed to run it. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.RR-04
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "Hiring, terms, training, and leaver steps include security duties. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-13, PS-01, PS-07, PS-09 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.SC-01
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Supplier and cloud security is a managed programme, not a one-off purchase check. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-30, SR-02, SR-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.SC-02
+  controls: [PAI-GOV-40, PAI-TPM-40]
+  coverage: full
+  rationale: "Supplier duties are assigned in the contract and in the security roles. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 SR-02, SR-03, SR-05 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.SC-03
+  controls: [PAI-RSK-40, PAI-TPM-40]
+  coverage: full
+  rationale: "Supplier risk is part of the information-security risk method. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-01, AT-01, AU-01, CA-01 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.SC-04
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Suppliers are ranked so the critical ones are assessed first. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 RA-09, SA-09, SR-06 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.SC-05
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Security terms are written into supplier agreements. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 SA-04, SA-09, SR-03, SR-05 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.SC-06
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Due diligence happens before the contract. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 SA-04, SA-09, SR-05, SR-06 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.SC-07
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Suppliers are reviewed while the service is in use. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 RA-09, SA-04, SA-09, SR-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.SC-08
+  controls: [PAI-INC-40, PAI-TPM-40]
+  coverage: full
+  rationale: "Suppliers are included in incident plans and incident handling. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 SA-04, SA-09, SR-02, SR-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.SC-09
+  controls: [PAI-SEC-42, PAI-TPM-40]
+  coverage: full
+  rationale: "Supply-chain security is considered at purchase, in change, and while the service runs. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, PM-19, PM-28, PM-30 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:GV.SC-10
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Ending a supplier relationship includes removing access and data. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-31, RA-03, RA-05, RA-07 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.AM-01
+  controls: [PAI-GOV-40, PAI-SEC-40]
+  coverage: full
+  rationale: "Hardware in scope is listed and physically protected. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CM-08, PM-05 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.AM-02
+  controls: [PAI-GOV-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Software and systems in scope are listed, and installation and change are controlled. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-20, CM-08, PM-05, SA-05 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.AM-03
+  controls: [PAI-GOV-40, PAI-SEC-41]
+  coverage: full
+  rationale: "Network connections are part of how information is protected and of the asset scope. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-04, CA-03, CA-09, PL-02 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.AM-04
+  controls: [PAI-GOV-40, PAI-TPM-40]
+  coverage: full
+  rationale: "Supplier services are inventoried with the security scope. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-20, SA-09, SR-02 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.AM-05
+  controls: [PAI-GOV-40, PAI-RSK-40]
+  coverage: full
+  rationale: "Assets are ranked through the risk method and the scope. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 RA-03, RA-09, RA-02 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.AM-07
+  controls: [PAI-DAT-01, PAI-GOV-40, PAI-PRV-40]
+  coverage: partial
+  rationale: "Data in the security scope and personal-data records are listed. The AI dataset inventory does not cover every non-AI store. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CM-12, CM-13, SI-12 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.AM-08
+  controls: [PAI-GOV-40, PAI-SEC-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Assets are tracked from use through change and disposal. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CM-09, CM-13, MA-02, MA-06 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.IM-01
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Audit and review findings are used to improve the system. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-01, AT-01, AU-01, CA-01 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.IM-02
+  controls: [PAI-GOV-40, PAI-RES-06]
+  coverage: full
+  rationale: "Failed recovery tests produce actions, and the management review takes them up. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-01, AT-01, AU-01, CA-01 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.IM-03
+  controls: [PAI-GOV-40, PAI-INC-40]
+  coverage: full
+  rationale: "Incidents are learned from and the system is improved. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-01, AT-01, AU-01, CA-01 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.IM-04
+  controls: [PAI-GOV-40, PAI-INC-40, PAI-RES-01]
+  coverage: full
+  rationale: "Security, incident, and continuity plans are kept current through review. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CP-02, IR-08, PL-02, SR-02 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.RA-01
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Vulnerabilities are recorded and acted on. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CA-02, CA-07, CA-08, RA-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.RA-02
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Threat information is an input to which weaknesses are fixed. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 SI-05, PM-15, PM-16 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.RA-03
+  controls: [PAI-RSK-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Threats are recorded in the risk method and used in technical handling. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-12, PM-16, RA-03, SI-05 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.RA-04
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "The method records likelihood and impact. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, PM-11, RA-02, RA-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.RA-05
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "Inherent risk is evaluated before the treatment is chosen. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-16, RA-02, RA-03, RA-07 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.RA-06
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "Chosen responses are tracked to closure. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-09, PM-18, PM-30, RA-07 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.RA-07
+  controls: [PAI-GOV-10, PAI-SEC-42]
+  coverage: partial
+  rationale: "Operational changes are approved. The exception register is written for AI policy exceptions. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CA-07, CM-03, CM-04 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.RA-08
+  controls: [PAI-INC-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Vulnerability disclosures are taken in, judged, and handled as incidents when they meet the incident rule. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 RA-05 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.RA-09
+  controls: [PAI-SEC-42, PAI-TPM-40]
+  coverage: full
+  rationale: "Hardware and software are obtained from assessed suppliers and changed only through the approved path. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 SA-04, SA-05, SA-10, SA-11 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:ID.RA-10
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Critical suppliers are assessed before purchase. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 SR-06 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.AA-01
+  controls: [PAI-ACC-01, PAI-ACC-02, PAI-ACC-06]
+  coverage: full
+  rationale: "Identities and access are granted by role, removed when they end, and reviewed. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-01, AC-02, AC-14, IA-01 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.AA-02
+  controls: [PAI-ACC-01, PAI-SEC-41]
+  coverage: full
+  rationale: "Access is tied to a person and authentication matches the classification of the information. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IA-12 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.AA-03
+  controls: [PAI-ACC-04, PAI-SEC-41]
+  coverage: partial
+  rationale: "Authentication is required for classified information. The service-authentication control is written for production AI services. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-07, AC-12, IA-02, IA-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.AA-04
+  controls: [PAI-SEC-41]
+  coverage: full
+  rationale: "Identity assertions and credentials are protected with the cryptographic and transfer rules. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IA-13 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.AA-05
+  controls: [PAI-ACC-01, PAI-ACC-05, PAI-GOV-40]
+  coverage: partial
+  rationale: "Access follows role, and administrative AI access is separated. Separation of duties outside AI administration is only partly specified. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-01, AC-02, AC-03, AC-05 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.AA-06
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Physical entry to sites and equipment is limited to authorised people. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PE-02, PE-03, PE-04, PE-05 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.AT-01
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "People receive security awareness suited to their duties. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AT-02, AT-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.AT-02
+  controls: [PAI-HR-40, PAI-LIT-01]
+  coverage: partial
+  rationale: "Specialist security training is required. The literacy control is AI literacy, not every specialist cyber role. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AT-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.DS-01
+  controls: [PAI-SEC-41]
+  coverage: full
+  rationale: "Data at rest is protected according to its classification, including encryption where required. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CA-03, CP-09, MP-08, SC-04 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.DS-02
+  controls: [PAI-SEC-41]
+  coverage: full
+  rationale: "Data in transit is protected by the transfer and network rules. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AU-16, CA-03, SC-04, SC-07 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.DS-10
+  controls: [PAI-ACC-01, PAI-SEC-41]
+  coverage: partial
+  rationale: "Access limits and classification protect data in use. A specific in-use technique such as masking is not separately required. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-02, AC-03, AC-04, AU-09 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.DS-11
+  controls: [PAI-RES-06, PAI-SEC-42]
+  coverage: full
+  rationale: "Backups are kept and a restore is tested. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CP-06, CP-09 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.IR-01
+  controls: [PAI-SEC-41]
+  coverage: full
+  rationale: "Networks are protected against unauthorised use. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AC-03, AC-04, SC-04, SC-05 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.IR-02
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Equipment is protected from physical and environmental harm. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CP-02, PE-09, PE-10, PE-11 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.IR-03
+  controls: [PAI-RES-01, PAI-RES-06, PAI-SEC-42]
+  coverage: full
+  rationale: "Continuity, backups, and tested recovery keep operations going in adverse conditions. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 SA-08, SC-06, SC-24, SC-36 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.IR-04
+  controls: [PAI-RES-01, PAI-RES-08]
+  coverage: partial
+  rationale: "Capacity is planned for critical and AI services. Other capacity is not separately measured. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CP-06, CP-07, CP-08, PM-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.PS-01
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Security configurations are controlled. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CM-01, CM-02, CM-03, CM-04 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.PS-02
+  controls: [PAI-SEC-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Software is installed only when authorised and is removed or patched when risk requires it. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CM-11, MA-03, SA-10, SI-02 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.PS-03
+  controls: [PAI-SEC-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Hardware is protected, changed through the approved path, and wiped at disposal. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CM-07, SA-10, SC-03, SC-39 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.PS-04
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Logs are produced and kept so they can be monitored. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AU-02, AU-03, AU-06, AU-07 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.PS-05
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Unauthorised software and malware are blocked on endpoints. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CM-07, SC-34 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:PR.PS-06
+  controls: [PAI-DEV-01, PAI-SEC-04, PAI-SEC-42]
+  coverage: partial
+  rationale: "Secure development is required on the AI lifecycle and on operational change. Non-AI software development is only partly covered. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 SA-03, SA-08, SA-10, SA-11 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RC.CO-03
+  controls: [PAI-GOV-40, PAI-INC-40]
+  coverage: full
+  rationale: "Recovery progress is communicated to the people the incident procedure names. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, IR-06, SR-08 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RC.CO-04
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Public updates are sent when the incident rules require them. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CP-02, IR-04 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RC.RP-01
+  controls: [PAI-INC-40, PAI-RES-01, PAI-SEC-42]
+  coverage: full
+  rationale: "The continuity and restore plan is executed as part of incident recovery. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CP-10, IR-04, IR-08 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RC.RP-02
+  controls: [PAI-RES-01, PAI-SEC-42]
+  coverage: full
+  rationale: "Recovery follows the priority in the continuity plan. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CP-10, IR-04, IR-08 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RC.RP-03
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "A restore is tested, which checks that the backup can be used. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CP-02, CP-04, CP-09 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RC.RP-04
+  controls: [PAI-GOV-40, PAI-RES-01]
+  coverage: full
+  rationale: "The continuity plan and the management review say when normal operation has resumed. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 PM-08, PM-09, PM-11, IR-01 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RC.RP-05
+  controls: [PAI-RES-06, PAI-SEC-42]
+  coverage: full
+  rationale: "Restored systems are checked by the recovery test and by the restore record. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 CP-10 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RC.RP-06
+  controls: [PAI-INC-40, PAI-RES-01]
+  coverage: full
+  rationale: "Recovery is declared complete in the incident record against the continuity criteria. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, IR-08 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.AN-03
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "The cause is recorded after the incident. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AU-07, IR-04 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.AN-06
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Investigation actions are recorded with the evidence. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AU-07, IR-04, IR-06 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.AN-07
+  controls: [PAI-INC-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Logs and other evidence are preserved so they stay intact. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 AU-07, IR-04, IR-06 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.AN-08
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "The incident record estimates magnitude so notice and recovery can be decided. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, IR-08, RA-03, RA-07 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.CO-02
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Stakeholders are notified when the incident rules require it. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, IR-06, IR-07, SR-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.CO-03
+  controls: [PAI-GOV-40, PAI-INC-40]
+  coverage: full
+  rationale: "Incident information is shared with the authorities and groups the management system names. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, IR-06, IR-07, SR-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.MA-01
+  controls: [PAI-INC-40, PAI-TPM-40]
+  coverage: full
+  rationale: "The incident plan is run with the suppliers it names. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-06, IR-07, IR-08, SR-03 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.MA-02
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Reports are triaged and given an owner. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, IR-05, IR-06 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.MA-03
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Incidents are categorised and prioritised. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, IR-05, IR-06 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.MA-04
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Escalation is part of incident handling. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, IR-05, IR-06, IR-07 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.MA-05
+  controls: [PAI-INC-40, PAI-RES-01]
+  coverage: full
+  rationale: "Recovery starts when the incident and continuity criteria say it should. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04, IR-08 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.MI-01
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Incidents are contained. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft
+- requirement: nist-csf-2:RS.MI-02
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "The cause is removed, not only contained. The CSF 2.0 Reference Tool lists SP 800-53 Rev. 5 IR-04 among the informative references for this subcategory."
+  source: "peritum-analysis, informed by NIST CSF 2.0 Reference Tool informative references, NIST CSWP 29"
+  status: draft

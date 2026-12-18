@@ -1,0 +1,146 @@
+# oversight controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-OVS-01
+  title: "Assign a human overseer"
+  objective: "Each AI system that affects people has a named overseer who understands the system's purpose and limits."
+  domain: oversight
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five systems that affect people. Confirm each names an overseer and that the overseer has been told the purpose and the limits."
+  evidence: [EV-OVS-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-OVS-02
+  title: "Define when a person must review output"
+  objective: "For each system, the organisation states which outputs a person must review before they are acted on."
+  domain: oversight
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five systems. Confirm a written rule states which outputs require review before action, or states that no such review is required and why."
+  evidence: [EV-OVS-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+- id: PAI-OVS-03
+  title: "Give overseers the authority to stop the system"
+  objective: "The overseer can disregard an output or stop the system without asking the team that built it for permission."
+  domain: oversight
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the oversight procedure and ask for one example of an override or a stop. Confirm the procedure gives the overseer that authority."
+  evidence: [EV-OVS-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "OECD AI Principles (2019)"
+      url: "https://oecd.ai/en/ai-principles"
+  status: draft
+- id: PAI-OVS-04
+  title: "Prepare overseers before they supervise a system"
+  objective: "An overseer completes preparation on the system's limits and failure modes before supervising it."
+  domain: oversight
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three overseers. Confirm their preparation record is dated before they started supervising the system."
+  evidence: [EV-OVS-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-OVS-05
+  title: "Record overrides and the reason"
+  objective: "When a person overrides an AI output, the override and the reason are recorded."
+  domain: oversight
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five overrides from the last quarter. Confirm each stores the output, the person's decision, and the reason."
+  evidence: [EV-OVS-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-OVS-06
+  title: "Retest oversight after a model change"
+  objective: "After a model change that can alter outputs, the organisation checks that the overseer can still detect and stop a bad output."
+  domain: oversight
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two model changes on systems with an overseer. Confirm an oversight check was completed before the new version was left in production."
+  evidence: [EV-OVS-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-OVS-07
+  title: "Keep a person in decisions the law reserves to a person"
+  objective: "Where a decision must not be based solely on automated processing, a person is able to review it and change the outcome."
+  domain: oversight
+  type: preventive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Sample the systems used for such decisions. Confirm the procedure shows a person can review the case and change the outcome."
+  evidence: [EV-OVS-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-OVS-08
+  title: "Review override patterns"
+  objective: "Override patterns are reviewed so that a system which is often corrected is reconsidered, not left unchanged."
+  domain: oversight
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the latest override review. Confirm it counts overrides by system and records a decision for any system above the threshold."
+  evidence: [EV-OVS-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MEASURE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft

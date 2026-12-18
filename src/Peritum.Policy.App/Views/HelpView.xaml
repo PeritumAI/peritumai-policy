@@ -1,0 +1,29 @@
+<UserControl x:Class="Peritum.Policy.App.Views.HelpView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:text="clr-namespace:Peritum.Policy.Core.Text;assembly=Peritum.Policy.Core">
+  <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+    <StackPanel MaxWidth="720" HorizontalAlignment="Left">
+      <Image x:Name="Mark" Width="64" Height="64" HorizontalAlignment="Left" Margin="0,0,0,12"/>
+      <TextBlock Text="{x:Static text:OutputCopy.Product}" FontFamily="{StaticResource FontWordmark}" FontSize="28"/>
+      <TextBlock Text="{x:Static text:OutputCopy.Tagline}" FontSize="15" Margin="0,8,0,4"/>
+      <TextBlock Text="{x:Static text:OutputCopy.Positioning}" TextWrapping="Wrap"/>
+      <TextBlock Text="{x:Static text:OutputCopy.Privacy}" TextWrapping="Wrap" Margin="0,8,0,0"/>
+      <TextBlock Text="What it does" Style="{StaticResource SectionTitle}"/>
+      <TextBlock Text="It reads a company file and the content pack on this PC." TextWrapping="Wrap"/>
+      <TextBlock Text="It classifies AI systems with the rules in that pack." TextWrapping="Wrap"/>
+      <TextBlock Text="It writes policies, registers, and a study report from those rules." TextWrapping="Wrap"/>
+      <TextBlock Text="What it does not do" Style="{StaticResource SectionTitle}"/>
+      <TextBlock Text="{x:Static text:OutputCopy.Disclaimer}" TextWrapping="Wrap"/>
+      <TextBlock Text="It only knows the content pack you point it at." TextWrapping="Wrap"/>
+      <TextBlock Text="Scores are relative to the scales in the pack." TextWrapping="Wrap"/>
+      <TextBlock Text="It trusts the control statuses in the company file." TextWrapping="Wrap"/>
+      <TextBlock Text="When a rule cannot decide, it says so and waits for you." TextWrapping="Wrap"/>
+      <TextBlock Text="{Binding VersionText, StringFormat=Version {0}}" Margin="0,16,0,8"/>
+      <TextBlock>
+        <Hyperlink Click="OnSite" AutomationProperties.Name="peritumai.com">peritumai.com</Hyperlink>
+      </TextBlock>
+      <TextBlock Text="The site opens only when you click." FontSize="12" Foreground="{DynamicResource Muted}"/>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

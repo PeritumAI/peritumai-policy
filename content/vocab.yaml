@@ -1,0 +1,206 @@
+# Controlled values for company files and fact checks.
+# Identifiers only. Add a value here before using it in a company file.
+
+sectors:
+  # NIS2 Annex I and II sector names (short labels, not quotations). The applicability rule sends these to review.
+  - energy
+  - transport
+  - banking
+  - financial_market_infrastructure
+  - health
+  - drinking_water
+  - waste_water
+  - digital_infrastructure
+  - ict_service_management_b2b
+  - public_administration
+  - space
+  - postal_courier
+  - waste_management
+  - chemicals
+  - food
+  - manufacturing_medical_devices
+  - manufacturing_electronics
+  - manufacturing_machinery
+  - manufacturing_vehicles
+  - digital_providers
+  - research
+  # Other sectors.
+  - software_saas
+  - retail_ecommerce
+  - insurance
+  - investment_asset_management
+  - education
+  - hr_recruitment
+  - marketing_media
+  - professional_services
+  - legal_services
+  - manufacturing_other
+  - construction
+  - hospitality
+  - real_estate
+  - agriculture
+  - nonprofit
+  - other
+
+markets:
+  - EU
+  - UK
+  - CH
+  - US
+  - US-NY
+  - US-CA
+  - US-CO
+  - CA
+  - AU
+  - SG
+  - JP
+  - IN
+  - BR
+  - OTHER
+
+frameworks:
+  - euaia
+  - nist-ai-rmf
+  - nist-ai-600-1
+  - iso42001
+  - iso23894
+  - iso27001
+  - nist-csf-2
+  - soc2
+  - gdpr
+  - nis2
+  - dora
+  - co-aia
+  - nyc-ll144
+  - ccpa
+  - oecd-ai
+
+# Frameworks a company can choose to follow. Laws are left out: they apply by their own rules.
+voluntary_frameworks:
+  - nist-ai-rmf
+  - nist-ai-600-1
+  - iso42001
+  - iso23894
+  - iso27001
+  - nist-csf-2
+  - soc2
+  - oecd-ai
+
+roles:
+  - executive_owner
+  - ai_governance_lead
+  - dpo
+  - ciso
+
+financial_entity_type:
+  - none
+  - credit_institution
+  - payment
+  - insurance
+  - investment
+
+risk_appetite:
+  - low
+  - moderate
+  - high
+
+system_status:
+  - planned
+  - pilot
+  - production
+  - retired
+
+ai_role:
+  - provider
+  - deployer
+  - importer
+  - distributor
+  - product_manufacturer
+
+system_origin:
+  - in_house
+  - vendor
+  - vendor_finetuned
+  - open_source
+
+annex_i_product:
+  - none
+  # Annex I Section B (Digital Omnibus on AI, Regulation (EU) 2026/1744). Not a Section A product, and not high-risk on its own.
+  - machinery
+  # Annex I Section A product groups (short labels).
+  - medical_device
+  - ivd
+  - toys
+  - lifts
+  - radio_equipment
+  - recreational_craft
+  - atex_equipment
+  - pressure_equipment
+  - cableway
+  - personal_protective_equipment
+  - gas_appliances
+
+annex_iii:
+  - biometrics
+  - critical_infrastructure
+  - education_vocational_training
+  - employment_recruitment
+  - essential_private_public_services
+  - essential_services_credit
+  - essential_services_life_health_insurance
+  - law_enforcement
+  - migration_asylum_border
+  - administration_of_justice
+
+biometric:
+  - none
+  - verification
+  - identification_remote
+  - categorisation
+
+context:
+  - workplace
+  - education
+  - public_space
+  - law_enforcement
+  - consumer
+  - healthcare
+
+decision_impact:
+  - minor
+  - significant
+  - consequential
+
+human_oversight:
+  - none
+  - review_after
+  - review_before_decision
+  - human_decides
+
+affected_persons:
+  - job_applicants
+  - employees
+  - customers
+  - consumers
+  - students
+  - patients
+  - children
+  - general_public
+
+# Practice ids for art5_flags. Names only, not a quotation of the law.
+prohibited_practice:
+  - subliminal_manipulation
+  - exploiting_vulnerabilities
+  - social_scoring
+  - criminal_risk_assessment
+  - untargeted_facial_scraping
+  - emotion_recognition_workplace_education
+  - biometric_categorisation_sensitive
+  - real_time_remote_biometric_identification
+  # Placeholder until the 2026 Art. 5 amendment's practice ids are confirmed. Not a statutory label.
+  - omnibus_intimate_or_csam
+
+control_status:
+  - none
+  - partial
+  - implemented

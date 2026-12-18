@@ -1,0 +1,12 @@
+id: euaia
+name: "EU AI Act, Regulation (EU) 2024/1689"
+type: law
+licence: public
+version: "2024/1689"
+url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+complete: true
+description: >
+  Obligation-bearing provisions of Regulation (EU) 2024/1689 for providers, deployers,
+  importers, distributors and general-purpose AI model providers. Dates follow the
+  consolidated text as amended by Regulation (EU) 2026/1744, and every date is flagged
+  for review. Every requirement in this catalogue is mapped.

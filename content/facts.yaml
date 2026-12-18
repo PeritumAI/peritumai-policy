@@ -1,0 +1,338 @@
+# Fact registry. Paths are what conditions address. derived: true facts are computed later, not stored on the company file.
+facts:
+  - path: org.id
+    type: string
+    scope: org
+    description: Company identifier.
+  - path: org.name
+    type: string
+    scope: org
+    description: Company name used in policy text.
+  - path: org.fictional
+    type: boolean
+    scope: org
+    description: True when the company file describes a fictional organisation.
+  - path: org.as_of
+    type: date
+    scope: org
+    description: Date written on the company file.
+  - path: org.hq_country
+    type: string
+    scope: org
+    description: Two-letter country code of the headquarters.
+  - path: org.employees
+    type: integer
+    scope: org
+    description: Headcount of the organisation.
+  - path: org.annual_turnover_eur
+    type: integer
+    scope: org
+    description: Annual turnover in euros.
+  - path: org.balance_sheet_eur
+    type: integer
+    scope: org
+    description: Balance-sheet total in euros.
+  - path: org.sectors
+    type: list
+    item_type: string
+    vocabulary: sectors
+    scope: org
+    description: Sectors the organisation operates in.
+  - path: org.markets
+    type: list
+    item_type: string
+    vocabulary: markets
+    scope: org
+    description: Markets where products or services are offered.
+  - path: org.establishments
+    type: list
+    item_type: string
+    scope: org
+    description: Two-letter country codes where the organisation has an office or legal entity.
+  - path: org.public_body
+    type: boolean
+    scope: org
+    description: Whether the organisation is a public body.
+  - path: org.provides_public_service
+    type: boolean
+    scope: org
+    description: Whether the organisation provides a public service.
+  - path: org.financial_entity_type
+    type: string
+    vocabulary: financial_entity_type
+    scope: org
+    description: Kind of financial entity, or none.
+  - path: org.data.personal_data
+    type: boolean
+    scope: org
+    description: Whether the organisation processes personal data.
+  - path: org.data.special_category
+    type: boolean
+    scope: org
+    description: Whether the organisation processes special-category personal data.
+  - path: org.data.children
+    type: boolean
+    scope: org
+    description: Whether the organisation processes children's data.
+  - path: org.data.data_subjects_in
+    type: list
+    item_type: string
+    vocabulary: markets
+    scope: org
+    description: Places where the organisation's data subjects are located.
+  - path: org.data.consumer_records_count
+    type: integer
+    scope: org
+    description: Count of consumer records the organisation holds.
+  - path: org.risk_appetite
+    type: string
+    vocabulary: risk_appetite
+    scope: org
+    description: Residual-risk appetite used by the risk engine.
+  - path: org.voluntary_frameworks
+    type: list
+    item_type: string
+    vocabulary: voluntary_frameworks
+    scope: org
+    description: Standards and frameworks the organisation chooses to apply.
+  - path: org.roles.executive_owner
+    type: string
+    scope: org
+    description: Named executive owner.
+  - path: org.roles.ai_governance_lead
+    type: string
+    scope: org
+    description: Named AI governance lead.
+  - path: org.roles.dpo
+    type: string
+    scope: org
+    description: Named data protection officer.
+  - path: org.roles.ciso
+    type: string
+    scope: org
+    description: Named chief information security officer.
+  - path: org.eu_nexus
+    type: boolean
+    scope: org
+    derived: true
+    description: True when the organisation places systems on the EU market, is established in the EU, or uses output in the EU.
+  - path: org.established_in_eu
+    type: boolean
+    scope: org
+    derived: true
+    description: True when an establishment is in an EU Member State.
+  - path: org.has_ai_systems
+    type: boolean
+    scope: org
+    derived: true
+    description: True when the company file lists at least one AI system.
+  - path: org.has_ai_use
+    type: boolean
+    scope: org
+    derived: true
+    description: True when the organisation uses AI systems or AI tools.
+  - path: system.id
+    type: string
+    scope: system
+    description: AI system identifier.
+  - path: system.name
+    type: string
+    scope: system
+    description: AI system name.
+  - path: system.description
+    type: string
+    scope: system
+    description: What the AI system does.
+  - path: system.status
+    type: string
+    vocabulary: system_status
+    scope: system
+    description: Lifecycle status of the AI system.
+  - path: system.role
+    type: string
+    vocabulary: ai_role
+    scope: system
+    description: Role of the organisation for this AI system.
+  - path: system.origin
+    type: string
+    vocabulary: system_origin
+    scope: system
+    description: Whether the system was built in house, bought, or taken from open source.
+  - path: system.vendor
+    type: string
+    scope: system
+    description: Vendor name when the system is not built in house.
+  - path: system.placed_on_market_in
+    type: list
+    item_type: string
+    vocabulary: markets
+    scope: system
+    description: Markets where this system is placed.
+  - path: system.output_used_in
+    type: list
+    item_type: string
+    vocabulary: markets
+    scope: system
+    description: Markets where this system's output is used.
+  - path: system.annex_i_product
+    type: string
+    vocabulary: annex_i_product
+    scope: system
+    description: Annex I product category, or none. Machinery is Annex I Section B, not a Section A high-risk product.
+  - path: system.third_party_conformity
+    type: boolean
+    scope: system
+    description: Whether third-party conformity assessment is required for the product.
+  - path: system.annex_iii
+    type: list
+    item_type: string
+    vocabulary: annex_iii
+    scope: system
+    description: Annex III areas the system is used in.
+  - path: system.art6_3_derogation_claimed
+    type: boolean
+    scope: system
+    description: Whether an Article 6(3) derogation is claimed.
+  - path: system.profiling
+    type: boolean
+    scope: system
+    description: Whether the system profiles natural persons.
+  - path: system.interacts_with_natural_persons
+    type: boolean
+    scope: system
+    description: Whether people interact directly with the system.
+  - path: system.generates_synthetic_content
+    type: boolean
+    scope: system
+    description: Whether the system generates synthetic content.
+  - path: system.deepfake
+    type: boolean
+    scope: system
+    description: Whether the system produces a deepfake.
+  - path: system.emotion_recognition
+    type: boolean
+    scope: system
+    description: Whether the system recognises emotions.
+  - path: system.biometric
+    type: string
+    vocabulary: biometric
+    scope: system
+    description: Biometric function of the system, or none.
+  - path: system.context
+    type: list
+    item_type: string
+    vocabulary: context
+    scope: system
+    description: Contexts in which the system is used.
+  - path: system.gpai_model_provider
+    type: boolean
+    scope: system
+    description: Whether the organisation provides a general-purpose AI model.
+  - path: system.gpai_systemic_risk
+    type: boolean
+    scope: system
+    description: Whether a general-purpose model is treated as having systemic risk.
+  - path: system.open_source_licence
+    type: boolean
+    scope: system
+    description: Whether the model is released under a free and open-source licence.
+  - path: system.affected_persons
+    type: list
+    item_type: string
+    vocabulary: affected_persons
+    scope: system
+    description: Groups of people the system affects.
+  - path: system.decision_impact
+    type: string
+    vocabulary: decision_impact
+    scope: system
+    description: How consequential the system's output is for people.
+  - path: system.human_oversight
+    type: string
+    vocabulary: human_oversight
+    scope: system
+    description: How a person reviews the system's output.
+  - path: system.personal_data
+    type: boolean
+    scope: system
+    description: Whether this system processes personal data.
+  - path: system.special_category
+    type: boolean
+    scope: system
+    description: Whether this system processes special-category personal data.
+  - path: system.children
+    type: boolean
+    scope: system
+    description: Whether this system processes children's data.
+  - path: system.art5_flags
+    type: list
+    item_type: string
+    vocabulary: prohibited_practice
+    scope: system
+    description: Prohibited-practice flags recorded for this system.
+  - path: system.art5_flagged
+    type: boolean
+    scope: system
+    derived: true
+    description: True when at least one prohibited-practice flag is recorded.
+  - path: system.annex_iii_listed
+    type: boolean
+    scope: system
+    derived: true
+    description: True when the system is recorded in at least one Annex III area.
+  - path: system.eu_nexus
+    type: boolean
+    scope: system
+    derived: true
+    description: True when this system is placed on the EU market, its output is used in the EU, or the deployer is established in the EU.
+  - path: system.military_defence_or_national_security
+    type: boolean
+    scope: system
+    description: True when the system is used only for military, defence, or national security purposes.
+  - path: system.scientific_research_only
+    type: boolean
+    scope: system
+    description: True when the system is developed and used only for scientific research and development.
+  - path: system.personal_non_professional
+    type: boolean
+    scope: system
+    description: True when a natural person uses the system only for a personal non-professional activity.
+  - path: system.safety_component
+    type: boolean
+    scope: system
+    description: True when the AI system is a safety component of an Annex I product.
+  - path: system.ai_is_the_product
+    type: boolean
+    scope: system
+    description: True when the AI system is itself the Annex I product.
+  - path: system.substantial_modification
+    type: boolean
+    scope: system
+    description: True when the system was substantially modified after it was placed on the market or put into service.
+  - path: system.intended_purpose_changed
+    type: boolean
+    scope: system
+    description: True when the intended purpose of the system was changed.
+  - path: system.rebranded
+    type: boolean
+    scope: system
+    description: True when the system was placed on the market under a new name or trademark.
+  - path: system.emotion_medical_or_safety
+    type: boolean
+    scope: system
+    description: True when emotion recognition is claimed to be for medical or safety reasons.
+
+variables:
+  - as_of
+  - org.as_of
+  - org.id
+  - org.name
+  - org.roles.ai_governance_lead
+  - org.roles.ciso
+  - org.roles.dpo
+  - org.roles.executive_owner
+  - pack.id
+  - pack.law_as_of
+  - pack.version
+  - system.id
+  - system.name

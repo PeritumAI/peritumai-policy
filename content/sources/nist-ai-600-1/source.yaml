@@ -1,0 +1,11 @@
+# Imported by tools/import_sources.py. Do not edit by hand: re-run the importer.
+id: nist-ai-600-1
+title: "NIST AI 600-1, Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+edition: "NIST AI 600-1, July 2024 (Section 2, the 12 GAI risks)"
+official_url: "https://doi.org/10.6028/NIST.AI.600-1"
+download_url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+retrieved: 2026-10-09
+sha256: 6e73620ab6b64e90ef2c04bf0e0d6246185a2f4b1b13cab0df494496cff89b6a
+licence: "us-government-work"
+attribution: "National Institute of Standards and Technology (NIST), NIST AI 600-1, Generative Artificial Intelligence Profile. A work of the United States federal government: not subject to copyright protection in the United States (17 U.S.C. 105). Source: https://doi.org/10.6028/NIST.AI.600-1"
+units: 12

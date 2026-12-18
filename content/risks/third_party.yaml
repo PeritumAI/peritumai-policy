@@ -1,0 +1,156 @@
+# Third-party scenarios. status is draft.
+- id: RSK-TPM-01
+  title: Too much of the AI estate sits with one vendor
+  level: org
+  category: third_party
+  description: The organisation depends on one AI vendor for several systems and has no view of what happens if that vendor stops.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: org.markets, contains: EU }, impact: +1, reason: A vendor failure would affect services offered in the EU }
+  mitigations:
+    - { control: PAI-TPM-07, reduces: likelihood, by: 1 }
+    - { control: PAI-RES-05, reduces: impact, by: 1 }
+    - { control: PAI-TPM-08, reduces: likelihood, by: 1 }
+    - { control: PAI-INV-01, reduces: impact, by: 1 }
+    - { control: PAI-RES-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:value-chain-and-component-integration", "nist-csf-2:GV.SC-01", "iso27001:A.5.21"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of concentration in one AI vendor." }
+  status: draft
+- id: RSK-TPM-02
+  title: A vendor system is bought without a due-diligence record
+  level: system
+  category: third_party
+  description: A vendor system is in use and there is no record of the checks made before it was bought.
+  trigger:
+    fact: system.origin
+    eq: vendor
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.personal_data, eq: true }, impact: +1, reason: The vendor processes personal data }
+  mitigations:
+    - { control: PAI-TPM-01, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-03, reduces: impact, by: 1 }
+    - { control: PAI-TPM-04, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-01, reduces: impact, by: 1 }
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-rmf:GOVERN-6.1", "iso27001:A.5.19", "nist-csf-2:GV.SC-01"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a vendor system with no due-diligence record." }
+  status: draft
+- id: RSK-TPM-03
+  title: A vendor model changes and the use is not reassessed
+  level: system
+  category: third_party
+  description: A production vendor model changes and the organisation does not reassess the purpose, the data, or the risk.
+  trigger:
+    all:
+      - { fact: system.origin, eq: vendor }
+      - { fact: system.status, eq: production }
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.personal_data, eq: true }, impact: +1, reason: The changed model still processes personal data }
+  mitigations:
+    - { control: PAI-TPM-04, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-03, reduces: impact, by: 1 }
+    - { control: PAI-TPM-02, reduces: likelihood, by: 1 }
+    - { control: PAI-MON-01, reduces: impact, by: 1 }
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-600-1:value-chain-and-component-integration", "euaia:art-26", "nist-csf-2:GV.SC-04"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a vendor model change that is not reassessed." }
+  status: draft
+- id: RSK-TPM-04
+  title: There is no exit path from a vendor the organisation relies on
+  level: system
+  category: third_party
+  description: A vendor system has no written way to leave, including how to get logs, models, and data back.
+  trigger:
+    fact: system.origin
+    eq: vendor
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.status, eq: production }, impact: +1, reason: People already depend on the vendor system }
+  mitigations:
+    - { control: PAI-TPM-08, reduces: likelihood, by: 1 }
+    - { control: PAI-RES-05, reduces: impact, by: 1 }
+    - { control: PAI-RES-01, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-07, reduces: impact, by: 1 }
+    - { control: PAI-INV-04, reduces: likelihood, by: 1 }
+  frameworks: ["iso27001:A.5.22", "nist-csf-2:GV.SC-06", "dora:art-28"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of a missing exit path from an AI vendor. DORA Art. 28 is a reference for third-party ICT risk, not a finding that this organisation is a financial entity." }
+  status: draft
+- id: RSK-TPM-05
+  title: An open-source model in use is not on the inventory
+  level: system
+  category: third_party
+  description: Staff use an open-source model that is not recorded in the AI inventory.
+  trigger:
+    fact: system.origin
+    eq: open_source
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.personal_data, eq: true }, impact: +1, reason: The unrecorded model processes personal data }
+  mitigations:
+    - { control: PAI-TPM-05, reduces: likelihood, by: 1 }
+    - { control: PAI-INV-01, reduces: impact, by: 1 }
+    - { control: PAI-INV-04, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-06, reduces: impact, by: 1 }
+    - { control: PAI-INV-05, reduces: likelihood, by: 1 }
+  frameworks: ["nist-ai-rmf:GOVERN-6.1", "nist-csf-2:ID.AM-02"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of an open-source model missing from the inventory." }
+  status: draft
+- id: RSK-TPM-06
+  title: Procurement records do not match the AI inventory
+  level: org
+  category: third_party
+  description: Systems that were bought do not all appear in the AI inventory, so some use is invisible to governance.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.employees, gte: 250 }, likelihood: +1, reason: A larger organisation buys tools the inventory can miss }
+  mitigations:
+    - { control: PAI-INV-05, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-01, reduces: impact, by: 1 }
+    - { control: PAI-INV-01, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-04, reduces: impact, by: 1 }
+    - { control: PAI-GOV-04, reduces: likelihood, by: 1 }
+  frameworks: ["nist-csf-2:ID.AM-01", "iso27001:A.5.9", "nist-ai-rmf:MAP-1.1"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of procurement records that do not match the AI inventory." }
+  status: draft
+- id: RSK-TPM-07
+  title: Staff use AI tools that are not approved
+  level: org
+  category: third_party
+  description: Staff use AI tools the organisation has not approved, so the purpose, the data, and the vendor are unknown.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 4, impact: 3 }
+  modifiers:
+    - { when: { fact: org.data.personal_data, eq: true }, impact: +1, reason: Unapproved tools may receive personal data }
+  mitigations:
+    - { control: PAI-GOV-04, reduces: likelihood, by: 1 }
+    - { control: PAI-INV-05, reduces: likelihood, by: 1 }
+    - { control: PAI-INV-01, reduces: impact, by: 1 }
+    - { control: PAI-TPM-01, reduces: likelihood, by: 1 }
+    - { control: PAI-LIT-01, reduces: impact, by: 1 }
+  frameworks: ["nist-ai-rmf:GOVERN-6.1", "nist-csf-2:GV.SC-01", "iso27001:A.5.19"]
+  owner_role: ciso
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of unapproved AI tools, including shadow use." }
+  status: draft

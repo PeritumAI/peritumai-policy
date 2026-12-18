@@ -1,0 +1,162 @@
+# audit controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-AUD-01
+  title: "Keep an audit trail of AI governance decisions"
+  objective: "Approvals, exceptions, and risk acceptances for AI are stored so a later review can see who decided and when."
+  domain: audit
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Trace three governance decisions from the minutes to the stored record. Confirm each shows the decision, the person, and the date."
+  evidence: [EV-AUD-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-AUD-02
+  title: "Retain logs for the period the rule requires"
+  objective: "Logs needed to explain an AI system's behaviour are kept for the period set in the policy or the applicable law, whichever is longer."
+  domain: audit
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the retention rule for AI logs. Confirm one live log store is configured for at least that period."
+  evidence: [EV-AUD-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-AUD-03
+  title: "Audit the AI controls"
+  objective: "Internal audit, or an equivalent independent review, tests a sample of AI controls at least once a year."
+  domain: audit
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the latest AI audit. Confirm it is less than twelve months old and that findings have owners."
+  evidence: [EV-AUD-03]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-AUD-04
+  title: "Trace a production decision to the model version"
+  objective: "For a sampled production decision, the organisation can show the model version and the class of input that produced it."
+  domain: audit
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Pick three production decisions. Confirm each can be tied to a model version and an input class from the logs."
+  evidence: [EV-AUD-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MEASURE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-AUD-05
+  title: "Record the evidence that a control was tested"
+  objective: "Each test of a control stores the date, the tester, the sample, and the result."
+  domain: audit
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five control tests from the last year. Confirm each record has the date, the tester, the sample, and the result."
+  evidence: [EV-AUD-05]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-AUD-06
+  title: "Protect logs from alteration"
+  objective: "Logs used for AI audit are protected so that the people who operate the system cannot silently change them."
+  domain: audit
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Inspect the log store for one production system. Confirm operators cannot edit or delete the audit log without a separate privileged path that is itself logged."
+  evidence: [EV-AUD-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-AUD-07
+  title: "Provide technical documentation the authority is entitled to"
+  objective: "The organisation can produce the technical documentation an authority is entitled to ask for, for systems it places on the market."
+  domain: audit
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Ask for the documentation pack for one system placed on the market. Confirm it can be produced and that it matches the version on the market."
+  evidence: [EV-AUD-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 11"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-AUD-08
+  title: "Close audit findings"
+  objective: "Findings from AI audits are tracked to closure, and a finding that stays open past its due date is escalated."
+  domain: audit
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the findings log. Confirm each open finding has an owner and a due date, and that overdue findings were escalated."
+  evidence: [EV-AUD-08]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+# Added in M5b. IDs 20-39 are reserved for that milestone.
+- id: PAI-AUD-20
+  title: "Register a high-risk system before it is placed on the market"
+  objective: "A high-risk system is not placed on the market or put into service until the required official registration is done and the receipt is kept."
+  domain: audit
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample high-risk systems placed on the market. Confirm each has a registration receipt dated before the market date, or a written reason that registration is not required."
+  evidence: [EV-AUD-20]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 49"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+  verify: true
+  verify_note: "Art. 49 registration duties differ by operator and were touched by later amendment. Confirm who must register before treating this control as sufficient."

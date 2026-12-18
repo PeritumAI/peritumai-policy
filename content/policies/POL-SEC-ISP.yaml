@@ -1,0 +1,242 @@
+# Information security policy. status is draft.
+id: POL-SEC-ISP
+title: Information Security Policy
+owner_role: ciso
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-SEC-ISP-001
+        text: |
+          This policy sets the rules for how {{org.name}} protects the confidentiality, integrity, and availability of its information and systems.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.1", "nist-csf-2:GV.PO-01", "nis2:art-21-2-a"]
+        status: draft
+      - id: POL-SEC-ISP-002
+        text: |
+          Staff and contractors of {{org.name}} shall follow this policy when they handle information or use a system.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:A.5.1", "iso27001:cl-7.3", "soc2:CC6.1"]
+        status: draft
+      - id: POL-SEC-ISP-003
+        text: |
+          The {{org.roles.executive_owner}} shall approve this policy before {{org.name}} relies on it.
+        implements: [PAI-SEC-01]
+        sources: ["nis2:art-20-1", "iso27001:cl-5.2", "nist-csf-2:GV.PO-01"]
+        status: draft
+
+  - id: baseline
+    heading: Baseline protection
+    clauses:
+      - id: POL-SEC-ISP-004
+        text: |
+          {{org.name}} shall fix or mitigate a known technical weakness within the time the security procedure sets for its severity.
+        implements: [PAI-SEC-05]
+        sources: ["iso27001:A.8.8", "nist-csf-2:ID.RA-01", "soc2:CC7.1"]
+        status: draft
+      - id: POL-SEC-ISP-005
+        text: |
+          {{org.name}} shall apply security measures appropriate to the risk to people when it processes personal data.
+        implements: [PAI-SEC-01]
+        sources: ["gdpr:art-32-1", "gdpr:art-5-1-f", "iso27001:A.5.34"]
+        when:
+          fact: org.data.personal_data
+          eq: true
+        status: draft
+      - id: POL-SEC-ISP-006
+        text: |
+          {{org.name}} shall check, on a planned cycle, that the measures in this policy are working.
+        implements: [PAI-SEC-01]
+        sources: ["nis2:art-21-2-f", "iso27001:cl-9.1", "soc2:CC7.1"]
+        status: draft
+
+  - id: ai-systems
+    heading: AI systems
+    clauses:
+      - id: POL-SEC-ISP-007
+        text: |
+          {{org.name}} shall stop an unauthorised person from changing a production model or a dataset that model depends on.
+        implements: [PAI-SEC-02]
+        sources: ["nist-csf-2:PR.PS-01", "iso27001:A.8.9"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-ISP-008
+        text: |
+          {{org.name}} shall log who accesses a production model or its training data.
+        implements: [PAI-SEC-03]
+        sources: ["iso27001:A.8.15", "nist-csf-2:PR.PS-04"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-ISP-009
+        text: |
+          {{org.name}} shall keep those access logs for the period the security procedure states.
+        implements: [PAI-SEC-03]
+        sources: ["iso27001:A.8.15", "nist-csf-2:PR.PS-04"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-ISP-010
+        text: |
+          Where {{org.name}} provides a high-risk AI system, it shall keep logs that make that system's operation traceable.
+        implements: [PAI-SEC-03]
+        sources: ["euaia:art-12"]
+        when:
+          fact: system.role
+          eq: provider
+        status: draft
+      - id: POL-SEC-ISP-011
+        text: |
+          {{org.name}} shall test an AI system for security weaknesses before that system enters production.
+        implements: [PAI-SEC-04]
+        sources: ["iso27001:A.8.29", "nis2:art-21-2-e", "soc2:CC7.1"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-ISP-012
+        text: |
+          {{org.name}} shall keep production models and production data separate from development and test environments.
+        implements: [PAI-SEC-06]
+        sources: ["iso27001:A.8.31"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-ISP-013
+        text: |
+          {{org.name}} shall back up the artefact and the configuration of each production model.
+        implements: [PAI-SEC-07]
+        sources: ["iso27001:A.8.13", "nist-csf-2:RC.RP-03"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-ISP-014
+        text: |
+          {{org.name}} shall detect an unauthorised change to a production model file.
+        implements: [PAI-SEC-08]
+        sources: ["nist-csf-2:DE.CM-09", "iso27001:A.8.16"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-ISP-015
+        text: |
+          {{org.name}} shall store keys and other secrets used by an AI system in the approved secret store.
+        implements: [PAI-SEC-09]
+        sources: ["iso27001:A.5.17", "nist-csf-2:PR.AA-01", "nis2:art-21-2-h"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-ISP-016
+        text: |
+          {{org.name}} shall complete a security review before a material change to a model or its hosting stays in production.
+        implements: [PAI-SEC-10]
+        sources: ["iso27001:A.8.32", "nis2:art-21-2-e"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-ISP-017
+        text: |
+          Where {{org.name}} provides a high-risk AI system, it shall keep that system protected against cyber attack through its life.
+        implements: [PAI-SEC-04]
+        sources: ["euaia:art-15"]
+        when:
+          fact: system.role
+          eq: provider
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-SEC-ISP-018
+        text: |
+          The {{org.roles.ciso}} shall own this policy and answer questions about it.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-5.3", "nist-csf-2:GV.PO-01"]
+        status: draft
+      - id: POL-SEC-ISP-019
+        text: |
+          The {{org.roles.executive_owner}} shall remain accountable for information security at {{org.name}}.
+        implements: [PAI-SEC-01]
+        sources: ["nis2:art-20-1", "iso27001:cl-5.2"]
+        status: draft
+      - id: POL-SEC-ISP-020
+        text: |
+          The {{org.roles.ciso}} shall consult the {{org.roles.dpo}} before a security change that affects personal data.
+        implements: [PAI-SEC-01]
+        sources: ["gdpr:art-24-1", "gdpr:art-32-1"]
+        when:
+          fact: org.data.personal_data
+          eq: true
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-SEC-ISP-021
+        text: |
+          The {{org.roles.executive_owner}} shall approve any waiver of this policy in writing before the waived activity starts.
+        implements: [PAI-SEC-01]
+        sources: ["nist-csf-2:ID.RA-07", "iso27001:A.5.1"]
+        status: draft
+      - id: POL-SEC-ISP-022
+        text: |
+          A waiver shall name an owner, a reason, an expiry date, and a compensating step.
+        implements: [PAI-SEC-01]
+        sources: ["nist-csf-2:ID.RA-07", "iso27001:A.5.1"]
+        status: draft
+      - id: POL-SEC-ISP-023
+        text: |
+          Where a waiver concerns an AI system, the {{org.roles.ai_governance_lead}} shall record it in the AI exception register.
+        implements: [PAI-GOV-10]
+        sources: ["nist-csf-2:ID.RA-07"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-SEC-ISP-024
+        text: |
+          The {{org.roles.executive_owner}} shall require any breach of this policy to be corrected.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-10.2", "soc2:CC7.3"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-SEC-ISP-025
+        text: |
+          The {{org.roles.ciso}} shall review this policy at least every twelve months, or sooner after a material security incident.
+        implements: [PAI-SEC-01]
+        sources: ["nist-csf-2:GV.PO-02", "iso27001:cl-9.3.1"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-SEC-ISP-026
+        text: |
+          The {{org.roles.ciso}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-7.5.2", "nist-csf-2:GV.PO-01"]
+        status: draft
+      - id: POL-SEC-ISP-027
+        text: |
+          Readers shall treat the copy held by the {{org.roles.ciso}} as the current version of this policy.
+        implements: [PAI-SEC-01]
+        sources: ["iso27001:cl-7.5.3", "iso27001:A.5.1"]
+        status: draft

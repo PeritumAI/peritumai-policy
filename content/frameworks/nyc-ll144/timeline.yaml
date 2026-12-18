@@ -1,0 +1,5 @@
+# Statutory effective date. The DCWP enforcement date is in the verify note, not applies_from.
+- id: nyc_ll144
+  applies_from: 2023-01-01
+  verify: true
+  verify_note: "N.Y.C. Admin. Code note on § 20-871: Local Law 144 of 2021, 11 December 2021, effective 1 January 2023. DCWP states it began enforcement of the law and the rules on 5 July 2023. Confirm both dates. Do not replace applies_from with the enforcement date."

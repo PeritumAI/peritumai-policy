@@ -1,0 +1,162 @@
+# inventory controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-INV-01
+  title: "Maintain an AI system inventory"
+  objective: "Every AI system in use or in development is recorded with its owner, purpose, role, risk tier, and status."
+  domain: inventory
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five systems from procurement and IT records. Confirm each is in the inventory with owner, purpose, role, risk tier, and status."
+  evidence: [EV-INV-01]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 11"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-INV-02
+  title: "Record owner, purpose, and status"
+  objective: "Each inventory entry names a current owner, the intended purpose, and whether the system is planned, in pilot, in production, or retired."
+  domain: inventory
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read ten inventory entries. Confirm none have a blank owner, purpose, or status, and that retired systems are marked retired."
+  evidence: [EV-INV-02]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+  status: draft
+- id: PAI-INV-03
+  title: "Record the organisation's role for each system"
+  objective: "The inventory states whether the organisation is provider, deployer, importer, distributor, or product manufacturer for that system."
+  domain: inventory
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five systems. Confirm the role field uses one of those values and matches the contract or the build record."
+  evidence: [EV-INV-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-INV-04
+  title: "Record whether a system is built, bought, or open source"
+  objective: "Each system records its origin and, where it is not built in house, the vendor or the source project."
+  domain: inventory
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five systems that were not built in house. Confirm the inventory names the vendor or the source project."
+  evidence: [EV-INV-04]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-INV-05
+  title: "Reconcile the inventory with procurement"
+  objective: "At least twice a year the inventory is checked against procurement and IT records, and missing systems are added."
+  domain: inventory
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the latest reconciliation. Confirm it is less than six months old and that every gap found was either added or given a written reason."
+  evidence: [EV-INV-05]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "NIST CSF 2.0, Identify function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-INV-06
+  title: "Mark systems retired when use stops"
+  objective: "When a system is no longer used, the inventory status is set to retired and the retirement date is recorded."
+  domain: inventory
+  type: corrective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three systems the business says it has stopped using. Confirm the inventory shows retired and a retirement date."
+  evidence: [EV-INV-06]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-INV-07
+  title: "Record where a system is offered and where its output is used"
+  objective: "The inventory records the places the system is placed on the market and the places its output is used."
+  domain: inventory
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five systems. Confirm both location fields are filled and match the product or deployment record."
+  evidence: [EV-INV-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MAP function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-INV-08
+  title: "Link each system to its policies and assessments"
+  objective: "Each inventory entry points to the risk assessment, the oversight arrangement, and the policies that apply."
+  domain: inventory
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five production systems. Confirm the entry links to a risk assessment and an oversight arrangement."
+  evidence: [EV-INV-08]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+  status: draft
+# Added in M5b. IDs 20-39 are reserved for that milestone.
+- id: PAI-INV-20
+  title: "Record the tools, compute, and people an AI system depends on"
+  objective: "Each AI system record lists the tools, the computing it needs, and the human roles it depends on, including who supplies them."
+  domain: inventory
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five systems. Confirm the record names tooling, computing, and the human roles, and that a supplier is named where the organisation does not provide them."
+  evidence: [EV-INV-20]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN 1.6"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft

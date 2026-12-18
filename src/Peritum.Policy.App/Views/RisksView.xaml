@@ -1,0 +1,92 @@
+<UserControl x:Class="Peritum.Policy.App.Views.RisksView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:views="clr-namespace:Peritum.Policy.App.Views">
+  <UserControl.Resources>
+    <DataTemplate x:Key="HeatMap">
+      <StackPanel Orientation="Horizontal" Margin="0,1">
+        <TextBlock Text="{Binding Impact}" Width="16" VerticalAlignment="Center" FontFamily="{StaticResource FontMono}" FontSize="12"/>
+        <ItemsControl ItemsSource="{Binding Cells}">
+          <ItemsControl.ItemsPanel>
+            <ItemsPanelTemplate>
+              <StackPanel Orientation="Horizontal"/>
+            </ItemsPanelTemplate>
+          </ItemsControl.ItemsPanel>
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <Button Content="{Binding CountText}" Style="{StaticResource HeatCell}"
+                      Command="{Binding DataContext.HeatCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                      CommandParameter="{Binding}"
+                      AutomationProperties.Name="{Binding AccessibleName}"/>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </StackPanel>
+    </DataTemplate>
+  </UserControl.Resources>
+  <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+    <StackPanel>
+      <views:RunFirstCard Message="Run this company to see its risk register and heat maps." Visibility="{Binding HasResult, Converter={StaticResource BoolHide}}"/>
+      <StackPanel Visibility="{Binding HasResult, Converter={StaticResource BoolVis}}">
+        <Grid Margin="0,0,0,12">
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+          </Grid.ColumnDefinitions>
+          <StackPanel Margin="0,0,16,0">
+            <TextBlock Text="Engine residual" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <ItemsControl ItemsSource="{Binding ResidualHeat}" ItemTemplate="{StaticResource HeatMap}"/>
+          </StackPanel>
+          <StackPanel Grid.Column="1">
+            <TextBlock Text="Effective" FontWeight="SemiBold" Margin="0,0,0,8"/>
+            <ItemsControl ItemsSource="{Binding EffectiveHeat}" ItemTemplate="{StaticResource HeatMap}"/>
+          </StackPanel>
+        </Grid>
+        <TextBlock Text="Likelihood 1 to 5, impact 5 at the top. Low, medium, high, and critical use the same colours as the chips." TextWrapping="Wrap" FontSize="12" Foreground="{DynamicResource Muted}" Margin="0,0,0,8"/>
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="{Binding HeatCaption}" VerticalAlignment="Center" Margin="0,0,12,0"/>
+          <Button Content="Show all risks" Command="{Binding ClearHeatCommand}" Visibility="{Binding HeatFiltered, Converter={StaticResource BoolVis}}" AutomationProperties.Name="Show all risks"/>
+        </StackPanel>
+        <ItemsControl ItemsSource="{Binding RiskRows}" Margin="0,8,0,0">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <Border Style="{StaticResource StudyCard}">
+                <StackPanel>
+                  <Grid>
+                    <Grid.ColumnDefinitions>
+                      <ColumnDefinition Width="*"/>
+                      <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel>
+                      <TextBlock Text="{Binding Row.Title}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                      <TextBlock Text="{Binding Subject}" FontFamily="{StaticResource FontMono}" FontSize="12"/>
+                      <TextBlock Text="{Binding Scores}" Margin="0,4,0,0"/>
+                      <TextBlock Text="{Binding Row.ProposedTreatment}" TextWrapping="Wrap" Foreground="{DynamicResource Muted}" FontSize="12"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="1">
+                      <ContentControl Content="{Binding Effective}" ContentTemplate="{StaticResource ChipTemplate}"/>
+                      <ContentControl Content="{Binding Differ}" ContentTemplate="{StaticResource ChipTemplate}" Visibility="{Binding HasDiffer, Converter={StaticResource BoolVis}}"/>
+                    </StackPanel>
+                  </Grid>
+                  <Button Content="Details" Command="{Binding DataContext.ToggleRowCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" CommandParameter="{Binding}" HorizontalAlignment="Left" AutomationProperties.Name="Details"/>
+                  <StackPanel Visibility="{Binding Open, Converter={StaticResource BoolVis}}">
+                    <TextBlock Text="Inherent" FontSize="12" Foreground="{DynamicResource Muted}"/>
+                    <ContentControl Content="{Binding Inherent}" ContentTemplate="{StaticResource ChipTemplate}"/>
+                    <TextBlock Text="Engine residual" FontSize="12" Foreground="{DynamicResource Muted}"/>
+                    <ContentControl Content="{Binding Residual}" ContentTemplate="{StaticResource ChipTemplate}"/>
+                    <TextBlock Text="{Binding Row.Modifiers}" TextWrapping="Wrap" AutomationProperties.AutomationId="Explanation"
+                               Visibility="{Binding DataContext.ShowExplanations, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BoolVis}}"/>
+                    <TextBlock Text="{Binding Row.Mitigations}" TextWrapping="Wrap" AutomationProperties.AutomationId="Explanation"
+                               Visibility="{Binding DataContext.ShowExplanations, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BoolVis}}"/>
+                    <TextBlock Text="{Binding Row.ReviewerReason}" TextWrapping="Wrap" AutomationProperties.AutomationId="Explanation"
+                               Visibility="{Binding DataContext.ShowExplanations, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BoolVis}}"/>
+                  </StackPanel>
+                </StackPanel>
+              </Border>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </StackPanel>
+    </StackPanel>
+  </ScrollViewer>
+</UserControl>

@@ -1,0 +1,74 @@
+# Company file for PeritumAI Policy.
+id: "calisi-hotel"
+name: "Calisi Hotel"
+fictional: true
+as_of: 2026-10-01
+profile:
+  hq_country: "RS"
+  employees: 40
+  annual_turnover_eur: 20000000
+  balance_sheet_eur: 9000000
+  sectors: ["hospitality", "real_estate"]
+  markets: ["EU", "UK", "CH", "US", "US-NY"]
+  establishments: ["RS"]
+  public_body: false
+  provides_public_service: false
+  financial_entity_type: "none"
+  data:
+    personal_data: true
+    special_category: false
+    children: true
+    consumer_records_count: 5000
+  risk_appetite: "moderate"
+  voluntary_frameworks: ["nist-ai-rmf", "iso42001", "iso27001"]
+  roles:
+    ai_governance_lead: "General Manager"
+    ciso: "CISO"
+    dpo: "External DPO"
+    executive_owner: "CEO"
+ai_systems:
+  - id: "cv-ranker"
+    name: "Example Rank"
+    description: "Ranks job applicants against a vacancy profile."
+    status: "production"
+    role: "provider"
+    origin: "in_house"
+    vendor: null
+    placed_on_market_in: ["EU", "US"]
+    output_used_in: ["EU", "US-NY"]
+    annex_i_product: "none"
+    third_party_conformity: false
+    annex_iii: ["employment_recruitment"]
+    art6_3_derogation_claimed: false
+    profiling: true
+    interacts_with_natural_persons: false
+    generates_synthetic_content: false
+    deepfake: false
+    emotion_recognition: false
+    biometric: "none"
+    context: ["workplace"]
+    gpai_model_provider: false
+    gpai_systemic_risk: false
+    open_source_licence: false
+    affected_persons: ["job_applicants", "employees", "customers"]
+    decision_impact: "consequential"
+    human_oversight: "review_before_decision"
+    personal_data: true
+    special_category: false
+    children: false
+    art5_flags: []
+    military_defence_or_national_security: false
+    scientific_research_only: false
+    personal_non_professional: false
+    safety_component: false
+    ai_is_the_product: false
+    substantial_modification: false
+    intended_purpose_changed: false
+    rebranded: false
+    emotion_medical_or_safety: false
+controls:
+  default: "none"
+  status:
+    PAI-GOV-01: "implemented"
+    PAI-SEC-03: "partial"
+risk_overrides: []

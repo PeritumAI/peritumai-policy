@@ -1,0 +1,48 @@
+# Plain-language glossary for Simple mode. status: draft.
+# ISO and SOC 2 lines are our own words. Those standard texts are not quoted.
+terms:
+  - term: AI literacy
+    definition: AI literacy is the skill your staff need to operate and use an AI system in their role.
+    source: "Regulation (EU) 2024/1689, Article 4"
+  - term: DPIA
+    definition: A DPIA is the assessment you complete before processing that is likely to result in a high risk to people's rights.
+    source: "Regulation (EU) 2016/679, Article 35"
+  - term: FRIA
+    definition: A FRIA is an assessment of how using a high-risk AI system affects people's fundamental rights.
+    source: "Regulation (EU) 2024/1689, Article 27"
+  - term: SoA
+    definition: A SoA is the list of controls you apply, with the reason you include or leave out each one.
+    source: "ISO/IEC 27001 and ISO/IEC 42001"
+  - term: control
+    definition: A control is a safeguard you keep in place so a risk is less likely or less harmful.
+    source: "NIST SP 800-53 Rev. 5"
+  - term: deployer
+    definition: A deployer is the person or organisation that uses an AI system under its authority, other than for a personal activity.
+    source: "Regulation (EU) 2024/1689, Article 3(4)"
+  - term: evidence
+    definition: Evidence is the record you keep to show that a control is in place.
+    source: "NIST CSF 2.0"
+  - term: framework
+    definition: A framework is a named set of requirements you use to manage a topic.
+    source: "NIST CSF 2.0"
+  - term: high-risk AI system
+    definition: A high-risk AI system is an AI system that Article 6 of the EU AI Act treats as high risk.
+    source: "Regulation (EU) 2024/1689, Article 6"
+  - term: human oversight
+    definition: Human oversight means a person can watch a high-risk AI system and step in, including by stopping it.
+    source: "Regulation (EU) 2024/1689, Article 14"
+  - term: provider
+    definition: A provider develops an AI system or general-purpose AI model, or has it developed, and places it on the market or puts it into service under its own name.
+    source: "Regulation (EU) 2024/1689, Article 3(3)"
+  - term: requirement
+    definition: A requirement is one rule in a framework that you must meet.
+    source: "ISO/IEC 42001"
+  - term: residual risk
+    definition: Residual risk is the risk that remains after you have applied your controls.
+    source: "ISO 31000:2018"
+  - term: risk appetite
+    definition: Risk appetite is how much risk you are willing to accept.
+    source: "ISO 31000:2018"
+  - term: risk register
+    definition: A risk register is the list of risks you record, with an owner and a treatment for each one.
+    source: "ISO 31000:2018"

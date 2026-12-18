@@ -1,0 +1,135 @@
+# access controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-ACC-01
+  title: "Grant access to systems and data by role"
+  objective: "Access to information systems and data is granted against a role, not as a standing personal exception."
+  domain: access
+  type: preventive
+  test_procedure: "Sample five access grants from the last quarter. Confirm each maps to a role the person holds."
+  evidence: [EV-ACC-01]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-ACC-02
+  title: "Remove access when a person leaves or changes role"
+  objective: "Access is removed when a person leaves or changes role, within the time the access rule states."
+  domain: access
+  type: corrective
+  test_procedure: "Sample three leavers and two role changes. Confirm access was removed within the stated time."
+  evidence: [EV-ACC-02]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "ISO/IEC 27001:2022"
+  status: draft
+- id: PAI-ACC-03
+  title: "Review privileged access to models and training data"
+  objective: "Privileged access to production models and training data is reviewed at least twice a year, and access that is no longer needed is removed."
+  domain: access
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the latest review. Confirm it is less than six months old and that removals were carried out."
+  evidence: [EV-ACC-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-ACC-04
+  title: "Require authentication for production AI services"
+  objective: "A production AI service is not left open without authentication, unless a written exception says why and for how long."
+  domain: access
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three production AI endpoints. Confirm each requires authentication, or has an open exception that has not expired."
+  evidence: [EV-ACC-04]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-ACC-05
+  title: "Separate administrative access from everyday use"
+  objective: "People who administer an AI system use a separate administrative account, not their everyday account."
+  domain: access
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three administrators. Confirm their administrative actions use a separate account."
+  evidence: [EV-ACC-05]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+- id: PAI-ACC-06
+  title: "Record access reviews"
+  objective: "Periodic access reviews are recorded with the date, the reviewer, and the accounts that were changed."
+  domain: access
+  type: detective
+  test_procedure: "Read the latest access review. Confirm it shows the date, the reviewer, and any accounts removed or kept with a reason."
+  evidence: [EV-ACC-06]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "ISO/IEC 27001:2022"
+  status: draft
+- id: PAI-ACC-07
+  title: "Limit shared accounts on AI tools"
+  objective: "Staff do not share accounts on AI tools that can show or change personal data or production models."
+  domain: access
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample the account list for two AI tools. Confirm there is no shared login for tools that handle personal data or production models, or that an exception is recorded."
+  evidence: [EV-ACC-07]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 32"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+- id: PAI-ACC-08
+  title: "Approve and then remove emergency access"
+  objective: "Emergency access to an AI system is approved, time-limited, and removed when the emergency ends."
+  domain: access
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two emergency-access grants. Confirm each was approved, had an end time, and was removed."
+  evidence: [EV-ACC-08]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft

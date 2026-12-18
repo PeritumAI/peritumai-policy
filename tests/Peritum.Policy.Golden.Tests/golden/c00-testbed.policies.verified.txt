@@ -1,0 +1,5680 @@
+﻿===== POL-AI-AUP.md
+# AI Acceptable Use Policy
+
+**Policy ID:** POL-AI-AUP
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-AUP-001 · Draft
+
+This policy sets the rules for how Testbed Industries Ltd staff and contractors use AI systems and AI tools.
+
+Implements: PAI-GOV-04
+
+Sources: euaia:art-4, iso42001:A.2.2, nist-ai-rmf:GOVERN-1.2
+
+### POL-AI-AUP-002 · Draft
+
+A person who uses an AI system for Testbed Industries Ltd, including a tool the person chose, shall follow this policy.
+
+Implements: PAI-GOV-04
+
+Sources: iso42001:A.9.2, oecd-ai:1.5
+
+## Permitted use
+
+### POL-AI-AUP-003 · Draft
+
+A person shall use an AI system only for the purpose recorded for that system.
+
+Implements: PAI-INV-02
+
+Sources: iso42001:A.9.4, nist-ai-rmf:MAP-1.1
+
+### POL-AI-AUP-004 · Draft
+
+A person shall use only AI systems that appear in the Testbed Industries Ltd AI inventory.
+
+Implements: PAI-INV-01
+
+Sources: iso42001:A.4.4, nist-ai-rmf:GOVERN-1.6
+
+### POL-AI-AUP-005 · Draft
+
+The person who accepts an AI output shall remain accountable for the decision that uses it.
+
+Implements: PAI-OVS-01
+
+Sources: nist-ai-rmf:MAP-2.2, oecd-ai:1.5
+
+### POL-AI-AUP-006 · Draft
+
+A person shall check an AI output before it is sent to a customer, an applicant, or another person outside Testbed Industries Ltd.
+
+Implements: PAI-OVS-02
+
+Sources: iso42001:A.9.2, nist-ai-rmf:MAP-3.5
+
+## Prohibited use
+
+### POL-AI-AUP-007 · Draft
+
+Staff shall not use an AI system to manipulate a person by a subliminal, deceptive, or similar technique that is likely to cause significant harm.
+
+Implements: PAI-RSK-05
+
+Sources: euaia:art-5-1-a, oecd-ai:1.2
+
+### POL-AI-AUP-008 · Draft
+
+Staff shall not use an AI system to exploit a person's age, disability, or social or economic situation.
+
+Implements: PAI-RSK-05
+
+Sources: euaia:art-5-1-b, oecd-ai:1.2
+
+### POL-AI-AUP-009 · Draft
+
+Staff shall not use an AI system to score a person from social behaviour or personal traits for an unrelated purpose.
+
+Implements: PAI-RSK-05
+
+Sources: euaia:art-5-1-c, oecd-ai:1.2
+
+### POL-AI-AUP-010 · Draft
+
+Staff shall not use an AI system to infer emotions of a worker or a student.
+
+Implements: PAI-HR-05
+
+Sources: euaia:art-5-1-f, nist-ai-rmf:MAP-5.1
+
+### POL-AI-AUP-011 · Draft
+
+Staff shall not use an AI system for untargeted scraping of facial images from the internet or from camera footage.
+
+Implements: PAI-RSK-05
+
+Sources: euaia:art-5-1-e, gdpr:art-5-1-a
+
+## Data entered into AI tools
+
+### POL-AI-AUP-013 · Draft
+
+A person shall not enter personal data into an AI tool unless the inventory names that purpose for the tool.
+
+Implements: PAI-DAT-07
+
+Sources: gdpr:art-5-1-b, gdpr:art-5-1-c
+
+## People-facing and generated content
+
+### POL-AI-AUP-016 · help-bot · Draft
+
+A person who lets Help Bot interact with a natural person shall tell that person they are dealing with an AI system.
+
+Implements: PAI-TRN-01
+
+Sources: euaia:art-50-1, nist-ai-rmf:MAP-3.5
+
+## Employment use
+
+### POL-AI-AUP-019 · cv-parser · Draft
+
+A person shall not treat a recommendation from CV Parser as the final hiring decision.
+
+Implements: PAI-HR-03
+
+Sources: euaia:art-26, gdpr:art-22-1
+
+### POL-AI-AUP-019 · hire-rank · Draft
+
+A person shall not treat a recommendation from Hire Rank as the final hiring decision.
+
+Implements: PAI-HR-03
+
+Sources: euaia:art-26, gdpr:art-22-1
+
+## Roles
+
+### POL-AI-AUP-020 · Draft
+
+The Head of Risk shall answer questions about what this policy allows.
+
+Implements: PAI-GOV-03
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-AUP-021 · Draft
+
+Each manager shall refuse work that asks a team member to break this policy.
+
+Implements: PAI-GOV-03
+
+Sources: iso42001:cl-5.3, oecd-ai:1.5
+
+## Exceptions
+
+### POL-AI-AUP-022 · Draft
+
+The CEO shall approve any waiver of this policy in the exception register before the waived use starts.
+
+Implements: PAI-GOV-10
+
+Sources: iso42001:A.2.2, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-AUP-023 · Draft
+
+No waiver shall authorise a use this policy lists as prohibited.
+
+Implements: PAI-RSK-05
+
+Sources: euaia:art-5-1-a, oecd-ai:1.2
+
+## Enforcement
+
+### POL-AI-AUP-025 · Draft
+
+The CEO shall require any breach of this policy to be corrected.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:GOVERN-2.3
+
+## Review
+
+### POL-AI-AUP-026 · Draft
+
+The Head of Risk shall review this policy at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-AUP-027 · Draft
+
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:A.2.2, iso42001:cl-7.5.3
+
+### POL-AI-AUP-028 · Draft
+
+Readers shall treat the copy held by the Head of Risk as the current version of this policy.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-1.4
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-DATA.md
+# AI Data Governance
+
+**Policy ID:** POL-AI-DATA
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-DATA-001 · Draft
+
+This policy states how Testbed Industries Ltd records, limits, and checks data used to build or run AI systems.
+
+Implements: PAI-DAT-01
+
+Sources: iso42001:A.7.2, nist-ai-rmf:MAP-4.1
+
+### POL-AI-DATA-002 · code-assist · Draft
+
+The system owner shall record the data Code Assist uses, including data used to train or evaluate it when Testbed Industries Ltd holds that data.
+
+Implements: PAI-DAT-01
+
+Sources: euaia:art-10, iso42001:A.4.3
+
+### POL-AI-DATA-002 · cv-parser · Draft
+
+The system owner shall record the data CV Parser uses, including data used to train or evaluate it when Testbed Industries Ltd holds that data.
+
+Implements: PAI-DAT-01
+
+Sources: euaia:art-10, iso42001:A.4.3
+
+### POL-AI-DATA-002 · help-bot · Draft
+
+The system owner shall record the data Help Bot uses, including data used to train or evaluate it when Testbed Industries Ltd holds that data.
+
+Implements: PAI-DAT-01
+
+Sources: euaia:art-10, iso42001:A.4.3
+
+### POL-AI-DATA-002 · hire-rank · Draft
+
+The system owner shall record the data Hire Rank uses, including data used to train or evaluate it when Testbed Industries Ltd holds that data.
+
+Implements: PAI-DAT-01
+
+Sources: euaia:art-10, iso42001:A.4.3
+
+### POL-AI-DATA-002 · mood-monitor · Draft
+
+The system owner shall record the data Mood Monitor uses, including data used to train or evaluate it when Testbed Industries Ltd holds that data.
+
+Implements: PAI-DAT-01
+
+Sources: euaia:art-10, iso42001:A.4.3
+
+## Fitness of data
+
+### POL-AI-DATA-003 · code-assist · Draft
+
+The system owner shall check that the data for Code Assist fits the purpose recorded in the inventory.
+
+Implements: PAI-DAT-02
+
+Sources: iso42001:A.7.4, nist-ai-rmf:MEASURE-2.5
+
+### POL-AI-DATA-003 · cv-parser · Draft
+
+The system owner shall check that the data for CV Parser fits the purpose recorded in the inventory.
+
+Implements: PAI-DAT-02
+
+Sources: iso42001:A.7.4, nist-ai-rmf:MEASURE-2.5
+
+### POL-AI-DATA-003 · help-bot · Draft
+
+The system owner shall check that the data for Help Bot fits the purpose recorded in the inventory.
+
+Implements: PAI-DAT-02
+
+Sources: iso42001:A.7.4, nist-ai-rmf:MEASURE-2.5
+
+### POL-AI-DATA-003 · hire-rank · Draft
+
+The system owner shall check that the data for Hire Rank fits the purpose recorded in the inventory.
+
+Implements: PAI-DAT-02
+
+Sources: iso42001:A.7.4, nist-ai-rmf:MEASURE-2.5
+
+### POL-AI-DATA-003 · mood-monitor · Draft
+
+The system owner shall check that the data for Mood Monitor fits the purpose recorded in the inventory.
+
+Implements: PAI-DAT-02
+
+Sources: iso42001:A.7.4, nist-ai-rmf:MEASURE-2.5
+
+### POL-AI-DATA-004 · cv-parser · Draft
+
+The system owner shall document known gaps and bias in the data used for CV Parser.
+
+Implements: PAI-DAT-03
+
+Sources: euaia:art-10, nist-ai-600-1:harmful-bias-homogenization
+
+### POL-AI-DATA-004 · hire-rank · Draft
+
+The system owner shall document known gaps and bias in the data used for Hire Rank.
+
+Implements: PAI-DAT-03
+
+Sources: euaia:art-10, nist-ai-600-1:harmful-bias-homogenization
+
+### POL-AI-DATA-005 · cv-parser · Draft
+
+The system owner shall record where the data for CV Parser came from.
+
+Implements: PAI-DAT-10
+
+Sources: iso42001:A.7.3, iso42001:A.7.5
+
+### POL-AI-DATA-005 · hire-rank · Draft
+
+The system owner shall record where the data for Hire Rank came from.
+
+Implements: PAI-DAT-10
+
+Sources: iso42001:A.7.3, iso42001:A.7.5
+
+### POL-AI-DATA-006 · cv-parser · Draft
+
+The system owner shall separate training data, evaluation data, and live data for CV Parser.
+
+Implements: PAI-DAT-05
+
+Sources: iso42001:A.7.6, nist-ai-rmf:MEASURE-2.1
+
+### POL-AI-DATA-006 · hire-rank · Draft
+
+The system owner shall separate training data, evaluation data, and live data for Hire Rank.
+
+Implements: PAI-DAT-05
+
+Sources: iso42001:A.7.6, nist-ai-rmf:MEASURE-2.1
+
+### POL-AI-DATA-007 · cv-parser · Draft
+
+The system owner shall control changes to training and evaluation data for CV Parser through a recorded approval.
+
+Implements: PAI-DAT-04
+
+Sources: iso42001:A.7.2, nist-ai-rmf:MEASURE-2.1
+
+### POL-AI-DATA-007 · hire-rank · Draft
+
+The system owner shall control changes to training and evaluation data for Hire Rank through a recorded approval.
+
+Implements: PAI-DAT-04
+
+Sources: iso42001:A.7.2, nist-ai-rmf:MEASURE-2.1
+
+## Personal data
+
+### POL-AI-DATA-008 · code-assist · Draft
+
+The system owner shall record the purpose before personal data is used in Code Assist.
+
+Implements: PAI-DAT-06
+
+Sources: gdpr:art-5-1-b, gdpr:art-6-1
+
+### POL-AI-DATA-008 · cv-parser · Draft
+
+The system owner shall record the purpose before personal data is used in CV Parser.
+
+Implements: PAI-DAT-06
+
+Sources: gdpr:art-5-1-b, gdpr:art-6-1
+
+### POL-AI-DATA-008 · help-bot · Draft
+
+The system owner shall record the purpose before personal data is used in Help Bot.
+
+Implements: PAI-DAT-06
+
+Sources: gdpr:art-5-1-b, gdpr:art-6-1
+
+### POL-AI-DATA-008 · hire-rank · Draft
+
+The system owner shall record the purpose before personal data is used in Hire Rank.
+
+Implements: PAI-DAT-06
+
+Sources: gdpr:art-5-1-b, gdpr:art-6-1
+
+### POL-AI-DATA-008 · mood-monitor · Draft
+
+The system owner shall record the purpose before personal data is used in Mood Monitor.
+
+Implements: PAI-DAT-06
+
+Sources: gdpr:art-5-1-b, gdpr:art-6-1
+
+### POL-AI-DATA-009 · code-assist · Draft
+
+The system owner shall limit personal data in Code Assist to what that recorded purpose needs.
+
+Implements: PAI-DAT-07
+
+Sources: gdpr:art-5-1-c, nist-ai-rmf:MEASURE-2.10
+
+### POL-AI-DATA-009 · cv-parser · Draft
+
+The system owner shall limit personal data in CV Parser to what that recorded purpose needs.
+
+Implements: PAI-DAT-07
+
+Sources: gdpr:art-5-1-c, nist-ai-rmf:MEASURE-2.10
+
+### POL-AI-DATA-009 · help-bot · Draft
+
+The system owner shall limit personal data in Help Bot to what that recorded purpose needs.
+
+Implements: PAI-DAT-07
+
+Sources: gdpr:art-5-1-c, nist-ai-rmf:MEASURE-2.10
+
+### POL-AI-DATA-009 · hire-rank · Draft
+
+The system owner shall limit personal data in Hire Rank to what that recorded purpose needs.
+
+Implements: PAI-DAT-07
+
+Sources: gdpr:art-5-1-c, nist-ai-rmf:MEASURE-2.10
+
+### POL-AI-DATA-009 · mood-monitor · Draft
+
+The system owner shall limit personal data in Mood Monitor to what that recorded purpose needs.
+
+Implements: PAI-DAT-07
+
+Sources: gdpr:art-5-1-c, nist-ai-rmf:MEASURE-2.10
+
+## Roles
+
+### POL-AI-DATA-012 · Draft
+
+The Head of Risk shall own the data record for each AI system.
+
+Implements: PAI-DAT-01
+
+Sources: iso42001:A.3.2, iso42001:A.4.3
+
+### POL-AI-DATA-013 · Draft
+
+The DPO shall advise on personal-data uses in AI systems before production.
+
+Implements: PAI-PRV-07
+
+Sources: gdpr:art-25-1, gdpr:art-37-1
+
+## Exceptions
+
+### POL-AI-DATA-014 · Draft
+
+The CEO shall approve any exception to a data limit in this policy before the data is used.
+
+Implements: PAI-GOV-10
+
+Sources: gdpr:art-5-2, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-DATA-015 · Draft
+
+An exception shall not authorise special-category data or children's data without the written approval this policy requires.
+
+Implements: PAI-DAT-08
+
+Sources: gdpr:art-9-1, oecd-ai:1.2
+
+## Enforcement
+
+### POL-AI-DATA-016 · Draft
+
+The Head of Risk shall stop a data use that this policy does not allow.
+
+Implements: PAI-GOV-09
+
+Sources: gdpr:art-5-2, iso42001:cl-10.2
+
+## Review
+
+### POL-AI-DATA-017 · code-assist · Draft
+
+The system owner shall review the data record for Code Assist when the training set or the live inputs change.
+
+Implements: PAI-DAT-04
+
+Sources: iso42001:A.7.4, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-DATA-017 · cv-parser · Draft
+
+The system owner shall review the data record for CV Parser when the training set or the live inputs change.
+
+Implements: PAI-DAT-04
+
+Sources: iso42001:A.7.4, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-DATA-017 · help-bot · Draft
+
+The system owner shall review the data record for Help Bot when the training set or the live inputs change.
+
+Implements: PAI-DAT-04
+
+Sources: iso42001:A.7.4, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-DATA-017 · hire-rank · Draft
+
+The system owner shall review the data record for Hire Rank when the training set or the live inputs change.
+
+Implements: PAI-DAT-04
+
+Sources: iso42001:A.7.4, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-DATA-017 · mood-monitor · Draft
+
+The system owner shall review the data record for Mood Monitor when the training set or the live inputs change.
+
+Implements: PAI-DAT-04
+
+Sources: iso42001:A.7.4, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-DATA-018 · Draft
+
+The Head of Risk shall review this policy at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-DATA-019 · Draft
+
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:A.7.5, iso42001:cl-7.5.3
+
+### POL-AI-DATA-020 · Draft
+
+The Head of Risk shall keep data-origin records for systems Testbed Industries Ltd provides.
+
+Implements: PAI-DAT-10
+
+Sources: euaia:art-10, iso42001:cl-7.5.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-DEV.md
+# AI Lifecycle and Development
+
+**Policy ID:** POL-AI-DEV
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-DEV-001 · Draft
+
+This policy states how Testbed Industries Ltd designs, tests, documents, and releases AI systems it provides or builds.
+
+Implements: PAI-DEV-01
+
+Sources: iso42001:A.6.1.3, nist-ai-rmf:MAP-1.6
+
+### POL-AI-DEV-002 · cv-parser · Draft
+
+The system owner shall follow this policy for CV Parser from first specification through release.
+
+Implements: PAI-DEV-01
+
+Sources: euaia:art-16, iso42001:cl-8.1
+
+### POL-AI-DEV-002 · hire-rank · Draft
+
+The system owner shall follow this policy for Hire Rank from first specification through release.
+
+Implements: PAI-DEV-01
+
+Sources: euaia:art-16, iso42001:cl-8.1
+
+## Specification
+
+### POL-AI-DEV-003 · cv-parser · Draft
+
+The system owner shall write the intended purpose of CV Parser before build starts.
+
+Implements: PAI-DEV-02
+
+Sources: iso42001:A.6.2.2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-DEV-003 · hire-rank · Draft
+
+The system owner shall write the intended purpose of Hire Rank before build starts.
+
+Implements: PAI-DEV-02
+
+Sources: iso42001:A.6.2.2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-DEV-004 · cv-parser · Draft
+
+The Head of Risk shall review a change to CV Parser that alters its intended purpose before the change is released.
+
+Implements: PAI-DEV-03
+
+Sources: euaia:art-25, iso42001:cl-6.3
+
+### POL-AI-DEV-004 · hire-rank · Draft
+
+The Head of Risk shall review a change to Hire Rank that alters its intended purpose before the change is released.
+
+Implements: PAI-DEV-03
+
+Sources: euaia:art-25, iso42001:cl-6.3
+
+### POL-AI-DEV-005 · cv-parser · Draft
+
+The system owner shall record design decisions for CV Parser that change its risk.
+
+Implements: PAI-DEV-10
+
+Sources: iso42001:A.6.2.3, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-DEV-005 · hire-rank · Draft
+
+The system owner shall record design decisions for Hire Rank that change its risk.
+
+Implements: PAI-DEV-10
+
+Sources: iso42001:A.6.2.3, nist-ai-rmf:GOVERN-4.2
+
+## Testing and release
+
+### POL-AI-DEV-006 · cv-parser · Draft
+
+The system owner shall test the accuracy of CV Parser against its stated purpose before release.
+
+Implements: PAI-DEV-04
+
+Sources: euaia:art-15, iso42001:A.6.2.4, nist-ai-rmf:MEASURE-2.3
+
+### POL-AI-DEV-006 · hire-rank · Draft
+
+The system owner shall test the accuracy of Hire Rank against its stated purpose before release.
+
+Implements: PAI-DEV-04
+
+Sources: euaia:art-15, iso42001:A.6.2.4, nist-ai-rmf:MEASURE-2.3
+
+### POL-AI-DEV-007 · cv-parser · Draft
+
+The system owner shall test CV Parser for foreseeable misuse before release.
+
+Implements: PAI-DEV-05
+
+Sources: iso42001:A.6.2.4, nist-ai-rmf:MEASURE-2.6
+
+### POL-AI-DEV-007 · hire-rank · Draft
+
+The system owner shall test Hire Rank for foreseeable misuse before release.
+
+Implements: PAI-DEV-05
+
+Sources: iso42001:A.6.2.4, nist-ai-rmf:MEASURE-2.6
+
+### POL-AI-DEV-008 · cv-parser · Draft
+
+A person other than the builder shall review the evaluation results for CV Parser before production.
+
+Implements: PAI-DEV-08
+
+Sources: iso42001:A.6.2.5, nist-ai-rmf:GOVERN-3.2
+
+### POL-AI-DEV-008 · hire-rank · Draft
+
+A person other than the builder shall review the evaluation results for Hire Rank before production.
+
+Implements: PAI-DEV-08
+
+Sources: iso42001:A.6.2.5, nist-ai-rmf:GOVERN-3.2
+
+### POL-AI-DEV-009 · cv-parser · Draft
+
+The CISO shall confirm that the path from build to release for CV Parser is protected before production.
+
+Implements: PAI-DEV-09
+
+Sources: iso42001:A.6.2.5, nist-ai-rmf:MEASURE-2.7
+
+### POL-AI-DEV-009 · hire-rank · Draft
+
+The CISO shall confirm that the path from build to release for Hire Rank is protected before production.
+
+Implements: PAI-DEV-09
+
+Sources: iso42001:A.6.2.5, nist-ai-rmf:MEASURE-2.7
+
+### POL-AI-DEV-010 · cv-parser · Draft
+
+The system owner shall version the model for CV Parser, including a record of what changed.
+
+Implements: PAI-DEV-07
+
+Sources: iso42001:A.6.2.3, nist-ai-rmf:MEASURE-2.1
+
+### POL-AI-DEV-010 · hire-rank · Draft
+
+The system owner shall version the model for Hire Rank, including a record of what changed.
+
+Implements: PAI-DEV-07
+
+Sources: iso42001:A.6.2.3, nist-ai-rmf:MEASURE-2.1
+
+## High-risk provider duties
+
+### POL-AI-DEV-011 · cv-parser · Draft
+
+The provider of CV Parser shall keep technical documentation before the system is placed on the market or put into service.
+
+Implements: PAI-DEV-06
+
+Sources: euaia:art-11, iso42001:A.6.2.7
+
+### POL-AI-DEV-011 · hire-rank · Draft
+
+The provider of Hire Rank shall keep technical documentation before the system is placed on the market or put into service.
+
+Implements: PAI-DEV-06
+
+Sources: euaia:art-11, iso42001:A.6.2.7
+
+### POL-AI-DEV-012 · cv-parser · Draft
+
+The provider of CV Parser shall keep a quality management system that covers the lifecycle of that system.
+
+Implements: PAI-DEV-01
+
+Sources: euaia:art-17, iso42001:cl-4.4
+
+### POL-AI-DEV-012 · hire-rank · Draft
+
+The provider of Hire Rank shall keep a quality management system that covers the lifecycle of that system.
+
+Implements: PAI-DEV-01
+
+Sources: euaia:art-17, iso42001:cl-4.4
+
+### POL-AI-DEV-013 · cv-parser · Draft
+
+The provider of CV Parser shall give deployers instructions that state the purpose, the limits, and the human oversight the system needs.
+
+Implements: PAI-TRN-04
+
+Sources: euaia:art-13, iso42001:A.8.2
+
+### POL-AI-DEV-013 · hire-rank · Draft
+
+The provider of Hire Rank shall give deployers instructions that state the purpose, the limits, and the human oversight the system needs.
+
+Implements: PAI-TRN-04
+
+Sources: euaia:art-13, iso42001:A.8.2
+
+### POL-AI-DEV-014 · cv-parser · Draft
+
+The provider of CV Parser shall log events over the life of the system so a production decision can be traced to a model version.
+
+Implements: PAI-AUD-04
+
+Sources: euaia:art-12, euaia:art-19, iso42001:A.6.2.8
+
+### POL-AI-DEV-014 · hire-rank · Draft
+
+The provider of Hire Rank shall log events over the life of the system so a production decision can be traced to a model version.
+
+Implements: PAI-AUD-04
+
+Sources: euaia:art-12, euaia:art-19, iso42001:A.6.2.8
+
+### POL-AI-DEV-015 · cv-parser · Draft · Verify source
+
+The provider of CV Parser shall register the system before it is placed on the market or put into service, where registration is required.
+
+Implements: PAI-INV-07
+
+Sources: euaia:art-49
+
+### POL-AI-DEV-015 · hire-rank · Draft · Verify source
+
+The provider of Hire Rank shall register the system before it is placed on the market or put into service, where registration is required.
+
+Implements: PAI-INV-07
+
+Sources: euaia:art-49
+
+## Roles
+
+### POL-AI-DEV-018 · Draft
+
+The system owner shall run the lifecycle steps this policy names for that system.
+
+Implements: PAI-DEV-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-DEV-019 · cv-parser · Draft
+
+The Head of Risk shall approve release of CV Parser to production.
+
+Implements: PAI-GOV-07
+
+Sources: iso42001:A.6.2.5, nist-ai-rmf:GOVERN-2.3
+
+### POL-AI-DEV-019 · hire-rank · Draft
+
+The Head of Risk shall approve release of Hire Rank to production.
+
+Implements: PAI-GOV-07
+
+Sources: iso42001:A.6.2.5, nist-ai-rmf:GOVERN-2.3
+
+## Exceptions
+
+### POL-AI-DEV-020 · Draft
+
+The CEO shall approve, with the residual risk recorded, any release that skips a test this policy requires.
+
+Implements: PAI-GOV-10
+
+Sources: iso42001:cl-6.1.3, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-DEV-021 · Draft
+
+No exception shall waive technical documentation for a high-risk system this organisation provides.
+
+Implements: PAI-DEV-06
+
+Sources: euaia:art-11, euaia:art-18
+
+## Enforcement
+
+### POL-AI-DEV-022 · Draft
+
+The Head of Risk shall hold a release that does not meet this policy.
+
+Implements: PAI-GOV-09
+
+Sources: euaia:art-16, iso42001:cl-10.2
+
+## Review
+
+### POL-AI-DEV-023 · Draft
+
+The Head of Risk shall review this policy at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-DEV-024 · Draft
+
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:A.6.2.7, iso42001:cl-7.5.3
+
+### POL-AI-DEV-025 · cv-parser · Draft
+
+The system owner shall keep the technical file for CV Parser with the release record.
+
+Implements: PAI-DEV-06
+
+Sources: euaia:art-18, iso42001:cl-7.5.2
+
+### POL-AI-DEV-025 · hire-rank · Draft
+
+The system owner shall keep the technical file for Hire Rank with the release record.
+
+Implements: PAI-DEV-06
+
+Sources: euaia:art-18, iso42001:cl-7.5.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-GOV.md
+# AI Governance Charter and Roles
+
+**Policy ID:** POL-AI-GOV
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| CEO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-GOV-001 · Draft
+
+This charter states who at Testbed Industries Ltd is accountable for AI systems and which decisions that person must take.
+
+Implements: PAI-GOV-01
+
+Sources: iso42001:cl-5.3, nist-ai-rmf:GOVERN-2.1, oecd-ai:1.5
+
+### POL-AI-GOV-002 · Draft
+
+This charter applies to every AI system Testbed Industries Ltd builds, buys, or uses.
+
+Implements: PAI-GOV-01
+
+Sources: iso42001:cl-4.3, nist-ai-rmf:GOVERN-1.1
+
+## Accountability
+
+### POL-AI-GOV-003 · Draft
+
+The CEO shall accept accountability for AI use at Testbed Industries Ltd, including residual risk.
+
+Implements: PAI-GOV-02
+
+Sources: euaia:art-17, iso42001:cl-5.1, nist-ai-rmf:GOVERN-2.3
+
+### POL-AI-GOV-004 · Draft
+
+The Head of Risk shall report unresolved AI issues to the CEO.
+
+Implements: PAI-GOV-03
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-GOV-005 · Draft
+
+The DPO shall advise on AI uses that process personal data before those uses go into production.
+
+Implements: PAI-PRV-07
+
+Sources: gdpr:art-35-1, gdpr:art-37-1
+
+### POL-AI-GOV-006 · Draft
+
+The CISO shall set the security conditions an AI system must meet before production.
+
+Implements: PAI-SEC-01
+
+Sources: iso42001:A.6.2.5, nist-ai-rmf:MEASURE-2.7
+
+## Decision rights
+
+### POL-AI-GOV-007 · Draft
+
+The CEO shall approve the AI policy set before it is issued.
+
+Implements: PAI-GOV-04
+
+Sources: iso42001:A.2.2, iso42001:cl-5.2
+
+### POL-AI-GOV-008 · Draft
+
+The CEO shall approve the AI risk appetite for Testbed Industries Ltd.
+
+Implements: PAI-GOV-08
+
+Sources: nist-ai-rmf:GOVERN-1.3, nist-ai-rmf:MAP-1.5
+
+### POL-AI-GOV-009 · Draft
+
+A person who builds or changes an AI system shall not be the only person who approves it for production.
+
+Implements: PAI-GOV-07
+
+Sources: iso42001:A.6.2.5, nist-ai-rmf:GOVERN-3.2
+
+### POL-AI-GOV-010 · Draft
+
+The CEO shall record each decision to accept residual AI risk.
+
+Implements: PAI-GOV-06
+
+Sources: iso42001:cl-6.1.3, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-GOV-011 · Draft
+
+The Head of Risk shall escalate an AI risk that stays above appetite.
+
+Implements: PAI-GOV-09
+
+Sources: iso23894:cl-6, nist-ai-rmf:MANAGE-1.3
+
+## Cadence
+
+### POL-AI-GOV-012 · Draft
+
+The CEO shall review AI governance at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:cl-9.3.1, nist-ai-rmf:GOVERN-1.5
+
+### POL-AI-GOV-013 · Draft
+
+The Head of Risk shall bring material AI incidents to the next governance review.
+
+Implements: PAI-INC-07
+
+Sources: iso42001:A.8.4, nist-ai-rmf:GOVERN-4.3
+
+## Roles
+
+### POL-AI-GOV-014 · Draft
+
+The CEO shall keep this charter current when a named role changes.
+
+Implements: PAI-GOV-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-GOV-015 · Draft
+
+Staff shall direct an AI concern to the Head of Risk.
+
+Implements: PAI-GOV-03
+
+Sources: iso42001:A.3.3, nist-ai-rmf:GOVERN-5.1
+
+## Exceptions
+
+### POL-AI-GOV-016 · Draft
+
+The CEO shall record every waiver of this charter in the exception register before the waiver takes effect.
+
+Implements: PAI-GOV-10
+
+Sources: iso42001:cl-7.5.1, nist-ai-rmf:GOVERN-1.4
+
+### POL-AI-GOV-017 · Draft
+
+A waiver shall name an end date and the person who remains accountable during the waiver.
+
+Implements: PAI-GOV-10
+
+Sources: iso42001:A.2.2, oecd-ai:1.5
+
+## Enforcement
+
+### POL-AI-GOV-018 · Draft
+
+The CEO shall stop an AI activity that proceeds without the approval this charter requires.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+## Review
+
+### POL-AI-GOV-019 · Draft
+
+The CEO shall review this charter at least every twelve months, or sooner after a serious AI incident.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, iso42001:cl-9.3.2
+
+## Document control
+
+### POL-AI-GOV-020 · Draft
+
+The CEO shall issue this charter for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:cl-7.5.3, nist-ai-rmf:GOVERN-1.4
+
+### POL-AI-GOV-021 · Draft
+
+The Head of Risk shall keep the approval record with the issued charter.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:cl-5.2, iso42001:cl-7.5.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-IA.md
+# AI Impact Assessment
+
+**Policy ID:** POL-AI-IA
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-IA-001 · Draft
+
+This policy states when Testbed Industries Ltd must assess how an AI system affects people before use, and who must record that assessment.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.2, iso42001:cl-6.1.4, nist-ai-rmf:MAP-5.1
+
+### POL-AI-IA-002 · code-assist · Draft
+
+The system owner shall complete an impact assessment for Code Assist before its first production use.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:cl-8.4, nist-ai-rmf:MAP-5.2
+
+### POL-AI-IA-002 · cv-parser · Draft
+
+The system owner shall complete an impact assessment for CV Parser before its first production use.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:cl-8.4, nist-ai-rmf:MAP-5.2
+
+### POL-AI-IA-002 · help-bot · Draft
+
+The system owner shall complete an impact assessment for Help Bot before its first production use.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:cl-8.4, nist-ai-rmf:MAP-5.2
+
+### POL-AI-IA-002 · hire-rank · Draft
+
+The system owner shall complete an impact assessment for Hire Rank before its first production use.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:cl-8.4, nist-ai-rmf:MAP-5.2
+
+## Effects on people
+
+### POL-AI-IA-003 · code-assist · Draft
+
+The impact assessment for Code Assist shall name the groups of people the system can affect.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-5.1
+
+### POL-AI-IA-003 · cv-parser · Draft
+
+The impact assessment for CV Parser shall name the groups of people the system can affect.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-5.1
+
+### POL-AI-IA-003 · help-bot · Draft
+
+The impact assessment for Help Bot shall name the groups of people the system can affect.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-5.1
+
+### POL-AI-IA-003 · hire-rank · Draft
+
+The impact assessment for Hire Rank shall name the groups of people the system can affect.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-5.1
+
+### POL-AI-IA-003 · mood-monitor · Draft
+
+The impact assessment for Mood Monitor shall name the groups of people the system can affect.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-5.1
+
+### POL-AI-IA-004 · code-assist · Draft
+
+The impact assessment for Code Assist shall describe the harm a wrong or missing output can cause those people.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-3.2
+
+### POL-AI-IA-004 · cv-parser · Draft
+
+The impact assessment for CV Parser shall describe the harm a wrong or missing output can cause those people.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-3.2
+
+### POL-AI-IA-004 · help-bot · Draft
+
+The impact assessment for Help Bot shall describe the harm a wrong or missing output can cause those people.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-3.2
+
+### POL-AI-IA-004 · hire-rank · Draft
+
+The impact assessment for Hire Rank shall describe the harm a wrong or missing output can cause those people.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-3.2
+
+### POL-AI-IA-004 · mood-monitor · Draft
+
+The impact assessment for Mood Monitor shall describe the harm a wrong or missing output can cause those people.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-3.2
+
+### POL-AI-IA-005 · code-assist · Draft
+
+The system owner shall record wider social effects of Code Assist when the assessment finds them.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.5, oecd-ai:1.1
+
+### POL-AI-IA-005 · cv-parser · Draft
+
+The system owner shall record wider social effects of CV Parser when the assessment finds them.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.5, oecd-ai:1.1
+
+### POL-AI-IA-005 · help-bot · Draft
+
+The system owner shall record wider social effects of Help Bot when the assessment finds them.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.5, oecd-ai:1.1
+
+### POL-AI-IA-005 · hire-rank · Draft
+
+The system owner shall record wider social effects of Hire Rank when the assessment finds them.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.5, oecd-ai:1.1
+
+### POL-AI-IA-005 · mood-monitor · Draft
+
+The system owner shall record wider social effects of Mood Monitor when the assessment finds them.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.5, oecd-ai:1.1
+
+### POL-AI-IA-006 · code-assist · Draft
+
+The Head of Risk shall keep the impact-assessment record for Code Assist with the inventory entry.
+
+Implements: PAI-INV-08
+
+Sources: iso42001:A.5.3, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-IA-006 · cv-parser · Draft
+
+The Head of Risk shall keep the impact-assessment record for CV Parser with the inventory entry.
+
+Implements: PAI-INV-08
+
+Sources: iso42001:A.5.3, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-IA-006 · help-bot · Draft
+
+The Head of Risk shall keep the impact-assessment record for Help Bot with the inventory entry.
+
+Implements: PAI-INV-08
+
+Sources: iso42001:A.5.3, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-IA-006 · hire-rank · Draft
+
+The Head of Risk shall keep the impact-assessment record for Hire Rank with the inventory entry.
+
+Implements: PAI-INV-08
+
+Sources: iso42001:A.5.3, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-IA-006 · mood-monitor · Draft
+
+The Head of Risk shall keep the impact-assessment record for Mood Monitor with the inventory entry.
+
+Implements: PAI-INV-08
+
+Sources: iso42001:A.5.3, nist-ai-rmf:GOVERN-4.2
+
+## Data protection impact assessment
+
+### POL-AI-IA-007 · hire-rank · Draft
+
+The DPO shall decide whether Hire Rank needs a data protection impact assessment before production use.
+
+Implements: PAI-PRV-02
+
+Sources: gdpr:art-35-1, gdpr:art-35-3
+
+### POL-AI-IA-007 · mood-monitor · Draft
+
+The DPO shall decide whether Mood Monitor needs a data protection impact assessment before production use.
+
+Implements: PAI-PRV-02
+
+Sources: gdpr:art-35-1, gdpr:art-35-3
+
+### POL-AI-IA-008 · hire-rank · Draft
+
+The system owner shall not start production use of Hire Rank while a required data protection impact assessment is unfinished.
+
+Implements: PAI-PRV-02
+
+Sources: gdpr:art-35-1, gdpr:art-36-1
+
+### POL-AI-IA-008 · mood-monitor · Draft
+
+The system owner shall not start production use of Mood Monitor while a required data protection impact assessment is unfinished.
+
+Implements: PAI-PRV-02
+
+Sources: gdpr:art-35-1, gdpr:art-36-1
+
+## Local assessment duties
+
+### POL-AI-IA-012 · hire-rank · Draft · Verify source
+
+Where California automated-decision rules apply to Hire Rank, the system owner shall complete the risk assessment those rules require before use.
+
+Implements: PAI-RSK-04
+
+Sources: ccpa:ccr-7150, ccpa:ccr-7155
+
+### POL-AI-IA-012 · mood-monitor · Draft · Verify source
+
+Where California automated-decision rules apply to Mood Monitor, the system owner shall complete the risk assessment those rules require before use.
+
+Implements: PAI-RSK-04
+
+Sources: ccpa:ccr-7150, ccpa:ccr-7155
+
+## Roles
+
+### POL-AI-IA-013 · Draft
+
+The Head of Risk shall decide that an impact assessment is complete.
+
+Implements: PAI-GOV-07
+
+Sources: iso42001:A.5.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-IA-014 · Draft
+
+The system owner shall gather the facts the impact assessment uses.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, nist-ai-rmf:MAP-1.1
+
+## Exceptions
+
+### POL-AI-IA-015 · Draft
+
+The CEO shall approve, with a finish date, any production use that starts with an unfinished impact assessment.
+
+Implements: PAI-GOV-10
+
+Sources: iso42001:cl-8.4, nist-ai-rmf:GOVERN-1.3
+
+## Enforcement
+
+### POL-AI-IA-017 · Draft
+
+The Head of Risk shall stop production use of a system whose required impact assessment is missing.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+## Review
+
+### POL-AI-IA-018 · code-assist · Draft
+
+The system owner shall repeat the impact assessment for Code Assist when the purpose or the affected groups change.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-IA-018 · cv-parser · Draft
+
+The system owner shall repeat the impact assessment for CV Parser when the purpose or the affected groups change.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-IA-018 · help-bot · Draft
+
+The system owner shall repeat the impact assessment for Help Bot when the purpose or the affected groups change.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-IA-018 · hire-rank · Draft
+
+The system owner shall repeat the impact assessment for Hire Rank when the purpose or the affected groups change.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-IA-018 · mood-monitor · Draft
+
+The system owner shall repeat the impact assessment for Mood Monitor when the purpose or the affected groups change.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-IA-019 · Draft
+
+The Head of Risk shall review this policy at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-IA-020 · Draft
+
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:A.5.3, iso42001:cl-7.5.3
+
+### POL-AI-IA-021 · Draft
+
+The Head of Risk shall keep each signed impact assessment with the system record.
+
+Implements: PAI-AUD-05
+
+Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-4.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-INC.md
+# AI Incident and Serious Incident Reporting
+
+**Policy ID:** POL-AI-INC
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-INC-001 · Draft
+
+This policy states how Testbed Industries Ltd defines, reports, and closes an AI incident, including a serious incident.
+
+Implements: PAI-INC-01
+
+Sources: euaia:art-73, iso42001:A.8.4, nist-ai-rmf:GOVERN-4.3
+
+### POL-AI-INC-002 · Draft
+
+The Head of Risk shall publish a definition of an AI incident and of a serious incident that staff can apply.
+
+Implements: PAI-INC-01
+
+Sources: euaia:art-73, nist-ai-rmf:MANAGE-4.1
+
+## Reporting and triage
+
+### POL-AI-INC-003 · Draft
+
+Staff shall have a channel to report an AI incident to the Head of Risk.
+
+Implements: PAI-INC-02
+
+Sources: iso42001:A.3.3, nist-ai-rmf:GOVERN-4.3
+
+### POL-AI-INC-004 · Draft
+
+The Head of Risk shall triage each reported AI incident and name an owner.
+
+Implements: PAI-INC-03
+
+Sources: iso42001:A.8.4, nist-ai-rmf:MANAGE-4.1
+
+### POL-AI-INC-005 · code-assist · Draft
+
+The incident owner shall preserve logs and other evidence for Code Assist after an incident on that system.
+
+Implements: PAI-INC-04
+
+Sources: euaia:art-12, iso42001:A.6.2.8
+
+### POL-AI-INC-005 · cv-parser · Draft
+
+The incident owner shall preserve logs and other evidence for CV Parser after an incident on that system.
+
+Implements: PAI-INC-04
+
+Sources: euaia:art-12, iso42001:A.6.2.8
+
+### POL-AI-INC-005 · help-bot · Draft
+
+The incident owner shall preserve logs and other evidence for Help Bot after an incident on that system.
+
+Implements: PAI-INC-04
+
+Sources: euaia:art-12, iso42001:A.6.2.8
+
+### POL-AI-INC-005 · hire-rank · Draft
+
+The incident owner shall preserve logs and other evidence for Hire Rank after an incident on that system.
+
+Implements: PAI-INC-04
+
+Sources: euaia:art-12, iso42001:A.6.2.8
+
+### POL-AI-INC-005 · mood-monitor · Draft
+
+The incident owner shall preserve logs and other evidence for Mood Monitor after an incident on that system.
+
+Implements: PAI-INC-04
+
+Sources: euaia:art-12, iso42001:A.6.2.8
+
+## Serious incidents
+
+### POL-AI-INC-006 · cv-parser · Draft · Verify source
+
+The Head of Risk shall notify the competent authority of a serious incident in CV Parser within the time the applicable rule states.
+
+Implements: PAI-INC-05
+
+Sources: euaia:art-73
+
+### POL-AI-INC-006 · hire-rank · Draft · Verify source
+
+The Head of Risk shall notify the competent authority of a serious incident in Hire Rank within the time the applicable rule states.
+
+Implements: PAI-INC-05
+
+Sources: euaia:art-73
+
+### POL-AI-INC-007 · code-assist · Draft
+
+The system owner shall correct or withdraw Code Assist when it is causing harm that the incident owner has confirmed.
+
+Implements: PAI-INC-06
+
+Sources: euaia:art-20, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-INC-007 · cv-parser · Draft
+
+The system owner shall correct or withdraw CV Parser when it is causing harm that the incident owner has confirmed.
+
+Implements: PAI-INC-06
+
+Sources: euaia:art-20, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-INC-007 · help-bot · Draft
+
+The system owner shall correct or withdraw Help Bot when it is causing harm that the incident owner has confirmed.
+
+Implements: PAI-INC-06
+
+Sources: euaia:art-20, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-INC-007 · hire-rank · Draft
+
+The system owner shall correct or withdraw Hire Rank when it is causing harm that the incident owner has confirmed.
+
+Implements: PAI-INC-06
+
+Sources: euaia:art-20, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-INC-007 · mood-monitor · Draft
+
+The system owner shall correct or withdraw Mood Monitor when it is causing harm that the incident owner has confirmed.
+
+Implements: PAI-INC-06
+
+Sources: euaia:art-20, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-INC-008 · cv-parser · Draft
+
+The Head of Risk shall tell affected people about an incident in CV Parser that puts them at risk.
+
+Implements: PAI-INC-08
+
+Sources: gdpr:art-34-1, iso42001:A.8.5
+
+### POL-AI-INC-008 · help-bot · Draft
+
+The Head of Risk shall tell affected people about an incident in Help Bot that puts them at risk.
+
+Implements: PAI-INC-08
+
+Sources: gdpr:art-34-1, iso42001:A.8.5
+
+### POL-AI-INC-008 · hire-rank · Draft
+
+The Head of Risk shall tell affected people about an incident in Hire Rank that puts them at risk.
+
+Implements: PAI-INC-08
+
+Sources: gdpr:art-34-1, iso42001:A.8.5
+
+### POL-AI-INC-008 · mood-monitor · Draft
+
+The Head of Risk shall tell affected people about an incident in Mood Monitor that puts them at risk.
+
+Implements: PAI-INC-08
+
+Sources: gdpr:art-34-1, iso42001:A.8.5
+
+## After the incident
+
+### POL-AI-INC-009 · Draft
+
+The incident owner shall review the cause of each AI incident and record what will change.
+
+Implements: PAI-INC-07
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-4.2
+
+### POL-AI-INC-010 · Draft
+
+The Head of Risk shall bring serious AI incidents to the CEO.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-9.3.2, nist-ai-rmf:GOVERN-2.3
+
+## Roles
+
+### POL-AI-INC-011 · Draft
+
+The Head of Risk shall own the AI incident process.
+
+Implements: PAI-INC-03
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-INC-012 · Draft
+
+The CISO shall support preservation of technical evidence when the incident involves the security of a model or a dataset.
+
+Implements: PAI-SEC-08
+
+Sources: nist-ai-600-1:information-security, nist-ai-rmf:MEASURE-2.7
+
+## Exceptions
+
+### POL-AI-INC-013 · Draft
+
+The CEO shall approve, with a recorded reason, any delay in a required authority notice.
+
+Implements: PAI-GOV-10
+
+Sources: euaia:art-73, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-INC-014 · Draft
+
+No exception shall leave a system in production after the incident owner has confirmed it is causing serious harm.
+
+Implements: PAI-INC-06
+
+Sources: euaia:art-20, oecd-ai:1.4
+
+## Enforcement
+
+### POL-AI-INC-015 · Draft
+
+The CEO shall require a missed serious-incident report to be sent as soon as the miss is known.
+
+Implements: PAI-GOV-09
+
+Sources: euaia:art-73, iso42001:cl-10.2
+
+## Review
+
+### POL-AI-INC-016 · Draft
+
+The Head of Risk shall review this policy at least every twelve months and after each serious incident.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-INC-017 · Draft
+
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:A.8.4, iso42001:cl-7.5.3
+
+### POL-AI-INC-018 · Draft
+
+The incident owner shall keep the incident record, including preserved logs, with the system file.
+
+Implements: PAI-AUD-05
+
+Sources: euaia:art-12, iso42001:cl-7.5.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-INV.md
+# AI Inventory and Classification Procedure
+
+**Policy ID:** POL-AI-INV
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-INV-001 · Draft
+
+This procedure states how Testbed Industries Ltd records each AI system and the facts used to classify it.
+
+Implements: PAI-INV-01
+
+Sources: iso42001:A.4.4, nist-ai-rmf:GOVERN-1.6
+
+### POL-AI-INV-002 · Draft
+
+The Head of Risk shall include a system in the inventory before staff use it for Testbed Industries Ltd work.
+
+Implements: PAI-INV-01
+
+Sources: iso42001:cl-4.3, nist-ai-rmf:GOVERN-1.6
+
+## What the inventory records
+
+### POL-AI-INV-003 · code-assist · Draft
+
+The inventory entry for Code Assist shall name an owner, a purpose, and a status.
+
+Implements: PAI-INV-02
+
+Sources: iso42001:A.6.2.2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-INV-003 · cv-parser · Draft
+
+The inventory entry for CV Parser shall name an owner, a purpose, and a status.
+
+Implements: PAI-INV-02
+
+Sources: iso42001:A.6.2.2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-INV-003 · help-bot · Draft
+
+The inventory entry for Help Bot shall name an owner, a purpose, and a status.
+
+Implements: PAI-INV-02
+
+Sources: iso42001:A.6.2.2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-INV-003 · hire-rank · Draft
+
+The inventory entry for Hire Rank shall name an owner, a purpose, and a status.
+
+Implements: PAI-INV-02
+
+Sources: iso42001:A.6.2.2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-INV-003 · mood-monitor · Draft
+
+The inventory entry for Mood Monitor shall name an owner, a purpose, and a status.
+
+Implements: PAI-INV-02
+
+Sources: iso42001:A.6.2.2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-INV-004 · code-assist · Draft
+
+The inventory entry for Code Assist shall record whether Testbed Industries Ltd is the provider, the deployer, or another operator.
+
+Implements: PAI-INV-03
+
+Sources: euaia:art-16, euaia:art-26, iso42001:A.10.2
+
+### POL-AI-INV-004 · cv-parser · Draft
+
+The inventory entry for CV Parser shall record whether Testbed Industries Ltd is the provider, the deployer, or another operator.
+
+Implements: PAI-INV-03
+
+Sources: euaia:art-16, euaia:art-26, iso42001:A.10.2
+
+### POL-AI-INV-004 · help-bot · Draft
+
+The inventory entry for Help Bot shall record whether Testbed Industries Ltd is the provider, the deployer, or another operator.
+
+Implements: PAI-INV-03
+
+Sources: euaia:art-16, euaia:art-26, iso42001:A.10.2
+
+### POL-AI-INV-004 · hire-rank · Draft
+
+The inventory entry for Hire Rank shall record whether Testbed Industries Ltd is the provider, the deployer, or another operator.
+
+Implements: PAI-INV-03
+
+Sources: euaia:art-16, euaia:art-26, iso42001:A.10.2
+
+### POL-AI-INV-004 · mood-monitor · Draft
+
+The inventory entry for Mood Monitor shall record whether Testbed Industries Ltd is the provider, the deployer, or another operator.
+
+Implements: PAI-INV-03
+
+Sources: euaia:art-16, euaia:art-26, iso42001:A.10.2
+
+### POL-AI-INV-005 · code-assist · Draft
+
+The inventory entry for Code Assist shall record whether the system is built, bought, fine-tuned, or open source.
+
+Implements: PAI-INV-04
+
+Sources: iso42001:A.4.2, nist-ai-rmf:MAP-4.1
+
+### POL-AI-INV-005 · cv-parser · Draft
+
+The inventory entry for CV Parser shall record whether the system is built, bought, fine-tuned, or open source.
+
+Implements: PAI-INV-04
+
+Sources: iso42001:A.4.2, nist-ai-rmf:MAP-4.1
+
+### POL-AI-INV-005 · help-bot · Draft
+
+The inventory entry for Help Bot shall record whether the system is built, bought, fine-tuned, or open source.
+
+Implements: PAI-INV-04
+
+Sources: iso42001:A.4.2, nist-ai-rmf:MAP-4.1
+
+### POL-AI-INV-005 · hire-rank · Draft
+
+The inventory entry for Hire Rank shall record whether the system is built, bought, fine-tuned, or open source.
+
+Implements: PAI-INV-04
+
+Sources: iso42001:A.4.2, nist-ai-rmf:MAP-4.1
+
+### POL-AI-INV-005 · mood-monitor · Draft
+
+The inventory entry for Mood Monitor shall record whether the system is built, bought, fine-tuned, or open source.
+
+Implements: PAI-INV-04
+
+Sources: iso42001:A.4.2, nist-ai-rmf:MAP-4.1
+
+### POL-AI-INV-006 · code-assist · Draft
+
+The inventory entry for Code Assist shall record where the system is offered and where its output is used.
+
+Implements: PAI-INV-07
+
+Sources: euaia:art-6-2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-INV-006 · cv-parser · Draft
+
+The inventory entry for CV Parser shall record where the system is offered and where its output is used.
+
+Implements: PAI-INV-07
+
+Sources: euaia:art-6-2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-INV-006 · help-bot · Draft
+
+The inventory entry for Help Bot shall record where the system is offered and where its output is used.
+
+Implements: PAI-INV-07
+
+Sources: euaia:art-6-2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-INV-006 · hire-rank · Draft
+
+The inventory entry for Hire Rank shall record where the system is offered and where its output is used.
+
+Implements: PAI-INV-07
+
+Sources: euaia:art-6-2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-INV-006 · mood-monitor · Draft
+
+The inventory entry for Mood Monitor shall record where the system is offered and where its output is used.
+
+Implements: PAI-INV-07
+
+Sources: euaia:art-6-2, nist-ai-rmf:MAP-1.1
+
+### POL-AI-INV-007 · code-assist · Draft
+
+The inventory entry for Code Assist shall point to the assessments and policies that apply to it.
+
+Implements: PAI-INV-08
+
+Sources: iso42001:A.5.3, nist-ai-rmf:GOVERN-1.4
+
+### POL-AI-INV-007 · cv-parser · Draft
+
+The inventory entry for CV Parser shall point to the assessments and policies that apply to it.
+
+Implements: PAI-INV-08
+
+Sources: iso42001:A.5.3, nist-ai-rmf:GOVERN-1.4
+
+### POL-AI-INV-007 · help-bot · Draft
+
+The inventory entry for Help Bot shall point to the assessments and policies that apply to it.
+
+Implements: PAI-INV-08
+
+Sources: iso42001:A.5.3, nist-ai-rmf:GOVERN-1.4
+
+### POL-AI-INV-007 · hire-rank · Draft
+
+The inventory entry for Hire Rank shall point to the assessments and policies that apply to it.
+
+Implements: PAI-INV-08
+
+Sources: iso42001:A.5.3, nist-ai-rmf:GOVERN-1.4
+
+### POL-AI-INV-007 · mood-monitor · Draft
+
+The inventory entry for Mood Monitor shall point to the assessments and policies that apply to it.
+
+Implements: PAI-INV-08
+
+Sources: iso42001:A.5.3, nist-ai-rmf:GOVERN-1.4
+
+## Classification facts
+
+### POL-AI-INV-008 · code-assist · Draft
+
+The system owner shall record the Annex III area for Code Assist when the purpose falls in one of those areas.
+
+Implements: PAI-INV-02
+
+Sources: euaia:art-6-2, euaia:art-6-3
+
+### POL-AI-INV-008 · cv-parser · Draft
+
+The system owner shall record the Annex III area for CV Parser when the purpose falls in one of those areas.
+
+Implements: PAI-INV-02
+
+Sources: euaia:art-6-2, euaia:art-6-3
+
+### POL-AI-INV-008 · help-bot · Draft
+
+The system owner shall record the Annex III area for Help Bot when the purpose falls in one of those areas.
+
+Implements: PAI-INV-02
+
+Sources: euaia:art-6-2, euaia:art-6-3
+
+### POL-AI-INV-008 · hire-rank · Draft
+
+The system owner shall record the Annex III area for Hire Rank when the purpose falls in one of those areas.
+
+Implements: PAI-INV-02
+
+Sources: euaia:art-6-2, euaia:art-6-3
+
+### POL-AI-INV-008 · mood-monitor · Draft
+
+The system owner shall record the Annex III area for Mood Monitor when the purpose falls in one of those areas.
+
+Implements: PAI-INV-02
+
+Sources: euaia:art-6-2, euaia:art-6-3
+
+### POL-AI-INV-009 · cv-parser · Draft
+
+The system owner shall record a claimed Annex III derogation for CV Parser together with the document that supports the claim.
+
+Implements: PAI-RSK-06
+
+Sources: euaia:art-6-4
+
+### POL-AI-INV-010 · hire-rank · Draft
+
+The system owner shall record whether Hire Rank profiles people.
+
+Implements: PAI-INV-02
+
+Sources: euaia:art-6-3, gdpr:art-22-1
+
+### POL-AI-INV-011 · Draft
+
+The Head of Risk shall not treat a profiling system as outside high-risk rules on a derogation alone.
+
+Implements: PAI-RSK-06
+
+Sources: euaia:art-6-3
+
+## Upkeep
+
+### POL-AI-INV-012 · Draft
+
+The Head of Risk shall reconcile the inventory with procurement records at least every twelve months.
+
+Implements: PAI-INV-05
+
+Sources: iso42001:A.10.3, nist-ai-rmf:GOVERN-1.6
+
+## Roles
+
+### POL-AI-INV-014 · Draft
+
+The Head of Risk shall own the AI inventory.
+
+Implements: PAI-INV-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-INV-015 · Draft
+
+The system owner shall update the inventory entry when a recorded fact changes.
+
+Implements: PAI-INV-02
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MAP-1.1
+
+## Exceptions
+
+### POL-AI-INV-016 · Draft
+
+The CEO shall approve, with a date to fill the field, any production system that is missing a required inventory field.
+
+Implements: PAI-GOV-10
+
+Sources: iso42001:cl-7.5.1, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-INV-017 · Draft
+
+A pilot shall not stay out of the inventory.
+
+Implements: PAI-INV-01
+
+Sources: iso42001:A.4.4, nist-ai-rmf:GOVERN-1.6
+
+## Enforcement
+
+### POL-AI-INV-018 · Draft
+
+The Head of Risk shall stop use of a system that staff are running outside the inventory.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+## Review
+
+### POL-AI-INV-019 · Draft
+
+The Head of Risk shall review this procedure at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-INV-020 · Draft
+
+The Head of Risk shall issue this procedure for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:cl-7.5.3, nist-ai-rmf:GOVERN-1.6
+
+### POL-AI-INV-021 · Draft
+
+The Head of Risk shall keep prior inventory extracts with the governance records.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:A.4.4, iso42001:cl-7.5.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-LIT.md
+# AI Literacy and Training
+
+**Policy ID:** POL-AI-LIT
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-LIT-001 · Draft
+
+This policy states the AI literacy Testbed Industries Ltd must give to staff and to other people who operate its AI systems.
+
+Implements: PAI-LIT-01
+
+Sources: euaia:art-4, iso42001:cl-7.2, oecd-ai:2.4
+
+### POL-AI-LIT-002 · Draft
+
+The Head of Risk shall match training to the person's role and to the AI systems that person deals with.
+
+Implements: PAI-LIT-01
+
+Sources: euaia:art-4, nist-ai-rmf:GOVERN-2.2
+
+## Who must be trained
+
+### POL-AI-LIT-003 · code-assist · Draft
+
+The Head of Risk shall give AI literacy training to staff who operate Code Assist.
+
+Implements: PAI-LIT-02
+
+Sources: euaia:art-4, iso42001:cl-7.3
+
+### POL-AI-LIT-003 · cv-parser · Draft
+
+The Head of Risk shall give AI literacy training to staff who operate CV Parser.
+
+Implements: PAI-LIT-02
+
+Sources: euaia:art-4, iso42001:cl-7.3
+
+### POL-AI-LIT-003 · help-bot · Draft
+
+The Head of Risk shall give AI literacy training to staff who operate Help Bot.
+
+Implements: PAI-LIT-02
+
+Sources: euaia:art-4, iso42001:cl-7.3
+
+### POL-AI-LIT-003 · hire-rank · Draft
+
+The Head of Risk shall give AI literacy training to staff who operate Hire Rank.
+
+Implements: PAI-LIT-02
+
+Sources: euaia:art-4, iso42001:cl-7.3
+
+### POL-AI-LIT-003 · mood-monitor · Draft
+
+The Head of Risk shall give AI literacy training to staff who operate Mood Monitor.
+
+Implements: PAI-LIT-02
+
+Sources: euaia:art-4, iso42001:cl-7.3
+
+### POL-AI-LIT-004 · code-assist · Draft
+
+The Head of Risk shall train an overseer of Code Assist before that person starts to supervise it.
+
+Implements: PAI-LIT-03
+
+Sources: euaia:art-14, nist-ai-rmf:MAP-3.4
+
+### POL-AI-LIT-004 · cv-parser · Draft
+
+The Head of Risk shall train an overseer of CV Parser before that person starts to supervise it.
+
+Implements: PAI-LIT-03
+
+Sources: euaia:art-14, nist-ai-rmf:MAP-3.4
+
+### POL-AI-LIT-004 · hire-rank · Draft
+
+The Head of Risk shall train an overseer of Hire Rank before that person starts to supervise it.
+
+Implements: PAI-LIT-03
+
+Sources: euaia:art-14, nist-ai-rmf:MAP-3.4
+
+### POL-AI-LIT-005 · Draft
+
+The Head of Risk shall brief the CEO on the AI duties that sit with that role.
+
+Implements: PAI-LIT-06
+
+Sources: iso42001:cl-5.1, nist-ai-rmf:GOVERN-2.3
+
+### POL-AI-LIT-006 · cv-parser · Draft
+
+The Head of Risk shall train people who use CV Parser on applicants or workers before that use starts.
+
+Implements: PAI-HR-01
+
+Sources: euaia:art-26, euaia:art-4
+
+### POL-AI-LIT-006 · hire-rank · Draft
+
+The Head of Risk shall train people who use Hire Rank on applicants or workers before that use starts.
+
+Implements: PAI-HR-01
+
+Sources: euaia:art-26, euaia:art-4
+
+## Records and refresh
+
+### POL-AI-LIT-007 · Draft
+
+The Head of Risk shall record who completed AI training and which system the training covered.
+
+Implements: PAI-LIT-04
+
+Sources: iso42001:cl-7.2, nist-ai-rmf:GOVERN-2.2
+
+### POL-AI-LIT-008 · code-assist · Draft
+
+The Head of Risk shall refresh training for Code Assist when the system or its risk changes.
+
+Implements: PAI-LIT-05
+
+Sources: euaia:art-4, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-LIT-008 · cv-parser · Draft
+
+The Head of Risk shall refresh training for CV Parser when the system or its risk changes.
+
+Implements: PAI-LIT-05
+
+Sources: euaia:art-4, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-LIT-008 · help-bot · Draft
+
+The Head of Risk shall refresh training for Help Bot when the system or its risk changes.
+
+Implements: PAI-LIT-05
+
+Sources: euaia:art-4, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-LIT-008 · hire-rank · Draft
+
+The Head of Risk shall refresh training for Hire Rank when the system or its risk changes.
+
+Implements: PAI-LIT-05
+
+Sources: euaia:art-4, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-LIT-008 · mood-monitor · Draft
+
+The Head of Risk shall refresh training for Mood Monitor when the system or its risk changes.
+
+Implements: PAI-LIT-05
+
+Sources: euaia:art-4, nist-ai-rmf:MEASURE-1.2
+
+## Roles
+
+### POL-AI-LIT-009 · Draft
+
+The Head of Risk shall own the AI literacy programme.
+
+Implements: PAI-LIT-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-LIT-010 · Draft
+
+Managers shall release staff for the training this policy assigns to them.
+
+Implements: PAI-LIT-02
+
+Sources: iso42001:cl-7.1, oecd-ai:2.4
+
+## Exceptions
+
+### POL-AI-LIT-011 · Draft
+
+The CEO shall approve, with a completion date, any delay in required training.
+
+Implements: PAI-GOV-10
+
+Sources: euaia:art-4, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-LIT-012 · Draft
+
+No exception shall let a person oversee a high-risk system before the training this policy requires.
+
+Implements: PAI-LIT-03
+
+Sources: euaia:art-14, iso42001:cl-7.2
+
+## Enforcement
+
+### POL-AI-LIT-013 · code-assist · Draft
+
+The Head of Risk shall remove a person from oversight of Code Assist until required training is recorded.
+
+Implements: PAI-GOV-09
+
+Sources: euaia:art-4, iso42001:cl-10.2
+
+### POL-AI-LIT-013 · cv-parser · Draft
+
+The Head of Risk shall remove a person from oversight of CV Parser until required training is recorded.
+
+Implements: PAI-GOV-09
+
+Sources: euaia:art-4, iso42001:cl-10.2
+
+### POL-AI-LIT-013 · help-bot · Draft
+
+The Head of Risk shall remove a person from oversight of Help Bot until required training is recorded.
+
+Implements: PAI-GOV-09
+
+Sources: euaia:art-4, iso42001:cl-10.2
+
+### POL-AI-LIT-013 · hire-rank · Draft
+
+The Head of Risk shall remove a person from oversight of Hire Rank until required training is recorded.
+
+Implements: PAI-GOV-09
+
+Sources: euaia:art-4, iso42001:cl-10.2
+
+### POL-AI-LIT-013 · mood-monitor · Draft
+
+The Head of Risk shall remove a person from oversight of Mood Monitor until required training is recorded.
+
+Implements: PAI-GOV-09
+
+Sources: euaia:art-4, iso42001:cl-10.2
+
+## Review
+
+### POL-AI-LIT-014 · Draft
+
+The Head of Risk shall review this policy at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-LIT-015 · Draft
+
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: euaia:art-4, iso42001:cl-7.5.3
+
+### POL-AI-LIT-016 · Draft
+
+The Head of Risk shall keep training completion records with the governance file.
+
+Implements: PAI-LIT-04
+
+Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-2.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-OVS.md
+# Human Oversight
+
+**Policy ID:** POL-AI-OVS
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-OVS-001 · Draft
+
+This policy states when a person must oversee an AI system at Testbed Industries Ltd and what that person is allowed to do.
+
+Implements: PAI-OVS-01
+
+Sources: iso42001:A.9.2, nist-ai-rmf:GOVERN-3.2
+
+### POL-AI-OVS-002 · code-assist · Draft
+
+The system owner shall name a human overseer for Code Assist before production use.
+
+Implements: PAI-OVS-01
+
+Sources: euaia:art-14, nist-ai-rmf:MAP-3.5
+
+### POL-AI-OVS-002 · cv-parser · Draft
+
+The system owner shall name a human overseer for CV Parser before production use.
+
+Implements: PAI-OVS-01
+
+Sources: euaia:art-14, nist-ai-rmf:MAP-3.5
+
+### POL-AI-OVS-002 · help-bot · Draft
+
+The system owner shall name a human overseer for Help Bot before production use.
+
+Implements: PAI-OVS-01
+
+Sources: euaia:art-14, nist-ai-rmf:MAP-3.5
+
+### POL-AI-OVS-002 · hire-rank · Draft
+
+The system owner shall name a human overseer for Hire Rank before production use.
+
+Implements: PAI-OVS-01
+
+Sources: euaia:art-14, nist-ai-rmf:MAP-3.5
+
+## When a person reviews output
+
+### POL-AI-OVS-003 · code-assist · Draft
+
+The system owner shall define the outputs of Code Assist that a person must review before they are used.
+
+Implements: PAI-OVS-02
+
+Sources: iso42001:A.9.3, nist-ai-rmf:MAP-2.2
+
+### POL-AI-OVS-003 · cv-parser · Draft
+
+The system owner shall define the outputs of CV Parser that a person must review before they are used.
+
+Implements: PAI-OVS-02
+
+Sources: iso42001:A.9.3, nist-ai-rmf:MAP-2.2
+
+### POL-AI-OVS-003 · help-bot · Draft
+
+The system owner shall define the outputs of Help Bot that a person must review before they are used.
+
+Implements: PAI-OVS-02
+
+Sources: iso42001:A.9.3, nist-ai-rmf:MAP-2.2
+
+### POL-AI-OVS-003 · hire-rank · Draft
+
+The system owner shall define the outputs of Hire Rank that a person must review before they are used.
+
+Implements: PAI-OVS-02
+
+Sources: iso42001:A.9.3, nist-ai-rmf:MAP-2.2
+
+### POL-AI-OVS-003 · mood-monitor · Draft
+
+The system owner shall define the outputs of Mood Monitor that a person must review before they are used.
+
+Implements: PAI-OVS-02
+
+Sources: iso42001:A.9.3, nist-ai-rmf:MAP-2.2
+
+### POL-AI-OVS-004 · hire-rank · Draft
+
+A person shall review the output of Hire Rank before a consequential decision is communicated to the affected person.
+
+Implements: PAI-OVS-02
+
+Sources: euaia:art-14, gdpr:art-22-3
+
+### POL-AI-OVS-005 · cv-parser · Draft
+
+A person shall be able to change a hiring recommendation from CV Parser before it is relied on.
+
+Implements: PAI-HR-03
+
+Sources: euaia:art-26, gdpr:art-22-3
+
+### POL-AI-OVS-005 · hire-rank · Draft
+
+A person shall be able to change a hiring recommendation from Hire Rank before it is relied on.
+
+Implements: PAI-HR-03
+
+Sources: euaia:art-26, gdpr:art-22-3
+
+### POL-AI-OVS-006 · code-assist · Draft
+
+The deployer of Code Assist shall assign oversight to a person who can act on the provider's instructions.
+
+Implements: PAI-OVS-01
+
+Sources: euaia:art-26, nist-ai-rmf:MAP-3.4
+
+### POL-AI-OVS-006 · help-bot · Draft
+
+The deployer of Help Bot shall assign oversight to a person who can act on the provider's instructions.
+
+Implements: PAI-OVS-01
+
+Sources: euaia:art-26, nist-ai-rmf:MAP-3.4
+
+### POL-AI-OVS-006 · mood-monitor · Draft
+
+The deployer of Mood Monitor shall assign oversight to a person who can act on the provider's instructions.
+
+Implements: PAI-OVS-01
+
+Sources: euaia:art-26, nist-ai-rmf:MAP-3.4
+
+## Authority to intervene
+
+### POL-AI-OVS-007 · code-assist · Draft
+
+The overseer of Code Assist shall have the authority to stop the system.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-OVS-007 · cv-parser · Draft
+
+The overseer of CV Parser shall have the authority to stop the system.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-OVS-007 · help-bot · Draft
+
+The overseer of Help Bot shall have the authority to stop the system.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-OVS-007 · hire-rank · Draft
+
+The overseer of Hire Rank shall have the authority to stop the system.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-OVS-007 · mood-monitor · Draft
+
+The overseer of Mood Monitor shall have the authority to stop the system.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-OVS-008 · code-assist · Draft
+
+The overseer shall record each override of Code Assist and the reason for it.
+
+Implements: PAI-OVS-05
+
+Sources: iso42001:A.6.2.8, nist-ai-rmf:MEASURE-2.8
+
+### POL-AI-OVS-008 · cv-parser · Draft
+
+The overseer shall record each override of CV Parser and the reason for it.
+
+Implements: PAI-OVS-05
+
+Sources: iso42001:A.6.2.8, nist-ai-rmf:MEASURE-2.8
+
+### POL-AI-OVS-008 · help-bot · Draft
+
+The overseer shall record each override of Help Bot and the reason for it.
+
+Implements: PAI-OVS-05
+
+Sources: iso42001:A.6.2.8, nist-ai-rmf:MEASURE-2.8
+
+### POL-AI-OVS-008 · hire-rank · Draft
+
+The overseer shall record each override of Hire Rank and the reason for it.
+
+Implements: PAI-OVS-05
+
+Sources: iso42001:A.6.2.8, nist-ai-rmf:MEASURE-2.8
+
+### POL-AI-OVS-008 · mood-monitor · Draft
+
+The overseer shall record each override of Mood Monitor and the reason for it.
+
+Implements: PAI-OVS-05
+
+Sources: iso42001:A.6.2.8, nist-ai-rmf:MEASURE-2.8
+
+### POL-AI-OVS-009 · hire-rank · Draft
+
+A decision the law reserves to a person shall not be left solely to Hire Rank.
+
+Implements: PAI-OVS-07
+
+Sources: gdpr:art-22-1, oecd-ai:1.2
+
+### POL-AI-OVS-009 · mood-monitor · Draft
+
+A decision the law reserves to a person shall not be left solely to Mood Monitor.
+
+Implements: PAI-OVS-07
+
+Sources: gdpr:art-22-1, oecd-ai:1.2
+
+## Readiness of overseers
+
+### POL-AI-OVS-010 · code-assist · Draft
+
+The Head of Risk shall confirm that an overseer is prepared before that person supervises Code Assist.
+
+Implements: PAI-OVS-04
+
+Sources: euaia:art-4, nist-ai-rmf:MAP-3.4
+
+### POL-AI-OVS-010 · cv-parser · Draft
+
+The Head of Risk shall confirm that an overseer is prepared before that person supervises CV Parser.
+
+Implements: PAI-OVS-04
+
+Sources: euaia:art-4, nist-ai-rmf:MAP-3.4
+
+### POL-AI-OVS-010 · help-bot · Draft
+
+The Head of Risk shall confirm that an overseer is prepared before that person supervises Help Bot.
+
+Implements: PAI-OVS-04
+
+Sources: euaia:art-4, nist-ai-rmf:MAP-3.4
+
+### POL-AI-OVS-010 · hire-rank · Draft
+
+The Head of Risk shall confirm that an overseer is prepared before that person supervises Hire Rank.
+
+Implements: PAI-OVS-04
+
+Sources: euaia:art-4, nist-ai-rmf:MAP-3.4
+
+### POL-AI-OVS-010 · mood-monitor · Draft
+
+The Head of Risk shall confirm that an overseer is prepared before that person supervises Mood Monitor.
+
+Implements: PAI-OVS-04
+
+Sources: euaia:art-4, nist-ai-rmf:MAP-3.4
+
+### POL-AI-OVS-012 · code-assist · Draft
+
+The Head of Risk shall review override patterns for Code Assist at least every twelve months.
+
+Implements: PAI-OVS-08
+
+Sources: iso42001:cl-9.1, nist-ai-rmf:MEASURE-2.4
+
+### POL-AI-OVS-012 · cv-parser · Draft
+
+The Head of Risk shall review override patterns for CV Parser at least every twelve months.
+
+Implements: PAI-OVS-08
+
+Sources: iso42001:cl-9.1, nist-ai-rmf:MEASURE-2.4
+
+### POL-AI-OVS-012 · help-bot · Draft
+
+The Head of Risk shall review override patterns for Help Bot at least every twelve months.
+
+Implements: PAI-OVS-08
+
+Sources: iso42001:cl-9.1, nist-ai-rmf:MEASURE-2.4
+
+### POL-AI-OVS-012 · hire-rank · Draft
+
+The Head of Risk shall review override patterns for Hire Rank at least every twelve months.
+
+Implements: PAI-OVS-08
+
+Sources: iso42001:cl-9.1, nist-ai-rmf:MEASURE-2.4
+
+## Roles
+
+### POL-AI-OVS-013 · code-assist · Draft
+
+The system owner shall name the overseer in the inventory entry for Code Assist.
+
+Implements: PAI-OVS-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-OVS-013 · cv-parser · Draft
+
+The system owner shall name the overseer in the inventory entry for CV Parser.
+
+Implements: PAI-OVS-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-OVS-013 · help-bot · Draft
+
+The system owner shall name the overseer in the inventory entry for Help Bot.
+
+Implements: PAI-OVS-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-OVS-013 · hire-rank · Draft
+
+The system owner shall name the overseer in the inventory entry for Hire Rank.
+
+Implements: PAI-OVS-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-OVS-013 · mood-monitor · Draft
+
+The system owner shall name the overseer in the inventory entry for Mood Monitor.
+
+Implements: PAI-OVS-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-OVS-014 · code-assist · Draft
+
+The overseer shall use the stop authority when the output of Code Assist is not fit to use.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-OVS-014 · cv-parser · Draft
+
+The overseer shall use the stop authority when the output of CV Parser is not fit to use.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-OVS-014 · help-bot · Draft
+
+The overseer shall use the stop authority when the output of Help Bot is not fit to use.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-OVS-014 · hire-rank · Draft
+
+The overseer shall use the stop authority when the output of Hire Rank is not fit to use.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-OVS-014 · mood-monitor · Draft
+
+The overseer shall use the stop authority when the output of Mood Monitor is not fit to use.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, nist-ai-rmf:MANAGE-2.4
+
+## Exceptions
+
+### POL-AI-OVS-015 · Draft
+
+The CEO shall approve, with a date to name an overseer, any production system that has none.
+
+Implements: PAI-GOV-10
+
+Sources: iso42001:A.9.2, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-OVS-016 · Draft
+
+No exception shall remove the stop authority from the overseer of a system that makes or supports a consequential decision.
+
+Implements: PAI-OVS-03
+
+Sources: euaia:art-14, gdpr:art-22-3
+
+## Enforcement
+
+### POL-AI-OVS-017 · mood-monitor · Draft
+
+The Head of Risk shall take Mood Monitor out of production if its overseer cannot stop it.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+## Review
+
+### POL-AI-OVS-018 · Draft
+
+The Head of Risk shall review this policy at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-OVS-019 · Draft
+
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:cl-7.5.3, nist-ai-rmf:GOVERN-3.2
+
+### POL-AI-OVS-020 · code-assist · Draft
+
+The system owner shall keep override records for Code Assist for the retention period the audit policy sets.
+
+Implements: PAI-AUD-02
+
+Sources: euaia:art-12, iso42001:cl-7.5.2
+
+### POL-AI-OVS-020 · cv-parser · Draft
+
+The system owner shall keep override records for CV Parser for the retention period the audit policy sets.
+
+Implements: PAI-AUD-02
+
+Sources: euaia:art-12, iso42001:cl-7.5.2
+
+### POL-AI-OVS-020 · help-bot · Draft
+
+The system owner shall keep override records for Help Bot for the retention period the audit policy sets.
+
+Implements: PAI-AUD-02
+
+Sources: euaia:art-12, iso42001:cl-7.5.2
+
+### POL-AI-OVS-020 · hire-rank · Draft
+
+The system owner shall keep override records for Hire Rank for the retention period the audit policy sets.
+
+Implements: PAI-AUD-02
+
+Sources: euaia:art-12, iso42001:cl-7.5.2
+
+### POL-AI-OVS-020 · mood-monitor · Draft
+
+The system owner shall keep override records for Mood Monitor for the retention period the audit policy sets.
+
+Implements: PAI-AUD-02
+
+Sources: euaia:art-12, iso42001:cl-7.5.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-PMM.md
+# Post-Market Monitoring
+
+**Policy ID:** POL-AI-PMM
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-PMM-001 · Draft
+
+This policy states how Testbed Industries Ltd watches a high-risk AI system after it is placed on the market or put into service.
+
+Implements: PAI-MON-05
+
+Sources: euaia:art-72, iso42001:A.6.2.6
+
+### POL-AI-PMM-002 · cv-parser · Draft
+
+The provider of CV Parser shall keep a post-market monitoring plan before release.
+
+Implements: PAI-MON-05
+
+Sources: euaia:art-72, nist-ai-rmf:MEASURE-2.4
+
+### POL-AI-PMM-002 · hire-rank · Draft
+
+The provider of Hire Rank shall keep a post-market monitoring plan before release.
+
+Implements: PAI-MON-05
+
+Sources: euaia:art-72, nist-ai-rmf:MEASURE-2.4
+
+## The monitoring plan
+
+### POL-AI-PMM-003 · cv-parser · Draft
+
+The system owner shall define the metrics the plan uses for CV Parser.
+
+Implements: PAI-MON-01
+
+Sources: iso42001:cl-9.1, nist-ai-rmf:MEASURE-1.1
+
+### POL-AI-PMM-003 · hire-rank · Draft
+
+The system owner shall define the metrics the plan uses for Hire Rank.
+
+Implements: PAI-MON-01
+
+Sources: iso42001:cl-9.1, nist-ai-rmf:MEASURE-1.1
+
+### POL-AI-PMM-004 · cv-parser · Draft
+
+The plan for CV Parser shall say how performance, drift, complaints, and overrides are collected.
+
+Implements: PAI-MON-05
+
+Sources: euaia:art-72, nist-ai-rmf:MEASURE-2.4
+
+### POL-AI-PMM-004 · hire-rank · Draft
+
+The plan for Hire Rank shall say how performance, drift, complaints, and overrides are collected.
+
+Implements: PAI-MON-05
+
+Sources: euaia:art-72, nist-ai-rmf:MEASURE-2.4
+
+### POL-AI-PMM-005 · cv-parser · Draft
+
+The provider of CV Parser shall keep logs for the life of the system so monitoring can be reconstructed.
+
+Implements: PAI-AUD-02
+
+Sources: euaia:art-12, euaia:art-19
+
+### POL-AI-PMM-005 · hire-rank · Draft
+
+The provider of Hire Rank shall keep logs for the life of the system so monitoring can be reconstructed.
+
+Implements: PAI-AUD-02
+
+Sources: euaia:art-12, euaia:art-19
+
+## Operating the plan
+
+### POL-AI-PMM-006 · cv-parser · Draft
+
+The system owner shall monitor the production performance of CV Parser against its metrics.
+
+Implements: PAI-MON-02
+
+Sources: euaia:art-72, nist-ai-rmf:MEASURE-2.4
+
+### POL-AI-PMM-006 · hire-rank · Draft
+
+The system owner shall monitor the production performance of Hire Rank against its metrics.
+
+Implements: PAI-MON-02
+
+Sources: euaia:art-72, nist-ai-rmf:MEASURE-2.4
+
+### POL-AI-PMM-007 · cv-parser · Draft
+
+The system owner shall watch CV Parser for drift in inputs and outputs.
+
+Implements: PAI-MON-03
+
+Sources: iso42001:A.6.2.6, nist-ai-rmf:MEASURE-2.4
+
+### POL-AI-PMM-007 · hire-rank · Draft
+
+The system owner shall watch Hire Rank for drift in inputs and outputs.
+
+Implements: PAI-MON-03
+
+Sources: iso42001:A.6.2.6, nist-ai-rmf:MEASURE-2.4
+
+### POL-AI-PMM-008 · cv-parser · Draft
+
+The system owner shall treat complaints and overrides about CV Parser as monitoring signals.
+
+Implements: PAI-MON-04
+
+Sources: euaia:art-72, nist-ai-rmf:GOVERN-5.1
+
+### POL-AI-PMM-008 · hire-rank · Draft
+
+The system owner shall treat complaints and overrides about Hire Rank as monitoring signals.
+
+Implements: PAI-MON-04
+
+Sources: euaia:art-72, nist-ai-rmf:GOVERN-5.1
+
+### POL-AI-PMM-009 · cv-parser · Draft
+
+The system owner shall investigate a metric for CV Parser that breaches its threshold.
+
+Implements: PAI-MON-06
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-4.1
+
+### POL-AI-PMM-009 · hire-rank · Draft
+
+The system owner shall investigate a metric for Hire Rank that breaches its threshold.
+
+Implements: PAI-MON-06
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-4.1
+
+### POL-AI-PMM-010 · cv-parser · Draft
+
+The system owner shall report monitoring results for CV Parser to the Head of Risk.
+
+Implements: PAI-MON-07
+
+Sources: iso42001:cl-9.3.2, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-PMM-010 · hire-rank · Draft
+
+The system owner shall report monitoring results for Hire Rank to the Head of Risk.
+
+Implements: PAI-MON-07
+
+Sources: iso42001:cl-9.3.2, nist-ai-rmf:GOVERN-4.2
+
+## Harm and serious incidents
+
+### POL-AI-PMM-011 · cv-parser · Draft
+
+The Head of Risk shall stop or roll back CV Parser when monitoring shows unacceptable harm.
+
+Implements: PAI-MON-08
+
+Sources: euaia:art-20, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-PMM-011 · hire-rank · Draft
+
+The Head of Risk shall stop or roll back Hire Rank when monitoring shows unacceptable harm.
+
+Implements: PAI-MON-08
+
+Sources: euaia:art-20, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-PMM-012 · cv-parser · Draft
+
+The Head of Risk shall feed a serious incident from monitoring of CV Parser into the incident process.
+
+Implements: PAI-INC-05
+
+Sources: euaia:art-72, euaia:art-73
+
+### POL-AI-PMM-012 · hire-rank · Draft
+
+The Head of Risk shall feed a serious incident from monitoring of Hire Rank into the incident process.
+
+Implements: PAI-INC-05
+
+Sources: euaia:art-72, euaia:art-73
+
+### POL-AI-PMM-013 · cv-parser · Draft
+
+The provider of CV Parser shall take corrective action when monitoring shows the system is not in conformity.
+
+Implements: PAI-INC-06
+
+Sources: euaia:art-20, iso42001:cl-10.2
+
+### POL-AI-PMM-013 · hire-rank · Draft
+
+The provider of Hire Rank shall take corrective action when monitoring shows the system is not in conformity.
+
+Implements: PAI-INC-06
+
+Sources: euaia:art-20, iso42001:cl-10.2
+
+## Roles
+
+### POL-AI-PMM-014 · cv-parser · Draft
+
+The system owner shall run the post-market monitoring plan for CV Parser.
+
+Implements: PAI-MON-02
+
+Sources: euaia:art-72, iso42001:A.3.2
+
+### POL-AI-PMM-014 · hire-rank · Draft
+
+The system owner shall run the post-market monitoring plan for Hire Rank.
+
+Implements: PAI-MON-02
+
+Sources: euaia:art-72, iso42001:A.3.2
+
+### POL-AI-PMM-015 · cv-parser · Draft
+
+The Head of Risk shall accept the monitoring plan before release of CV Parser.
+
+Implements: PAI-GOV-07
+
+Sources: iso42001:A.6.2.5, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-PMM-015 · hire-rank · Draft
+
+The Head of Risk shall accept the monitoring plan before release of Hire Rank.
+
+Implements: PAI-GOV-07
+
+Sources: iso42001:A.6.2.5, nist-ai-rmf:GOVERN-2.1
+
+## Exceptions
+
+### POL-AI-PMM-016 · cv-parser · Draft
+
+The CEO shall approve, with a date for the plan, any release of CV Parser without a monitoring plan.
+
+Implements: PAI-GOV-10
+
+Sources: euaia:art-72, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-PMM-016 · hire-rank · Draft
+
+The CEO shall approve, with a date for the plan, any release of Hire Rank without a monitoring plan.
+
+Implements: PAI-GOV-10
+
+Sources: euaia:art-72, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-PMM-017 · Draft
+
+No exception shall waive post-market monitoring for a high-risk system this organisation provides.
+
+Implements: PAI-MON-05
+
+Sources: euaia:art-16, euaia:art-72
+
+## Enforcement
+
+### POL-AI-PMM-018 · cv-parser · Draft
+
+The Head of Risk shall suspend CV Parser if the monitoring plan is not being operated.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-PMM-018 · hire-rank · Draft
+
+The Head of Risk shall suspend Hire Rank if the monitoring plan is not being operated.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+## Review
+
+### POL-AI-PMM-019 · cv-parser · Draft
+
+The system owner shall update the monitoring plan for CV Parser when the purpose or the metrics change.
+
+Implements: PAI-MON-05
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-PMM-019 · hire-rank · Draft
+
+The system owner shall update the monitoring plan for Hire Rank when the purpose or the metrics change.
+
+Implements: PAI-MON-05
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-PMM-020 · Draft
+
+The Head of Risk shall review this policy at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-PMM-021 · Draft
+
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: euaia:art-72, iso42001:cl-7.5.3
+
+### POL-AI-PMM-022 · cv-parser · Draft
+
+The system owner shall keep monitoring reports for CV Parser with the technical file.
+
+Implements: PAI-AUD-05
+
+Sources: euaia:art-18, iso42001:cl-7.5.2
+
+### POL-AI-PMM-022 · hire-rank · Draft
+
+The system owner shall keep monitoring reports for Hire Rank with the technical file.
+
+Implements: PAI-AUD-05
+
+Sources: euaia:art-18, iso42001:cl-7.5.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-RISK.md
+# AI Risk Management Procedure
+
+**Policy ID:** POL-AI-RISK
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-RISK-001 · Draft
+
+This procedure states how Testbed Industries Ltd assesses, treats, and reviews risk from its AI systems.
+
+Implements: PAI-RSK-01
+
+Sources: iso23894:cl-6, iso42001:cl-6.1.2, nist-ai-rmf:MAP-5.1
+
+### POL-AI-RISK-002 · Draft
+
+The Head of Risk shall apply this procedure before an AI system enters production and again when its purpose or context changes.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-8.2, nist-ai-rmf:MEASURE-1.2
+
+## Assessment
+
+### POL-AI-RISK-003 · code-assist · Draft
+
+The system owner shall complete an AI risk assessment before Code Assist is used in production.
+
+Implements: PAI-RSK-01
+
+Sources: iso42001:cl-8.2, nist-ai-rmf:MAP-5.1
+
+### POL-AI-RISK-003 · cv-parser · Draft
+
+The system owner shall complete an AI risk assessment before CV Parser is used in production.
+
+Implements: PAI-RSK-01
+
+Sources: iso42001:cl-8.2, nist-ai-rmf:MAP-5.1
+
+### POL-AI-RISK-003 · help-bot · Draft
+
+The system owner shall complete an AI risk assessment before Help Bot is used in production.
+
+Implements: PAI-RSK-01
+
+Sources: iso42001:cl-8.2, nist-ai-rmf:MAP-5.1
+
+### POL-AI-RISK-003 · hire-rank · Draft
+
+The system owner shall complete an AI risk assessment before Hire Rank is used in production.
+
+Implements: PAI-RSK-01
+
+Sources: iso42001:cl-8.2, nist-ai-rmf:MAP-5.1
+
+### POL-AI-RISK-004 · code-assist · Draft
+
+The assessment shall record how Code Assist can affect the people named in its inventory entry.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, iso42001:cl-6.1.4, nist-ai-rmf:MAP-5.1
+
+### POL-AI-RISK-004 · cv-parser · Draft
+
+The assessment shall record how CV Parser can affect the people named in its inventory entry.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, iso42001:cl-6.1.4, nist-ai-rmf:MAP-5.1
+
+### POL-AI-RISK-004 · help-bot · Draft
+
+The assessment shall record how Help Bot can affect the people named in its inventory entry.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, iso42001:cl-6.1.4, nist-ai-rmf:MAP-5.1
+
+### POL-AI-RISK-004 · hire-rank · Draft
+
+The assessment shall record how Hire Rank can affect the people named in its inventory entry.
+
+Implements: PAI-RSK-04
+
+Sources: iso42001:A.5.4, iso42001:cl-6.1.4, nist-ai-rmf:MAP-5.1
+
+### POL-AI-RISK-005 · Draft
+
+The Head of Risk shall keep each assessed AI risk in the AI risk register.
+
+Implements: PAI-RSK-02
+
+Sources: iso23894:cl-6, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-RISK-006 · code-assist · Draft
+
+The system owner shall reassess Code Assist when its intended purpose, its users, or its input data change.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-RISK-006 · cv-parser · Draft
+
+The system owner shall reassess CV Parser when its intended purpose, its users, or its input data change.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-RISK-006 · help-bot · Draft
+
+The system owner shall reassess Help Bot when its intended purpose, its users, or its input data change.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-RISK-006 · hire-rank · Draft
+
+The system owner shall reassess Hire Rank when its intended purpose, its users, or its input data change.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-RISK-006 · mood-monitor · Draft
+
+The system owner shall reassess Mood Monitor when its intended purpose, its users, or its input data change.
+
+Implements: PAI-RSK-03
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+## Prohibited practices
+
+### POL-AI-RISK-007 · Draft
+
+The Head of Risk shall block production use of an AI system that the assessment marks as a prohibited practice.
+
+Implements: PAI-RSK-05
+
+Sources: euaia:art-5-1-a, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-RISK-008 · mood-monitor · Draft
+
+The system owner shall withdraw Mood Monitor from use while emotion recognition is recorded in a workplace or education context and no medical or safety purpose is recorded.
+
+Implements: PAI-HR-05
+
+Sources: euaia:art-5-1-f
+
+## Higher-risk systems
+
+### POL-AI-RISK-009 · cv-parser · Draft
+
+The system owner shall finish a high-risk assessment of CV Parser before release.
+
+Implements: PAI-RSK-06
+
+Sources: euaia:art-9, iso42001:cl-6.1.2
+
+### POL-AI-RISK-009 · hire-rank · Draft
+
+The system owner shall finish a high-risk assessment of Hire Rank before release.
+
+Implements: PAI-RSK-06
+
+Sources: euaia:art-9, iso42001:cl-6.1.2
+
+### POL-AI-RISK-010 · cv-parser · Draft
+
+The system owner shall keep the risk management records for CV Parser for as long as the system stays in the inventory.
+
+Implements: PAI-RSK-06
+
+Sources: euaia:art-9, iso42001:A.5.3
+
+### POL-AI-RISK-010 · hire-rank · Draft
+
+The system owner shall keep the risk management records for Hire Rank for as long as the system stays in the inventory.
+
+Implements: PAI-RSK-06
+
+Sources: euaia:art-9, iso42001:A.5.3
+
+## Treatment
+
+### POL-AI-RISK-011 · Draft
+
+The Head of Risk shall record the chosen treatment for each AI risk.
+
+Implements: PAI-RSK-07
+
+Sources: iso23894:cl-6, iso42001:cl-6.1.3
+
+### POL-AI-RISK-012 · Draft
+
+The CEO shall compare residual AI risk with the recorded appetite before accepting it.
+
+Implements: PAI-RSK-08
+
+Sources: nist-ai-rmf:GOVERN-1.3, nist-ai-rmf:MANAGE-1.3
+
+### POL-AI-RISK-013 · Draft
+
+The system owner shall track each open risk action until it is closed or formally accepted.
+
+Implements: PAI-RSK-10
+
+Sources: iso42001:cl-8.3, nist-ai-rmf:MANAGE-1.1
+
+## Roles
+
+### POL-AI-RISK-014 · Draft
+
+The Head of Risk shall own the AI risk register.
+
+Implements: PAI-RSK-02
+
+Sources: iso23894:cl-5, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-RISK-015 · Draft
+
+The system owner shall supply the facts the assessment uses for that system.
+
+Implements: PAI-RSK-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:MAP-1.1
+
+## Exceptions
+
+### POL-AI-RISK-016 · Draft
+
+The CEO shall approve, with a date for the assessment, any use that starts before its risk assessment is finished.
+
+Implements: PAI-GOV-10
+
+Sources: iso42001:cl-6.1.1, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-RISK-017 · Draft
+
+No exception shall permit a prohibited practice to remain in production.
+
+Implements: PAI-RSK-05
+
+Sources: euaia:art-5-1-a, oecd-ai:1.2
+
+## Enforcement
+
+### POL-AI-RISK-018 · Draft
+
+The CEO shall stop production use of a system whose required risk assessment is missing.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+## Review
+
+### POL-AI-RISK-019 · Draft
+
+The Head of Risk shall review this procedure at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso23894:cl-5, iso42001:A.2.4
+
+## Document control
+
+### POL-AI-RISK-020 · Draft
+
+The Head of Risk shall issue this procedure for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso23894:cl-6, iso42001:cl-7.5.3
+
+### POL-AI-RISK-021 · Draft
+
+The Head of Risk shall keep superseded assessments with the risk register.
+
+Implements: PAI-AUD-05
+
+Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-4.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-TPM.md
+# Third-Party AI Procurement
+
+**Policy ID:** POL-AI-TPM
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-TPM-001 · Draft
+
+This policy states how Testbed Industries Ltd assesses, contracts, and exits AI systems and models it does not build alone.
+
+Implements: PAI-TPM-01
+
+Sources: iso42001:A.10.3, nist-ai-rmf:GOVERN-6.1
+
+### POL-AI-TPM-002 · Draft
+
+The Head of Risk shall apply this policy before Testbed Industries Ltd buys, subscribes to, or fine-tunes a third-party AI system.
+
+Implements: PAI-TPM-01
+
+Sources: iso42001:A.10.3, nist-ai-rmf:MAP-4.1
+
+## Before purchase
+
+### POL-AI-TPM-003 · code-assist · Draft
+
+The Head of Risk shall assess Code Assist before purchase.
+
+Implements: PAI-TPM-01
+
+Sources: iso42001:A.10.3, nist-ai-rmf:GOVERN-6.1
+
+### POL-AI-TPM-003 · help-bot · Draft
+
+The Head of Risk shall assess Help Bot before purchase.
+
+Implements: PAI-TPM-01
+
+Sources: iso42001:A.10.3, nist-ai-rmf:GOVERN-6.1
+
+### POL-AI-TPM-003 · mood-monitor · Draft
+
+The Head of Risk shall assess Mood Monitor before purchase.
+
+Implements: PAI-TPM-01
+
+Sources: iso42001:A.10.3, nist-ai-rmf:GOVERN-6.1
+
+### POL-AI-TPM-004 · code-assist · Draft
+
+The assessment of Code Assist shall record the vendor, the intended purpose, and the role Testbed Industries Ltd will have.
+
+Implements: PAI-TPM-01
+
+Sources: iso42001:A.10.2, nist-ai-rmf:MAP-4.1
+
+### POL-AI-TPM-004 · help-bot · Draft
+
+The assessment of Help Bot shall record the vendor, the intended purpose, and the role Testbed Industries Ltd will have.
+
+Implements: PAI-TPM-01
+
+Sources: iso42001:A.10.2, nist-ai-rmf:MAP-4.1
+
+### POL-AI-TPM-004 · mood-monitor · Draft
+
+The assessment of Mood Monitor shall record the vendor, the intended purpose, and the role Testbed Industries Ltd will have.
+
+Implements: PAI-TPM-01
+
+Sources: iso42001:A.10.2, nist-ai-rmf:MAP-4.1
+
+### POL-AI-TPM-005 · code-assist · Draft
+
+The contract for Code Assist shall require notice of material model changes, access to logs the deployer needs, and the documentation this organisation must hold.
+
+Implements: PAI-TPM-03
+
+Sources: euaia:art-26, iso42001:A.10.3
+
+### POL-AI-TPM-005 · help-bot · Draft
+
+The contract for Help Bot shall require notice of material model changes, access to logs the deployer needs, and the documentation this organisation must hold.
+
+Implements: PAI-TPM-03
+
+Sources: euaia:art-26, iso42001:A.10.3
+
+### POL-AI-TPM-005 · mood-monitor · Draft
+
+The contract for Mood Monitor shall require notice of material model changes, access to logs the deployer needs, and the documentation this organisation must hold.
+
+Implements: PAI-TPM-03
+
+Sources: euaia:art-26, iso42001:A.10.3
+
+### POL-AI-TPM-006 · code-assist · Draft
+
+Staff shall use Code Assist only within the vendor's instructions.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26, iso42001:A.9.4
+
+### POL-AI-TPM-006 · help-bot · Draft
+
+Staff shall use Help Bot only within the vendor's instructions.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26, iso42001:A.9.4
+
+### POL-AI-TPM-006 · mood-monitor · Draft
+
+Staff shall use Mood Monitor only within the vendor's instructions.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26, iso42001:A.9.4
+
+## During use
+
+### POL-AI-TPM-009 · code-assist · Draft
+
+The Head of Risk shall reassess Code Assist when the vendor changes the model or Testbed Industries Ltd changes the use.
+
+Implements: PAI-TPM-04
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-TPM-009 · help-bot · Draft
+
+The Head of Risk shall reassess Help Bot when the vendor changes the model or Testbed Industries Ltd changes the use.
+
+Implements: PAI-TPM-04
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-TPM-009 · mood-monitor · Draft
+
+The Head of Risk shall reassess Mood Monitor when the vendor changes the model or Testbed Industries Ltd changes the use.
+
+Implements: PAI-TPM-04
+
+Sources: iso42001:cl-6.3, nist-ai-rmf:MEASURE-1.2
+
+### POL-AI-TPM-010 · Draft
+
+The Head of Risk shall record concentration in one AI vendor when several production systems depend on it.
+
+Implements: PAI-TPM-07
+
+Sources: nist-ai-600-1:value-chain-and-component-integration, nist-ai-rmf:GOVERN-6.2
+
+### POL-AI-TPM-011 · code-assist · Draft
+
+The CISO shall assess a transfer of personal data to the vendor of Code Assist before the transfer starts.
+
+Implements: PAI-PRV-09
+
+Sources: gdpr:art-28-1, nist-ai-rmf:MEASURE-2.10
+
+### POL-AI-TPM-011 · help-bot · Draft
+
+The CISO shall assess a transfer of personal data to the vendor of Help Bot before the transfer starts.
+
+Implements: PAI-PRV-09
+
+Sources: gdpr:art-28-1, nist-ai-rmf:MEASURE-2.10
+
+### POL-AI-TPM-011 · mood-monitor · Draft
+
+The CISO shall assess a transfer of personal data to the vendor of Mood Monitor before the transfer starts.
+
+Implements: PAI-PRV-09
+
+Sources: gdpr:art-28-1, nist-ai-rmf:MEASURE-2.10
+
+## Exit
+
+### POL-AI-TPM-012 · code-assist · Draft
+
+The Head of Risk shall plan an exit from a vendor that will not support the duties Testbed Industries Ltd has for Code Assist.
+
+Implements: PAI-TPM-08
+
+Sources: iso42001:A.10.3, nist-ai-rmf:GOVERN-6.2
+
+### POL-AI-TPM-012 · help-bot · Draft
+
+The Head of Risk shall plan an exit from a vendor that will not support the duties Testbed Industries Ltd has for Help Bot.
+
+Implements: PAI-TPM-08
+
+Sources: iso42001:A.10.3, nist-ai-rmf:GOVERN-6.2
+
+### POL-AI-TPM-012 · mood-monitor · Draft
+
+The Head of Risk shall plan an exit from a vendor that will not support the duties Testbed Industries Ltd has for Mood Monitor.
+
+Implements: PAI-TPM-08
+
+Sources: iso42001:A.10.3, nist-ai-rmf:GOVERN-6.2
+
+## Roles
+
+### POL-AI-TPM-013 · Draft
+
+The Head of Risk shall own third-party AI assessments.
+
+Implements: PAI-TPM-01
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-TPM-014 · code-assist · Draft
+
+The system owner shall keep the vendor instructions for Code Assist with the inventory entry.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26, iso42001:A.8.2
+
+### POL-AI-TPM-014 · help-bot · Draft
+
+The system owner shall keep the vendor instructions for Help Bot with the inventory entry.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26, iso42001:A.8.2
+
+### POL-AI-TPM-014 · mood-monitor · Draft
+
+The system owner shall keep the vendor instructions for Mood Monitor with the inventory entry.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26, iso42001:A.8.2
+
+## Exceptions
+
+### POL-AI-TPM-015 · Draft
+
+The CEO shall approve any purchase of an AI system that skips the assessment this policy requires.
+
+Implements: PAI-GOV-10
+
+Sources: iso42001:A.10.3, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-TPM-016 · Draft
+
+No exception shall allow use of a vendor system outside its instructions where those instructions limit a legal duty.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26, oecd-ai:1.5
+
+## Enforcement
+
+### POL-AI-TPM-017 · Draft
+
+The Head of Risk shall stop use of a third-party system that has no completed assessment.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+## Review
+
+### POL-AI-TPM-018 · Draft
+
+The Head of Risk shall review this policy at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-TPM-019 · Draft
+
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:A.10.3, iso42001:cl-7.5.3
+
+### POL-AI-TPM-020 · Draft
+
+The Head of Risk shall keep vendor assessments with the procurement record.
+
+Implements: PAI-AUD-05
+
+Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-6.1
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-AI-TRN.md
+# Transparency and Disclosure
+
+**Policy ID:** POL-AI-TRN
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-AI-TRN-001 · Draft
+
+This policy states what Testbed Industries Ltd must tell people about its AI systems, in language those people can read.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.8.2, nist-ai-rmf:MEASURE-2.8, oecd-ai:1.3
+
+### POL-AI-TRN-002 · code-assist · Draft
+
+The system owner shall state the purpose and the limits of Code Assist in the notice or instructions for that system.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.8.5, nist-ai-rmf:MAP-1.1
+
+### POL-AI-TRN-002 · cv-parser · Draft
+
+The system owner shall state the purpose and the limits of CV Parser in the notice or instructions for that system.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.8.5, nist-ai-rmf:MAP-1.1
+
+### POL-AI-TRN-002 · help-bot · Draft
+
+The system owner shall state the purpose and the limits of Help Bot in the notice or instructions for that system.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.8.5, nist-ai-rmf:MAP-1.1
+
+### POL-AI-TRN-002 · hire-rank · Draft
+
+The system owner shall state the purpose and the limits of Hire Rank in the notice or instructions for that system.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.8.5, nist-ai-rmf:MAP-1.1
+
+### POL-AI-TRN-002 · mood-monitor · Draft
+
+The system owner shall state the purpose and the limits of Mood Monitor in the notice or instructions for that system.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.8.5, nist-ai-rmf:MAP-1.1
+
+## Interaction, synthetic content, and biometrics
+
+### POL-AI-TRN-003 · help-bot · Draft
+
+The operator of Help Bot shall tell a natural person that they are interacting with an AI system, unless it is obvious from the context.
+
+Implements: PAI-TRN-01
+
+Sources: euaia:art-50-1, nist-ai-rmf:MAP-3.5
+
+### POL-AI-TRN-006 · mood-monitor · Draft
+
+The operator of Mood Monitor shall inform people who are exposed to emotion recognition or biometric categorisation.
+
+Implements: PAI-TRN-01
+
+Sources: euaia:art-50-3
+
+## Decisions that affect people
+
+### POL-AI-TRN-007 · hire-rank · Draft
+
+The system owner shall explain the main factors in a consequential decision that Hire Rank supports.
+
+Implements: PAI-TRN-06
+
+Sources: gdpr:art-15-1, oecd-ai:1.3
+
+### POL-AI-TRN-008 · hire-rank · Draft
+
+The system owner shall tell people how to challenge a decision that Hire Rank made or supported.
+
+Implements: PAI-TRN-08
+
+Sources: gdpr:art-22-3, nist-ai-rmf:MAP-5.2
+
+### POL-AI-TRN-008 · mood-monitor · Draft
+
+The system owner shall tell people how to challenge a decision that Mood Monitor made or supported.
+
+Implements: PAI-TRN-08
+
+Sources: gdpr:art-22-3, nist-ai-rmf:MAP-5.2
+
+### POL-AI-TRN-009 · hire-rank · Draft
+
+The DPO shall say in the privacy notice when Hire Rank makes or supports a decision about a person.
+
+Implements: PAI-PRV-04
+
+Sources: gdpr:art-13-2, gdpr:art-14-2
+
+### POL-AI-TRN-009 · mood-monitor · Draft
+
+The DPO shall say in the privacy notice when Mood Monitor makes or supports a decision about a person.
+
+Implements: PAI-PRV-04
+
+Sources: gdpr:art-13-2, gdpr:art-14-2
+
+### POL-AI-TRN-010 · hire-rank · Draft · Verify source
+
+Where California pre-use notice rules apply to Hire Rank, the system owner shall give that notice before the system is used on a person.
+
+Implements: PAI-TRN-01
+
+Sources: ccpa:ccr-7010-c, ccpa:ccr-7220
+
+### POL-AI-TRN-010 · mood-monitor · Draft · Verify source
+
+Where California pre-use notice rules apply to Mood Monitor, the system owner shall give that notice before the system is used on a person.
+
+Implements: PAI-TRN-01
+
+Sources: ccpa:ccr-7010-c, ccpa:ccr-7220
+
+## Instructions for deployers
+
+### POL-AI-TRN-012 · cv-parser · Draft
+
+The provider of CV Parser shall give deployers instructions for use before the deployer relies on the system.
+
+Implements: PAI-TRN-04
+
+Sources: euaia:art-13, iso42001:A.8.2
+
+### POL-AI-TRN-012 · hire-rank · Draft
+
+The provider of Hire Rank shall give deployers instructions for use before the deployer relies on the system.
+
+Implements: PAI-TRN-04
+
+Sources: euaia:art-13, iso42001:A.8.2
+
+### POL-AI-TRN-013 · code-assist · Draft
+
+The deployer of Code Assist shall use the system within the provider's instructions.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26, iso42001:A.9.4
+
+### POL-AI-TRN-013 · help-bot · Draft
+
+The deployer of Help Bot shall use the system within the provider's instructions.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26, iso42001:A.9.4
+
+### POL-AI-TRN-013 · mood-monitor · Draft
+
+The deployer of Mood Monitor shall use the system within the provider's instructions.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26, iso42001:A.9.4
+
+## Records of notices
+
+### POL-AI-TRN-014 · code-assist · Draft
+
+The system owner shall keep a copy of the notices people were shown for Code Assist.
+
+Implements: PAI-TRN-07
+
+Sources: iso42001:A.8.5, nist-ai-rmf:MEASURE-2.9
+
+### POL-AI-TRN-014 · cv-parser · Draft
+
+The system owner shall keep a copy of the notices people were shown for CV Parser.
+
+Implements: PAI-TRN-07
+
+Sources: iso42001:A.8.5, nist-ai-rmf:MEASURE-2.9
+
+### POL-AI-TRN-014 · help-bot · Draft
+
+The system owner shall keep a copy of the notices people were shown for Help Bot.
+
+Implements: PAI-TRN-07
+
+Sources: iso42001:A.8.5, nist-ai-rmf:MEASURE-2.9
+
+### POL-AI-TRN-014 · hire-rank · Draft
+
+The system owner shall keep a copy of the notices people were shown for Hire Rank.
+
+Implements: PAI-TRN-07
+
+Sources: iso42001:A.8.5, nist-ai-rmf:MEASURE-2.9
+
+### POL-AI-TRN-014 · mood-monitor · Draft
+
+The system owner shall keep a copy of the notices people were shown for Mood Monitor.
+
+Implements: PAI-TRN-07
+
+Sources: iso42001:A.8.5, nist-ai-rmf:MEASURE-2.9
+
+## Roles
+
+### POL-AI-TRN-015 · code-assist · Draft
+
+The Head of Risk shall approve the notices for Code Assist before they are used.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-TRN-015 · cv-parser · Draft
+
+The Head of Risk shall approve the notices for CV Parser before they are used.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-TRN-015 · help-bot · Draft
+
+The Head of Risk shall approve the notices for Help Bot before they are used.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-TRN-015 · hire-rank · Draft
+
+The Head of Risk shall approve the notices for Hire Rank before they are used.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-TRN-015 · mood-monitor · Draft
+
+The Head of Risk shall approve the notices for Mood Monitor before they are used.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:A.3.2, nist-ai-rmf:GOVERN-2.1
+
+### POL-AI-TRN-016 · code-assist · Draft
+
+The system owner shall update a notice when the purpose or the limits of Code Assist change.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:cl-6.3, oecd-ai:1.3
+
+### POL-AI-TRN-016 · cv-parser · Draft
+
+The system owner shall update a notice when the purpose or the limits of CV Parser change.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:cl-6.3, oecd-ai:1.3
+
+### POL-AI-TRN-016 · help-bot · Draft
+
+The system owner shall update a notice when the purpose or the limits of Help Bot change.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:cl-6.3, oecd-ai:1.3
+
+### POL-AI-TRN-016 · hire-rank · Draft
+
+The system owner shall update a notice when the purpose or the limits of Hire Rank change.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:cl-6.3, oecd-ai:1.3
+
+### POL-AI-TRN-016 · mood-monitor · Draft
+
+The system owner shall update a notice when the purpose or the limits of Mood Monitor change.
+
+Implements: PAI-TRN-05
+
+Sources: iso42001:cl-6.3, oecd-ai:1.3
+
+## Exceptions
+
+### POL-AI-TRN-017 · Draft
+
+The CEO shall approve any decision not to show a notice this policy requires.
+
+Implements: PAI-GOV-10
+
+Sources: iso42001:A.8.3, nist-ai-rmf:GOVERN-1.3
+
+### POL-AI-TRN-018 · Draft
+
+No exception shall hide the fact that a person is interacting with an AI system where this policy requires that disclosure.
+
+Implements: PAI-TRN-01
+
+Sources: euaia:art-50-1, oecd-ai:1.3
+
+## Enforcement
+
+### POL-AI-TRN-019 · code-assist · Draft
+
+The Head of Risk shall pause use of Code Assist until a missing required notice is in place.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-TRN-019 · cv-parser · Draft
+
+The Head of Risk shall pause use of CV Parser until a missing required notice is in place.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-TRN-019 · help-bot · Draft
+
+The Head of Risk shall pause use of Help Bot until a missing required notice is in place.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-TRN-019 · hire-rank · Draft
+
+The Head of Risk shall pause use of Hire Rank until a missing required notice is in place.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+### POL-AI-TRN-019 · mood-monitor · Draft
+
+The Head of Risk shall pause use of Mood Monitor until a missing required notice is in place.
+
+Implements: PAI-GOV-09
+
+Sources: iso42001:cl-10.2, nist-ai-rmf:MANAGE-2.4
+
+## Review
+
+### POL-AI-TRN-020 · Draft
+
+The Head of Risk shall review this policy at least every twelve months.
+
+Implements: PAI-GOV-05
+
+Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
+
+## Document control
+
+### POL-AI-TRN-021 · Draft
+
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-AUD-01
+
+Sources: iso42001:A.8.2, iso42001:cl-7.5.3
+
+### POL-AI-TRN-022 · code-assist · Draft
+
+The system owner shall file each issued notice with the record for Code Assist.
+
+Implements: PAI-TRN-07
+
+Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-TRN-022 · cv-parser · Draft
+
+The system owner shall file each issued notice with the record for CV Parser.
+
+Implements: PAI-TRN-07
+
+Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-TRN-022 · help-bot · Draft
+
+The system owner shall file each issued notice with the record for Help Bot.
+
+Implements: PAI-TRN-07
+
+Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-TRN-022 · hire-rank · Draft
+
+The system owner shall file each issued notice with the record for Hire Rank.
+
+Implements: PAI-TRN-07
+
+Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-4.2
+
+### POL-AI-TRN-022 · mood-monitor · Draft
+
+The system owner shall file each issued notice with the record for Mood Monitor.
+
+Implements: PAI-TRN-07
+
+Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-4.2
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-PRV-DP.md
+# Data Protection Policy
+
+**Policy ID:** POL-PRV-DP
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| DPO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-PRV-DP-001 · Draft
+
+This policy sets the rules for how Testbed Industries Ltd processes personal data, including personal data used by an AI system.
+
+Implements: PAI-PRV-07
+
+Sources: gdpr:art-24-1, gdpr:art-5-2, iso27001:A.5.34
+
+## Records and purpose
+
+### POL-PRV-DP-002 · Draft
+
+Testbed Industries Ltd shall include each AI system that processes personal data in the record of processing, with the purpose, the data, and the recipients.
+
+Implements: PAI-PRV-01
+
+Sources: gdpr:art-30-1
+
+### POL-PRV-DP-003 · Draft
+
+Testbed Industries Ltd shall record the purpose before personal data is used to train a model.
+
+Implements: PAI-PRV-08
+
+Sources: gdpr:art-5-1-a, gdpr:art-5-1-b
+
+### POL-PRV-DP-004 · Draft
+
+Testbed Industries Ltd shall limit the personal data an AI system uses to what the recorded purpose needs.
+
+Implements: PAI-DAT-07
+
+Sources: gdpr:art-5-1-c
+
+### POL-PRV-DP-005 · Draft
+
+Where Testbed Industries Ltd provides a high-risk AI system, it shall govern that system's data so the data fits the intended purpose.
+
+Implements: PAI-DAT-02
+
+Sources: euaia:art-10
+
+## Assessment and design
+
+### POL-PRV-DP-008 · Draft
+
+Testbed Industries Ltd shall complete a data protection impact assessment before AI processing that is likely to result in a high risk to people.
+
+Implements: PAI-PRV-02
+
+Sources: gdpr:art-35-1, gdpr:art-35-3
+
+### POL-PRV-DP-009 · Draft
+
+Where that assessment leaves a high residual risk, Testbed Industries Ltd shall consult the supervisory authority before processing starts.
+
+Implements: PAI-PRV-02
+
+Sources: gdpr:art-36-1
+
+### POL-PRV-DP-010 · Draft
+
+Testbed Industries Ltd shall set the purpose, the fields, and the retention of personal data before it builds a new AI system that will use that data.
+
+Implements: PAI-PRV-07
+
+Sources: gdpr:art-25-1, gdpr:art-25-2
+
+## People
+
+### POL-PRV-DP-011 · Draft
+
+Testbed Industries Ltd shall tell people, in the privacy notice, when an AI system makes or supports a decision about them.
+
+Implements: PAI-PRV-04
+
+Sources: gdpr:art-13-1, gdpr:art-13-2
+
+### POL-PRV-DP-012 · Draft
+
+Testbed Industries Ltd shall not make a solely automated decision that has a legal or similarly significant effect unless a recorded basis allows it.
+
+Implements: PAI-PRV-05
+
+Sources: gdpr:art-22-1, gdpr:art-22-2
+
+### POL-PRV-DP-013 · Draft
+
+Testbed Industries Ltd shall give a person a way to obtain human intervention in such a solely automated decision.
+
+Implements: PAI-PRV-05
+
+Sources: gdpr:art-22-3
+
+### POL-PRV-DP-014 · Draft
+
+Testbed Industries Ltd shall answer an access request, including personal data in prompts, outputs, or training extracts that Testbed Industries Ltd controls.
+
+Implements: PAI-PRV-03
+
+Sources: gdpr:art-15-1, gdpr:art-15-3
+
+### POL-PRV-DP-015 · Draft
+
+Testbed Industries Ltd shall correct personal data it controls when that data is inaccurate, including data in an AI store.
+
+Implements: PAI-PRV-03
+
+Sources: gdpr:art-5-1-d, soc2:P5.2
+
+## Processors and retention
+
+### POL-PRV-DP-016 · Draft
+
+Testbed Industries Ltd shall bind a processor that trains or hosts a model on personal data to a contract that sets the purpose and the instructions.
+
+Implements: PAI-PRV-06
+
+Sources: gdpr:art-28-1, gdpr:art-28-3
+
+### POL-PRV-DP-017 · Draft
+
+Testbed Industries Ltd shall assess and record a transfer of personal data to an AI vendor before the first transfer.
+
+Implements: PAI-PRV-09
+
+Sources: gdpr:art-24-1, gdpr:art-28-1
+
+### POL-PRV-DP-018 · Draft
+
+Testbed Industries Ltd shall delete personal data it controls, including prompts, outputs, and training extracts, when the retention period ends or a recorded ground requires deletion.
+
+Implements: PAI-PRV-03, PAI-PRV-10
+
+Sources: gdpr:art-5-1-e, soc2:P4.2, soc2:P4.3
+
+## California automated decision-making
+
+### POL-PRV-DP-019 · Draft
+
+Where the California consumer privacy rules apply, Testbed Industries Ltd shall give a person a pre-use notice before automated decision-making technology makes a significant decision about them.
+
+Implements: PAI-PRV-04
+
+Sources: ccpa:ccr-7010-c, ccpa:ccr-7220
+
+### POL-PRV-DP-020 · Draft
+
+Where those rules require an opt-out, Testbed Industries Ltd shall offer a way to opt out of that automated decision-making.
+
+Implements: PAI-PRV-05
+
+Sources: ccpa:ccr-7010-d
+
+### POL-PRV-DP-021 · Draft
+
+Where those rules require a risk assessment, Testbed Industries Ltd shall finish it before the listed processing starts.
+
+Implements: PAI-PRV-02
+
+Sources: ccpa:ccr-7150, ccpa:ccr-7155
+
+## Roles
+
+### POL-PRV-DP-022 · Draft
+
+The DPO shall own this policy and answer questions about it.
+
+Implements: PAI-PRV-02
+
+Sources: gdpr:art-24-1, iso27001:cl-5.3
+
+### POL-PRV-DP-023 · Draft
+
+The CEO shall remain accountable for personal-data processing at Testbed Industries Ltd.
+
+Implements: PAI-PRV-07
+
+Sources: gdpr:art-24-1, gdpr:art-5-2
+
+### POL-PRV-DP-024 · Draft
+
+The DPO shall consult the CISO before a change to how an AI system stores personal data.
+
+Implements: PAI-PRV-07
+
+Sources: gdpr:art-25-1, gdpr:art-32-1
+
+## Exceptions
+
+### POL-PRV-DP-025 · Draft
+
+The CEO shall approve any waiver of this policy in writing before the waived processing starts.
+
+Implements: PAI-PRV-07
+
+Sources: gdpr:art-24-1, nist-csf-2:ID.RA-07
+
+### POL-PRV-DP-026 · Draft
+
+No waiver shall authorise processing that this policy requires a recorded legal condition for.
+
+Implements: PAI-DAT-08, PAI-PRV-05
+
+Sources: gdpr:art-22-1, gdpr:art-9-1
+
+## Enforcement
+
+### POL-PRV-DP-027 · Draft
+
+The CEO shall require any breach of this policy to be corrected.
+
+Implements: PAI-PRV-07
+
+Sources: gdpr:art-24-1, iso27001:cl-10.2
+
+## Review
+
+### POL-PRV-DP-028 · Draft
+
+The DPO shall review this policy at least every twelve months, or sooner after a personal data breach.
+
+Implements: PAI-PRV-02
+
+Sources: gdpr:art-24-1, gdpr:art-32-1
+
+## Document control
+
+### POL-PRV-DP-029 · Draft
+
+The DPO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-PRV-07
+
+Sources: gdpr:art-24-1, iso27001:cl-7.5.2
+
+### POL-PRV-DP-030 · Draft
+
+Readers shall treat the copy held by the DPO as the current version of this policy.
+
+Implements: PAI-PRV-07
+
+Sources: gdpr:art-5-2, iso27001:cl-7.5.3
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-RES-BCM.md
+# Business Continuity and ICT Resilience Policy
+
+**Policy ID:** POL-RES-BCM
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| CISO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-RES-BCM-001 · Draft
+
+This policy sets how Testbed Industries Ltd keeps critical services running, and how it recovers them after a disruption.
+
+Implements: PAI-RES-01
+
+Sources: iso27001:A.5.29, nis2:art-21-2-c, nist-csf-2:RC.RP-01, soc2:CC9.1
+
+### POL-RES-BCM-002 · Draft
+
+The continuity plan shall name the services Testbed Industries Ltd must keep running and the person who leads the response if they fail.
+
+Implements: PAI-RES-01
+
+Sources: iso27001:A.5.29, nist-csf-2:RC.RP-02
+
+## Recovery
+
+### POL-RES-BCM-003 · Draft
+
+Testbed Industries Ltd shall test recovery of critical services at least every twelve months.
+
+Implements: PAI-RES-06
+
+Sources: iso27001:A.5.29, nis2:art-21-2-c, soc2:A1.3
+
+### POL-RES-BCM-004 · Draft
+
+Testbed Industries Ltd shall give each failed step in a recovery test an owner.
+
+Implements: PAI-RES-06
+
+Sources: iso27001:cl-10.2, soc2:A1.3
+
+### POL-RES-BCM-005 · Draft
+
+Testbed Industries Ltd shall restore personal data within the recovery time the continuity plan states after a technical incident.
+
+Implements: PAI-RES-06
+
+Sources: gdpr:art-32-1, iso27001:A.5.30
+
+## AI services
+
+### POL-RES-BCM-006 · Draft
+
+Testbed Industries Ltd shall set an accepted recovery time and recovery point for each AI service the business depends on.
+
+Implements: PAI-RES-02
+
+Sources: iso27001:A.5.30, nist-csf-2:RC.RP-02
+
+### POL-RES-BCM-007 · Draft
+
+Testbed Industries Ltd shall keep a written way to continue the work when an AI system the business depends on is unavailable.
+
+Implements: PAI-RES-03
+
+Sources: iso27001:A.5.29, nist-csf-2:RC.RP-01
+
+### POL-RES-BCM-008 · Draft
+
+Testbed Industries Ltd shall keep a copy of AI logs so that a failure of the primary system does not erase the record.
+
+Implements: PAI-RES-04
+
+Sources: iso27001:A.8.13, nist-csf-2:RC.RP-03
+
+### POL-RES-BCM-009 · Draft
+
+Where a business service depends on one AI vendor, the continuity plan shall say how the service continues if that vendor fails.
+
+Implements: PAI-RES-05
+
+Sources: iso27001:A.5.21, nist-csf-2:GV.SC-04
+
+### POL-RES-BCM-010 · Draft
+
+Testbed Industries Ltd shall test that a known model version and its configuration can be restored.
+
+Implements: PAI-RES-07
+
+Sources: iso27001:A.8.13, nist-csf-2:RC.RP-05
+
+### POL-RES-BCM-011 · Draft
+
+Testbed Industries Ltd shall check that a model backup is intact before it is restored.
+
+Implements: PAI-SEC-07
+
+Sources: iso27001:A.8.13, nist-csf-2:RC.RP-03
+
+### POL-RES-BCM-012 · Draft
+
+Testbed Industries Ltd shall state, in a capacity plan, the peak each depended-on AI service is built for.
+
+Implements: PAI-RES-08
+
+Sources: nist-csf-2:PR.IR-04, soc2:A1.1
+
+### POL-RES-BCM-013 · Draft
+
+Testbed Industries Ltd shall treat use above that peak as an incident signal.
+
+Implements: PAI-RES-08
+
+Sources: nis2:art-21-2-c, soc2:A1.1
+
+## Roles
+
+### POL-RES-BCM-017 · Draft
+
+The CISO shall own this policy and the continuity plan.
+
+Implements: PAI-RES-01
+
+Sources: iso27001:A.5.29, iso27001:cl-5.3
+
+### POL-RES-BCM-018 · Draft
+
+The CEO shall remain accountable for continuity at Testbed Industries Ltd.
+
+Implements: PAI-RES-01
+
+Sources: iso27001:cl-5.2, nis2:art-20-1
+
+## Exceptions
+
+### POL-RES-BCM-019 · Draft
+
+The CEO shall approve any waiver of this policy in writing before a critical service is left without a recovery path.
+
+Implements: PAI-RES-01
+
+Sources: iso27001:A.5.29, nist-csf-2:ID.RA-07
+
+### POL-RES-BCM-020 · Draft
+
+A waiver shall name an owner, a reason, an expiry date, and a compensating step.
+
+Implements: PAI-RES-01
+
+Sources: nist-csf-2:ID.RA-07, soc2:CC9.1
+
+## Enforcement
+
+### POL-RES-BCM-021 · Draft
+
+The CEO shall require any breach of this policy to be corrected.
+
+Implements: PAI-RES-06
+
+Sources: iso27001:cl-10.2, soc2:A1.3
+
+## Review
+
+### POL-RES-BCM-022 · Draft
+
+The CISO shall review this policy at least every twelve months, or sooner after a failed recovery test.
+
+Implements: PAI-RES-06
+
+Sources: iso27001:cl-9.3.1, nist-csf-2:GV.PO-02
+
+## Document control
+
+### POL-RES-BCM-023 · Draft
+
+The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-RES-01
+
+Sources: iso27001:A.5.29, iso27001:cl-7.5.2
+
+### POL-RES-BCM-024 · Draft
+
+Readers shall treat the copy held by the CISO as the current version of this policy.
+
+Implements: PAI-RES-01
+
+Sources: iso27001:cl-7.5.3, nist-csf-2:RC.RP-01
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-SEC-AC.md
+# Access Control Policy
+
+**Policy ID:** POL-SEC-AC
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| CISO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-SEC-AC-001 · Draft
+
+This policy sets who may access information and systems at Testbed Industries Ltd, and how that access is removed.
+
+Implements: PAI-ACC-01
+
+Sources: iso27001:A.5.15, nis2:art-21-2-i, nist-csf-2:PR.AA-05
+
+### POL-SEC-AC-002 · Draft
+
+Staff and contractors shall use only the access Testbed Industries Ltd has granted to them.
+
+Implements: PAI-ACC-01
+
+Sources: iso27001:A.5.15, soc2:CC6.1
+
+## Grants and removal
+
+### POL-SEC-AC-003 · Draft
+
+Testbed Industries Ltd shall grant access against a role the person holds, not as a standing personal exception.
+
+Implements: PAI-ACC-01
+
+Sources: iso27001:A.5.15, nist-csf-2:PR.AA-05, soc2:CC6.3
+
+### POL-SEC-AC-004 · Draft
+
+Testbed Industries Ltd shall limit each grant to what that role needs.
+
+Implements: PAI-ACC-01
+
+Sources: iso27001:A.5.18, nist-csf-2:PR.AA-05, soc2:CC6.3
+
+### POL-SEC-AC-005 · Draft
+
+Testbed Industries Ltd shall give each person a unique identity for systems that hold information.
+
+Implements: PAI-ACC-01
+
+Sources: iso27001:A.5.16, nist-csf-2:PR.AA-01, soc2:CC6.2
+
+### POL-SEC-AC-006 · Draft
+
+Testbed Industries Ltd shall remove access when a person leaves or changes role, within the time the access procedure states.
+
+Implements: PAI-ACC-02
+
+Sources: iso27001:A.5.11, iso27001:A.5.18, soc2:CC6.2
+
+### POL-SEC-AC-007 · Draft
+
+Testbed Industries Ltd shall record each access review with the date, the reviewer, and the accounts that were changed or kept.
+
+Implements: PAI-ACC-06
+
+Sources: iso27001:A.5.18, nist-csf-2:PR.AA-05, soc2:CC6.3
+
+## Access to AI systems
+
+### POL-SEC-AC-008 · Draft
+
+Testbed Industries Ltd shall review privileged access to production models and training data at least twice a year.
+
+Implements: PAI-ACC-03
+
+Sources: iso27001:A.5.18, nist-csf-2:PR.AA-05
+
+### POL-SEC-AC-009 · Draft
+
+Testbed Industries Ltd shall remove privileged access that the review finds is no longer needed.
+
+Implements: PAI-ACC-03
+
+Sources: iso27001:A.5.18, nist-csf-2:PR.AA-05
+
+### POL-SEC-AC-010 · Draft
+
+Testbed Industries Ltd shall require authentication before a person uses a production AI service, unless a written exception names the reason and the end date.
+
+Implements: PAI-ACC-04
+
+Sources: iso27001:A.8.5, nist-csf-2:PR.AA-03
+
+### POL-SEC-AC-011 · Draft
+
+Testbed Industries Ltd shall require more than a password alone for privileged access to a production AI service.
+
+Implements: PAI-ACC-04
+
+Sources: iso27001:A.8.5, nis2:art-21-2-j, nist-csf-2:PR.AA-03
+
+### POL-SEC-AC-012 · Draft
+
+A person who administers an AI system shall use a separate administrative account, not an everyday account.
+
+Implements: PAI-ACC-05
+
+Sources: iso27001:A.5.15, nist-csf-2:PR.AA-05
+
+### POL-SEC-AC-013 · Draft
+
+Staff shall not share an account on an AI tool that can show or change personal data or a production model.
+
+Implements: PAI-ACC-07
+
+Sources: iso27001:A.5.16, nis2:art-21-2-i, nist-csf-2:PR.AA-01
+
+### POL-SEC-AC-014 · Draft
+
+Testbed Industries Ltd shall approve emergency access to an AI system only for a stated end time before that access is used.
+
+Implements: PAI-ACC-08
+
+Sources: iso27001:A.5.18, nist-csf-2:PR.AA-05
+
+### POL-SEC-AC-015 · Draft
+
+Testbed Industries Ltd shall remove emergency access to an AI system when the approved end time passes.
+
+Implements: PAI-ACC-08
+
+Sources: iso27001:A.5.18, nist-csf-2:PR.AA-05
+
+## Roles
+
+### POL-SEC-AC-016 · Draft
+
+The CISO shall own this policy and answer questions about access.
+
+Implements: PAI-ACC-01
+
+Sources: iso27001:A.5.15, iso27001:cl-5.3
+
+### POL-SEC-AC-017 · Draft
+
+The CEO shall remain accountable for access control at Testbed Industries Ltd.
+
+Implements: PAI-ACC-01
+
+Sources: iso27001:cl-5.2, nis2:art-20-1
+
+## Exceptions
+
+### POL-SEC-AC-018 · Draft
+
+The CEO shall approve any waiver of this policy in writing before the waived access is used.
+
+Implements: PAI-ACC-04
+
+Sources: iso27001:A.5.18, nist-csf-2:ID.RA-07
+
+### POL-SEC-AC-019 · Draft
+
+A waiver shall name an owner, a reason, an expiry date, and a compensating step.
+
+Implements: PAI-ACC-06
+
+Sources: iso27001:A.5.18, nist-csf-2:ID.RA-07
+
+## Enforcement
+
+### POL-SEC-AC-020 · Draft
+
+The CEO shall require any breach of this policy to be corrected.
+
+Implements: PAI-ACC-02
+
+Sources: iso27001:cl-10.2, soc2:CC6.3
+
+## Review
+
+### POL-SEC-AC-021 · Draft
+
+The CISO shall review this policy at least every twelve months.
+
+Implements: PAI-ACC-06
+
+Sources: iso27001:A.5.18, nist-csf-2:GV.PO-02
+
+## Document control
+
+### POL-SEC-AC-022 · Draft
+
+The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-ACC-01
+
+Sources: iso27001:A.5.15, iso27001:cl-7.5.2
+
+### POL-SEC-AC-023 · Draft
+
+Readers shall treat the copy held by the CISO as the current version of this policy.
+
+Implements: PAI-ACC-01
+
+Sources: iso27001:cl-7.5.3, nist-csf-2:PR.AA-05
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-SEC-IR.md
+# Incident Response Policy
+
+**Policy ID:** POL-SEC-IR
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| CISO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-SEC-IR-001 · Draft
+
+This policy sets how Testbed Industries Ltd prepares for, reports, and handles security incidents.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.24, nis2:art-21-2-b, nist-csf-2:RS.MA-01, soc2:CC7.4
+
+### POL-SEC-IR-002 · Draft
+
+Staff and contractors shall report a suspected security incident through the named channel without delay.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.24, nist-csf-2:RS.MA-02
+
+## Handling
+
+### POL-SEC-IR-003 · Draft
+
+The CISO shall triage each reported security incident, assign a severity, and name an owner.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.25, nist-csf-2:RS.MA-03, soc2:CC7.3
+
+### POL-SEC-IR-004 · Draft
+
+Testbed Industries Ltd shall contain a confirmed security incident so that it does not spread.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.26, nist-csf-2:RS.MI-01, soc2:CC7.4
+
+### POL-SEC-IR-005 · Draft
+
+Testbed Industries Ltd shall protect incident logs from alteration.
+
+Implements: PAI-AUD-06
+
+Sources: iso27001:A.5.28, nist-csf-2:RS.AN-07
+
+### POL-SEC-IR-006 · Draft
+
+Testbed Industries Ltd shall keep incident records for the period the incident procedure states.
+
+Implements: PAI-AUD-02
+
+Sources: iso27001:A.5.28, nist-csf-2:RS.AN-06
+
+### POL-SEC-IR-007 · Draft
+
+After a security incident is closed, Testbed Industries Ltd shall record the cause and the change that should stop a repeat.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.27, nist-csf-2:RS.AN-03, soc2:CC7.5
+
+## AI incidents
+
+### POL-SEC-IR-008 · Draft
+
+Testbed Industries Ltd shall define an AI incident and a serious AI incident in words staff can apply.
+
+Implements: PAI-INC-01
+
+Sources: euaia:art-73, nis2:art-23-3
+
+### POL-SEC-IR-009 · Draft
+
+Testbed Industries Ltd shall give staff and contractors a monitored channel for reporting an AI incident.
+
+Implements: PAI-INC-02
+
+Sources: euaia:art-73, nist-csf-2:RS.MA-02
+
+### POL-SEC-IR-010 · Draft
+
+The CISO shall triage each AI incident, set a severity, and name an owner.
+
+Implements: PAI-INC-03
+
+Sources: euaia:art-73, nist-csf-2:RS.MA-03
+
+### POL-SEC-IR-011 · Draft
+
+Testbed Industries Ltd shall preserve the model version, the relevant logs, and the relevant inputs after an AI incident.
+
+Implements: PAI-INC-04
+
+Sources: euaia:art-73, iso27001:A.5.28
+
+### POL-SEC-IR-012 · Draft
+
+Where Testbed Industries Ltd provides a high-risk AI system, it shall report a serious incident to the market surveillance authority within the time the law states.
+
+Implements: PAI-INC-05
+
+Sources: euaia:art-73
+
+### POL-SEC-IR-013 · Draft
+
+Testbed Industries Ltd shall correct, suspend, or withdraw an AI system that is causing harm, and record which action it took.
+
+Implements: PAI-INC-06
+
+Sources: euaia:art-73, nist-csf-2:RS.MI-02
+
+### POL-SEC-IR-014 · Draft
+
+After an AI incident is closed, Testbed Industries Ltd shall record the model version that was in use and the change that should stop a repeat.
+
+Implements: PAI-INC-07
+
+Sources: iso27001:A.5.27, nist-csf-2:RS.AN-03
+
+### POL-SEC-IR-015 · Draft
+
+When an AI incident creates a risk for identifiable people, Testbed Industries Ltd shall tell those people where the privacy rules require notice.
+
+Implements: PAI-INC-08
+
+Sources: gdpr:art-33-1, gdpr:art-34-1
+
+## Notices to authorities
+
+### POL-SEC-IR-016 · Draft
+
+Where Testbed Industries Ltd is established in the Union and a significant-incident duty applies, it shall send the early warning, the incident notification, and the final report the procedure names.
+
+Implements: PAI-SEC-01
+
+Sources: nis2:art-23-1, nis2:art-23-4
+
+## Roles
+
+### POL-SEC-IR-018 · Draft
+
+The CISO shall own this policy and answer questions about it.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.24, iso27001:cl-5.3
+
+### POL-SEC-IR-019 · Draft
+
+The CEO shall remain accountable for incident response at Testbed Industries Ltd.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-5.2, nis2:art-20-1
+
+### POL-SEC-IR-020 · Draft
+
+The CISO shall tell the DPO when an incident may involve personal data.
+
+Implements: PAI-SEC-01
+
+Sources: gdpr:art-33-1, iso27001:A.5.24
+
+## Exceptions
+
+### POL-SEC-IR-021 · Draft
+
+The CEO shall approve any waiver of this policy in writing before the waived step is skipped.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.24, nist-csf-2:ID.RA-07
+
+### POL-SEC-IR-022 · Draft
+
+No waiver shall delay a notice that the law requires Testbed Industries Ltd to send.
+
+Implements: PAI-SEC-01
+
+Sources: euaia:art-73, nis2:art-23-1
+
+## Enforcement
+
+### POL-SEC-IR-023 · Draft
+
+The CEO shall require any breach of this policy to be corrected.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-10.2, soc2:CC7.4
+
+## Review
+
+### POL-SEC-IR-024 · Draft
+
+The CISO shall review this policy at least every twelve months, or sooner after a material incident.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.27, nist-csf-2:GV.PO-02
+
+## Document control
+
+### POL-SEC-IR-025 · Draft
+
+The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.24, iso27001:cl-7.5.2
+
+### POL-SEC-IR-026 · Draft
+
+Readers shall treat the copy held by the CISO as the current version of this policy.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-7.5.3, nist-csf-2:RS.MA-01
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-SEC-ISP.md
+# Information Security Policy
+
+**Policy ID:** POL-SEC-ISP
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| CISO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-SEC-ISP-001 · Draft
+
+This policy sets the rules for how Testbed Industries Ltd protects the confidentiality, integrity, and availability of its information and systems.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.1, nis2:art-21-2-a, nist-csf-2:GV.PO-01
+
+### POL-SEC-ISP-002 · Draft
+
+Staff and contractors of Testbed Industries Ltd shall follow this policy when they handle information or use a system.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.1, iso27001:cl-7.3, soc2:CC6.1
+
+### POL-SEC-ISP-003 · Draft
+
+The CEO shall approve this policy before Testbed Industries Ltd relies on it.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-5.2, nis2:art-20-1, nist-csf-2:GV.PO-01
+
+## Baseline protection
+
+### POL-SEC-ISP-004 · Draft
+
+Testbed Industries Ltd shall fix or mitigate a known technical weakness within the time the security procedure sets for its severity.
+
+Implements: PAI-SEC-05
+
+Sources: iso27001:A.8.8, nist-csf-2:ID.RA-01, soc2:CC7.1
+
+### POL-SEC-ISP-005 · Draft
+
+Testbed Industries Ltd shall apply security measures appropriate to the risk to people when it processes personal data.
+
+Implements: PAI-SEC-01
+
+Sources: gdpr:art-32-1, gdpr:art-5-1-f, iso27001:A.5.34
+
+### POL-SEC-ISP-006 · Draft
+
+Testbed Industries Ltd shall check, on a planned cycle, that the measures in this policy are working.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-9.1, nis2:art-21-2-f, soc2:CC7.1
+
+## AI systems
+
+### POL-SEC-ISP-007 · Draft
+
+Testbed Industries Ltd shall stop an unauthorised person from changing a production model or a dataset that model depends on.
+
+Implements: PAI-SEC-02
+
+Sources: iso27001:A.8.9, nist-csf-2:PR.PS-01
+
+### POL-SEC-ISP-008 · Draft
+
+Testbed Industries Ltd shall log who accesses a production model or its training data.
+
+Implements: PAI-SEC-03
+
+Sources: iso27001:A.8.15, nist-csf-2:PR.PS-04
+
+### POL-SEC-ISP-009 · Draft
+
+Testbed Industries Ltd shall keep those access logs for the period the security procedure states.
+
+Implements: PAI-SEC-03
+
+Sources: iso27001:A.8.15, nist-csf-2:PR.PS-04
+
+### POL-SEC-ISP-010 · Draft
+
+Where Testbed Industries Ltd provides a high-risk AI system, it shall keep logs that make that system's operation traceable.
+
+Implements: PAI-SEC-03
+
+Sources: euaia:art-12
+
+### POL-SEC-ISP-011 · Draft
+
+Testbed Industries Ltd shall test an AI system for security weaknesses before that system enters production.
+
+Implements: PAI-SEC-04
+
+Sources: iso27001:A.8.29, nis2:art-21-2-e, soc2:CC7.1
+
+### POL-SEC-ISP-012 · Draft
+
+Testbed Industries Ltd shall keep production models and production data separate from development and test environments.
+
+Implements: PAI-SEC-06
+
+Sources: iso27001:A.8.31
+
+### POL-SEC-ISP-013 · Draft
+
+Testbed Industries Ltd shall back up the artefact and the configuration of each production model.
+
+Implements: PAI-SEC-07
+
+Sources: iso27001:A.8.13, nist-csf-2:RC.RP-03
+
+### POL-SEC-ISP-014 · Draft
+
+Testbed Industries Ltd shall detect an unauthorised change to a production model file.
+
+Implements: PAI-SEC-08
+
+Sources: iso27001:A.8.16, nist-csf-2:DE.CM-09
+
+### POL-SEC-ISP-015 · Draft
+
+Testbed Industries Ltd shall store keys and other secrets used by an AI system in the approved secret store.
+
+Implements: PAI-SEC-09
+
+Sources: iso27001:A.5.17, nis2:art-21-2-h, nist-csf-2:PR.AA-01
+
+### POL-SEC-ISP-016 · Draft
+
+Testbed Industries Ltd shall complete a security review before a material change to a model or its hosting stays in production.
+
+Implements: PAI-SEC-10
+
+Sources: iso27001:A.8.32, nis2:art-21-2-e
+
+### POL-SEC-ISP-017 · Draft
+
+Where Testbed Industries Ltd provides a high-risk AI system, it shall keep that system protected against cyber attack through its life.
+
+Implements: PAI-SEC-04
+
+Sources: euaia:art-15
+
+## Roles
+
+### POL-SEC-ISP-018 · Draft
+
+The CISO shall own this policy and answer questions about it.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-5.3, nist-csf-2:GV.PO-01
+
+### POL-SEC-ISP-019 · Draft
+
+The CEO shall remain accountable for information security at Testbed Industries Ltd.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-5.2, nis2:art-20-1
+
+### POL-SEC-ISP-020 · Draft
+
+The CISO shall consult the DPO before a security change that affects personal data.
+
+Implements: PAI-SEC-01
+
+Sources: gdpr:art-24-1, gdpr:art-32-1
+
+## Exceptions
+
+### POL-SEC-ISP-021 · Draft
+
+The CEO shall approve any waiver of this policy in writing before the waived activity starts.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.1, nist-csf-2:ID.RA-07
+
+### POL-SEC-ISP-022 · Draft
+
+A waiver shall name an owner, a reason, an expiry date, and a compensating step.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.1, nist-csf-2:ID.RA-07
+
+### POL-SEC-ISP-023 · Draft
+
+Where a waiver concerns an AI system, the Head of Risk shall record it in the AI exception register.
+
+Implements: PAI-GOV-10
+
+Sources: nist-csf-2:ID.RA-07
+
+## Enforcement
+
+### POL-SEC-ISP-024 · Draft
+
+The CEO shall require any breach of this policy to be corrected.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-10.2, soc2:CC7.3
+
+## Review
+
+### POL-SEC-ISP-025 · Draft
+
+The CISO shall review this policy at least every twelve months, or sooner after a material security incident.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-9.3.1, nist-csf-2:GV.PO-02
+
+## Document control
+
+### POL-SEC-ISP-026 · Draft
+
+The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-7.5.2, nist-csf-2:GV.PO-01
+
+### POL-SEC-ISP-027 · Draft
+
+Readers shall treat the copy held by the CISO as the current version of this policy.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.1, iso27001:cl-7.5.3
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+===== POL-SEC-TPRM.md
+# Third-Party Risk Policy
+
+**Policy ID:** POL-SEC-TPRM
+
+**Company:** Testbed Industries Ltd
+
+| Owner | Version | Effective date | Review cycle | Status | Content pack |
+| --- | --- | --- | --- | --- | --- |
+| CISO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+
+## Purpose and scope
+
+### POL-SEC-TPRM-001 · Draft
+
+This policy sets how Testbed Industries Ltd assesses and contracts suppliers that handle its information or systems.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.19, nis2:art-21-2-d, nist-csf-2:GV.SC-01, soc2:CC9.2
+
+### POL-SEC-TPRM-002 · Draft
+
+Staff who buy or run a supplier service for Testbed Industries Ltd shall follow this policy.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.19, soc2:CC9.2
+
+## Suppliers
+
+### POL-SEC-TPRM-003 · Draft
+
+Testbed Industries Ltd shall assess a supplier's security before that supplier is given access to information or systems.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.19, nist-csf-2:GV.SC-06, soc2:CC9.2
+
+### POL-SEC-TPRM-004 · Draft
+
+Testbed Industries Ltd shall put security duties in the supplier contract before the service starts.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.20, nist-csf-2:GV.SC-05
+
+### POL-SEC-TPRM-005 · Draft
+
+Testbed Industries Ltd shall rank suppliers by how critical their service is, and review that ranking at least every twelve months.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.22, nist-csf-2:GV.SC-04
+
+### POL-SEC-TPRM-006 · Draft
+
+Testbed Industries Ltd shall reassess a supplier when the service changes in a material way.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.22, nist-csf-2:GV.SC-07
+
+### POL-SEC-TPRM-007 · Draft
+
+Testbed Industries Ltd shall record which security duties stay with Testbed Industries Ltd when a service runs in the cloud.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.23, nist-csf-2:GV.SC-02
+
+## AI vendors
+
+### POL-SEC-TPRM-008 · Draft
+
+Testbed Industries Ltd shall assess an AI vendor's documentation, incident process, and system limits before purchase.
+
+Implements: PAI-TPM-01
+
+Sources: euaia:art-26, nist-csf-2:GV.SC-06
+
+### POL-SEC-TPRM-009 · Draft
+
+Testbed Industries Ltd shall use a vendor AI system only within the provider's instructions.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-13, euaia:art-26
+
+### POL-SEC-TPRM-010 · Draft
+
+Testbed Industries Ltd shall record a departure from those instructions as a change of purpose before the new use starts.
+
+Implements: PAI-TPM-02
+
+Sources: euaia:art-26
+
+### POL-SEC-TPRM-011 · Draft
+
+The contract for an AI system shall require the vendor to give incident notice, relevant logs, and the documentation Testbed Industries Ltd needs to meet its duties.
+
+Implements: PAI-TPM-03
+
+Sources: euaia:art-26, iso27001:A.5.20, nist-csf-2:GV.SC-05
+
+### POL-SEC-TPRM-012 · Draft
+
+Testbed Industries Ltd shall reassess an AI vendor when the model or the use changes in a material way.
+
+Implements: PAI-TPM-04
+
+Sources: euaia:art-26, nist-csf-2:GV.SC-07
+
+### POL-SEC-TPRM-013 · Draft
+
+Testbed Industries Ltd shall list each open-source model it uses, with the project, the version, and the licence.
+
+Implements: PAI-TPM-05
+
+Sources: nist-ai-rmf:GOVERN-1.1, nist-csf-2:ID.AM-02
+
+### POL-SEC-TPRM-014 · Draft
+
+Testbed Industries Ltd shall check that the licence allows the intended use before an open-source model is placed in a product.
+
+Implements: PAI-TPM-06
+
+Sources: nist-ai-rmf:GOVERN-1.1
+
+### POL-SEC-TPRM-015 · Draft
+
+Testbed Industries Ltd shall review, at least every twelve months, which business services depend on a single AI vendor.
+
+Implements: PAI-TPM-07
+
+Sources: iso27001:A.5.21, nist-csf-2:GV.SC-04
+
+### POL-SEC-TPRM-016 · Draft
+
+Testbed Industries Ltd shall keep a way to stop relying on an AI vendor that will not provide the documentation, logs, or incident notice this policy requires.
+
+Implements: PAI-TPM-08
+
+Sources: euaia:art-26, nist-csf-2:GV.SC-07
+
+## Roles
+
+### POL-SEC-TPRM-019 · Draft
+
+The CISO shall own this policy and answer questions about supplier security.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-5.3, nist-csf-2:GV.SC-02
+
+### POL-SEC-TPRM-020 · Draft
+
+The CEO shall remain accountable for supplier risk at Testbed Industries Ltd.
+
+Implements: PAI-SEC-01
+
+Sources: nis2:art-20-1, soc2:CC9.2
+
+## Exceptions
+
+### POL-SEC-TPRM-021 · Draft
+
+The CEO shall approve any waiver of this policy in writing before the supplier is given access.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.19, nist-csf-2:ID.RA-07
+
+### POL-SEC-TPRM-022 · Draft
+
+A waiver shall name an owner, a reason, an expiry date, and a compensating step.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.20, nist-csf-2:ID.RA-07
+
+## Enforcement
+
+### POL-SEC-TPRM-023 · Draft
+
+The CEO shall require any breach of this policy to be corrected.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-10.2, soc2:CC9.2
+
+## Review
+
+### POL-SEC-TPRM-024 · Draft
+
+The CISO shall review this policy at least every twelve months.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.22, nist-csf-2:GV.PO-02
+
+## Document control
+
+### POL-SEC-TPRM-025 · Draft
+
+The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:cl-7.5.2, nist-csf-2:GV.SC-01
+
+### POL-SEC-TPRM-026 · Draft
+
+Readers shall treat the copy held by the CISO as the current version of this policy.
+
+Implements: PAI-SEC-01
+
+Sources: iso27001:A.5.19, iso27001:cl-7.5.3
+
+A starting point for your own review. Not legal advice.
+
+Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01

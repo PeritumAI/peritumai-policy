@@ -1,0 +1,428 @@
+# Proprietary criteria. Identifier, original title, and original summary only. No criteria text.
+- id: soc2:CC1.1
+  ref: CC1.1
+  title: "Honest conduct expected of staff"
+  summary: "Leaders set and show standards for honest conduct that staff are expected to follow."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC1.1" }
+  status: draft
+- id: soc2:CC1.2
+  ref: CC1.2
+  title: "Board oversight of control"
+  summary: "The board oversees internal control independently of day-to-day management."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC1.2" }
+  status: draft
+- id: soc2:CC1.3
+  ref: CC1.3
+  title: "Reporting lines and authority"
+  summary: "Management, with board oversight, sets reporting lines and who may decide what."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC1.3" }
+  status: draft
+- id: soc2:CC1.4
+  ref: CC1.4
+  title: "Skilled people for the objectives"
+  summary: "The organisation hires, trains, and keeps people whose skills match its objectives."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC1.4" }
+  status: draft
+- id: soc2:CC1.5
+  ref: CC1.5
+  title: "Accountability for control duties"
+  summary: "People are held to account for the control duties assigned to them."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC1.5" }
+  status: draft
+- id: soc2:CC2.1
+  ref: CC2.1
+  title: "Reliable information for control"
+  summary: "The organisation produces and uses reliable information that internal control depends on."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC2.1" }
+  status: draft
+- id: soc2:CC2.2
+  ref: CC2.2
+  title: "Staff told their control duties"
+  summary: "Staff receive the objectives and control duties they need to do their work."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC2.2" }
+  status: draft
+- id: soc2:CC2.3
+  ref: CC2.3
+  title: "Outside parties informed"
+  summary: "Outside parties are told about matters that affect how internal control works."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC2.3" }
+  status: draft
+- id: soc2:CC3.1
+  ref: CC3.1
+  title: "Objectives clear enough to judge risk"
+  summary: "Objectives are stated clearly enough that related risks can be found and judged."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC3.1" }
+  status: draft
+- id: soc2:CC3.2
+  ref: CC3.2
+  title: "Risks found and analysed"
+  summary: "Across the organisation, threats to the stated aims are listed and then judged so a response can be chosen."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC3.2" }
+  status: draft
+- id: soc2:CC3.3
+  ref: CC3.3
+  title: "Fraud considered in risk judgment"
+  summary: "Fraud is considered when judging risks to the organisation's objectives."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC3.3" }
+  status: draft
+- id: soc2:CC3.4
+  ref: CC3.4
+  title: "Changes that affect control"
+  summary: "Changes that could materially affect internal control are identified and assessed."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC3.4" }
+  status: draft
+- id: soc2:CC4.1
+  ref: CC4.1
+  title: "Checks that controls work"
+  summary: "The organisation regularly tests, and sometimes separately reviews, whether its controls are in place and operating."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC4.1" }
+  status: draft
+- id: soc2:CC4.2
+  ref: CC4.2
+  title: "Weaknesses reported to the people who fix them"
+  summary: "Control weaknesses are reported promptly to the people who must fix them, including leadership."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC4.2" }
+  status: draft
+- id: soc2:CC5.1
+  ref: CC5.1
+  title: "Controls that keep risk acceptable"
+  summary: "Control activities are chosen and built so that risks stay within accepted limits."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC5.1" }
+  status: draft
+- id: soc2:CC5.2
+  ref: CC5.2
+  title: "Technology controls that support objectives"
+  summary: "General technology controls are chosen and built to support the organisation's objectives."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC5.2" }
+  status: draft
+- id: soc2:CC5.3
+  ref: CC5.3
+  title: "Policies turned into procedures"
+  summary: "Written rules say what control should achieve, and working instructions show staff how to do it."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC5.3" }
+  status: draft
+- id: soc2:CC6.1
+  ref: CC6.1
+  title: "Designs that limit who can reach information"
+  summary: "Software and infrastructure designs decide who can reach protected information and block security events."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC6.1" }
+  status: draft
+- id: soc2:CC6.2
+  ref: CC6.2
+  title: "Joiners registered and leavers removed"
+  summary: "New users are registered and authorised before credentials are issued, and access is removed when it ends."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC6.2" }
+  status: draft
+- id: soc2:CC6.3
+  ref: CC6.3
+  title: "Access follows role and least privilege"
+  summary: "Who may use data and software is decided by job need, with no one person holding every privilege."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC6.3" }
+  status: draft
+- id: soc2:CC6.4
+  ref: CC6.4
+  title: "Physical entry limited"
+  summary: "Only authorised people can physically enter facilities and reach protected assets."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC6.4" }
+  status: draft
+- id: soc2:CC6.5
+  ref: CC6.5
+  title: "Protections stay until data is unrecoverable"
+  summary: "Physical protections are lifted only after data and software on the asset can no longer be recovered."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC6.5" }
+  status: draft
+- id: soc2:CC6.6
+  ref: CC6.6
+  title: "Threats from outside the boundary"
+  summary: "Logical controls limit threats that originate outside the system boundary."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC6.6" }
+  status: draft
+- id: soc2:CC6.7
+  ref: CC6.7
+  title: "Movement of information is limited"
+  summary: "Information may be moved or sent only by authorised users and processes, and it stays protected while it moves."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC6.7" }
+  status: draft
+- id: soc2:CC6.8
+  ref: CC6.8
+  title: "Malicious software stopped or caught"
+  summary: "Controls stop or detect unauthorised or malicious software and trigger a response."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC6.8" }
+  status: draft
+- id: soc2:CC7.1
+  ref: CC7.1
+  title: "Watch for new weaknesses"
+  summary: "Monitoring looks for configuration changes and exposure to newly disclosed vulnerabilities."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC7.1" }
+  status: draft
+- id: soc2:CC7.2
+  ref: CC7.2
+  title: "Watch components for anomalies"
+  summary: "System components are watched for anomalies that may signal attacks, disasters, or errors."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC7.2" }
+  status: draft
+- id: soc2:CC7.3
+  ref: CC7.3
+  title: "Events judged as incidents"
+  summary: "Security events are judged to see whether they are incidents, and action follows when they are."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC7.3" }
+  status: draft
+- id: soc2:CC7.4
+  ref: CC7.4
+  title: "Incident programme executed"
+  summary: "When an incident is confirmed, a written response plan is followed through to repair and notice."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC7.4" }
+  status: draft
+- id: soc2:CC7.5
+  ref: CC7.5
+  title: "Recovery after incidents"
+  summary: "Recovery activities are identified, developed, and carried out after security incidents."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC7.5" }
+  status: draft
+- id: soc2:CC8.1
+  ref: CC8.1
+  title: "Changes authorised and tested"
+  summary: "No change to systems, data, or working methods goes live until it has been approved and tried out."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC8.1" }
+  status: draft
+- id: soc2:CC9.1
+  ref: CC9.1
+  title: "Mitigations for business disruption"
+  summary: "The organisation plans mitigations for risks that could disrupt the business."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC9.1" }
+  status: draft
+- id: soc2:CC9.2
+  ref: CC9.2
+  title: "Vendor and partner risks"
+  summary: "The organisation judges the risk that comes with each vendor or partner and acts on it."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, CC9.2" }
+  status: draft
+- id: soc2:A1.1
+  ref: A1.1
+  title: "Capacity watched against demand"
+  summary: "Current capacity and usage are watched so demand can be met and extra capacity added."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, A1.1" }
+  status: draft
+- id: soc2:A1.2
+  ref: A1.2
+  title: "Protections, backups, and recovery kept ready"
+  summary: "Environmental protections, backups, and recovery infrastructure are authorised, run, and maintained."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, A1.2" }
+  status: draft
+- id: soc2:A1.3
+  ref: A1.3
+  title: "Recovery procedures tested"
+  summary: "Recovery procedures are tested so systems can be restored when needed."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, A1.3" }
+  status: draft
+- id: soc2:C1.1
+  ref: C1.1
+  title: "Confidential information identified and kept"
+  summary: "Confidential information is identified and safeguarded for as long as it must stay confidential."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, C1.1" }
+  status: draft
+- id: soc2:C1.2
+  ref: C1.2
+  title: "Confidential information disposed of"
+  summary: "Confidential information is disposed of once keeping it is no longer required."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, C1.2" }
+  status: draft
+- id: soc2:PI1.1
+  ref: PI1.1
+  title: "Processing objectives and specifications"
+  summary: "Processing aims, data definitions, and product specifications are written down and shared."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, PI1.1" }
+  status: draft
+- id: soc2:PI1.2
+  ref: PI1.2
+  title: "Inputs checked before use"
+  summary: "Inputs are checked for completeness and accuracy before they are processed."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, PI1.2" }
+  status: draft
+- id: soc2:PI1.3
+  ref: PI1.3
+  title: "Processing kept on specification"
+  summary: "Processing is controlled so products, services, and reports meet the stated aims."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, PI1.3" }
+  status: draft
+- id: soc2:PI1.4
+  ref: PI1.4
+  title: "Outputs delivered as specified"
+  summary: "Finished results reach the recipient whole, correct, and within the promised time."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, PI1.4" }
+  status: draft
+- id: soc2:PI1.5
+  ref: PI1.5
+  title: "Stored items stay complete and on time"
+  summary: "Information waiting to be processed, in process, or finished is stored so nothing is lost or late."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, PI1.5" }
+  status: draft
+- id: soc2:P1.1
+  ref: P1.1
+  title: "Privacy notice and updates"
+  summary: "People are told about privacy practices, and told again when those practices change."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P1.1" }
+  status: draft
+- id: soc2:P2.1
+  ref: P2.1
+  title: "Choices about personal information"
+  summary: "People are told what choices they have about their personal information and what each choice means."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P2.1" }
+  status: draft
+- id: soc2:P3.1
+  ref: P3.1
+  title: "Collection matches privacy aims"
+  summary: "Personal information is collected only in ways that match the stated privacy aims."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P3.1" }
+  status: draft
+- id: soc2:P3.2
+  ref: P3.2
+  title: "Consent before collection"
+  summary: "Where explicit consent is required, it is requested and obtained before collection."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P3.2" }
+  status: draft
+- id: soc2:P4.1
+  ref: P4.1
+  title: "Use limited to stated purposes"
+  summary: "Personal information is applied only to the reasons the organisation has already named."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P4.1" }
+  status: draft
+- id: soc2:P4.2
+  ref: P4.2
+  title: "Retention limited"
+  summary: "Personal information is kept only for as long as the privacy aims allow."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P4.2" }
+  status: draft
+- id: soc2:P4.3
+  ref: P4.3
+  title: "Secure destruction"
+  summary: "Personal information is destroyed securely when it is no longer kept."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P4.3" }
+  status: draft
+- id: soc2:P5.1
+  ref: P5.1
+  title: "People can see their information"
+  summary: "Identified people can review their personal information and receive a copy, or a denial with reasons."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P5.1" }
+  status: draft
+- id: soc2:P5.2
+  ref: P5.2
+  title: "Corrections and onward notice"
+  summary: "Personal information is corrected from the person's request, and third parties are told when that is required."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P5.2" }
+  status: draft
+- id: soc2:P6.1
+  ref: P6.1
+  title: "Disclosure only with consent"
+  summary: "A third party receives someone's personal information only when that person has clearly agreed."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P6.1" }
+  status: draft
+- id: soc2:P6.2
+  ref: P6.2
+  title: "Record of authorised disclosures"
+  summary: "Authorised disclosures of personal information are recorded completely and on time."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P6.2" }
+  status: draft
+- id: soc2:P6.3
+  ref: P6.3
+  title: "Record of unauthorised disclosures"
+  summary: "Detected or reported unauthorised disclosures of personal information are recorded."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P6.3" }
+  status: draft
+- id: soc2:P6.4
+  ref: P6.4
+  title: "Vendor privacy commitments"
+  summary: "Vendors who hold personal information commit to privacy duties and are checked for compliance."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P6.4" }
+  status: draft
+- id: soc2:P6.5
+  ref: P6.5
+  title: "Vendors report suspected disclosures"
+  summary: "Vendors must report suspected unauthorised disclosures, and those reports follow incident procedures."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P6.5" }
+  status: draft
+- id: soc2:P6.6
+  ref: P6.6
+  title: "Breach notice to people and regulators"
+  summary: "Affected people and regulators are notified of breaches and incidents when notice is required."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P6.6" }
+  status: draft
+- id: soc2:P6.7
+  ref: P6.7
+  title: "Accounting of information and disclosures"
+  summary: "On request, people receive an account of their personal information and of disclosures made."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P6.7" }
+  status: draft
+- id: soc2:P7.1
+  ref: P7.1
+  title: "Personal information kept accurate"
+  summary: "Personal information that is held is kept accurate, current, complete, and relevant."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P7.1" }
+  status: draft
+- id: soc2:P8.1
+  ref: P8.1
+  title: "Complaints handled and compliance watched"
+  summary: "Privacy inquiries and complaints are received, resolved, and answered, and compliance is monitored."
+  sources:
+    - { type: official, cite: "AICPA TSP Section 100, 2017 Trust Services Criteria, P8.1" }
+  status: draft

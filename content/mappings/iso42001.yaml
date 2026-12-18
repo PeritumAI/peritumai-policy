@@ -1,0 +1,537 @@
+# ISO/IEC 42001 mappings. status is draft. No standard text is stored.
+# Where a row was read from the NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, that file is the source.
+# Annex letter B in that file is Annex A in the published standard. Other rows are peritum-analysis.
+- requirement: iso42001:cl-4.1
+  controls: [PAI-INV-07, PAI-RSK-01, PAI-GOV-01]
+  coverage: full
+  rationale: "Where systems are offered, the risk context, and the governance charter are how outside and inside pressures are recorded."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-4.2
+  controls: [PAI-RSK-04, PAI-GOV-01]
+  coverage: partial
+  rationale: "The impact assessment names who is affected. It does not record which of their expectations the organisation chose to meet."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:cl-4.3
+  controls: [PAI-INV-01, PAI-GOV-01]
+  coverage: full
+  rationale: "The inventory and the charter state which systems and activities sit inside the AI programme."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-4.4
+  controls: [PAI-GOV-01, PAI-GOV-04, PAI-GOV-21]
+  coverage: full
+  rationale: "A charter, approved policies, and controlled documents are the running AI management system."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-5.1
+  controls: [PAI-GOV-02, PAI-GOV-04, PAI-GOV-08]
+  coverage: full
+  rationale: "An executive owner approves the policy and sets the risk appetite the programme will follow."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-5.2
+  controls: [PAI-GOV-04, PAI-GOV-01]
+  coverage: full
+  rationale: "The executive owner approves an AI policy, and the charter makes that direction available."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-5.3
+  controls: [PAI-GOV-02, PAI-GOV-03]
+  coverage: full
+  rationale: "An executive owner and written decision rights assign accountability for the AI programme."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-6.1.1
+  controls: [PAI-RSK-01, PAI-RSK-07, PAI-GOV-20]
+  coverage: partial
+  rationale: "Risks are assessed and treated, and objectives are set. Opportunities are not a required field."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-6.1.2
+  controls: [PAI-RSK-01, PAI-RSK-02]
+  coverage: full
+  rationale: "AI risk is identified, analysed, and evaluated on one repeatable assessment, and the result is kept on the register."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-6.1.3
+  controls: [PAI-RSK-07, PAI-RSK-20]
+  coverage: full
+  rationale: "Each risk has a treatment, and the statement of applicability records which controls are included or excluded and why."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-6.1.4
+  controls: [PAI-RSK-04, PAI-RSK-09]
+  coverage: full
+  rationale: "Impact on affected people is assessed, and a fundamental-rights assessment is completed where it is required."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-6.2
+  controls: [PAI-GOV-20]
+  coverage: full
+  rationale: "AI objectives are set to match the policy, with a measure, an owner, and a review date."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-6.3
+  controls: [PAI-DEV-03, PAI-GOV-05]
+  coverage: partial
+  rationale: "A change of intended purpose is reviewed, and governance is reviewed on a cadence. A planned change to the management system itself is not a separate control."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:cl-7.1
+  controls: [PAI-INV-20, PAI-GOV-02]
+  coverage: partial
+  rationale: "Tools, compute, and roles are recorded, and an executive owns the programme. Funding is not a required record."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-7.2
+  controls: [PAI-LIT-01, PAI-LIT-02, PAI-LIT-04]
+  coverage: full
+  rationale: "People who do AI work are trained for the role, and completion is recorded so a gap can be seen."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-7.3
+  controls: [PAI-LIT-01, PAI-GOV-04]
+  coverage: full
+  rationale: "Role-based training tells people the AI policy and what they must do under it."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-7.4
+  controls: [PAI-GOV-03, PAI-MON-07, PAI-TRN-05]
+  coverage: partial
+  rationale: "Decision rights, monitoring reports, and user statements communicate some AI information. A communication plan is not a separate record."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-7.5.1
+  controls: [PAI-GOV-21]
+  coverage: full
+  rationale: "The documents the AI programme needs are identified, approved, and kept current."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:cl-7.5.2
+  controls: [PAI-GOV-21, PAI-GOV-04]
+  coverage: full
+  rationale: "Creating or changing an AI document includes identification, a version, and approval."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:cl-7.5.3
+  controls: [PAI-GOV-21]
+  coverage: full
+  rationale: "Controlled documents are available to the people who need them, and the copy in use is the current one."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-8.1
+  controls: [PAI-DEV-01, PAI-TPM-02]
+  coverage: full
+  rationale: "The lifecycle says how AI work is run, including use of a vendor system only within its instructions."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:cl-8.2
+  controls: [PAI-RSK-01, PAI-RSK-03]
+  coverage: full
+  rationale: "AI risk is assessed before production use and again when purpose or context changes."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-8.3
+  controls: [PAI-RSK-07, PAI-RSK-10]
+  coverage: full
+  rationale: "The chosen treatment is carried out, and the actions are tracked to closure."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-8.4
+  controls: [PAI-RSK-04, PAI-RSK-09, PAI-RSK-03]
+  coverage: full
+  rationale: "Impact on people is assessed before use, including a fundamental-rights assessment where required, and again when the context changes."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-9.1
+  controls: [PAI-MON-01, PAI-MON-07, PAI-AUD-03]
+  coverage: full
+  rationale: "What is measured, the report to the governance owner, and the audit of controls show whether the programme is working."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. The extracted row looked shifted. Annex B in the file is Annex A in the published standard."
+- requirement: iso42001:cl-9.2.1
+  controls: [PAI-AUD-03]
+  coverage: full
+  rationale: "Internal audit tests a sample of AI controls at least once a year."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:cl-9.2.2
+  controls: [PAI-AUD-03, PAI-AUD-05, PAI-AUD-08]
+  coverage: full
+  rationale: "The audit has a cadence, the test evidence is stored, and findings are tracked to closure."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:cl-9.3.1
+  controls: [PAI-GOV-05]
+  coverage: full
+  rationale: "The executive owner reviews AI governance at least yearly, and sooner after a serious incident."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-9.3.2
+  controls: [PAI-GOV-05, PAI-MON-07, PAI-AUD-03]
+  coverage: full
+  rationale: "The governance review receives monitoring results and audit findings."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-9.3.3
+  controls: [PAI-GOV-06, PAI-AUD-01, PAI-RSK-10]
+  coverage: full
+  rationale: "Decisions from the review, including risk acceptance, are recorded, and the resulting actions are tracked."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:cl-10.1
+  controls: [PAI-GOV-05, PAI-AUD-08]
+  coverage: full
+  rationale: "The yearly governance review and the closure of audit findings are how the programme is improved."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:cl-10.2
+  controls: [PAI-INC-06, PAI-INC-07, PAI-AUD-08]
+  coverage: full
+  rationale: "A nonconformity is corrected or the system is withdrawn, the cause is recorded, and the finding is tracked to closure."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:A.2.2
+  controls: [PAI-GOV-04]
+  coverage: full
+  rationale: "The AI policy is written and approved before staff are expected to follow it."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.2.3
+  controls: [PAI-GOV-04, PAI-SEC-01]
+  coverage: partial
+  rationale: "The AI policy and the security policy are both approved. A check that other policies still agree with them is not a separate step."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:A.2.4
+  controls: [PAI-GOV-05]
+  coverage: full
+  rationale: "The executive owner reviews AI governance, including the policy, at least yearly and after a serious incident."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.3.2
+  controls: [PAI-GOV-02, PAI-GOV-03]
+  coverage: full
+  rationale: "AI responsibilities are assigned to a named executive and written into decision rights."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.3.3
+  controls: [PAI-INC-02]
+  coverage: full
+  rationale: "Staff and contractors have a monitored channel to raise a concern about an AI system."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:A.4.2
+  controls: [PAI-INV-20, PAI-DEV-01]
+  coverage: full
+  rationale: "The lifecycle names the stages, and each system record lists the tools, compute, and people those stages need."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.4.3
+  controls: [PAI-DAT-01]
+  coverage: full
+  rationale: "Each system has a record of the datasets used to train, evaluate, or operate it."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.4.4
+  controls: [PAI-INV-20]
+  coverage: full
+  rationale: "The system record lists the tools used to build, test, or run it."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.4.5
+  controls: [PAI-INV-20, PAI-RES-08]
+  coverage: full
+  rationale: "Computing the system needs is recorded, and services the business depends on have a capacity plan."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.4.6
+  controls: [PAI-INV-20, PAI-LIT-02]
+  coverage: full
+  rationale: "Human roles the system depends on are recorded, and the people in those roles are trained."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.5.2
+  controls: [PAI-RSK-01, PAI-RSK-04]
+  coverage: full
+  rationale: "Impact is identified in the risk assessment before production use, including who could be harmed."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.5.3
+  controls: [PAI-RSK-04, PAI-AUD-01]
+  coverage: full
+  rationale: "Impact findings are kept with the governance record so a later review can see them."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.5.4
+  controls: [PAI-RSK-04, PAI-RSK-09]
+  coverage: full
+  rationale: "Effects on individuals and groups are in the impact assessment, including a fundamental-rights assessment where it is required."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.5.5
+  controls: [PAI-RSK-04, PAI-RSK-21]
+  coverage: partial
+  rationale: "Effects on people and the environmental effect of compute are assessed. Wider societal effects are not a required field."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.6.1.2
+  controls: [PAI-GOV-20, PAI-DEV-01]
+  coverage: full
+  rationale: "Measurable objectives and a defined lifecycle set the direction for systems the organisation builds."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.6.1.3
+  controls: [PAI-DEV-01, PAI-DEV-10, PAI-OVS-02]
+  coverage: full
+  rationale: "The lifecycle, logged design decisions, and defined human-review points are the responsible-design process."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.6.2.2
+  controls: [PAI-DEV-02]
+  coverage: full
+  rationale: "Build does not start until the intended purpose, the users, and the known limits are written down."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.6.2.3
+  controls: [PAI-DEV-10, PAI-DEV-06]
+  coverage: full
+  rationale: "Design choices that change risk are logged, and the technical file describes the system."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.6.2.4
+  controls: [PAI-DEV-04, PAI-DEV-08]
+  coverage: full
+  rationale: "Accuracy is tested against the stated purpose, and a person other than the author reviews the result before production."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.6.2.5
+  controls: [PAI-DEV-08, PAI-DEV-09, PAI-SEC-06]
+  coverage: full
+  rationale: "Release requires a review of the evaluation, and only authorised people can promote a model, with production kept separate from development."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:A.6.2.6
+  controls: [PAI-MON-01, PAI-MON-02]
+  coverage: full
+  rationale: "Production systems have metrics that are collected and reviewed while they operate."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.6.2.7
+  controls: [PAI-DEV-06]
+  coverage: full
+  rationale: "A system placed on the market has technical documentation of its purpose, limits, and tests."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.6.2.8
+  controls: [PAI-AUD-02, PAI-SEC-03, PAI-AUD-04]
+  coverage: full
+  rationale: "Logs are retained, access to production models is logged, and a decision can be traced to a model version."
+  source: peritum-analysis
+  status: draft
+- requirement: iso42001:A.7.2
+  controls: [PAI-DAT-01, PAI-DAT-04]
+  coverage: full
+  rationale: "Data used to build or improve a system is listed, and changes to that data are controlled."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.7.3
+  controls: [PAI-DAT-20, PAI-DAT-06]
+  coverage: full
+  rationale: "Rights to the data are checked before use, and the purpose is recorded before personal data is used."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.7.4
+  controls: [PAI-DAT-02, PAI-DAT-03]
+  coverage: full
+  rationale: "Data is checked for fitness to the purpose, and known gaps and bias are documented."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.7.5
+  controls: [PAI-DAT-10, PAI-DAT-01]
+  coverage: full
+  rationale: "The datasets are listed, and the origin of training data is recorded for models the organisation provides."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.7.6
+  controls: [PAI-DAT-04, PAI-DAT-05]
+  coverage: partial
+  rationale: "Changes to training data are controlled and training data is separated from live data. A defined preparation method is not a separate control."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.8.2
+  controls: [PAI-TRN-04, PAI-TRN-05]
+  coverage: full
+  rationale: "Users and deployers receive instructions that state the purpose and the limits."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.8.3
+  controls: [PAI-INC-05, PAI-MON-07]
+  coverage: partial
+  rationale: "Serious incidents go to the authority and monitoring results go to the governance owner. A general external-reporting plan is not a separate control."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.8.4
+  controls: [PAI-INC-05, PAI-INC-08]
+  coverage: full
+  rationale: "Serious incidents are reported to the authority, and people put at risk are told."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.8.5
+  controls: [PAI-TRN-05, PAI-TRN-07, PAI-GOV-04]
+  coverage: partial
+  rationale: "Purpose, limits, and the notices people were shown are available. Not every interested party has a defined information pack."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.9.2
+  controls: [PAI-TPM-02, PAI-OVS-02, PAI-GOV-04]
+  coverage: full
+  rationale: "Use stays inside the instructions and the review points, under the approved AI policy."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.9.3
+  controls: [PAI-GOV-20, PAI-MON-01]
+  coverage: full
+  rationale: "Responsible-use objectives are set, and production metrics show whether use still meets them."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.9.4
+  controls: [PAI-DEV-02, PAI-TPM-02, PAI-DEV-03]
+  coverage: full
+  rationale: "The intended purpose is written first, vendor systems stay inside their instructions, and a change of purpose is reviewed as a new use."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.10.2
+  controls: [PAI-TPM-03, PAI-INV-03, PAI-GOV-03]
+  coverage: full
+  rationale: "Contracts, the recorded role, and decision rights split duties between the organisation and other parties."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.10.3
+  controls: [PAI-TPM-01, PAI-TPM-03, PAI-TPM-04]
+  coverage: full
+  rationale: "Suppliers are assessed before purchase, contracted for the records the organisation needs, and reassessed when the model or the use changes."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."
+- requirement: iso42001:A.10.4
+  controls: [PAI-TRN-04, PAI-TPM-03]
+  coverage: full
+  rationale: "Customers who receive a system get instructions, and the contract states the documentation and notice they can expect."
+  source: "peritum-analysis, informed by NIST AI RMF to ISO/IEC FDIS 42001 crosswalk, https://airc.nist.gov/docs/NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf"
+  status: draft
+  verify: true
+  verify_note: "Confirm this row against the published crosswalk. That file addresses ISO/IEC FDIS 42001 and uses Annex B where the published standard uses Annex A."

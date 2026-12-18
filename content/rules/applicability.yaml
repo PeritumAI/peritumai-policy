@@ -1,0 +1,289 @@
+# Applicability, one rule set per framework. The first matching rule wins.
+# The last rule in each set is unconditional, so every company gets a result.
+# Standards, frameworks, criteria, and principles are voluntary when listed, otherwise "not selected".
+# Laws use organisation facts. Numeric thresholds live in this file, not in the engine.
+frameworks:
+  - id: euaia
+    rules:
+      - id: euaia-mandatory
+        when:
+          all:
+            - { fact: org.eu_nexus, eq: true }
+            - { fact: org.has_ai_systems, eq: true }
+        result: mandatory
+        reason: "The organisation has an EU nexus and at least one AI system, so the EU AI Act applies."
+      - id: euaia-not-applicable
+        result: not_applicable
+        reason: "The EU AI Act applies to AI systems with an EU nexus. That combination is absent here."
+
+  - id: gdpr
+    rules:
+      - id: gdpr-no-personal-data
+        when:
+          any:
+            - { fact: org.data.personal_data, exists: false }
+            - { fact: org.data.personal_data, eq: false }
+        result: not_applicable
+        reason: "The GDPR applies to processing of personal data. None is recorded here."
+      - id: gdpr-establishment
+        when:
+          all:
+            - { fact: org.data.personal_data, eq: true }
+            - { fact: org.established_in_eu, eq: true }
+        result: mandatory
+        reason: "The organisation processes personal data and is established in the EU, so the GDPR applies."
+      - id: gdpr-targeting
+        when:
+          all:
+            - { fact: org.data.personal_data, eq: true }
+            - any:
+                - { fact: org.data.data_subjects_in, contains: EU }
+                - { fact: org.markets, contains: EU }
+        result: mandatory
+        reason: "The organisation processes personal data and records an EU market or EU data subjects. Offering services to people in the Union can bring the GDPR into scope."
+        verify: true
+        verify_note: "Article 3(2) of Regulation (EU) 2016/679 applies where processing relates to offering goods or services to data subjects in the Union, or to monitoring their behaviour there. A recorded EU market or EU data-subject location is only a proxy for that test."
+      - id: gdpr-not-applicable
+        result: not_applicable
+        reason: "Personal data is recorded, and there is no EU establishment, EU market, or EU data subjects."
+
+  - id: nis2
+    rules:
+      - id: nis2-no-union
+        when:
+          all:
+            - { fact: org.established_in_eu, eq: false }
+            - not: { fact: org.markets, contains: EU }
+        result: not_applicable
+        reason: "NIS2 applies to entities that are established in the Union or provide services there. Neither is recorded here."
+      - id: nis2-public
+        when:
+          any:
+            - { fact: org.public_body, eq: true }
+            - { fact: org.provides_public_service, eq: true }
+        result: needs_review
+        reason: "Public bodies and organisations that provide a public service can fall under NIS2 public administration. National transposition decides the boundary. The engine does not."
+      - id: nis2-annex-sector
+        when:
+          any:
+            - { fact: org.sectors, contains: energy }
+            - { fact: org.sectors, contains: transport }
+            - { fact: org.sectors, contains: banking }
+            - { fact: org.sectors, contains: financial_market_infrastructure }
+            - { fact: org.sectors, contains: health }
+            - { fact: org.sectors, contains: drinking_water }
+            - { fact: org.sectors, contains: waste_water }
+            - { fact: org.sectors, contains: digital_infrastructure }
+            - { fact: org.sectors, contains: ict_service_management_b2b }
+            - { fact: org.sectors, contains: public_administration }
+            - { fact: org.sectors, contains: space }
+            - { fact: org.sectors, contains: postal_courier }
+            - { fact: org.sectors, contains: waste_management }
+            - { fact: org.sectors, contains: chemicals }
+            - { fact: org.sectors, contains: food }
+            - { fact: org.sectors, contains: manufacturing_medical_devices }
+            - { fact: org.sectors, contains: manufacturing_electronics }
+            - { fact: org.sectors, contains: manufacturing_machinery }
+            - { fact: org.sectors, contains: manufacturing_vehicles }
+            - { fact: org.sectors, contains: digital_providers }
+            - { fact: org.sectors, contains: research }
+        result: needs_review
+        reason: "A sector is recorded that NIS2 lists in Annex I or II. Whether NIS2 applies then depends on the exact sub-sector, the size test (medium-sized or larger under Recommendation 2003/361/EC: 50 or more staff, or turnover and balance sheet both above EUR 10 million), size exceptions and national transposition. The engine does not decide."
+        verify: true
+        verify_note: "Sector labels are short names for the NIS2 Annex I and II sectors and sub-sectors. Confirm the Annex text for the exact sub-sector (for example, which manufacturing divisions are in Annex II) before relying on this rule."
+      - id: nis2-software-sector
+        when:
+          { fact: org.sectors, contains: software_saas }
+        result: needs_review
+        reason: "A software or SaaS sector can fall under NIS2 digital infrastructure, ICT service management, or digital providers. Size exceptions and national transposition have to be reviewed. The engine does not decide the sector."
+        verify: true
+        verify_note: "NIS2 Annex I includes ICT service management (business-to-business) and digital infrastructure. Annex II includes digital providers such as online marketplaces, online search engines, and social networking platforms. software_saas is not itself an annex label. Confirm the annex text before mapping a SaaS provider into either category."
+      - id: nis2-not-applicable
+        result: not_applicable
+        reason: "None of the recorded sectors is an NIS2 Annex I or II sector, and the organisation is not a public body or public-service provider. NIS2 covers entities in those sectors, so it does not apply on these answers."
+        verify: true
+        verify_note: "Directive (EU) 2022/2555 Art. 2 and 3: scope is set by the Annex I and II sectors (plus some entities regardless of size, e.g. DNS, TLD and trust service providers). If the company runs such a service, record the matching sector. Size (Art. 2(1), Recommendation 2003/361/EC) is a question for the sector rules above, not a reason on its own."
+
+  - id: dora
+    rules:
+      - id: dora-not-financial
+        when:
+          any:
+            - { fact: org.financial_entity_type, exists: false }
+            - { fact: org.financial_entity_type, eq: none }
+        result: not_applicable
+        reason: "DORA applies to financial entities. This organisation has no financial entity."
+      - id: dora-eu-financial
+        when:
+          all:
+            - { fact: org.financial_entity_type, exists: true }
+            - { fact: org.financial_entity_type, ne: none }
+            - { fact: org.established_in_eu, eq: true }
+        result: mandatory
+        reason: "This organisation is a financial entity established in the EU, so DORA applies."
+      - id: dora-outside-eu
+        when:
+          all:
+            - { fact: org.financial_entity_type, exists: true }
+            - { fact: org.financial_entity_type, ne: none }
+            - { fact: org.established_in_eu, eq: false }
+        result: needs_review
+        reason: "This organisation is a financial entity with no EU establishment. DORA can also designate critical ICT third-party providers. The engine does not decide that designation."
+        verify: true
+        verify_note: "Regulation (EU) 2022/2554 Art. 2 lists the financial entities in scope. The oversight framework can designate critical ICT third-party providers, including some established outside the Union. Confirm Art. 2 and the designation articles before treating a non-EU financial entity as out of scope."
+      - id: dora-not-applicable
+        result: not_applicable
+        reason: "DORA applies to financial entities. No remaining scope signal is recorded."
+
+  - id: co-aia
+    rules:
+      - id: co-aia-no-market
+        when:
+          not: { fact: org.markets, contains: US-CO }
+        result: not_applicable
+        reason: "No Colorado market is recorded."
+      - id: co-aia-review
+        when:
+          all:
+            - { fact: org.markets, contains: US-CO }
+            - { fact: org.has_ai_systems, eq: true }
+        result: needs_review
+        reason: "A Colorado market and at least one AI system are recorded. The Colorado AI Act uses its own high-risk test and has been amended. The engine does not decide whether it applies."
+        verify: true
+        verify_note: "Confirm the Colorado Artificial Intelligence Act, SB 24-205 as amended, still governs developers and deployers that do business in Colorado, and confirm the effective date before any duty is treated as in force."
+      - id: co-aia-no-ai
+        result: not_applicable
+        reason: "A Colorado market is recorded, and the organisation has no AI system."
+
+  - id: nyc-ll144
+    rules:
+      - id: nyc-ll144-no-market
+        when:
+          not: { fact: org.markets, contains: US-NY }
+        result: not_applicable
+        reason: "No New York City market is recorded."
+      - id: nyc-ll144-review
+        result: needs_review
+        reason: "A New York City market is recorded. Local Law 144 applies to automated employment decision tools used for employment decisions in the city. The engine does not decide whether such a tool is in use."
+        verify: true
+        verify_note: "Confirm New York City Local Law 144 of 2021, and the DCWP rules under it, still require a bias audit and notice for automated employment decision tools used for hiring or promotion in the city."
+
+  - id: ccpa
+    rules:
+      - id: ccpa-no-personal-data
+        when:
+          any:
+            - { fact: org.data.personal_data, exists: false }
+            - { fact: org.data.personal_data, eq: false }
+        result: not_applicable
+        reason: "The CCPA applies to businesses that process personal information. None is recorded here."
+      - id: ccpa-no-california
+        when:
+          all:
+            - not: { fact: org.markets, contains: US-CA }
+            - not: { fact: org.data.data_subjects_in, contains: US-CA }
+        result: not_applicable
+        reason: "No California market or California data subjects are recorded."
+      - id: ccpa-consumer-threshold
+        when:
+          all:
+            - { fact: org.data.personal_data, eq: true }
+            - { fact: org.data.consumer_records_count, exists: true }
+            - { fact: org.data.consumer_records_count, gte: 100000 }
+        result: mandatory
+        reason: "Personal data and a California nexus are recorded, and consumer records meet the threshold stored in this rule."
+        verify: true
+        verify_note: "Civil Code section 1798.140, as amended by the CPRA, uses three business thresholds: a CPI-adjusted gross-revenue figure that started at 25000000 dollars, buying or selling or sharing personal information of 100000 or more consumers or households, or 50 percent of annual revenue from selling or sharing. This rule compares consumer_records_count with 100000 and treats a US-CA market or data-subject location as doing business in California. Confirm the count is still 100000, that a held-record count is an acceptable proxy for buying, selling, or sharing, and that the dollar revenue limb stays out of this rule because turnover is stored in euros."
+      - id: ccpa-below-count
+        result: needs_review
+        reason: "A California nexus and personal data are recorded, and consumer records are missing or below the count threshold stored in this pack. Turnover is in euros, so it cannot be compared with the CPI-adjusted dollar revenue threshold. A reviewer must apply that threshold."
+        verify: true
+        verify_note: "The CPPA adjusts the gross-revenue threshold. Do not store a dollar figure until the reviewer confirms the amount in force on law_as_of. Confirm the 50 percent selling-or-sharing limb is still absent from the company facts."
+
+  - id: nist-ai-rmf
+    rules:
+      - id: nist-ai-rmf-voluntary
+        when:
+          { fact: org.voluntary_frameworks, contains: nist-ai-rmf }
+        result: voluntary
+        reason: "Chosen: listed in the company's voluntary frameworks."
+      - id: nist-ai-rmf-not-selected
+        result: not_applicable
+        reason: "not selected"
+
+  - id: nist-ai-600-1
+    rules:
+      - id: nist-ai-600-1-voluntary
+        when:
+          { fact: org.voluntary_frameworks, contains: nist-ai-600-1 }
+        result: voluntary
+        reason: "Chosen: listed in the company's voluntary frameworks."
+      - id: nist-ai-600-1-not-selected
+        result: not_applicable
+        reason: "not selected"
+
+  - id: iso42001
+    rules:
+      - id: iso42001-voluntary
+        when:
+          { fact: org.voluntary_frameworks, contains: iso42001 }
+        result: voluntary
+        reason: "Chosen: listed in the company's voluntary frameworks."
+      - id: iso42001-not-selected
+        result: not_applicable
+        reason: "not selected"
+
+  - id: iso23894
+    rules:
+      - id: iso23894-voluntary
+        when:
+          { fact: org.voluntary_frameworks, contains: iso23894 }
+        result: voluntary
+        reason: "Chosen: listed in the company's voluntary frameworks."
+      - id: iso23894-not-selected
+        result: not_applicable
+        reason: "not selected"
+
+  - id: iso27001
+    rules:
+      - id: iso27001-voluntary
+        when:
+          { fact: org.voluntary_frameworks, contains: iso27001 }
+        result: voluntary
+        reason: "Chosen: listed in the company's voluntary frameworks."
+      - id: iso27001-not-selected
+        result: not_applicable
+        reason: "not selected"
+
+  - id: nist-csf-2
+    rules:
+      - id: nist-csf-2-voluntary
+        when:
+          { fact: org.voluntary_frameworks, contains: nist-csf-2 }
+        result: voluntary
+        reason: "Chosen: listed in the company's voluntary frameworks."
+      - id: nist-csf-2-not-selected
+        result: not_applicable
+        reason: "not selected"
+
+  - id: soc2
+    rules:
+      - id: soc2-voluntary
+        when:
+          { fact: org.voluntary_frameworks, contains: soc2 }
+        result: voluntary
+        reason: "Chosen: listed in the company's voluntary frameworks."
+      - id: soc2-not-selected
+        result: not_applicable
+        reason: "not selected"
+
+  - id: oecd-ai
+    rules:
+      - id: oecd-ai-voluntary
+        when:
+          { fact: org.voluntary_frameworks, contains: oecd-ai }
+        result: voluntary
+        reason: "Chosen: listed in the company's voluntary frameworks."
+      - id: oecd-ai-not-selected
+        result: not_applicable
+        reason: "not selected"

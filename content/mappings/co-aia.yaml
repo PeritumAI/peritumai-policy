@@ -1,0 +1,117 @@
+# M5c draft mappings. One row per requirement.
+- requirement: co-aia:crs-6-1-1702-1
+  controls: [PAI-DEV-23, PAI-RSK-04, PAI-RSK-06]
+  coverage: full
+  rationale: "A developer assesses impact on people, records whether the use is high-risk, and evaluates unfair differences before release."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1702-2
+  controls: [PAI-TRN-04, PAI-TRN-05]
+  coverage: full
+  rationale: "Deployers receive a statement of intended use and known harmful uses."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1702-3
+  controls: [PAI-DEV-06, PAI-TRN-04]
+  coverage: full
+  rationale: "The developer gives the documentation a deployer needs for an impact assessment."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1702-4
+  controls: [PAI-TRN-05, PAI-TRN-07]
+  coverage: full
+  rationale: "A public statement of the high-risk systems and how discrimination risk is managed is published and kept."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1702-5
+  controls: [PAI-INC-40, PAI-RSK-04]
+  coverage: full
+  rationale: "Discovered discrimination risk is notified to the authority and known deployers through the incident path."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1703-1
+  controls: [PAI-OVS-01, PAI-RSK-01, PAI-RSK-04]
+  coverage: full
+  rationale: "A deployer assesses the system before use, including impact on people, and names a human overseer."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1703-2
+  controls: [PAI-RSK-01, PAI-RSK-02, PAI-RSK-40]
+  coverage: full
+  rationale: "A risk-management policy finds, records, and mitigates discrimination risk over the life of the system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1703-3
+  controls: [PAI-PRV-02, PAI-RSK-04, PAI-RSK-09]
+  coverage: full
+  rationale: "An impact assessment, including fundamental-rights and data-protection impact where required, is completed and repeated when the use changes."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1703-3-g
+  controls: [PAI-DEV-23, PAI-MON-02, PAI-RSK-03]
+  coverage: full
+  rationale: "Each deployed high-risk system is reviewed at least annually for discriminatory outcomes."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1703-4-a
+  controls: [PAI-TRN-01, PAI-TRN-06, PAI-TRN-07]
+  coverage: full
+  rationale: "The consumer is told before a consequential decision, including the main factors, and the notice is kept."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1703-4-b
+  controls: [PAI-OVS-07, PAI-TRN-06, PAI-TRN-08]
+  coverage: full
+  rationale: "An adverse decision is explained and the person is told how to challenge it, with a person able to intervene."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1703-5
+  controls: [PAI-TRN-05, PAI-TRN-07]
+  coverage: full
+  rationale: "The deployer publishes a statement and keeps a copy of what was published."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1703-7
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Discovered algorithmic discrimination is notified to the Attorney General through the incident path."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:crs-6-1-1704-1
+  controls: [PAI-TRN-01]
+  coverage: full
+  rationale: "A person is told when they are interacting with an AI system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: co-aia:sb26-189-correct-data
+  controls: [PAI-PRV-03, PAI-PRV-40]
+  coverage: partial
+  rationale: "A consumer can ask for inaccurate personal data to be corrected, including data used in AI. The reenacted right is not quoted in the catalogue."
+  source: "peritum-analysis"
+  status: draft
+  verify: true
+  verify_note: "No statutory quote is stored for the SB 26-189 correction right. Re-check the mapping when the quote is added."
+- requirement: co-aia:sb26-189-deployer
+  controls: [PAI-OVS-01, PAI-RSK-01, PAI-TRN-06]
+  coverage: partial
+  rationale: "Deployer risk assessment, decision explanation, and human oversight are the closest current controls. The reenacted duty is not quoted in the catalogue."
+  source: "peritum-analysis"
+  status: draft
+  verify: true
+  verify_note: "No statutory quote is stored for the SB 26-189 deployer duty. Re-check the mapping when the quote is added."
+- requirement: co-aia:sb26-189-developer
+  controls: [PAI-DEV-06, PAI-RSK-06, PAI-TRN-04]
+  coverage: partial
+  rationale: "Developer documentation, use instructions, and a high-risk determination are the closest current controls. The reenacted duty is not quoted in the catalogue."
+  source: "peritum-analysis"
+  status: draft
+  verify: true
+  verify_note: "No statutory quote is stored for the SB 26-189 developer duty. Re-check the mapping when the quote is added."
+- requirement: co-aia:sb26-189-effective-date
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records the date the reenacted duties take effect. The control does not create that legal effect."
+  source: "peritum-analysis"
+  status: draft
+  verify: true
+  verify_note: "SB 26-189 is flagged in the catalogue as repealing the 2024 duties. Re-check this mapping against the enrolled bill."

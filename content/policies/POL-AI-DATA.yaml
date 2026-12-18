@@ -1,0 +1,235 @@
+# AI data governance. status is draft.
+id: POL-AI-DATA
+title: AI Data Governance
+applies_when:
+  fact: org.has_ai_systems
+  eq: true
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-DATA-001
+        text: |
+          This policy states how {{org.name}} records, limits, and checks data used to build or run AI systems.
+        plain: |
+          This policy says how {{org.name}} records, limits, and checks data used to build or run AI systems.
+        implements: [PAI-DAT-01]
+        sources: ["iso42001:A.7.2", "nist-ai-rmf:MAP-4.1"]
+        status: draft
+      - id: POL-AI-DATA-002
+        text: |
+          The system owner shall record the data {{system.name}} uses, including data used to train or evaluate it when {{org.name}} holds that data.
+        plain: |
+          The system owner must record the data {{system.name}} uses. Where {{org.name}} holds training or evaluation data, record that too.
+        implements: [PAI-DAT-01]
+        sources: ["iso42001:A.4.3", "euaia:art-10"]
+        status: draft
+
+  - id: fitness
+    heading: Fitness of data
+    clauses:
+      - id: POL-AI-DATA-003
+        text: |
+          The system owner shall check that the data for {{system.name}} fits the purpose recorded in the inventory.
+        plain: |
+          The system owner must check that the data for {{system.name}} fits the purpose in the inventory.
+        implements: [PAI-DAT-02]
+        sources: ["iso42001:A.7.4", "nist-ai-rmf:MEASURE-2.5"]
+        status: draft
+      - id: POL-AI-DATA-004
+        text: |
+          The system owner shall document known gaps and bias in the data used for {{system.name}}.
+        plain: |
+          The system owner must document known gaps and bias in the data used for {{system.name}}.
+        implements: [PAI-DAT-03]
+        sources: ["euaia:art-10", "nist-ai-600-1:harmful-bias-homogenization"]
+        when:
+          any:
+            - { fact: system.role, eq: provider }
+            - { fact: system.origin, in: [in_house, vendor_finetuned] }
+        status: draft
+      - id: POL-AI-DATA-005
+        text: |
+          The system owner shall record where the data for {{system.name}} came from.
+        plain: |
+          The system owner must record where the data for {{system.name}} came from.
+        implements: [PAI-DAT-10]
+        sources: ["iso42001:A.7.5", "iso42001:A.7.3"]
+        when:
+          fact: system.role
+          eq: provider
+        status: draft
+      - id: POL-AI-DATA-006
+        text: |
+          The system owner shall separate training data, evaluation data, and live data for {{system.name}}.
+        plain: |
+          The system owner must separate training data, evaluation data, and live data for {{system.name}}.
+        implements: [PAI-DAT-05]
+        sources: ["iso42001:A.7.6", "nist-ai-rmf:MEASURE-2.1"]
+        when:
+          any:
+            - { fact: system.role, eq: provider }
+            - { fact: system.origin, in: [in_house, vendor_finetuned] }
+        status: draft
+      - id: POL-AI-DATA-007
+        text: |
+          The system owner shall control changes to training and evaluation data for {{system.name}} through a recorded approval.
+        plain: |
+          The system owner must control changes to training data and evaluation data for {{system.name}} through a recorded approval.
+        implements: [PAI-DAT-04]
+        sources: ["iso42001:A.7.2", "nist-ai-rmf:MEASURE-2.1"]
+        when:
+          any:
+            - { fact: system.role, eq: provider }
+            - { fact: system.origin, in: [in_house, vendor_finetuned] }
+        status: draft
+
+  - id: personal-data
+    heading: Personal data
+    clauses:
+      - id: POL-AI-DATA-008
+        text: |
+          The system owner shall record the purpose before personal data is used in {{system.name}}.
+        plain: |
+          The system owner must record the purpose before personal data is used in {{system.name}}.
+        implements: [PAI-DAT-06]
+        sources: ["gdpr:art-5-1-b", "gdpr:art-6-1"]
+        when:
+          any:
+            - { fact: org.data.personal_data, eq: true }
+            - { fact: system.personal_data, eq: true }
+        status: draft
+      - id: POL-AI-DATA-009
+        text: |
+          The system owner shall limit personal data in {{system.name}} to what that recorded purpose needs.
+        plain: |
+          The system owner must limit personal data in {{system.name}} to what the recorded purpose needs.
+        implements: [PAI-DAT-07]
+        sources: ["gdpr:art-5-1-c", "nist-ai-rmf:MEASURE-2.10"]
+        when:
+          any:
+            - { fact: org.data.personal_data, eq: true }
+            - { fact: system.personal_data, eq: true }
+        status: draft
+      - id: POL-AI-DATA-010
+        text: |
+          The {{org.roles.dpo}} shall approve any use of special-category data in {{system.name}} before that use starts.
+        plain: |
+          {{org.roles.dpo}} must approve any use of health data or other sensitive data in {{system.name}} before that use starts.
+        implements: [PAI-DAT-08]
+        sources: ["gdpr:art-9-1", "gdpr:art-9-2"]
+        when:
+          any:
+            - { fact: org.data.special_category, eq: true }
+            - { fact: system.special_category, eq: true }
+        status: draft
+      - id: POL-AI-DATA-011
+        text: |
+          The system owner shall not use children's data in {{system.name}} unless the {{org.roles.dpo}} has approved that use in writing.
+        plain: |
+          The system owner must not use children's data in {{system.name}} unless {{org.roles.dpo}} has approved that use in writing.
+        implements: [PAI-DAT-09]
+        sources: ["gdpr:art-5-1-a", "oecd-ai:1.2"]
+        when:
+          any:
+            - { fact: org.data.children, eq: true }
+            - { fact: system.children, eq: true }
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-DATA-012
+        text: |
+          The {{org.roles.ai_governance_lead}} shall own the data record for each AI system.
+        plain: |
+          {{org.roles.ai_governance_lead}} must own the data record for each AI system.
+        implements: [PAI-DAT-01]
+        sources: ["iso42001:A.3.2", "iso42001:A.4.3"]
+        status: draft
+      - id: POL-AI-DATA-013
+        text: |
+          The {{org.roles.dpo}} shall advise on personal-data uses in AI systems before production.
+        plain: |
+          {{org.roles.dpo}} must advise on uses of personal data in AI systems before the tool is in use.
+        implements: [PAI-PRV-07]
+        sources: ["gdpr:art-37-1", "gdpr:art-25-1"]
+        when:
+          fact: org.data.personal_data
+          eq: true
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-DATA-014
+        text: |
+          The {{org.roles.executive_owner}} shall approve any exception to a data limit in this policy before the data is used.
+        plain: |
+          {{org.roles.executive_owner}} must approve any exception to a data limit in this policy before the data is used.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "gdpr:art-5-2"]
+        status: draft
+      - id: POL-AI-DATA-015
+        text: |
+          An exception shall not authorise special-category data or children's data without the written approval this policy requires.
+        plain: |
+          An exception must not authorise health data or other sensitive data or children's data without the written approval this policy requires.
+        implements: [PAI-DAT-08]
+        sources: ["gdpr:art-9-1", "oecd-ai:1.2"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-DATA-016
+        text: |
+          The {{org.roles.ai_governance_lead}} shall stop a data use that this policy does not allow.
+        plain: |
+          {{org.roles.ai_governance_lead}} must stop a data use that this policy does not allow.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "gdpr:art-5-2"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-DATA-017
+        text: |
+          The system owner shall review the data record for {{system.name}} when the training set or the live inputs change.
+        plain: |
+          The system owner must review the data record for {{system.name}} when the training set or the live inputs change.
+        implements: [PAI-DAT-04]
+        sources: ["iso42001:A.7.4", "nist-ai-rmf:MEASURE-1.2"]
+        status: draft
+      - id: POL-AI-DATA-018
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this policy at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this policy at least every twelve months.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-DATA-019
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this policy for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "iso42001:A.7.5"]
+        status: draft
+      - id: POL-AI-DATA-020
+        text: |
+          The {{org.roles.ai_governance_lead}} shall keep data-origin records for systems {{org.name}} provides.
+        plain: |
+          {{org.roles.ai_governance_lead}} must keep data-origin records for systems {{org.name}} provides.
+        implements: [PAI-DAT-10]
+        sources: ["iso42001:cl-7.5.2", "euaia:art-10"]
+        status: draft

@@ -1,0 +1,144 @@
+# Legal scenarios. status is draft.
+# RSK-LEGAL-00 is the prohibited-practice row. The engine scores it at 5×5 for a prohibited system and ignores mitigations.
+- id: RSK-LEGAL-00
+  title: Prohibited AI practice in use
+  level: system
+  category: legal
+  description: The system is a prohibited practice. Controls do not reduce this score. The treatment is to cease or redesign.
+  # The engine ignores this trigger. It adds this row only for systems the EU AI Act classifier marks prohibited
+  # (Art. 5 flags, or emotion recognition at work or in education). Emotion recognition elsewhere is not prohibited.
+  trigger: { fact: system.art5_flagged, eq: true }
+  base: { likelihood: 5, impact: 5 }
+  modifiers: []
+  mitigations:
+    - { control: PAI-RSK-05, reduces: likelihood, by: 1 }
+    - { control: PAI-HR-05, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-04, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-03, reduces: likelihood, by: 1 }
+    - { control: PAI-INC-06, reduces: impact, by: 1 }
+  frameworks: ["euaia:art-5-1-a", "euaia:art-5-1-b", "euaia:art-5-1-c", "euaia:art-5-1-d", "euaia:art-5-1-e", "euaia:art-5-1-f", "euaia:art-5-1-g", "euaia:art-5-1-h"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 5", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis. The engine forces this scenario to likelihood 5 and impact 5 for a system classified prohibited, and no mitigation reduces it." }
+  status: draft
+- id: RSK-LEGAL-01
+  title: A profiled high-risk system has no risk-management system
+  level: system
+  category: legal
+  description: A system in an Annex III area profiles people and the organisation has not run a risk-management system for it.
+  trigger:
+    all:
+      - { fact: system.annex_iii_listed, eq: true }
+      - { fact: system.profiling, eq: true }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.role, eq: provider }, impact: +1, reason: The provider duty for a risk-management system sits on this organisation }
+  mitigations:
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-06, reduces: impact, by: 1 }
+    - { control: PAI-RSK-04, reduces: impact, by: 1 }
+    - { control: PAI-RSK-07, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-08, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-9", "nist-ai-rmf:MAP-5.1", "iso23894:cl-6"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 9", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of a profiled Annex III system without a risk-management system." }
+  status: draft
+- id: RSK-LEGAL-02
+  title: A deployer uses a vendor system outside the instructions
+  level: system
+  category: legal
+  description: The organisation deploys a vendor system for a purpose or a context the instructions do not cover.
+  trigger:
+    all:
+      - { fact: system.role, eq: deployer }
+      - { fact: system.origin, eq: vendor }
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.annex_iii_listed, eq: true }, impact: +1, reason: The system is in an Annex III area }
+  mitigations:
+    - { control: PAI-TPM-02, reduces: likelihood, by: 1 }
+    - { control: PAI-TRN-04, reduces: impact, by: 1 }
+    - { control: PAI-TPM-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-03, reduces: impact, by: 1 }
+    - { control: PAI-RSK-03, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-26", "nist-ai-rmf:GOVERN-6.1"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 26", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of a deployer using a vendor system outside the instructions." }
+  status: draft
+- id: RSK-LEGAL-03
+  title: Staff who use AI have not been given AI literacy
+  level: org
+  category: legal
+  description: People who deal with AI systems have not been given literacy matched to their role, the system, and the people affected.
+  trigger:
+    fact: org.has_ai_use
+    eq: true
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: org.established_in_eu, eq: true }, impact: +1, reason: The organisation is established in the EU, where the literacy duty applies to providers and deployers }
+  mitigations:
+    - { control: PAI-LIT-01, reduces: likelihood, by: 1 }
+    - { control: PAI-LIT-02, reduces: likelihood, by: 1 }
+    - { control: PAI-LIT-04, reduces: impact, by: 1 }
+    - { control: PAI-LIT-06, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-02, reduces: impact, by: 1 }
+  frameworks: ["euaia:art-4", "oecd-ai:2.4", "nist-ai-rmf:GOVERN-2.2"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 4", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of staff using AI without role-matched literacy." }
+  status: draft
+- id: RSK-LEGAL-04
+  title: General-purpose model duties are missed
+  level: system
+  category: legal
+  description: The organisation provides a general-purpose model and has not met the provider duties that follow from that role.
+  trigger:
+    fact: system.gpai_model_provider
+    eq: true
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.gpai_systemic_risk, eq: true }, impact: +1, reason: The model is also recorded as systemic risk }
+  mitigations:
+    - { control: PAI-RSK-22, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-06, reduces: impact, by: 1 }
+    - { control: PAI-RSK-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DEV-10, reduces: likelihood, by: 1 }
+    - { control: PAI-GOV-01, reduces: impact, by: 1 }
+  frameworks: ["euaia:art-53", "euaia:art-55", "nist-ai-rmf:GOVERN-1.1"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 53 and Art. 55", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of missed general-purpose model duties." }
+  status: draft
+- id: RSK-LEGAL-05
+  title: A fundamental-rights assessment is required and not done
+  level: system
+  category: legal
+  description: A public body, or a body providing a public service, deploys a high-risk system and has not assessed the impact on fundamental rights.
+  trigger:
+    all:
+      - { fact: system.annex_iii_listed, eq: true }
+      - any:
+          - { fact: org.public_body, eq: true }
+          - { fact: org.provides_public_service, eq: true }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.role, eq: deployer }, likelihood: +1, reason: The deployer is the one who must carry out the assessment }
+  mitigations:
+    - { control: PAI-RSK-09, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-01, reduces: impact, by: 1 }
+    - { control: PAI-RSK-04, reduces: impact, by: 1 }
+    - { control: PAI-OVS-07, reduces: likelihood, by: 1 }
+    - { control: PAI-PRV-02, reduces: likelihood, by: 1 }
+  frameworks: ["euaia:art-27", "nist-ai-rmf:MAP-5.1"]
+  owner_role: ai_governance_lead
+  sources:
+    - { type: official, cite: "Regulation (EU) 2024/1689, Art. 27", url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of a missing fundamental-rights impact assessment. The trigger is limited to public bodies and public-service providers." }
+  status: draft

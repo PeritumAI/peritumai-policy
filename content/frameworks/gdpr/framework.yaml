@@ -1,0 +1,12 @@
+id: gdpr
+name: "GDPR, Regulation (EU) 2016/679"
+type: law
+licence: public
+version: "2016/679"
+url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+complete: true
+description: >
+  Controller and processor duties in Regulation (EU) 2016/679, including Articles 5, 6, 9,
+  13 to 15, 22, 24, 25, 28 and 30, and 32 to 37. Quotes follow the English text in OJ L 119,
+  4 May 2016. Numeric limits are flagged. Confirm the consolidated text on pack law_as_of
+  before treating any article as unamended. Every requirement in this catalogue is mapped.

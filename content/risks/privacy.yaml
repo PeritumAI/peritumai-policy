@@ -1,0 +1,166 @@
+# Privacy scenarios. status is draft.
+- id: RSK-PRV-01
+  title: Personal data is exposed through prompts or outputs
+  level: system
+  category: privacy
+  description: Prompts, logs, or outputs reveal personal data to people who should not see it.
+  trigger:
+    fact: system.personal_data
+    eq: true
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.origin, eq: vendor }, likelihood: +1, reason: Prompts may be stored by the vendor }
+  mitigations:
+    - { control: PAI-PRV-10, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-07, reduces: impact, by: 1 }
+    - { control: PAI-PRV-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-01, reduces: impact, by: 1 }
+    - { control: PAI-PRV-07, reduces: likelihood, by: 1 }
+  frameworks: ["gdpr:art-5-1-f", "gdpr:art-32-1", "nist-ai-600-1:data-privacy"]
+  owner_role: dpo
+  sources:
+    - { type: official, cite: "Regulation (EU) 2016/679, Art. 5(1)(f) and Art. 32(1)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of personal data leaking through prompts or outputs." }
+  status: draft
+- id: RSK-PRV-02
+  title: Special-category data is used without a recorded condition
+  level: system
+  category: privacy
+  description: The system uses special-category data and the condition for that use is not recorded.
+  trigger:
+    fact: system.special_category
+    eq: true
+  base: { likelihood: 3, impact: 5 }
+  modifiers:
+    - { when: { fact: system.origin, eq: vendor }, likelihood: +1, reason: A vendor processes the special-category data }
+  mitigations:
+    - { control: PAI-DAT-08, reduces: likelihood, by: 1 }
+    - { control: PAI-PRV-02, reduces: impact, by: 1 }
+    - { control: PAI-PRV-01, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-07, reduces: impact, by: 1 }
+    - { control: PAI-PRV-08, reduces: likelihood, by: 1 }
+  frameworks: ["gdpr:art-9-1", "euaia:art-10", "nist-ai-600-1:data-privacy"]
+  owner_role: dpo
+  sources:
+    - { type: official, cite: "Regulation (EU) 2016/679, Art. 9(1)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of special-category data used without a recorded condition." }
+  status: draft
+- id: RSK-PRV-03
+  title: Children's data is used beyond the stated purpose
+  level: system
+  category: privacy
+  description: A system processes children's data for a purpose that was not stated to them or their parents.
+  trigger:
+    fact: system.children
+    eq: true
+  base: { likelihood: 3, impact: 5 }
+  modifiers:
+    - { when: { fact: system.origin, eq: vendor }, likelihood: +1, reason: A vendor also receives the children's data }
+  mitigations:
+    - { control: PAI-DAT-09, reduces: likelihood, by: 1 }
+    - { control: PAI-PRV-04, reduces: impact, by: 1 }
+    - { control: PAI-PRV-03, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-08, reduces: impact, by: 1 }
+    - { control: PAI-PRV-01, reduces: likelihood, by: 1 }
+  frameworks: ["gdpr:art-5-1-a", "euaia:art-10", "nist-ai-600-1:data-privacy"]
+  owner_role: dpo
+  sources:
+    - { type: peritum-analysis, cite: "Peritum analysis of children's data used beyond the stated purpose." }
+  status: draft
+- id: RSK-PRV-04
+  title: A decision with legal or similar effect is solely automated
+  level: system
+  category: privacy
+  description: Personal data drives a decision with legal or similar effect and no person takes part.
+  trigger:
+    all:
+      - { fact: system.personal_data, eq: true }
+      - { fact: system.decision_impact, in: [significant, consequential] }
+      - { fact: system.human_oversight, eq: none }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.profiling, eq: true }, likelihood: +1, reason: The decision profiles the person }
+  mitigations:
+    - { control: PAI-PRV-05, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-07, reduces: impact, by: 1 }
+    - { control: PAI-PRV-04, reduces: likelihood, by: 1 }
+    - { control: PAI-OVS-01, reduces: impact, by: 1 }
+    - { control: PAI-PRV-02, reduces: likelihood, by: 1 }
+  frameworks: ["gdpr:art-22-1", "euaia:art-14", "nist-ai-rmf:MAP-5.1"]
+  owner_role: dpo
+  sources:
+    - { type: official, cite: "Regulation (EU) 2016/679, Art. 22(1)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of solely automated decisions with legal or similar effect." }
+  status: draft
+- id: RSK-PRV-05
+  title: High-risk AI processing has no data protection impact assessment
+  level: org
+  category: privacy
+  description: The organisation processes personal data with AI and has no practice for a data protection impact assessment.
+  trigger:
+    fact: org.data.personal_data
+    eq: true
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: org.data.special_category, eq: true }, impact: +1, reason: Special-category data raises the need for an assessment }
+  mitigations:
+    - { control: PAI-PRV-02, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-09, reduces: impact, by: 1 }
+    - { control: PAI-PRV-01, reduces: likelihood, by: 1 }
+    - { control: PAI-RSK-04, reduces: impact, by: 1 }
+    - { control: PAI-PRV-07, reduces: likelihood, by: 1 }
+  frameworks: ["gdpr:art-35-1", "euaia:art-27", "nist-ai-rmf:MAP-5.1"]
+  owner_role: dpo
+  sources:
+    - { type: official, cite: "Regulation (EU) 2016/679, Art. 35(1)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of a missing data protection impact assessment for AI processing." }
+  status: draft
+- id: RSK-PRV-06
+  title: A vendor trains on customer personal data
+  level: system
+  category: privacy
+  description: Customer personal data sent to a vendor is reused to train a model the organisation does not control.
+  trigger:
+    all:
+      - { fact: system.origin, eq: vendor }
+      - { fact: system.personal_data, eq: true }
+      - { fact: system.affected_persons, contains: customers }
+  base: { likelihood: 3, impact: 4 }
+  modifiers:
+    - { when: { fact: system.human_oversight, eq: none }, likelihood: +1, reason: Nobody reviews what is sent to the vendor }
+  mitigations:
+    - { control: PAI-PRV-06, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-03, reduces: likelihood, by: 1 }
+    - { control: PAI-TPM-01, reduces: likelihood, by: 1 }
+    - { control: PAI-PRV-01, reduces: impact, by: 1 }
+    - { control: PAI-DAT-07, reduces: likelihood, by: 1 }
+  frameworks: ["gdpr:art-28-3", "nist-ai-600-1:data-privacy", "euaia:art-10"]
+  owner_role: dpo
+  sources:
+    - { type: official, cite: "Regulation (EU) 2016/679, Art. 28(1)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of a vendor training on customer personal data." }
+  status: draft
+- id: RSK-PRV-07
+  title: Prompts and outputs are kept longer than the purpose needs
+  level: system
+  category: privacy
+  description: Prompts and outputs that contain personal data are retained after the purpose has ended.
+  trigger:
+    all:
+      - { fact: system.personal_data, eq: true }
+      - { fact: system.origin, eq: vendor }
+  base: { likelihood: 3, impact: 3 }
+  modifiers:
+    - { when: { fact: system.status, eq: production }, likelihood: +1, reason: Production use keeps generating retained prompts }
+  mitigations:
+    - { control: PAI-PRV-10, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-07, reduces: impact, by: 1 }
+    - { control: PAI-PRV-08, reduces: likelihood, by: 1 }
+    - { control: PAI-DAT-01, reduces: impact, by: 1 }
+    - { control: PAI-SEC-09, reduces: likelihood, by: 1 }
+  frameworks: ["gdpr:art-5-1-e", "nist-ai-600-1:data-privacy"]
+  owner_role: dpo
+  sources:
+    - { type: official, cite: "Regulation (EU) 2016/679, Art. 5(1)(e)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" }
+    - { type: peritum-analysis, cite: "Peritum analysis of prompts and outputs kept past their purpose." }
+  status: draft

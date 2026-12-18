@@ -1,0 +1,13 @@
+# Three dates. Each one is a different instrument. All verify: true.
+- id: ccpa_cpra
+  applies_from: 2023-01-01
+  verify: true
+  verify_note: "The CPRA amendments, including the 100,000 consumers-or-households threshold and the 50 percent selling-or-sharing threshold in Civil Code § 1798.140(d)(1)(B) and (C), are generally operative on 1 January 2023. Confirm that operative date for the text quoted here."
+- id: ccpa_revenue_threshold
+  applies_from: 2025-01-01
+  verify: true
+  verify_note: "CPPA CPI adjustment page, posted 17 December 2024: Civil Code § 1798.140(d)(1)(A) annual gross revenue is $26,625,000 effective 1 January 2025 (previously $25,000,000). § 1798.199.95(d) adjusts monetary thresholds in odd-numbered years. Confirm $26,625,000 is still the figure on 2026-10-01 and that the next adjustment is 1 January 2027."
+- id: ccpa_admt_regulations
+  applies_from: 2026-01-01
+  verify: true
+  verify_note: "CPPA: regulations on CCPA updates, cybersecurity audits, risk assessments, ADMT and insurance were adopted by the Board on 24 July 2025, approved by the Office of Administrative Law on 22 September 2025, and filed as operative 1 January 2026. Confirm that operative date. Separate deadlines inside the articles (31 December 2027 for existing processing, 1 April 2028 for the first submission) are stored on the requirements, not as applies_from."

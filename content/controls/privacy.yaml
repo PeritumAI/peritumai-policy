@@ -1,0 +1,200 @@
+# privacy controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-PRV-01
+  title: "Include AI systems in the record of processing"
+  objective: "The record of processing activities includes AI systems that process personal data, with purpose, data, and recipients."
+  domain: privacy
+  type: detective
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Compare the AI inventory with the record of processing. Confirm each AI system that uses personal data appears, with purpose and recipients."
+  evidence: [EV-PRV-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 30"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-PRV-02
+  title: "Complete a data protection impact assessment for high-risk AI processing"
+  objective: "Where AI processing of personal data is likely to result in a high risk, a data protection impact assessment is completed before processing starts."
+  domain: privacy
+  type: preventive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Ask for the list of AI processing marked high risk to people. Confirm an assessment exists and is dated before processing started."
+  evidence: [EV-PRV-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 35"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-PRV-03
+  title: "Honour access, correction, and deletion requests that involve AI"
+  objective: "Access, correction, and deletion requests are fulfilled when personal data sits in prompts, outputs, or training extracts the organisation controls."
+  domain: privacy
+  type: corrective
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Sample three requests that touched an AI system. Confirm each was answered and that the AI stores in the organisation's control were included."
+  evidence: [EV-PRV-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+- id: PAI-PRV-04
+  title: "Say in the privacy notice when AI makes or supports a decision"
+  objective: "The privacy notice tells people when AI is used to make or support a decision about them, in language they can understand."
+  domain: privacy
+  type: directive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Read the notice used for two such systems. Confirm it says that AI is used and describes the decision."
+  evidence: [EV-PRV-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 13"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+- id: PAI-PRV-05
+  title: "Limit solely automated decisions with legal or similar effects"
+  objective: "Solely automated decisions that produce legal or similarly significant effects are used only where a recorded basis allows them, and a person can intervene."
+  domain: privacy
+  type: preventive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "List such decisions. Confirm each has a recorded basis and a way for a person to intervene."
+  evidence: [EV-PRV-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-PRV-06
+  title: "Contract processors that train or host models on personal data"
+  objective: "A processor that trains or hosts an AI system on the organisation's personal data is bound by a contract that sets the purpose and the instructions."
+  domain: privacy
+  type: preventive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Sample two such processors. Confirm the contract sets the purpose, the instructions, and the duty to assist with data-rights requests."
+  evidence: [EV-PRV-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 28"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-PRV-07
+  title: "Apply data protection by design to new AI systems"
+  objective: "A new AI system that will use personal data is designed so that the purpose, the fields, and the retention are set before build, not after launch."
+  domain: privacy
+  type: preventive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Sample two AI systems started in the last year. Confirm purpose, fields, and retention were recorded before build."
+  evidence: [EV-PRV-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 25"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-PRV-08
+  title: "Limit model training to a recorded purpose"
+  objective: "Personal data is used to train a model only for a purpose that was recorded before that training run."
+  domain: privacy
+  type: preventive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Sample two training runs that used personal data. Confirm the purpose was recorded first and that the run matches it."
+  evidence: [EV-PRV-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-PRV-09
+  title: "Assess transfers of personal data to AI vendors"
+  objective: "A transfer of personal data to an AI vendor outside the organisation's own environment is assessed and recorded before the transfer."
+  domain: privacy
+  type: preventive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Sample two AI vendors that receive personal data. Confirm a transfer assessment exists and is dated before the first transfer."
+  evidence: [EV-PRV-09]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 28"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 24"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+  status: draft
+- id: PAI-PRV-10
+  title: "Set retention for prompts, outputs, and training extracts"
+  objective: "Prompts, outputs, and training extracts that contain personal data have a retention period, and data past that period is deleted."
+  domain: privacy
+  type: detective
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Read the retention rules for prompts, outputs, and extracts. Sample one store and confirm data older than the period is not still held."
+  evidence: [EV-PRV-10]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+# Added in M5c. IDs 40-59 are reserved for that milestone.
+- id: PAI-PRV-40
+  title: "Apply the privacy principles and honour individual rights"
+  objective: "Personal data has a recorded lawful basis and purpose, people are told about the processing, special-category limits are applied, and access, correction, deletion, and objection requests are answered in time."
+  domain: privacy
+  type: preventive
+  test_procedure: "Sample one processing activity and one rights request. Confirm the basis, the notice, the retention period, and that the request was answered or refused with a reason."
+  evidence: [EV-PRV-40]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5, Art. 6, Art. 12 to Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "California Civil Code, section 1798.100"
+      url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.100."
+  status: draft
+  verify: true
+  verify_note: "The California citation is the CCPA right-to-know section. Confirm the section number still matches the CPPA statute PDF used for the ccpa catalogue before review."

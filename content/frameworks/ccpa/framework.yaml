@@ -1,0 +1,12 @@
+id: ccpa
+name: "CCPA/CPRA and CPPA regulations (ADMT, risk assessment, cybersecurity audit)"
+type: law
+licence: public
+version: "Civ. Code 1798.100"
+url: "https://cppa.ca.gov/pdf/20260101_ccpa_statute.pdf"
+complete: true
+description: >
+  CCPA business thresholds in Civil Code § 1798.140(d)(1), including the CPI-adjusted
+  revenue figure published by the CPPA, and the CPPA regulations on risk assessments,
+  cybersecurity audits and automated decisionmaking technology operative 1 January 2026.
+  Thresholds and dates are flagged. Every requirement in this catalogue is mapped.

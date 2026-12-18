@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Peritum.Policy.App/Peritum.Policy.App.csproj" />
+    <Project Path="src/Peritum.Policy.Cli/Peritum.Policy.Cli.csproj" />
+    <Project Path="src/Peritum.Policy.Content/Peritum.Policy.Content.csproj" />
+    <Project Path="src/Peritum.Policy.Core/Peritum.Policy.Core.csproj" />
+    <Project Path="src/Peritum.Policy.Render/Peritum.Policy.Render.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Peritum.Policy.App.Tests/Peritum.Policy.App.Tests.csproj" />
+    <Project Path="tests/Peritum.Policy.Content.Tests/Peritum.Policy.Content.Tests.csproj" />
+    <Project Path="tests/Peritum.Policy.Core.Tests/Peritum.Policy.Core.Tests.csproj" />
+    <Project Path="tests/Peritum.Policy.Golden.Tests/Peritum.Policy.Golden.Tests.csproj" />
+  </Folder>
+</Solution>

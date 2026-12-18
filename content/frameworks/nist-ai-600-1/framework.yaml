@@ -1,0 +1,14 @@
+id: nist-ai-600-1
+name: "NIST AI Risk Management Framework: Generative Artificial Intelligence Profile"
+type: framework
+licence: public_domain
+version: "600-1"
+url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+# The twelve Section 2 risks are the catalogue and are mapped in content/mappings/nist-ai-600-1.yaml.
+complete: true
+expected_count: 12
+description: >
+  The 12 generative AI risks defined in NIST AI 600-1 (July 2024), Section 2.
+  Section 3 suggested actions use ids such as GV-1.3-002 and tag these risks in the
+  GAI Risks column. Those action ids are not copied here; wrapped PDF table cells
+  would make an unverified index worse than none.

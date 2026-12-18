@@ -1,0 +1,174 @@
+# Bias audit, notice, and publication. status is draft.
+# Code quotes follow N.Y.C. Admin. Code §§ 20-870 and 20-871. Rule quotes follow the DCWP notice of adoption.
+# https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page
+- id: nyc-ll144:bias-audit-definition
+  ref: "§ 20-870"
+  title: Bias audit by an independent auditor
+  # text: official wording from content/sources/nyc-ll144 (tools/sync_quotes.py)
+  text: |-
+    Bias audit. The term “bias audit” means an impartial evaluation by an independent auditor. Such bias audit shall include but not be limited to the testing of an automated employment decision tool to assess the tool’s disparate impact on persons of any component 1 category required to be reported by employers pursuant to subsection (c) of section 2000e-8 of title 42 of the United States code as specified in part 1602.7 of title 29 of the code of federal regulations.
+  summary: A bias audit is an independent auditor's evaluation that tests an automated employment decision tool for disparate impact on the EEO-1 component 1 categories.
+  timeline_group: nyc_ll144
+  sources:
+    - type: official
+      cite: "N.Y.C. Admin. Code § 20-870, definition of bias audit, added by Local Law 144 of 2021"
+      url: "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-135843"
+  status: draft
+  verify: true
+  verify_note: "Confirm the definition is § 20-870 and that the disparate-impact test is required but is not the only possible content of the audit ('include but not be limited to')."
+
+- id: nyc-ll144:aedt-definition
+  ref: "§ 20-870"
+  title: Automated employment decision tool
+  # text: official wording from content/sources/nyc-ll144 (tools/sync_quotes.py)
+  text: |-
+    Automated employment decision tool. The term “automated employment decision tool” means any computational process, derived from machine learning, statistical modeling, data analytics, or artificial intelligence, that issues simplified output, including a score, classification, or recommendation, that is used to substantially assist or replace discretionary decision making for making employment decisions that impact natural persons. The term “automated employment decision tool” does not include a tool that does not automate, support, substantially assist or replace discretionary decision-making processes and that does not materially impact natural persons, including, but not limited to, a junk email filter, firewall, antivirus software, calculator, spreadsheet, database, data set, or other compilation of data.
+  summary: Local Law 144 defines which employment tools are automated employment decision tools and therefore need a bias audit, publication, and notice.
+  timeline_group: nyc_ll144
+  sources:
+    - type: official
+      cite: "N.Y.C. Admin. Code § 20-870, definition of automated employment decision tool, added by Local Law 144 of 2021"
+      url: "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-135843"
+  status: draft
+  verify: true
+  verify_note: "No quote is stored yet. Confirm the § 20-870 definition, including any threshold that the tool substantially assists or replaces discretionary decision-making, before treating a tool as in scope."
+
+- id: nyc-ll144:bias-audit
+  ref: "§ 20-871(a)(1)"
+  title: Bias audit no more than one year before use
+  # text: official wording from content/sources/nyc-ll144 (tools/sync_quotes.py)
+  text: |-
+    a. In the city, it shall be unlawful for an employer or an employment agency to use an automated employment decision tool to screen a candidate or employee for an employment decision unless:
+    1. Such tool has been the subject of a bias audit conducted no more than one year prior to the use of such tool; and
+  summary: An employer or employment agency must not use an automated employment decision tool in the city to screen a candidate or employee unless a bias audit was conducted no more than one year before that use.
+  applies_to:
+    roles: [deployer]
+  timeline_group: nyc_ll144
+  sources:
+    - type: official
+      cite: "N.Y.C. Admin. Code § 20-871(a)(1), Local Law 144 of 2021"
+      url: "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-135843"
+  status: draft
+  verify: true
+  verify_note: "Confirm the one-year limit. applies_to uses deployer for the employer or employment agency that uses the tool. The vendor is not the addressee unless it is itself the employer or agency."
+
+- id: nyc-ll144:publication
+  ref: "§ 20-871(a)(2)"
+  title: Publish the bias-audit summary and distribution date
+  # text: official wording from content/sources/nyc-ll144 (tools/sync_quotes.py)
+  text: |-
+    a. In the city, it shall be unlawful for an employer or an employment agency to use an automated employment decision tool to screen a candidate or employee for an employment decision unless:
+    2. A summary of the results of the most recent bias audit of such tool as well as the distribution date of the tool to which such audit applies has been made publicly available on the website of the employer or employment agency prior to the use of such tool.
+  summary: Before use, the employer or employment agency must publish on its website a summary of the latest bias-audit results and the distribution date of the tool.
+  applies_to:
+    roles: [deployer]
+  timeline_group: nyc_ll144
+  sources:
+    - type: official
+      cite: "N.Y.C. Admin. Code § 20-871(a)(2), Local Law 144 of 2021"
+      url: "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-135843"
+  status: draft
+  verify: true
+  verify_note: "Confirm § 20-871(a)(2). The rule on what the summary must contain is a separate item."
+
+- id: nyc-ll144:notice-use
+  ref: "§ 20-871(b)(1)"
+  title: Notice that the tool will be used
+  # text: official wording from content/sources/nyc-ll144 (tools/sync_quotes.py)
+  text: |-
+    b. Notices required. In the city, any employer or employment agency that uses an automated employment decision tool to screen an employee or a candidate who has applied for a position for an employment decision shall notify each such employee or candidate who resides in the city of the following:
+    1. That an automated employment decision tool will be used in connection with the assessment or evaluation of such employee or candidate that resides in the city. Such notice shall be made no less than ten business days before such use and allow a candidate to request an alternative selection process or accommodation;
+  summary: A candidate or employee who lives in the city must be told, at least ten business days before use, that an automated employment decision tool will assess them, and a candidate must be allowed to request an alternative process or accommodation.
+  applies_to:
+    roles: [deployer]
+  timeline_group: nyc_ll144
+  sources:
+    - type: official
+      cite: "N.Y.C. Admin. Code § 20-871(b)(1), Local Law 144 of 2021"
+      url: "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-135843"
+  status: draft
+  verify: true
+  verify_note: "Confirm the ten-business-day limit. The code uses 'ten' here and '10' in paragraph (b)(2). The DCWP rules say the notice must explain how to request an alternative or accommodation, and that the subchapter does not itself require the employer to provide an alternative."
+
+- id: nyc-ll144:notice-qualifications
+  ref: "§ 20-871(b)(2)"
+  title: Notice of qualifications and characteristics the tool uses
+  # text: official wording from content/sources/nyc-ll144 (tools/sync_quotes.py)
+  text: |-
+    b. Notices required. In the city, any employer or employment agency that uses an automated employment decision tool to screen an employee or a candidate who has applied for a position for an employment decision shall notify each such employee or candidate who resides in the city of the following:
+    2. The job qualifications and characteristics that such automated employment decision tool will use in the assessment of such candidate or employee. Such notice shall be made no less than 10 business days before such use; and
+  summary: At least 10 business days before use, a resident candidate or employee must be told the job qualifications and characteristics the tool will use.
+  applies_to:
+    roles: [deployer]
+  timeline_group: nyc_ll144
+  sources:
+    - type: official
+      cite: "N.Y.C. Admin. Code § 20-871(b)(2), Local Law 144 of 2021"
+      url: "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-135843"
+  status: draft
+  verify: true
+  verify_note: "Confirm the 10-business-day limit in § 20-871(b)(2)."
+
+- id: nyc-ll144:notice-data
+  ref: "§ 20-871(b)(3)"
+  title: Data type, source, and retention on request
+  # text: official wording from content/sources/nyc-ll144 (tools/sync_quotes.py)
+  text: |-
+    b. Notices required. In the city, any employer or employment agency that uses an automated employment decision tool to screen an employee or a candidate who has applied for a position for an employment decision shall notify each such employee or candidate who resides in the city of the following:
+    3. If not disclosed on the employer or employment agency’s website, information about the type of data collected for the automated employment decision tool, the source of such data and the employer or employment agency’s data retention policy shall be available upon written request by a candidate or employee. Such information shall be provided within 30 days of the written request. Information pursuant to this section shall not be disclosed where such disclosure would violate local, state, or federal law, or interfere with a law enforcement investigation.
+  summary: If the website does not already say so, the employer or agency must, within 30 days of a written request, describe the type and source of AEDT data and the retention policy, unless disclosure would break the law or impede an investigation.
+  applies_to:
+    roles: [deployer]
+  timeline_group: nyc_ll144
+  sources:
+    - type: official
+      cite: "N.Y.C. Admin. Code § 20-871(b)(3), Local Law 144 of 2021"
+      url: "https://codelibrary.amlegal.com/codes/newyorkcity/latest/NYCadmin/0-0-0-135843"
+  status: draft
+  verify: true
+  verify_note: "Confirm the 30-day limit and the refusal grounds in § 20-871(b)(3)."
+
+- id: nyc-ll144:rcny-5-301
+  ref: "6 RCNY § 5-301(a)"
+  title: Stop use when the bias audit is more than one year old
+  summary: Use must stop if more than one year has passed since the most recent bias audit.
+  applies_to:
+    roles: [deployer]
+  timeline_group: nyc_ll144
+  sources:
+    - type: official
+      cite: "DCWP rules implementing Local Law 144, § 5-301(a), notice of adoption"
+      url: "https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-2/"
+  status: draft
+  verify: true
+  verify_note: "Quote removed 2026-10-09: the DCWP rules (6 RCNY 5-300 to 5-304) could not be imported (the site blocks automated downloads), so the AI-drafted wording could not be checked. Save the official text into the importer cache and re-run tools/import_sources.py, or paste the official wording here and run validate. Earlier note: Confirm the final rule section is 6 RCNY § 5-301(a) and that the one-year bar matches the adopted text, not only the notice of adoption."
+
+- id: nyc-ll144:rcny-published-results
+  ref: "6 RCNY published results"
+  title: What the published bias-audit summary must contain
+  summary: The published summary must include the date of the latest bias audit and a summary of the results, including the source and explanation of the data used.
+  applies_to:
+    roles: [deployer]
+  timeline_group: nyc_ll144
+  sources:
+    - type: official
+      cite: "DCWP rules implementing Local Law 144, published-results provision, notice of adoption"
+      url: "https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-2/"
+  status: draft
+  verify: true
+  verify_note: "Quote removed 2026-10-09: the DCWP rules (6 RCNY 5-300 to 5-304) could not be imported (the site blocks automated downloads), so the AI-drafted wording could not be checked. Save the official text into the importer cache and re-run tools/import_sources.py, or paste the official wording here and run validate. Earlier note: The notice-of-adoption extract continued after 'bias audit' and was truncated. Confirm the final rule still requires headcounts by category, selection or scoring rates, and impact ratios, and confirm the section number. Drafts used § 5-302. Those fields are not in the quote until the final sentence is read."
+
+- id: nyc-ll144:rcny-5-304
+  ref: "6 RCNY § 5-304"
+  title: How to give the candidate and employee notice
+  summary: The use notice must explain how to request an alternative or accommodation if one is available, and it may be given on the careers site, in the posting, or by mail or email at least 10 business days before use.
+  applies_to:
+    roles: [deployer]
+  timeline_group: nyc_ll144
+  sources:
+    - type: official
+      cite: "DCWP rules implementing Local Law 144, § 5-304, notice of adoption"
+      url: "https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-2/"
+  status: draft
+  verify: true
+  verify_note: "Quote removed 2026-10-09: the DCWP rules (6 RCNY 5-300 to 5-304) could not be imported (the site blocks automated downloads), so the AI-drafted wording could not be checked. Save the official text into the importer cache and re-run tools/import_sources.py, or paste the official wording here and run validate. Earlier note: Confirm the final section number. A comment draft called the notice rule § 5-303 and the notice of adoption called it § 5-304. Confirm the employee-promotion methods, which are not fully quoted here."

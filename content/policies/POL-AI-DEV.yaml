@@ -1,0 +1,281 @@
+# AI lifecycle and development for providers. status is draft.
+id: POL-AI-DEV
+title: AI Lifecycle and Development
+applies_when:
+  any:
+    - { fact: system.role, eq: provider }
+    - { fact: system.role, eq: product_manufacturer }
+    - { fact: system.origin, in: [in_house, vendor_finetuned] }
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-DEV-001
+        text: |
+          This policy states how {{org.name}} designs, tests, documents, and releases AI systems it provides or builds.
+        plain: |
+          This policy says how {{org.name}} designs, tests, documents, and releases AI systems it provides or builds.
+        implements: [PAI-DEV-01]
+        sources: ["iso42001:A.6.1.3", "nist-ai-rmf:MAP-1.6"]
+        status: draft
+      - id: POL-AI-DEV-002
+        text: |
+          The system owner shall follow this policy for {{system.name}} from first specification through release.
+        plain: |
+          The system owner must follow this policy for {{system.name}} from first specification through release.
+        implements: [PAI-DEV-01]
+        sources: ["iso42001:cl-8.1", "euaia:art-16"]
+        status: draft
+
+  - id: specification
+    heading: Specification
+    clauses:
+      - id: POL-AI-DEV-003
+        text: |
+          The system owner shall write the intended purpose of {{system.name}} before build starts.
+        plain: |
+          The system owner must write the intended purpose of {{system.name}} before build starts.
+        implements: [PAI-DEV-02]
+        sources: ["iso42001:A.6.2.2", "nist-ai-rmf:MAP-1.1"]
+        status: draft
+      - id: POL-AI-DEV-004
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review a change to {{system.name}} that alters its intended purpose before the change is released.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review a change to {{system.name}} that alters its intended purpose. Do this before the change is released.
+        implements: [PAI-DEV-03]
+        sources: ["euaia:art-25", "iso42001:cl-6.3"]
+        status: draft
+      - id: POL-AI-DEV-005
+        text: |
+          The system owner shall record design decisions for {{system.name}} that change its risk.
+        plain: |
+          The system owner must record design decisions for {{system.name}} that change its risk.
+        implements: [PAI-DEV-10]
+        sources: ["iso42001:A.6.2.3", "nist-ai-rmf:GOVERN-4.2"]
+        status: draft
+
+  - id: testing
+    heading: Testing and release
+    clauses:
+      - id: POL-AI-DEV-006
+        text: |
+          The system owner shall test the accuracy of {{system.name}} against its stated purpose before release.
+        plain: |
+          The system owner must test the accuracy of {{system.name}} against its stated purpose before release.
+        implements: [PAI-DEV-04]
+        sources: ["iso42001:A.6.2.4", "euaia:art-15", "nist-ai-rmf:MEASURE-2.3"]
+        status: draft
+      - id: POL-AI-DEV-007
+        text: |
+          The system owner shall test {{system.name}} for foreseeable misuse before release.
+        plain: |
+          The system owner must test {{system.name}} for foreseeable misuse before release.
+        implements: [PAI-DEV-05]
+        sources: ["nist-ai-rmf:MEASURE-2.6", "iso42001:A.6.2.4"]
+        status: draft
+      - id: POL-AI-DEV-008
+        text: |
+          A person other than the builder shall review the evaluation results for {{system.name}} before production.
+        plain: |
+          A person other than the builder must review the evaluation results for {{system.name}} before production.
+        implements: [PAI-DEV-08]
+        sources: ["nist-ai-rmf:GOVERN-3.2", "iso42001:A.6.2.5"]
+        status: draft
+      - id: POL-AI-DEV-009
+        text: |
+          The {{org.roles.ciso}} shall confirm that the path from build to release for {{system.name}} is protected before production.
+        plain: |
+          {{org.roles.ciso}} must confirm that the path from build to release for {{system.name}} is protected before production.
+        implements: [PAI-DEV-09]
+        sources: ["nist-ai-rmf:MEASURE-2.7", "iso42001:A.6.2.5"]
+        status: draft
+      - id: POL-AI-DEV-010
+        text: |
+          The system owner shall version the model for {{system.name}}, including a record of what changed.
+        plain: |
+          The system owner must version the model for {{system.name}}. The record must say what changed.
+        implements: [PAI-DEV-07]
+        sources: ["iso42001:A.6.2.3", "nist-ai-rmf:MEASURE-2.1"]
+        status: draft
+
+  - id: high-risk-provider
+    heading: High-risk provider duties
+    when:
+      all:
+        - { fact: system.role, eq: provider }
+        - any:
+            - { fact: system.annex_iii_listed, eq: true }
+            - { fact: system.safety_component, eq: true }
+            - { fact: system.annex_i_product, ne: "none" }
+    clauses:
+      - id: POL-AI-DEV-011
+        text: |
+          The provider of {{system.name}} shall keep technical documentation before the system is placed on the market or put into service.
+        plain: |
+          The provider of {{system.name}} must keep technical documentation before placing the system on the market. The same duty applies before the system is put into service.
+        implements: [PAI-DEV-06]
+        sources: ["euaia:art-11", "iso42001:A.6.2.7"]
+        status: draft
+      - id: POL-AI-DEV-012
+        text: |
+          The provider of {{system.name}} shall keep a quality management system that covers the lifecycle of that system.
+        plain: |
+          The provider of {{system.name}} must keep a quality management system that covers the lifecycle of that system.
+        implements: [PAI-DEV-01]
+        sources: ["euaia:art-17", "iso42001:cl-4.4"]
+        status: draft
+      - id: POL-AI-DEV-013
+        text: |
+          The provider of {{system.name}} shall give deployers instructions that state the purpose, the limits, and the human oversight the system needs.
+        plain: |
+          The provider of {{system.name}} must give deployers instructions for the system. The instructions must state the purpose, the limits, and the human oversight it needs.
+        implements: [PAI-TRN-04]
+        sources: ["euaia:art-13", "iso42001:A.8.2"]
+        status: draft
+      - id: POL-AI-DEV-014
+        text: |
+          The provider of {{system.name}} shall log events over the life of the system so a production decision can be traced to a model version.
+        plain: |
+          The provider of {{system.name}} must log events over the life of the system. A production decision must be traceable to a model version.
+        implements: [PAI-AUD-04]
+        sources: ["euaia:art-12", "euaia:art-19", "iso42001:A.6.2.8"]
+        status: draft
+      - id: POL-AI-DEV-015
+        text: |
+          The provider of {{system.name}} shall register the system before it is placed on the market or put into service, where registration is required.
+        plain: |
+          Where registration is required, the provider of {{system.name}} must register the system first. Do this before it is placed on the market or put into service.
+        implements: [PAI-INV-07]
+        sources: ["euaia:art-49"]
+        verify: true
+        verify_note: "Art. 49 registration is not a dedicated control. PAI-INV-07 records where a system is offered. Confirm the registration duty and any Omnibus change before review."
+        status: draft
+
+  - id: outside-union
+    heading: Providers established outside the Union
+    when:
+      all:
+        - { fact: system.role, eq: provider }
+        - { fact: org.established_in_eu, eq: false }
+        - { fact: system.eu_nexus, eq: true }
+        - any:
+            - { fact: system.annex_iii_listed, eq: true }
+            - { fact: system.safety_component, eq: true }
+            - { fact: system.annex_i_product, ne: "none" }
+    clauses:
+      - id: POL-AI-DEV-016
+        text: |
+          A provider of {{system.name}} that is established outside the Union shall appoint an authorised representative before placing that system on the Union market.
+        plain: |
+          A provider of {{system.name}} established outside the Union must appoint an authorised representative. Appoint one before placing that system on the Union market.
+        implements: [PAI-GOV-03]
+        sources: ["euaia:art-22"]
+        verify: true
+        verify_note: "No control names an authorised representative. PAI-GOV-03 covers decision rights only. Confirm Art. 22 still applies to this provider before review."
+        status: draft
+
+  - id: local-developer
+    heading: Local developer duties
+    clauses:
+      - id: POL-AI-DEV-017
+        text: |
+          Where Colorado developer duties apply to {{system.name}}, the provider shall give deployers the information those duties require.
+        plain: |
+          Where Colorado developer duties apply to {{system.name}}, the provider must give deployers the information those duties require.
+        implements: [PAI-TRN-04]
+        sources: ["co-aia:sb26-189-developer", "co-aia:crs-6-1-1702-1"]
+        when:
+          all:
+            - { fact: org.markets, contains: US-CO }
+            - { fact: system.role, eq: provider }
+        verify: true
+        verify_note: "Confirm the current Colorado developer notice duty before treating SB26-189 and CRS 6-1-1702 as both applying."
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-DEV-018
+        text: |
+          The system owner shall run the lifecycle steps this policy names for that system.
+        plain: |
+          The system owner must run the lifecycle steps this policy names for that system.
+        implements: [PAI-DEV-01]
+        sources: ["iso42001:A.3.2", "nist-ai-rmf:GOVERN-2.1"]
+        status: draft
+      - id: POL-AI-DEV-019
+        text: |
+          The {{org.roles.ai_governance_lead}} shall approve release of {{system.name}} to production.
+        plain: |
+          {{org.roles.ai_governance_lead}} must approve release of {{system.name}} to production.
+        implements: [PAI-GOV-07]
+        sources: ["iso42001:A.6.2.5", "nist-ai-rmf:GOVERN-2.3"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-DEV-020
+        text: |
+          The {{org.roles.executive_owner}} shall approve, with the residual risk recorded, any release that skips a test this policy requires.
+        plain: |
+          {{org.roles.executive_owner}} must approve any release that skips a test this policy requires. The approval must record the residual risk.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "iso42001:cl-6.1.3"]
+        status: draft
+      - id: POL-AI-DEV-021
+        text: |
+          No exception shall waive technical documentation for a high-risk system this organisation provides.
+        plain: |
+          An exception must not waive technical documentation for a high-risk system this organisation provides.
+        implements: [PAI-DEV-06]
+        sources: ["euaia:art-11", "euaia:art-18"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-DEV-022
+        text: |
+          The {{org.roles.ai_governance_lead}} shall hold a release that does not meet this policy.
+        plain: |
+          {{org.roles.ai_governance_lead}} must hold a release that does not meet this policy.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "euaia:art-16"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-DEV-023
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this policy at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this policy at least every twelve months.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-DEV-024
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this policy for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "iso42001:A.6.2.7"]
+        status: draft
+      - id: POL-AI-DEV-025
+        text: |
+          The system owner shall keep the technical file for {{system.name}} with the release record.
+        plain: |
+          The system owner must keep the technical file for {{system.name}} with the release record.
+        implements: [PAI-DEV-06]
+        sources: ["iso42001:cl-7.5.2", "euaia:art-18"]
+        status: draft

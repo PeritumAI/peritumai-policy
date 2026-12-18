@@ -1,0 +1,10 @@
+id: nist-csf-2
+name: NIST Cybersecurity Framework (CSF) 2.0
+type: framework
+licence: public_domain
+version: "2.0"
+url: "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+# All 106 subcategories are in requirements.yaml and mapped in content/mappings/nist-csf-2.yaml.
+complete: true
+expected_count: 106
+description: All 106 subcategories of NIST CSWP 29 (CSF 2.0, February 26, 2024), Appendix A. Subcategory statements are quoted. Numbering gaps are CSF 1.1 items relocated in CSF 2.0.

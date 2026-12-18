@@ -1,0 +1,367 @@
+# M5c draft mappings. One row per requirement.
+- requirement: soc2:A1.1
+  controls: [PAI-RES-01, PAI-RES-08]
+  coverage: partial
+  rationale: "Capacity is watched for critical services and AI peaks, not for every component."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:A1.2
+  controls: [PAI-RES-01, PAI-SEC-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Environmental protection, backups, and continuity infrastructure are maintained."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:A1.3
+  controls: [PAI-RES-06, PAI-SEC-42]
+  coverage: full
+  rationale: "Recovery procedures are tested."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:C1.1
+  controls: [PAI-SEC-41]
+  coverage: full
+  rationale: "Confidential information is classified and protected for as long as that classification requires."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:C1.2
+  controls: [PAI-PRV-40, PAI-SEC-40]
+  coverage: full
+  rationale: "Confidential and personal information is destroyed when it is no longer kept."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC1.1
+  controls: [PAI-GOV-40, PAI-HR-40]
+  coverage: full
+  rationale: "Leaders set security and conduct rules and people are bound to them."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC1.2
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Leadership reviews the security system separately from day-to-day operation."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC1.3
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "Security roles and reporting lines are assigned."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC1.4
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "People are screened where the law allows and trained for the duties they hold."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC1.5
+  controls: [PAI-GOV-40, PAI-HR-40]
+  coverage: full
+  rationale: "Duties are assigned and breaches of the rules are dealt with."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC2.1
+  controls: [PAI-GOV-40, PAI-SEC-42]
+  coverage: full
+  rationale: "The system uses logged and recorded information, not informal memory, to judge control."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC2.2
+  controls: [PAI-GOV-40, PAI-HR-40]
+  coverage: full
+  rationale: "People are told the security rules and the duties that apply to them."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC2.3
+  controls: [PAI-GOV-40, PAI-INC-40]
+  coverage: full
+  rationale: "Outside parties are told when the incident rules or the legal register say they must be told."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC3.1
+  controls: [PAI-GOV-40, PAI-RSK-40]
+  coverage: full
+  rationale: "Objectives are set clearly enough that security risks can be identified against them."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC3.2
+  controls: [PAI-RSK-40]
+  coverage: full
+  rationale: "Risks are identified and analysed with one method."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC3.3
+  controls: [PAI-ACC-05, PAI-GOV-40, PAI-RSK-40]
+  coverage: partial
+  rationale: "Fraud is in the risk method and some duties are separated. A fraud-specific assessment is not a separate control."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC3.4
+  controls: [PAI-RSK-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Changes that can affect control are approved and, where they change risk, reassessed."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC4.1
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The security system is audited and reviewed on a plan."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC4.2
+  controls: [PAI-GOV-40, PAI-INC-40]
+  coverage: full
+  rationale: "Findings and incidents are recorded with owners so the people who must fix them see them."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC5.1
+  controls: [PAI-RSK-40, PAI-SEC-01]
+  coverage: full
+  rationale: "Controls are chosen from the risk treatment and written into the security policy."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC5.2
+  controls: [PAI-SEC-40, PAI-SEC-41, PAI-SEC-42]
+  coverage: full
+  rationale: "Technical controls cover sites and devices, information protection, and change, logging, and backup."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC5.3
+  controls: [PAI-GOV-40, PAI-SEC-01]
+  coverage: full
+  rationale: "The policy states the rule and the management system keeps the procedures that show how it is done."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC6.1
+  controls: [PAI-ACC-01, PAI-SEC-41]
+  coverage: full
+  rationale: "Who can reach information is decided by role and by classification."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC6.2
+  controls: [PAI-ACC-01, PAI-ACC-02]
+  coverage: full
+  rationale: "Joiners are granted access by role and leavers lose it."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC6.3
+  controls: [PAI-ACC-01, PAI-ACC-05, PAI-GOV-40]
+  coverage: partial
+  rationale: "Access follows role and AI administration is separated from everyday use. Full separation of duties for every process is not specified."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC6.4
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Physical entry is limited."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC6.5
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Media and equipment are wiped or destroyed before they leave control."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC6.6
+  controls: [PAI-SEC-40, PAI-SEC-41]
+  coverage: full
+  rationale: "Networks and endpoints limit threats that originate outside the boundary."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC6.7
+  controls: [PAI-SEC-41]
+  coverage: full
+  rationale: "Information stays protected while it moves."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC6.8
+  controls: [PAI-SEC-40]
+  coverage: full
+  rationale: "Malware and unauthorised software are blocked or detected on devices."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC7.1
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Configuration changes and new vulnerabilities are watched and acted on."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC7.2
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Systems are monitored for anomalous activity."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC7.3
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Events are judged against incident criteria."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC7.4
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "A written incident process is followed through containment, correction, and notice."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC7.5
+  controls: [PAI-INC-40, PAI-RES-01, PAI-SEC-42]
+  coverage: full
+  rationale: "Recovery is part of incident handling, using the continuity plan and tested backups."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC8.1
+  controls: [PAI-SEC-42]
+  coverage: full
+  rationale: "Changes are approved before they are used."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC9.1
+  controls: [PAI-RES-01, PAI-RSK-40, PAI-SEC-42]
+  coverage: full
+  rationale: "Disruption risk is assessed, planned for, and backed by restorable copies."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:CC9.2
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Vendor and partner risk is assessed, contracted, and reviewed."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P1.1
+  controls: [PAI-PRV-04, PAI-PRV-40]
+  coverage: full
+  rationale: "People are told about privacy practices, including when a decision uses AI, and told again when those practices change."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P2.1
+  controls: [PAI-PRV-05, PAI-PRV-40]
+  coverage: full
+  rationale: "People are told the choices that apply, including limits on solely automated decisions."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P3.1
+  controls: [PAI-DAT-07, PAI-PRV-40]
+  coverage: full
+  rationale: "Collection is limited to the recorded purpose."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P3.2
+  controls: [PAI-DAT-06, PAI-PRV-40]
+  coverage: full
+  rationale: "Where consent is the basis, it is recorded before personal data is used."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P4.1
+  controls: [PAI-PRV-08, PAI-PRV-40]
+  coverage: full
+  rationale: "Use stays within the purpose that was recorded."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P4.2
+  controls: [PAI-PRV-10, PAI-PRV-40]
+  coverage: full
+  rationale: "Personal data is kept only for the recorded retention period."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P4.3
+  controls: [PAI-PRV-40, PAI-SEC-40]
+  coverage: full
+  rationale: "Personal data is deleted when the period ends, including on media that are disposed of."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P5.1
+  controls: [PAI-PRV-03, PAI-PRV-40]
+  coverage: full
+  rationale: "People can ask whether their data are held and can receive a copy or a refusal with reasons."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P5.2
+  controls: [PAI-PRV-03, PAI-PRV-40]
+  coverage: full
+  rationale: "Correction requests are actioned, including where the data sit in AI stores the organisation controls."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P6.1
+  controls: [PAI-PRV-06, PAI-PRV-40]
+  coverage: full
+  rationale: "A disclosure or a processor arrangement has a recorded basis and a contract where a processor is used."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P6.2
+  controls: [PAI-PRV-01, PAI-PRV-40]
+  coverage: full
+  rationale: "The processing record includes recipients, which is the account of authorised disclosures."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P6.3
+  controls: [PAI-INC-40, PAI-PRV-40]
+  coverage: full
+  rationale: "Unauthorised disclosures are recorded as incidents."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P6.4
+  controls: [PAI-PRV-06, PAI-PRV-09, PAI-TPM-40]
+  coverage: full
+  rationale: "Processors and vendors who hold personal data are contracted, assessed, and checked for the transfer."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P6.5
+  controls: [PAI-INC-40, PAI-TPM-40]
+  coverage: full
+  rationale: "Vendors are required to report suspected disclosures into the incident process."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P6.6
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "People and authorities are notified of a breach when the law requires notice."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P6.7
+  controls: [PAI-PRV-01, PAI-PRV-03, PAI-PRV-40]
+  coverage: full
+  rationale: "On request, people receive what is held and the disclosures the processing record shows."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P7.1
+  controls: [PAI-PRV-03, PAI-PRV-40]
+  coverage: full
+  rationale: "Inaccurate personal data is corrected or deleted when a request or a review shows it is wrong."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:P8.1
+  controls: [PAI-GOV-40, PAI-PRV-40]
+  coverage: full
+  rationale: "Privacy requests and complaints are answered, and the management review watches whether the privacy rules are being followed."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:PI1.1
+  controls: [PAI-DEV-02, PAI-GOV-40]
+  coverage: partial
+  rationale: "Intended purpose is written for AI systems. Processing specifications for non-AI operations are not a separate control."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:PI1.2
+  controls: [PAI-DAT-02]
+  coverage: partial
+  rationale: "AI datasets are checked for fitness before use. Inputs to other processing are not named."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:PI1.3
+  controls: [PAI-DEV-04, PAI-MON-02]
+  coverage: partial
+  rationale: "AI behaviour is tested and monitored against its purpose. Other processing is not named."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:PI1.4
+  controls: [PAI-MON-02, PAI-SEC-42]
+  coverage: partial
+  rationale: "AI output is monitored and changes to processing are controlled. Delivery completeness for every product is not specified."
+  source: "peritum-analysis"
+  status: draft
+- requirement: soc2:PI1.5
+  controls: [PAI-DAT-05, PAI-SEC-42]
+  coverage: partial
+  rationale: "Backups and separation of AI data protect stored items. A general completeness control for all stored processing is not specified."
+  source: "peritum-analysis"
+  status: draft

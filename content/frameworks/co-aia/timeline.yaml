@@ -1,0 +1,6 @@
+# Date in force claimed for the reenacted statute. The 1 February 2026 date is the SB 24-205 text.
+- id: co_aia
+  applies_from: 2027-01-01
+  verify: true
+  verify_note: "The Colorado Attorney General (coag.gov/ai) states that Senate Bill 26-189, signed in May 2026, repeals and reenacts the SB 24-205 provisions and that the new law takes effect on 1 January 2027. SB 24-205 said on and after 1 February 2026. Confirm the effective-date section and the signing date in the signed SB 26-189, and whether any SB 24-205 duty was still in force on 2026-10-01."
+  proposed_change: "SB 24-205 set the duties on and after 1 February 2026. Treat 1 January 2027 as applies_from only after the signed SB 26-189 is checked."

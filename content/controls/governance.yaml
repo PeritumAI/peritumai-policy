@@ -1,0 +1,233 @@
+# governance controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-GOV-01
+  title: "Maintain an AI governance charter"
+  objective: "The organisation keeps a charter that names who is accountable for AI, which decisions that person may take, and when the charter is reviewed."
+  domain: governance
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the current charter and its approval record. Confirm it names an accountable person, the decisions reserved to that person, and a review date that has not passed."
+  evidence: [EV-GOV-01]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "OECD AI Principles (2019)"
+      url: "https://oecd.ai/en/ai-principles"
+  status: draft
+- id: PAI-GOV-02
+  title: "Assign an executive owner for AI"
+  objective: "A named executive accepts accountability for AI use, including the decision to accept residual risk."
+  domain: governance
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Check the role assignment against the company profile and the last two governance minutes. Confirm one named executive is recorded as the AI owner."
+  evidence: [EV-GOV-02]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-GOV-03
+  title: "Define AI decision rights"
+  objective: "The organisation writes which role may approve a new AI system, accept an exception, and stop a system that is causing harm."
+  domain: governance
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the decision-rights record. Confirm it names the role for approval, exception, and stop decisions, and that those roles exist in the company profile."
+  evidence: [EV-GOV-03]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-GOV-04
+  title: "Approve the AI policy set"
+  objective: "The executive owner approves the AI policies before staff are expected to follow them, and each approval is recorded."
+  domain: governance
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample the AI policies in force. Confirm each has an approval record that names the approver and the date."
+  evidence: [EV-GOV-04]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+  status: draft
+- id: PAI-GOV-05
+  title: "Review AI governance on a set cadence"
+  objective: "The executive owner reviews AI governance at least once a year, or sooner after a serious incident."
+  domain: governance
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the last governance review. Confirm it happened within the last twelve months, or after the most recent serious AI incident, and that actions have owners."
+  evidence: [EV-GOV-05]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-GOV-06
+  title: "Record decisions to accept AI risk"
+  objective: "A decision to accept residual AI risk names the risk, the person who accepted it, the reason, and the date the acceptance expires."
+  domain: governance
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three accepted risks. Confirm each record names the risk, the acceptor, the reason, and an expiry date."
+  evidence: [EV-GOV-06]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-GOV-07
+  title: "Separate building an AI system from approving it"
+  objective: "The person who builds or configures an AI system is not the only person who approves it for production."
+  domain: governance
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five production systems. Confirm the person recorded as builder is not the only approver."
+  evidence: [EV-GOV-07]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-GOV-08
+  title: "Set an AI risk appetite"
+  objective: "The executive owner sets how much residual AI risk the organisation will accept, in terms the risk process can apply."
+  domain: governance
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the appetite statement. Confirm it is approved, dated, and written so a risk owner can tell whether a residual risk is inside or outside it."
+  evidence: [EV-GOV-08]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "OECD AI Principles (2019)"
+      url: "https://oecd.ai/en/ai-principles"
+  status: draft
+- id: PAI-GOV-09
+  title: "Escalate unresolved AI risks"
+  objective: "An AI risk that stays outside appetite, or that has no owner, is escalated to the executive owner within a set number of days."
+  domain: governance
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample open risks that are outside appetite. Confirm each was escalated within the stated number of days, or that the file explains why it is not yet due."
+  evidence: [EV-GOV-09]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-GOV-10
+  title: "Keep a register of AI policy exceptions"
+  objective: "Each exception to an AI policy has an owner, a reason, an expiry date, and a compensating step."
+  domain: governance
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the exception register. Confirm every open exception has an owner, a reason, an expiry that has not passed, and a compensating step."
+  evidence: [EV-GOV-10]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+  status: draft
+# Added in M5b. IDs 20-39 are reserved for that milestone.
+- id: PAI-GOV-20
+  title: "Set measurable AI objectives"
+  objective: "The organisation sets AI objectives that match the AI policy, states how each one is measured, and names who is responsible for it."
+  domain: governance
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the current objectives. Confirm each one is consistent with the AI policy, has a measure, an owner, and a review date."
+  evidence: [EV-GOV-20]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-GOV-21
+  title: "Control documented information for the AI programme"
+  objective: "Documents the AI programme relies on are identified, approved, versioned, and available to the people who need the current copy."
+  domain: governance
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five controlled AI documents. Confirm each has an identifier, an approver, a version, and that the copy in use is the current one."
+  evidence: [EV-GOV-21]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+# Added in M5c. IDs 40-59 are reserved for that milestone.
+- id: PAI-GOV-40
+  title: "Run the information-security management system"
+  objective: "Leadership defines the security boundary and the assets inside it, assigns security roles, keeps the policy and its documents current, records legal and intellectual-property duties, audits the system on a plan, and reviews the results so the system improves."
+  domain: governance
+  type: directive
+  test_procedure: "Read the scope, the asset list, the legal register, and the last management review. Confirm an internal audit was done on the plan and that open findings have owners."
+  evidence: [EV-GOV-40]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 20"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "ISO/IEC 27001:2022"
+  status: draft

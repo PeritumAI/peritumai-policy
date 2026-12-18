@@ -1,0 +1,293 @@
+# Developer and deployer duties. status is draft.
+# Sections 6-1-1702 to 6-1-1704 are Senate Bill 24-205 (approved 17 May 2024), sentence case.
+# SB 26-189 items have no statutory quote yet. Every item is verify: true.
+# https://leg.colorado.gov/bills/SB24-205
+- id: co-aia:crs-6-1-1702-1
+  ref: "C.R.S. § 6-1-1702(1)"
+  title: Developer duty of reasonable care
+  text: |
+    On and after February 1, 2026, a developer of a high-risk artificial intelligence system shall use reasonable care to protect consumers from any known or reasonably foreseeable risks of algorithmic discrimination arising from the intended and contracted uses of the high-risk artificial intelligence system. In any enforcement action brought on or after February 1, 2026, by the Attorney General pursuant to section 6-1-1706, there is a rebuttable presumption that a developer used reasonable care as required under this section if the developer complied with this section and any additional requirements or obligations as set forth in rules promulgated by the Attorney General pursuant to section 6-1-1707.
+  summary: A developer of a high-risk system must use reasonable care to protect consumers from known or reasonably foreseeable algorithmic discrimination in the intended and contracted uses.
+  applies_to:
+    roles: [provider]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1702(1)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "Confirm § 6-1-1702(1) in the signed act. SB 26-189, signed in May 2026, repeals and reenacts these provisions. Confirm whether this duty survived and replace the February 1, 2026 date if the signed bill moved it. applies_to uses provider for the statute's developer because the pack role list has no developer value."
+
+- id: co-aia:crs-6-1-1702-2
+  ref: "C.R.S. § 6-1-1702(2)"
+  title: Developer statement of foreseeable and harmful uses
+  text: |
+    On and after February 1, 2026, and except as provided in subsection (6) of this section, a developer of a high-risk artificial intelligence system shall make available to the deployer or other developer of the high-risk artificial intelligence system: (a) a general statement describing the reasonably foreseeable uses and known harmful or inappropriate uses of the high-risk artificial intelligence system.
+  summary: Except where subsection (6) applies, a developer must give the deployer a statement of reasonably foreseeable uses and known harmful or inappropriate uses.
+  applies_to:
+    roles: [provider]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1702(2)(a)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "Only point (a) is quoted. Confirm the remaining points of subsection (2), and what subsection (6) excepts. Confirm SB 26-189 did not repeal this subsection."
+
+- id: co-aia:crs-6-1-1702-3
+  ref: "C.R.S. § 6-1-1702(3)"
+  title: Developer documentation for the deployer's impact assessment
+  text: |
+    Except as provided in subsection (6) of this section, a developer that offers, sells, leases, licenses, gives, or otherwise makes available to a deployer or other developer a high-risk artificial intelligence system on or after February 1, 2026, shall make available to the deployer or other developer, to the extent feasible, the documentation and information, through artifacts such as model cards, dataset cards, or other impact assessments, necessary for a deployer, or for a third party contracted by a deployer, to complete an impact assessment pursuant to section 6-1-1703(3).
+  summary: A developer who makes a high-risk system available must give the deployer, as far as feasible, the documentation needed to complete an impact assessment.
+  applies_to:
+    roles: [provider]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1702(3)(a)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "Confirm § 6-1-1702(3)(a). Subsection (3)(b), on a developer who is also the deployer, is not quoted. Confirm SB 26-189 did not repeal this duty."
+
+- id: co-aia:crs-6-1-1702-4
+  ref: "C.R.S. § 6-1-1702(4)"
+  title: Developer public statement
+  text: |
+    On and after February 1, 2026, a developer shall make available, in a manner that is clear and readily available on the developer's website or in a public use case inventory, a statement summarizing: (I) the types of high-risk artificial intelligence systems that the developer has developed or intentionally and substantially modified and currently makes available to a deployer or other developer; and (II) how the developer manages known or reasonably foreseeable risks of algorithmic discrimination that may arise from the development or intentional and substantial modification of those types of high-risk artificial intelligence systems. A developer shall update the statement as necessary to ensure that the statement remains accurate, and no later than ninety days after the developer intentionally and substantially modifies any high-risk artificial intelligence system described in the statement.
+  summary: A developer must publish a statement of the types of high-risk systems it makes available and how it manages algorithmic-discrimination risk, and must update that statement.
+  applies_to:
+    roles: [provider]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1702(4)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "Confirm subsection (4)(a) and (4)(b), including the ninety-day update. Confirm SB 26-189 did not repeal this duty."
+
+- id: co-aia:crs-6-1-1702-5
+  ref: "C.R.S. § 6-1-1702(5)"
+  title: Developer disclosure of discovered discrimination risk
+  text: |
+    On and after February 1, 2026, a developer of a high-risk artificial intelligence system shall disclose to the Attorney General, in a form and manner prescribed by the Attorney General, and to all known deployers or other developers of the high-risk artificial intelligence system, any known or reasonably foreseeable risks of algorithmic discrimination arising from the intended uses of the high-risk artificial intelligence system without unreasonable delay but no later than ninety days after the date on which: (a) the developer discovers through the developer's ongoing testing and analysis that the developer's high-risk artificial intelligence system has been deployed and has caused or is reasonably likely to have caused algorithmic discrimination; or
+  summary: A developer must tell the Attorney General and known deployers of discrimination risk it discovers, without unreasonable delay and no later than ninety days after the triggering discovery.
+  applies_to:
+    roles: [provider]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1702(5)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "Point (a) is quoted. Point (b) is not. Confirm point (b) and the ninety-day limit. Confirm SB 26-189 did not repeal this duty."
+
+- id: co-aia:crs-6-1-1703-1
+  ref: "C.R.S. § 6-1-1703(1)"
+  title: Deployer duty of reasonable care
+  text: |
+    On and after February 1, 2026, a deployer of a high-risk artificial intelligence system shall use reasonable care to protect consumers from any known or reasonably foreseeable risks of algorithmic discrimination. In any enforcement action brought on or after February 1, 2026, by the Attorney General pursuant to section 6-1-1706, there is a rebuttable presumption that a deployer of a high-risk artificial intelligence system used reasonable care as required under this section if the deployer complied with this section and any additional requirements or obligations as set forth in rules promulgated by the Attorney General pursuant to section 6-1-1707.
+  summary: A deployer of a high-risk system must use reasonable care to protect consumers from known or reasonably foreseeable algorithmic discrimination.
+  applies_to:
+    roles: [deployer]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1703(1)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "Confirm § 6-1-1703(1). Confirm SB 26-189 did not repeal this duty or the February 1, 2026 date."
+
+- id: co-aia:crs-6-1-1703-2
+  ref: "C.R.S. § 6-1-1703(2)"
+  title: Deployer risk management policy and program
+  text: |
+    On and after February 1, 2026, and except as provided in subsection (6) of this section, a deployer of a high-risk artificial intelligence system shall implement a risk management policy and program to govern the deployer's deployment of the high-risk artificial intelligence system. The risk management policy and program must specify and incorporate the principles, processes, and personnel that the deployer uses to identify, document, and mitigate known or reasonably foreseeable risks of algorithmic discrimination. The risk management policy and program must be an iterative process planned, implemented, and regularly and systematically reviewed and updated over the life cycle of a high-risk artificial intelligence system, requiring regular, systematic review and updates. A risk management policy and program implemented and maintained pursuant to this subsection (2) must be reasonable considering:
+  summary: Except where subsection (6) applies, a deployer must run a risk-management policy that finds, records, and mitigates algorithmic-discrimination risk over the system's life cycle.
+  applies_to:
+    roles: [deployer]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1703(2)(a)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "The factor list after 'reasonable considering' is not quoted. Confirm it, including whether it names a recognised framework, before adding any framework name. Confirm what subsection (6) excepts. Confirm SB 26-189 did not repeal this duty."
+
+- id: co-aia:crs-6-1-1703-3
+  ref: "C.R.S. § 6-1-1703(3)"
+  title: Deployer impact assessment
+  text: |
+    A deployer, or a third party contracted by the deployer, that deploys a high-risk artificial intelligence system on or after February 1, 2026, shall complete an impact assessment for the high-risk artificial intelligence system. On and after February 1, 2026, a deployer, or a third party contracted by the deployer, shall complete an impact assessment for a deployed high-risk artificial intelligence system at least annually and within ninety days after any intentional and substantial modification to the high-risk artificial intelligence system is made available. An impact assessment completed pursuant to this subsection (3) must include, at a minimum, and to the extent reasonably known by or available to the deployer: (I) a statement by the deployer disclosing the purpose, intended use cases, and deployment context of, and benefits afforded by, the high-risk artificial intelligence system; (II) an analysis of whether the deployment of the high-risk artificial intelligence system poses any known or reasonably foreseeable risks of algorithmic discrimination and, if so, the nature of the algorithmic discrimination and the steps that have been taken to mitigate the risks; (III) a description of the categories of data the high-risk artificial intelligence system processes as inputs and the outputs the high-risk artificial intelligence system produces.
+  summary: A deployer must complete an impact assessment for a high-risk system, repeat it at least annually, and repeat it within ninety days of an intentional and substantial modification.
+  applies_to:
+    roles: [deployer]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1703(3)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "Points (I) to (III) are quoted. Later points of the minimum content are not. Confirm the ninety-day and annual limits and the exceptions in subsection (3). Confirm SB 26-189 did not repeal this duty."
+
+- id: co-aia:crs-6-1-1703-3-g
+  ref: "C.R.S. § 6-1-1703(3)(g)"
+  title: Annual review for algorithmic discrimination
+  text: |
+    On or before February 1, 2026, and at least annually thereafter, a deployer, or a third party contracted by the deployer, must review the deployment of each high-risk artificial intelligence system deployed by the deployer to ensure that the high-risk artificial intelligence system is not causing algorithmic discrimination.
+  summary: At least annually, a deployer must review each deployed high-risk system to see that it is not causing algorithmic discrimination.
+  applies_to:
+    roles: [deployer]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1703(3)(g)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "Confirm the point letter is (g) and the 'on or before February 1, 2026' date. Confirm SB 26-189 did not repeal this review."
+
+- id: co-aia:crs-6-1-1703-4-a
+  ref: "C.R.S. § 6-1-1703(4)(a)"
+  title: Notice before a consequential decision
+  text: |
+    On and after February 1, 2026, and no later than the time that a deployer deploys a high-risk artificial intelligence system to make, or be a substantial factor in making, a consequential decision concerning a consumer, the deployer shall:
+  summary: Before a high-risk system makes or is a substantial factor in a consequential decision, the deployer must give the consumer the notice the subsection requires.
+  applies_to:
+    roles: [deployer]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1703(4)(a)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "The notice contents after 'the deployer shall' are not quoted. Replace this opening with the full subsection (4)(a). Confirm SB 26-189 did not repeal the pre-decision notice."
+
+- id: co-aia:crs-6-1-1703-4-b
+  ref: "C.R.S. § 6-1-1703(4)(b)"
+  title: Notice of an adverse consequential decision
+  text: |
+    On and after February 1, 2026, a deployer that has deployed a high-risk artificial intelligence system to make, or be a substantial factor in making, a consequential decision concerning a consumer shall, if the consequential decision is adverse to the consumer, provide to the consumer:
+  summary: If a consequential decision is adverse to the consumer, the deployer must give the consumer the adverse-decision information the subsection requires.
+  applies_to:
+    roles: [deployer]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1703(4)(b)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "The information to be provided after 'provide to the consumer' is not quoted. Replace this opening with subsection (4)(b). Confirm any statement of principal reasons, data correction, or appeal before adding it. Confirm SB 26-189 did not repeal it."
+
+- id: co-aia:crs-6-1-1703-5
+  ref: "C.R.S. § 6-1-1703(5)"
+  title: Deployer website statement
+  text: |
+    On and after February 1, 2026, and except as provided in subsection (6) of this section, a deployer shall make available, in a manner that is clear and readily available on the deployer's website, a statement summarizing:
+  summary: Except where subsection (6) applies, a deployer must publish a website statement summarizing the matters subsection (5) requires.
+  applies_to:
+    roles: [deployer]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1703(5)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "The contents of the statement after 'summarizing' are not quoted. Replace this opening with subsection (5). Confirm SB 26-189 did not repeal it."
+
+- id: co-aia:crs-6-1-1703-7
+  ref: "C.R.S. § 6-1-1703(7)"
+  title: Deployer notice to the Attorney General
+  text: |
+    If a deployer deploys a high-risk artificial intelligence system on or after February 1, 2026, and subsequently discovers that the high-risk artificial intelligence system has caused algorithmic discrimination, the deployer, without unreasonable delay, but no later than ninety days after the date of the discovery, shall send to the Attorney General, in a form and manner prescribed by the Attorney General, a notice disclosing the discovery.
+  summary: A deployer who discovers that a high-risk system has caused algorithmic discrimination must notify the Attorney General without unreasonable delay and no later than ninety days after discovery.
+  applies_to:
+    roles: [deployer]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1703(7)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "Confirm the ninety-day limit and the subsection number. Confirm SB 26-189 did not repeal this notice."
+
+- id: co-aia:crs-6-1-1704-1
+  ref: "C.R.S. § 6-1-1704(1)"
+  title: Disclosure that a consumer is interacting with an AI system
+  text: |
+    On and after February 1, 2026, and except as provided in subsection (2) of this section, a deployer or a developer that deploys, offers, sells, leases, licenses, gives, or otherwise makes available an artificial intelligence system that is intended to interact with consumers shall ensure the disclosure to each consumer who interacts with the artificial intelligence system that the consumer is interacting with an artificial intelligence system.
+  summary: A person who makes available an AI system intended to interact with consumers must disclose to each consumer that they are interacting with an AI system, unless subsection (2) applies.
+  applies_to:
+    roles: [provider, deployer]
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 24-205, C.R.S. § 6-1-1704(1)"
+      url: "https://leg.colorado.gov/bills/SB24-205"
+  status: draft
+  verify: true
+  verify_note: "The signed-act extract used for this sentence was incomplete in the middle. Confirm the full § 6-1-1704(1) wording and the subsection (2) exception. Confirm SB 26-189 kept a consumer-interaction disclosure."
+
+- id: co-aia:sb26-189-effective-date
+  ref: "SB 26-189"
+  title: Reenacted duties take effect
+  summary: Senate Bill 26-189 repeals and reenacts the 2024 Colorado AI duties, and the Attorney General states that the new provisions take effect on 1 January 2027.
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado Attorney General, Colorado Anti-Discrimination in AI Law, statement that SB 26-189 was signed in May 2026 and takes effect on 1 January 2027"
+      url: "https://coag.gov/ai/"
+  status: draft
+  verify: true
+  verify_note: "No quote is stored yet. Open the signed Senate Bill 26-189 and replace this item with the operative effective-date section. Do not rely on the Attorney General summary as the statutory text."
+
+- id: co-aia:sb26-189-developer
+  ref: "SB 26-189"
+  title: Developer duties for automated decision-making technology
+  summary: The reenacted statute imposes duties on a developer of automated decision-making technology that is used to materially influence a consequential decision.
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 26-189, developer duties, as described by the Colorado Attorney General"
+      url: "https://coag.gov/ai/"
+  status: draft
+  verify: true
+  verify_note: "No quote is stored yet. Confirm the section that imposes developer duties for ADMT used to materially influence a consequential decision, and replace this item with that text."
+
+- id: co-aia:sb26-189-deployer
+  ref: "SB 26-189"
+  title: Deployer duties for automated decision-making technology
+  summary: The reenacted statute imposes duties on a deployer who uses automated decision-making technology in a consequential decision.
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 26-189, deployer duties, as described by the Colorado Attorney General"
+      url: "https://coag.gov/ai/"
+  status: draft
+  verify: true
+  verify_note: "No quote is stored yet. Confirm the section that imposes deployer duties for use of ADMT, and replace this item with that text."
+
+- id: co-aia:sb26-189-correct-data
+  ref: "SB 26-189"
+  title: Request to correct inaccurate personal data used by ADMT
+  summary: The reenacted statute gives a consumer a right to request correction of inaccurate personal data used by automated decision-making technology.
+  timeline_group: co_aia
+  sources:
+    - type: official
+      cite: "Colorado SB 26-189, consumer correction right, as described by the Colorado Attorney General"
+      url: "https://coag.gov/ai/"
+  status: draft
+  verify: true
+  verify_note: "No quote is stored yet. Confirm the section that gives the right to request and correct inaccurate personal data used by ADMT, and replace this item with that text."

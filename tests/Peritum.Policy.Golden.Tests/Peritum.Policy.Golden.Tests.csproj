@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="Verify.Xunit" Version="31.12.5" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+    <Using Include="Peritum.Policy.Testing" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\TestSupport\TempFolder.cs" Link="TempFolder.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Peritum.Policy.Core\Peritum.Policy.Core.csproj" />
+    <ProjectReference Include="..\..\src\Peritum.Policy.Content\Peritum.Policy.Content.csproj" />
+    <ProjectReference Include="..\..\src\Peritum.Policy.Render\Peritum.Policy.Render.csproj" />
+    <ProjectReference Include="..\..\src\Peritum.Policy.Cli\Peritum.Policy.Cli.csproj" />
+  </ItemGroup>
+
+</Project>

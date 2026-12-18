@@ -1,0 +1,110 @@
+# literacy controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-LIT-01
+  title: "Give role-based AI literacy training"
+  objective: "Staff whose work involves AI receive training matched to their role, covering what the systems do and what the person must not do."
+  domain: literacy
+  type: preventive
+  applies_when:
+    fact: org.has_ai_use
+    eq: true
+  test_procedure: "Sample five people who use AI in their work. Confirm each has training matched to the role, dated before or during that work."
+  evidence: [EV-LIT-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-LIT-02
+  title: "Train people who operate AI systems"
+  objective: "People who operate an AI system are trained on that system's context, limits, and the incidents they must report."
+  domain: literacy
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three operators. Confirm training covers the system's context, its limits, and how to report an incident."
+  evidence: [EV-LIT-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-LIT-03
+  title: "Train overseers before they start"
+  objective: "Overseers complete their training before they are assigned to supervise a system."
+  domain: literacy
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three overseer assignments. Confirm the training date is on or before the assignment date."
+  evidence: [EV-LIT-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-LIT-04
+  title: "Record who completed AI training"
+  objective: "The organisation keeps a record of who completed which AI training, and when."
+  domain: literacy
+  type: detective
+  applies_when:
+    fact: org.has_ai_use
+    eq: true
+  test_procedure: "Read the training register. Confirm it shows the person, the course, and the date, and that it covers the people sampled under the training controls."
+  evidence: [EV-LIT-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-LIT-05
+  title: "Refresh training when the system or the risk changes"
+  objective: "A material change to a system's purpose or risk triggers a refresh for the people who operate or oversee it."
+  domain: literacy
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two material changes. Confirm the affected operators and overseers were given a refresh, or that the change record says none was needed and why."
+  evidence: [EV-LIT-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-LIT-06
+  title: "Brief executives on their AI duties"
+  objective: "The executive owner receives a briefing on the AI duties that sit with that role, including literacy, incidents, and risk acceptance."
+  domain: literacy
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Confirm the executive owner has a briefing record from the last twelve months that covers literacy, incidents, and risk acceptance."
+  evidence: [EV-LIT-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 20"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft

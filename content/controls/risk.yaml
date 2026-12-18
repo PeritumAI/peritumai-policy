@@ -1,0 +1,256 @@
+# risk controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-RSK-01
+  title: "Assess AI risk before production use"
+  objective: "Each AI system is risk-assessed against its intended purpose and context before it is used in production."
+  domain: risk
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five production systems. Confirm each has a risk assessment dated before the production date, covering purpose and context."
+  evidence: [EV-RSK-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MAP function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-RSK-02
+  title: "Maintain an AI risk register"
+  objective: "AI risks are recorded in one register with owner, likelihood, impact, treatment, and status."
+  domain: risk
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Open the register and trace three risks named in recent assessments. Confirm each has an owner, scores, a treatment, and a status."
+  evidence: [EV-RSK-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-RSK-03
+  title: "Reassess risk when purpose or context changes"
+  objective: "A change to a system's intended purpose, users, or context triggers a new risk assessment before the change goes live."
+  domain: risk
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three changes of purpose or context. Confirm a new assessment was approved before the change was released."
+  evidence: [EV-RSK-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MAP function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-RSK-04
+  title: "Assess impact on affected people"
+  objective: "The risk assessment describes who is affected and how a wrong or missing output could harm them."
+  domain: risk
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five assessments. Confirm each names the affected groups and the harm a wrong or missing output could cause."
+  evidence: [EV-RSK-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "OECD AI Principles (2019)"
+      url: "https://oecd.ai/en/ai-principles"
+  status: draft
+- id: PAI-RSK-05
+  title: "Stop prohibited AI practices"
+  objective: "Staff have a way to recognise a prohibited practice, and a confirmed case is stopped rather than scored and accepted."
+  domain: risk
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the prohibited-practice check used before release. Confirm a worked example shows the system is stopped, not accepted, when a prohibited practice is found."
+  evidence: [EV-RSK-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MAP function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-RSK-06
+  title: "Assess high-risk use before release"
+  objective: "Before release, the organisation records whether the system falls in a high-risk area and whether any derogation is claimed."
+  domain: risk
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five systems. Confirm the pre-release record states the high-risk area, if any, and whether a derogation is claimed."
+  evidence: [EV-RSK-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MAP function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-RSK-07
+  title: "Record the chosen risk treatment"
+  objective: "Each assessed AI risk has a recorded treatment: mitigate, accept, transfer, or avoid."
+  domain: risk
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample ten open risks. Confirm each has one of those four treatments and, where the treatment is mitigate, a linked control."
+  evidence: [EV-RSK-07]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-RSK-08
+  title: "Compare residual risk with appetite"
+  objective: "After treatment, the residual risk is compared with the appetite, and a breach is not left unowned."
+  domain: risk
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five treated risks. Confirm the residual score is compared with the appetite and that a breach has an owner and a next step."
+  evidence: [EV-RSK-08]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-RSK-09
+  title: "Assess fundamental-rights impact where it is required"
+  objective: "Where a fundamental-rights impact assessment is required, it is completed before the system is put into use and it is kept with the system record."
+  domain: risk
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Ask for the list of systems that need this assessment. For each, confirm the assessment exists, is dated before use, and is stored with the system record."
+  evidence: [EV-RSK-09]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 27"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "OECD AI Principles (2019)"
+      url: "https://oecd.ai/en/ai-principles"
+  status: draft
+- id: PAI-RSK-10
+  title: "Track risk actions to closure"
+  objective: "Actions from AI risk assessments have an owner and a due date, and overdue actions are visible to the governance lead."
+  domain: risk
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the action list. Confirm each open action has an owner and a due date, and that overdue items are included in the latest governance pack."
+  evidence: [EV-RSK-10]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+# Added in M5b. IDs 20-39 are reserved for that milestone.
+- id: PAI-RSK-20
+  title: "Keep a statement of applicability for AI controls"
+  objective: "The organisation records which AI controls it applies, which it does not, and why, and a named owner approves that record."
+  domain: risk
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the statement of applicability. Confirm every control is marked included or excluded with a reason, and that the approval names a person and a date."
+  evidence: [EV-RSK-20]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-RSK-21
+  title: "Assess the environmental impact of AI compute"
+  objective: "For systems the organisation trains or runs at material scale, the environmental effect of that compute is assessed and the result is kept with the risk record."
+  domain: risk
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample systems that train or serve models. Confirm each has an environmental assessment, or a written reason that the compute is not material, dated before the latest release."
+  evidence: [EV-RSK-21]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MEASURE 2.12"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: official
+      cite: "NIST AI 600-1, July 2024, Environmental Impacts"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+  status: draft
+- id: PAI-RSK-22
+  title: "Record whether a general-purpose model meets the systemic-risk threshold"
+  objective: "When the organisation provides a general-purpose model, it records the training compute it used and whether that compute meets the legal systemic-risk threshold."
+  domain: risk
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "For each general-purpose model the organisation provides, read the compute record. Confirm it states the cumulative training compute and the threshold it was compared with."
+  evidence: [EV-RSK-22]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 51"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "The threshold value is flagged on euaia:art-51 and must not be treated as confirmed until that flag is cleared."
+  status: draft
+  verify: true
+  verify_note: "Art. 51(2) states a training-compute presumption. Confirm the control's comparison is still the right test, including any delegated-act update, before review."
+# Added in M5c. IDs 40-59 are reserved for that milestone.
+- id: PAI-RSK-40
+  title: "Assess and treat information-security risk"
+  objective: "Information-security risks and opportunities are identified, analysed, and evaluated with one method, treatments are chosen and tracked, and residual risk is compared with the appetite leadership has set."
+  domain: risk
+  type: detective
+  test_procedure: "Read the security risk method and sample five risks. Confirm each has an owner, a treatment, and a comparison with appetite, and that the method was approved."
+  evidence: [EV-RSK-40]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Govern and Identify functions"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(a)"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 6"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+  status: draft

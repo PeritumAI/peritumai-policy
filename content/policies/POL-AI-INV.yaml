@@ -1,0 +1,226 @@
+# AI inventory and classification procedure. status is draft.
+id: POL-AI-INV
+title: AI Inventory and Classification Procedure
+applies_when:
+  fact: org.has_ai_systems
+  eq: true
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-INV-001
+        text: |
+          This procedure states how {{org.name}} records each AI system and the facts used to classify it.
+        plain: |
+          This procedure says how {{org.name}} records each AI system and the facts used to classify it.
+        implements: [PAI-INV-01]
+        sources: ["nist-ai-rmf:GOVERN-1.6", "iso42001:A.4.4"]
+        status: draft
+      - id: POL-AI-INV-002
+        text: |
+          The {{org.roles.ai_governance_lead}} shall include a system in the inventory before staff use it for {{org.name}} work.
+        plain: |
+          {{org.roles.ai_governance_lead}} must include a system in the inventory before your staff use it for {{org.name}} work.
+        implements: [PAI-INV-01]
+        sources: ["nist-ai-rmf:GOVERN-1.6", "iso42001:cl-4.3"]
+        status: draft
+
+  - id: record
+    heading: What the inventory records
+    clauses:
+      - id: POL-AI-INV-003
+        text: |
+          The inventory entry for {{system.name}} shall name an owner, a purpose, and a status.
+        plain: |
+          The inventory entry for {{system.name}} must name an owner, a purpose, and a status.
+        implements: [PAI-INV-02]
+        sources: ["nist-ai-rmf:MAP-1.1", "iso42001:A.6.2.2"]
+        status: draft
+      - id: POL-AI-INV-004
+        text: |
+          The inventory entry for {{system.name}} shall record whether {{org.name}} is the provider, the deployer, or another operator.
+        plain: |
+          The inventory entry for {{system.name}} must record whether {{org.name}} is the provider, the deployer, or another operator.
+        implements: [PAI-INV-03]
+        sources: ["euaia:art-16", "euaia:art-26", "iso42001:A.10.2"]
+        status: draft
+      - id: POL-AI-INV-005
+        text: |
+          The inventory entry for {{system.name}} shall record whether the system is built, bought, fine-tuned, or open source.
+        plain: |
+          The inventory entry for {{system.name}} must record whether the system is built, bought, adapted, or open source.
+        implements: [PAI-INV-04]
+        sources: ["nist-ai-rmf:MAP-4.1", "iso42001:A.4.2"]
+        status: draft
+      - id: POL-AI-INV-006
+        text: |
+          The inventory entry for {{system.name}} shall record where the system is offered and where its output is used.
+        plain: |
+          The inventory entry for {{system.name}} must record where the system is offered and where its output is used.
+        implements: [PAI-INV-07]
+        sources: ["euaia:art-6-2", "nist-ai-rmf:MAP-1.1"]
+        status: draft
+      - id: POL-AI-INV-007
+        text: |
+          The inventory entry for {{system.name}} shall point to the assessments and policies that apply to it.
+        plain: |
+          The inventory entry for {{system.name}} must point to the assessments and policies that apply to it.
+        implements: [PAI-INV-08]
+        sources: ["iso42001:A.5.3", "nist-ai-rmf:GOVERN-1.4"]
+        status: draft
+
+  - id: classification
+    heading: Classification facts
+    clauses:
+      - id: POL-AI-INV-008
+        text: |
+          The system owner shall record the Annex III area for {{system.name}} when the purpose falls in one of those areas.
+        plain: |
+          If {{system.name}} is used for a higher-risk purpose in the EU AI Act, the system owner must record which purpose.
+        implements: [PAI-INV-02]
+        sources: ["euaia:art-6-2", "euaia:art-6-3"]
+        status: draft
+      - id: POL-AI-INV-009
+        text: |
+          The system owner shall record a claimed Annex III derogation for {{system.name}} together with the document that supports the claim.
+        plain: |
+          If you claim that {{system.name}} is not higher-risk, the system owner must record that claim and the document that supports it.
+        implements: [PAI-RSK-06]
+        sources: ["euaia:art-6-4"]
+        when:
+          fact: system.art6_3_derogation_claimed
+          eq: true
+        status: draft
+      - id: POL-AI-INV-010
+        text: |
+          The system owner shall record whether {{system.name}} profiles people.
+        plain: |
+          The system owner must record whether {{system.name}} profiles people.
+        implements: [PAI-INV-02]
+        sources: ["euaia:art-6-3", "gdpr:art-22-1"]
+        when:
+          fact: system.profiling
+          eq: true
+        status: draft
+      - id: POL-AI-INV-011
+        text: |
+          The {{org.roles.ai_governance_lead}} shall not treat a profiling system as outside high-risk rules on a derogation alone.
+        plain: |
+          {{org.roles.ai_governance_lead}} must not treat a profiling system as outside high-risk rules on a derogation alone.
+        implements: [PAI-RSK-06]
+        sources: ["euaia:art-6-3"]
+        when:
+          all:
+            - { fact: system.profiling, eq: true }
+            - { fact: system.annex_iii_listed, eq: true }
+        status: draft
+
+  - id: upkeep
+    heading: Upkeep
+    clauses:
+      - id: POL-AI-INV-012
+        text: |
+          The {{org.roles.ai_governance_lead}} shall reconcile the inventory with procurement records at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must reconcile the inventory with purchase records at least every twelve months.
+        implements: [PAI-INV-05]
+        sources: ["nist-ai-rmf:GOVERN-1.6", "iso42001:A.10.3"]
+        status: draft
+      - id: POL-AI-INV-013
+        text: |
+          The system owner shall mark {{system.name}} retired, including the date use stopped, when use stops.
+        plain: |
+          The system owner must mark {{system.name}} retired when use stops. Include the date use stopped.
+        implements: [PAI-INV-06]
+        sources: ["nist-ai-rmf:GOVERN-1.7", "iso42001:A.6.2.6"]
+        when:
+          fact: system.status
+          eq: retired
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-INV-014
+        text: |
+          The {{org.roles.ai_governance_lead}} shall own the AI inventory.
+        plain: |
+          {{org.roles.ai_governance_lead}} must own the AI inventory.
+        implements: [PAI-INV-01]
+        sources: ["iso42001:A.3.2", "nist-ai-rmf:GOVERN-2.1"]
+        status: draft
+      - id: POL-AI-INV-015
+        text: |
+          The system owner shall update the inventory entry when a recorded fact changes.
+        plain: |
+          The system owner must update the inventory entry when a recorded fact changes.
+        implements: [PAI-INV-02]
+        sources: ["iso42001:cl-6.3", "nist-ai-rmf:MAP-1.1"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-INV-016
+        text: |
+          The {{org.roles.executive_owner}} shall approve, with a date to fill the field, any production system that is missing a required inventory field.
+        plain: |
+          {{org.roles.executive_owner}} must approve any production system that is missing a required inventory field. The approval must name a date to fill the field.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "iso42001:cl-7.5.1"]
+        status: draft
+      - id: POL-AI-INV-017
+        text: |
+          A pilot shall not stay out of the inventory.
+        plain: |
+          A pilot must not stay out of the inventory.
+        implements: [PAI-INV-01]
+        sources: ["nist-ai-rmf:GOVERN-1.6", "iso42001:A.4.4"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-INV-018
+        text: |
+          The {{org.roles.ai_governance_lead}} shall stop use of a system that staff are running outside the inventory.
+        plain: |
+          {{org.roles.ai_governance_lead}} must stop use of a system that your staff are running outside the inventory.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "nist-ai-rmf:MANAGE-2.4"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-INV-019
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this procedure at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this procedure at least every twelve months.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-INV-020
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this procedure for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this procedure for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "nist-ai-rmf:GOVERN-1.6"]
+        status: draft
+      - id: POL-AI-INV-021
+        text: |
+          The {{org.roles.ai_governance_lead}} shall keep prior inventory extracts with the governance records.
+        plain: |
+          {{org.roles.ai_governance_lead}} must keep prior inventory extracts with the governance records.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.2", "iso42001:A.4.4"]
+        status: draft

@@ -1,0 +1,133 @@
+# M5c draft mappings. One row per requirement.
+- requirement: nis2:annex-i
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records the sector, size, and whether the organisation treats itself as in scope. Size exceptions and national transposition stay a review judgment, which is why coverage is partial."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:annex-ii
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records the sector, size, and whether the organisation treats itself as in scope. Size exceptions and national transposition stay a review judgment, which is why coverage is partial."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-20-1
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The management body approves and oversees the cybersecurity measures through the security management system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-20-2
+  controls: [PAI-HR-40, PAI-LIT-06]
+  coverage: partial
+  rationale: "Management and staff are trained. The executive briefing control is written for AI duties, so cyber training of the management body is carried by the workforce control."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-2-1
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records the sector, size, and whether the organisation treats itself as in scope. Size exceptions and national transposition stay a review judgment, which is why coverage is partial."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-1
+  controls: [PAI-GOV-40, PAI-RSK-40, PAI-SEC-01]
+  coverage: full
+  rationale: "Proportionate cybersecurity measures are chosen from the risk method and governed as a system."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-2-a
+  controls: [PAI-RSK-40, PAI-SEC-01]
+  coverage: full
+  rationale: "Policies on risk analysis and information-system security are approved and applied."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-2-b
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Incident handling is required."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-2-c
+  controls: [PAI-RES-01, PAI-RES-06, PAI-SEC-42]
+  coverage: full
+  rationale: "Continuity, backup, and tested recovery are required."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-2-d
+  controls: [PAI-TPM-40]
+  coverage: full
+  rationale: "Supply-chain security covers direct suppliers and service providers."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-2-e
+  controls: [PAI-DEV-01, PAI-SEC-42, PAI-TPM-40]
+  coverage: partial
+  rationale: "Acquisition, change, vulnerability handling, and the AI lifecycle are covered. Development that is not AI or a supplier service is only partly covered."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-2-f
+  controls: [PAI-GOV-40]
+  coverage: full
+  rationale: "The management system measures and audits whether the measures work."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-2-g
+  controls: [PAI-HR-40]
+  coverage: full
+  rationale: "People receive basic cyber hygiene and training for their duties."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-2-h
+  controls: [PAI-SEC-41]
+  coverage: full
+  rationale: "Cryptography is required where the classification says information must stay confidential."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-2-i
+  controls: [PAI-ACC-01, PAI-GOV-40, PAI-HR-40]
+  coverage: full
+  rationale: "Human-resources security, access control, and asset management are all required."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-21-2-j
+  controls: [PAI-ACC-04, PAI-SEC-41]
+  coverage: partial
+  rationale: "Authentication and protected communications are required for classified access. Multi-factor or continuous authentication for every channel is not separately specified."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-2-2
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records the sector, size, and whether the organisation treats itself as in scope. Size exceptions and national transposition stay a review judgment, which is why coverage is partial."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-23-1
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Significant incidents are notified to the authority and, where the procedure says so, to service recipients."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-23-3
+  controls: [PAI-INC-40]
+  coverage: full
+  rationale: "Significant incidents are notified to the authority and, where the procedure says so, to service recipients."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-23-4
+  controls: [PAI-INC-40]
+  coverage: partial
+  rationale: "The incident control requires notice on the statutory clocks. The early-warning, 72-hour, and one-month stages are legal time limits the procedure must spell out; this mapping does not replace that procedure text."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-3-1
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records the sector, size, and whether the organisation treats itself as in scope. Size exceptions and national transposition stay a review judgment, which is why coverage is partial."
+  source: "peritum-analysis"
+  status: draft
+- requirement: nis2:art-3-2
+  controls: [PAI-GOV-40]
+  coverage: partial
+  rationale: "The legal register records the sector, size, and whether the organisation treats itself as in scope. Size exceptions and national transposition stay a review judgment, which is why coverage is partial."
+  source: "peritum-analysis"
+  status: draft

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ text product }}</title>
+<link rel="stylesheet" href="report.css">
+</head>
+<body>
+<div class="app">
+<aside>
+  <div class="brand"><div class="word">PeritumAI<br>Policy</div></div>
+  <div class="tag">{{ text tagline }}</div>
+</aside>
+<main>
+  <h1>Companies</h1>
+  <p class="ctx">Study reports from this run.</p>
+  <div class="grid">
+    {{ for company in companies }}
+    <a class="card" href="{{ text company.href }}">
+      <div class="rt">{{ text company.name }}</div>
+      <div class="rd"><span class="mono">{{ text company.id }}</span> · as of {{ text company.as_of }}</div>
+      {{ if company.fictional }}<div style="margin-top:8px">{{ chip "fictional" "true" "" }}</div>{{ end }}
+    </a>
+    {{ end }}
+  </div>
+  <div class="foot">{{ text disclaimer }} · Pack <span class="mono">{{ text pack_id }} {{ text pack_version }} {{ text pack_hash }}</span></div>
+</main>
+</div>
+</body>
+</html>

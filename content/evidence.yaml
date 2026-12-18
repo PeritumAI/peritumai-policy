@@ -1,0 +1,1859 @@
+# Evidence artefacts for the control library. status is draft.
+- id: EV-GOV-01
+  title: "Approved AI governance charter"
+  description: "Read the current charter and its approval record. Confirm it names an accountable person, the decisions reserved to that person, and a review date that has not passed."
+  controls: [PAI-GOV-01]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-01."
+  status: draft
+- id: EV-GOV-02
+  title: "Record naming the executive owner for AI"
+  description: "Check the role assignment against the company profile and the last two governance minutes. Confirm one named executive is recorded as the AI owner."
+  controls: [PAI-GOV-02]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-02."
+  status: draft
+- id: EV-GOV-03
+  title: "AI decision-rights record"
+  description: "Read the decision-rights record. Confirm it names the role for approval, exception, and stop decisions, and that those roles exist in the company profile."
+  controls: [PAI-GOV-03]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-03."
+  status: draft
+- id: EV-GOV-04
+  title: "AI policy approval record"
+  description: "Sample the AI policies in force. Confirm each has an approval record that names the approver and the date."
+  controls: [PAI-GOV-04]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-04."
+  status: draft
+- id: EV-GOV-05
+  title: "Minutes of the AI governance review"
+  description: "Read the last governance review. Confirm it happened within the last twelve months, or after the most recent serious AI incident, and that actions have owners."
+  controls: [PAI-GOV-05]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-05."
+  status: draft
+- id: EV-GOV-06
+  title: "AI risk-acceptance log"
+  description: "Sample three accepted risks. Confirm each record names the risk, the acceptor, the reason, and an expiry date."
+  controls: [PAI-GOV-06]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-06."
+  status: draft
+- id: EV-GOV-07
+  title: "Production-approval record showing a separate approver"
+  description: "Sample five production systems. Confirm the person recorded as builder is not the only approver."
+  controls: [PAI-GOV-07]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-07."
+  status: draft
+- id: EV-GOV-08
+  title: "Approved AI risk-appetite statement"
+  description: "Read the appetite statement. Confirm it is approved, dated, and written so a risk owner can tell whether a residual risk is inside or outside it."
+  controls: [PAI-GOV-08]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-08."
+  status: draft
+- id: EV-GOV-09
+  title: "AI risk escalation record"
+  description: "Sample open risks that are outside appetite. Confirm each was escalated within the stated number of days, or that the file explains why it is not yet due."
+  controls: [PAI-GOV-09]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-09."
+  status: draft
+- id: EV-GOV-10
+  title: "AI policy exception register"
+  description: "Read the exception register. Confirm every open exception has an owner, a reason, an expiry that has not passed, and a compensating step."
+  controls: [PAI-GOV-10]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-10."
+  status: draft
+- id: EV-RSK-01
+  title: "Pre-production AI risk assessment"
+  description: "Sample five production systems. Confirm each has a risk assessment dated before the production date, covering purpose and context."
+  controls: [PAI-RSK-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-01."
+  status: draft
+- id: EV-RSK-02
+  title: "AI risk register"
+  description: "Open the register and trace three risks named in recent assessments. Confirm each has an owner, scores, a treatment, and a status."
+  controls: [PAI-RSK-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-02."
+  status: draft
+- id: EV-RSK-03
+  title: "Change-triggered AI risk assessment"
+  description: "Sample three changes of purpose or context. Confirm a new assessment was approved before the change was released."
+  controls: [PAI-RSK-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-03."
+  status: draft
+- id: EV-RSK-04
+  title: "Affected-person impact section of the risk assessment"
+  description: "Sample five assessments. Confirm each names the affected groups and the harm a wrong or missing output could cause."
+  controls: [PAI-RSK-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-04."
+  status: draft
+- id: EV-RSK-05
+  title: "Prohibited-practice check and stop record"
+  description: "Read the prohibited-practice check used before release. Confirm a worked example shows the system is stopped, not accepted, when a prohibited practice is found."
+  controls: [PAI-RSK-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-05."
+  status: draft
+- id: EV-RSK-06
+  title: "Pre-release high-risk classification record"
+  description: "Sample five systems. Confirm the pre-release record states the high-risk area, if any, and whether a derogation is claimed."
+  controls: [PAI-RSK-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-06."
+  status: draft
+- id: EV-RSK-07
+  title: "Risk treatment field in the AI risk register"
+  description: "Sample ten open risks. Confirm each has one of those four treatments and, where the treatment is mitigate, a linked control."
+  controls: [PAI-RSK-07]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-07."
+  status: draft
+- id: EV-RSK-08
+  title: "Residual-risk comparison against appetite"
+  description: "Sample five treated risks. Confirm the residual score is compared with the appetite and that a breach has an owner and a next step."
+  controls: [PAI-RSK-08]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-08."
+  status: draft
+- id: EV-RSK-09
+  title: "Fundamental-rights impact assessment"
+  description: "Ask for the list of systems that need this assessment. For each, confirm the assessment exists, is dated before use, and is stored with the system record."
+  controls: [PAI-RSK-09]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 27"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-09."
+  status: draft
+- id: EV-RSK-10
+  title: "AI risk action tracker"
+  description: "Read the action list. Confirm each open action has an owner and a due date, and that overdue items are included in the latest governance pack."
+  controls: [PAI-RSK-10]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-10."
+  status: draft
+- id: EV-INV-01
+  title: "AI system inventory"
+  description: "Sample five systems from procurement and IT records. Confirm each is in the inventory with owner, purpose, role, risk tier, and status."
+  controls: [PAI-INV-01]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INV-01."
+  status: draft
+- id: EV-INV-02
+  title: "Inventory fields for owner, purpose, and status"
+  description: "Read ten inventory entries. Confirm none have a blank owner, purpose, or status, and that retired systems are marked retired."
+  controls: [PAI-INV-02]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INV-02."
+  status: draft
+- id: EV-INV-03
+  title: "Role field in the AI inventory"
+  description: "Sample five systems. Confirm the role field uses one of those values and matches the contract or the build record."
+  controls: [PAI-INV-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INV-03."
+  status: draft
+- id: EV-INV-04
+  title: "Origin and vendor fields in the AI inventory"
+  description: "Sample five systems that were not built in house. Confirm the inventory names the vendor or the source project."
+  controls: [PAI-INV-04]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INV-04."
+  status: draft
+- id: EV-INV-05
+  title: "AI inventory reconciliation"
+  description: "Read the latest reconciliation. Confirm it is less than six months old and that every gap found was either added or given a written reason."
+  controls: [PAI-INV-05]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INV-05."
+  status: draft
+- id: EV-INV-06
+  title: "Retirement entry in the AI inventory"
+  description: "Sample three systems the business says it has stopped using. Confirm the inventory shows retired and a retirement date."
+  controls: [PAI-INV-06]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INV-06."
+  status: draft
+- id: EV-INV-07
+  title: "Market and output-location fields in the AI inventory"
+  description: "Sample five systems. Confirm both location fields are filled and match the product or deployment record."
+  controls: [PAI-INV-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INV-07."
+  status: draft
+- id: EV-INV-08
+  title: "Links from the inventory entry to assessments and policies"
+  description: "Sample five production systems. Confirm the entry links to a risk assessment and an oversight arrangement."
+  controls: [PAI-INV-08]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INV-08."
+  status: draft
+- id: EV-DAT-01
+  title: "AI dataset register"
+  description: "Sample five systems. Confirm each has a dataset list that names the purpose of the dataset and an owner."
+  controls: [PAI-DAT-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-01."
+  status: draft
+- id: EV-DAT-02
+  title: "Dataset relevance check"
+  description: "Sample three datasets used in a released model. Confirm a written check of relevance exists and that known shortfalls are listed."
+  controls: [PAI-DAT-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-02."
+  status: draft
+- id: EV-DAT-03
+  title: "Data-gap and bias note"
+  description: "Read the data-limit notes for three production models. Confirm they were shared with the approver before release."
+  controls: [PAI-DAT-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-03."
+  status: draft
+- id: EV-DAT-04
+  title: "Training-data change record"
+  description: "Sample three data changes. Confirm each has a request, a reviewer who is not only the requester, and a date before use."
+  controls: [PAI-DAT-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-04."
+  status: draft
+- id: EV-DAT-05
+  title: "Data-split record for training, evaluation, and live use"
+  description: "For two models, inspect the data stores. Confirm training, evaluation, and live data are not held as one undifferentiated set."
+  controls: [PAI-DAT-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-05."
+  status: draft
+- id: EV-DAT-06
+  title: "Purpose and lawful-basis record for AI processing"
+  description: "Sample three AI uses of personal data. Confirm the purpose and the lawful basis were recorded before that use started."
+  controls: [PAI-DAT-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 6"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-06."
+  status: draft
+- id: EV-DAT-07
+  title: "Personal-data minimisation review for an AI system"
+  description: "Sample three systems that use personal data. Confirm the field list was reviewed against the purpose and that unused fields are excluded."
+  controls: [PAI-DAT-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-07."
+  status: draft
+- id: EV-DAT-08
+  title: "Special-category data condition for an AI system"
+  description: "List AI systems that use special-category data. Confirm each has a recorded condition and a review dated before use."
+  controls: [PAI-DAT-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-08."
+  status: draft
+- id: EV-DAT-09
+  title: "Children's-data review for an AI system"
+  description: "List AI systems that use children's data. Confirm each has a recorded purpose and evidence of the extra review."
+  controls: [PAI-DAT-09]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-09."
+  status: draft
+- id: EV-DAT-10
+  title: "Training-data provenance note"
+  description: "Sample two provided models. Confirm the documentation names the origin of the training data or states that the origin is unknown and why."
+  controls: [PAI-DAT-10]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 10"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-10."
+  status: draft
+- id: EV-DEV-01
+  title: "AI lifecycle description"
+  description: "Read the lifecycle description. Confirm it covers design, build, test, release, operation, and retirement, and names who approves each move."
+  controls: [PAI-DEV-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-01."
+  status: draft
+- id: EV-DEV-02
+  title: "Intended-purpose statement"
+  description: "Sample three systems that are in build or later. Confirm a purpose statement exists and is dated before the first build record."
+  controls: [PAI-DEV-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-02."
+  status: draft
+- id: EV-DEV-03
+  title: "Purpose-change review"
+  description: "Sample two purpose changes. Confirm they were reviewed as a new use, with a new risk check, before release."
+  controls: [PAI-DEV-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-03."
+  status: draft
+- id: EV-DEV-04
+  title: "Pre-release accuracy result"
+  description: "Sample three released systems. Confirm a pre-release accuracy result names the metric, the data, and the date."
+  controls: [PAI-DEV-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-04."
+  status: draft
+- id: EV-DEV-05
+  title: "Foreseeable-misuse test record"
+  description: "Sample three released systems. Confirm a misuse test exists and that failures were either fixed or accepted in writing."
+  controls: [PAI-DEV-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-05."
+  status: draft
+- id: EV-DEV-06
+  title: "Technical documentation for a released AI system"
+  description: "Sample two systems placed on the market. Confirm the technical documentation covers purpose, limits, and testing, and that it matches the released version."
+  controls: [PAI-DEV-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 11"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-06."
+  status: draft
+- id: EV-DEV-07
+  title: "Model version and change note"
+  description: "Sample three releases. Confirm each has a version identifier and a change note, and that the live system runs the version it claims."
+  controls: [PAI-DEV-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-07."
+  status: draft
+- id: EV-DEV-08
+  title: "Evaluation review before production"
+  description: "Sample three production approvals. Confirm a reviewer who did not solely author the tests signed the evaluation results."
+  controls: [PAI-DEV-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-08."
+  status: draft
+- id: EV-DEV-09
+  title: "Logged model-release authorisation"
+  description: "Inspect the release path for one production model. Confirm promotion requires authorisation and that the last promotion is logged."
+  controls: [PAI-DEV-09]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-09."
+  status: draft
+- id: EV-DEV-10
+  title: "Design-decision log"
+  description: "Sample three design choices that the risk assessment relies on. Confirm each has a written reason and a date."
+  controls: [PAI-DEV-10]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 11"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-10."
+  status: draft
+- id: EV-OVS-01
+  title: "Named overseer for an AI system"
+  description: "Sample five systems that affect people. Confirm each names an overseer and that the overseer has been told the purpose and the limits."
+  controls: [PAI-OVS-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-OVS-01."
+  status: draft
+- id: EV-OVS-02
+  title: "Human-review rule for system output"
+  description: "Sample five systems. Confirm a written rule states which outputs require review before action, or states that no such review is required and why."
+  controls: [PAI-OVS-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-OVS-02."
+  status: draft
+- id: EV-OVS-03
+  title: "Oversight procedure and an override or stop example"
+  description: "Read the oversight procedure and ask for one example of an override or a stop. Confirm the procedure gives the overseer that authority."
+  controls: [PAI-OVS-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-OVS-03."
+  status: draft
+- id: EV-OVS-04
+  title: "Overseer preparation record"
+  description: "Sample three overseers. Confirm their preparation record is dated before they started supervising the system."
+  controls: [PAI-OVS-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-OVS-04."
+  status: draft
+- id: EV-OVS-05
+  title: "Override log"
+  description: "Sample five overrides from the last quarter. Confirm each stores the output, the person's decision, and the reason."
+  controls: [PAI-OVS-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-OVS-05."
+  status: draft
+- id: EV-OVS-06
+  title: "Post-change oversight check"
+  description: "Sample two model changes on systems with an overseer. Confirm an oversight check was completed before the new version was left in production."
+  controls: [PAI-OVS-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-OVS-06."
+  status: draft
+- id: EV-OVS-07
+  title: "Human-decision procedure for automated processing"
+  description: "Sample the systems used for such decisions. Confirm the procedure shows a person can review the case and change the outcome."
+  controls: [PAI-OVS-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-OVS-07."
+  status: draft
+- id: EV-OVS-08
+  title: "Override-pattern review"
+  description: "Read the latest override review. Confirm it counts overrides by system and records a decision for any system above the threshold."
+  controls: [PAI-OVS-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-OVS-08."
+  status: draft
+- id: EV-TRN-01
+  title: "AI interaction notice"
+  description: "Sample three user-facing systems. Confirm the notice is present in the interface, or that a written reason says it is obvious."
+  controls: [PAI-TRN-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TRN-01."
+  status: draft
+- id: EV-TRN-02
+  title: "Synthetic-content disclosure"
+  description: "Sample three published synthetic outputs. Confirm each carries a disclosure that a person can see."
+  controls: [PAI-TRN-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TRN-02."
+  status: draft
+- id: EV-TRN-03
+  title: "Deepfake label"
+  description: "Ask for deepfakes the organisation published. If any exist, confirm the label was present at publication. If none exist, confirm the rule is written."
+  controls: [PAI-TRN-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TRN-03."
+  status: draft
+- id: EV-TRN-04
+  title: "Instructions for use"
+  description: "Sample two systems provided to others. Confirm the instructions cover purpose, limits, and oversight, and match the released version."
+  controls: [PAI-TRN-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 13"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TRN-04."
+  status: draft
+- id: EV-TRN-05
+  title: "User-facing purpose and limits text"
+  description: "Read the user-facing text for three systems. Confirm it states the purpose, a prohibited or unsuitable use, and any accuracy claim the organisation makes."
+  controls: [PAI-TRN-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 13"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TRN-05."
+  status: draft
+- id: EV-TRN-06
+  title: "Plain-language explanation of a consequential decision"
+  description: "Sample two consequential decisions. Confirm a plain-language explanation of the main factors can be produced from the records."
+  controls: [PAI-TRN-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TRN-06."
+  status: draft
+- id: EV-TRN-07
+  title: "Notice version log"
+  description: "Ask for the notice log. Confirm it stores the text and the dates each version was in use."
+  controls: [PAI-TRN-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TRN-07."
+  status: draft
+- id: EV-TRN-08
+  title: "Challenge path for an AI-assisted decision"
+  description: "Read the challenge path for two systems that affect people. Confirm it names how to ask, and who responds."
+  controls: [PAI-TRN-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TRN-08."
+  status: draft
+- id: EV-TPM-01
+  title: "Pre-purchase AI vendor assessment"
+  description: "Sample three AI purchases from the last year. Confirm an assessment of documentation, incidents, and limits was completed before the contract."
+  controls: [PAI-TPM-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-01."
+  status: draft
+- id: EV-TPM-02
+  title: "Check of use against vendor instructions"
+  description: "Sample three vendor systems. Confirm the live use matches the instructions, or that a departure is recorded as a purpose change."
+  controls: [PAI-TPM-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-02."
+  status: draft
+- id: EV-TPM-03
+  title: "AI contract clauses for notice, logs, and documentation"
+  description: "Sample three AI contracts. Confirm each requires incident notice, access to relevant logs, and documentation."
+  controls: [PAI-TPM-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-03."
+  status: draft
+- id: EV-TPM-04
+  title: "Vendor reassessment after a model or use change"
+  description: "Sample two vendor model changes. Confirm a new assessment was completed before the organisation relied on the new version."
+  controls: [PAI-TPM-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-04."
+  status: draft
+- id: EV-TPM-05
+  title: "Open-source model register"
+  description: "Compare build records with the open-source register. Confirm each model in use is listed with project, version, and licence."
+  controls: [PAI-TPM-05]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-05."
+  status: draft
+- id: EV-TPM-06
+  title: "Open-source licence check"
+  description: "Sample two products that include an open-source model. Confirm a licence check was recorded before release."
+  controls: [PAI-TPM-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-06."
+  status: draft
+- id: EV-TPM-07
+  title: "AI vendor concentration review"
+  description: "Read the latest concentration review. Confirm it lists services that depend on one AI vendor and a decision for each."
+  controls: [PAI-TPM-07]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-07."
+  status: draft
+- id: EV-TPM-08
+  title: "AI vendor exit criteria"
+  description: "Read the exit criteria. Confirm they name the missing items that trigger an exit, and that one alternative or stop path is described."
+  controls: [PAI-TPM-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 26"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-08."
+  status: draft
+- id: EV-INC-01
+  title: "AI incident definitions"
+  description: "Read the definitions. Confirm they cover harm to people and a system that can no longer be overseen, and that staff guidance uses the same words."
+  controls: [PAI-INC-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INC-01."
+  status: draft
+- id: EV-INC-02
+  title: "AI incident reporting channel"
+  description: "Use the published channel and confirm a report is received. Confirm the channel is named in the staff guidance."
+  controls: [PAI-INC-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INC-02."
+  status: draft
+- id: EV-INC-03
+  title: "AI incident triage record"
+  description: "Sample five reports. Confirm each has a severity, an owner, and a triage time."
+  controls: [PAI-INC-03]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Respond function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INC-03."
+  status: draft
+- id: EV-INC-04
+  title: "Preserved AI incident evidence"
+  description: "Sample two incidents. Confirm the model version and the relevant logs were preserved, and that the preservation time is recorded."
+  controls: [PAI-INC-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INC-04."
+  status: draft
+- id: EV-INC-05
+  title: "Serious-incident notification file"
+  description: "Read the notification procedure and any reports sent. Confirm the procedure names the authority and the clock, and that sent reports are filed."
+  controls: [PAI-INC-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INC-05."
+  status: draft
+- id: EV-INC-06
+  title: "Correction, suspension, or withdrawal record"
+  description: "Sample incidents marked as causing harm. Confirm each ended in a correction, a suspension, or a withdrawal, with a date."
+  controls: [PAI-INC-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INC-06."
+  status: draft
+- id: EV-INC-07
+  title: "AI incident cause review"
+  description: "Sample three closed incidents. Confirm each has a cause and a preventive change, or a written reason why no change was made."
+  controls: [PAI-INC-07]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Respond function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INC-07."
+  status: draft
+- id: EV-INC-08
+  title: "Notice to people affected by an AI incident"
+  description: "Sample incidents that were marked as a risk to people. Confirm a notice was sent or a written reason says a notice was not required."
+  controls: [PAI-INC-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 33"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INC-08."
+  status: draft
+- id: EV-LIT-01
+  title: "Role-based AI literacy record"
+  description: "Sample five people who use AI in their work. Confirm each has training matched to the role, dated before or during that work."
+  controls: [PAI-LIT-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-LIT-01."
+  status: draft
+- id: EV-LIT-02
+  title: "Operator training record"
+  description: "Sample three operators. Confirm training covers the system's context, its limits, and how to report an incident."
+  controls: [PAI-LIT-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-LIT-02."
+  status: draft
+- id: EV-LIT-03
+  title: "Overseer training record"
+  description: "Sample three overseer assignments. Confirm the training date is on or before the assignment date."
+  controls: [PAI-LIT-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-LIT-03."
+  status: draft
+- id: EV-LIT-04
+  title: "AI training completion register"
+  description: "Read the training register. Confirm it shows the person, the course, and the date, and that it covers the people sampled under the training controls."
+  controls: [PAI-LIT-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-LIT-04."
+  status: draft
+- id: EV-LIT-05
+  title: "Training refresh after a system change"
+  description: "Sample two material changes. Confirm the affected operators and overseers were given a refresh, or that the change record says none was needed and why."
+  controls: [PAI-LIT-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-LIT-05."
+  status: draft
+- id: EV-LIT-06
+  title: "Executive AI briefing record"
+  description: "Confirm the executive owner has a briefing record from the last twelve months that covers literacy, incidents, and risk acceptance."
+  controls: [PAI-LIT-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 4"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-LIT-06."
+  status: draft
+- id: EV-MON-01
+  title: "Production AI metrics and thresholds"
+  description: "Sample five production systems. Confirm each has written metrics and a threshold that would trigger a review."
+  controls: [PAI-MON-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-MON-01."
+  status: draft
+- id: EV-MON-02
+  title: "Production metric results and review"
+  description: "Sample three systems. Confirm metric results exist for the latest review period and that a person reviewed them."
+  controls: [PAI-MON-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-MON-02."
+  status: draft
+- id: EV-MON-03
+  title: "Drift monitoring record"
+  description: "Read the drift method for two production systems. Confirm a threshold exists and that a breach would be recorded."
+  controls: [PAI-MON-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-MON-03."
+  status: draft
+- id: EV-MON-04
+  title: "Monitoring review including complaints and overrides"
+  description: "Read the latest monitoring review. Confirm it includes complaint and override counts for the systems in scope."
+  controls: [PAI-MON-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-MON-04."
+  status: draft
+- id: EV-MON-05
+  title: "Post-market monitoring plan"
+  description: "Sample two systems placed on the market. Confirm the monitoring plan is dated on or before the release date."
+  controls: [PAI-MON-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-MON-05."
+  status: draft
+- id: EV-MON-06
+  title: "Metric-breach investigation"
+  description: "Sample two breaches. Confirm each has an investigation and a decision to continue, correct, or stop."
+  controls: [PAI-MON-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-MON-06."
+  status: draft
+- id: EV-MON-07
+  title: "Monitoring report to the governance lead"
+  description: "Confirm the latest report was sent to the governance lead and that it covers every production system in the inventory."
+  controls: [PAI-MON-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-MON-07."
+  status: draft
+- id: EV-MON-08
+  title: "Stop or rollback record"
+  description: "Read the stop rule. If a case exists, confirm the system was stopped or rolled back. If none exists, confirm the authority and the steps are written."
+  controls: [PAI-MON-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-MON-08."
+  status: draft
+- id: EV-SEC-01
+  title: "Approved information security policy"
+  description: "Read the policy. Confirm it is approved, names an owner, and has a review date that has not passed."
+  controls: [PAI-SEC-01]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-01."
+  status: draft
+- id: EV-SEC-02
+  title: "Access list for a production model and its datasets"
+  description: "Inspect access to one production model and its training data store. Confirm change rights are limited to named roles."
+  controls: [PAI-SEC-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-02."
+  status: draft
+- id: EV-SEC-03
+  title: "Access log for models and training data"
+  description: "Sample access from the last month. Confirm the log shows who accessed the model or the data, and that the retention period is stated."
+  controls: [PAI-SEC-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-03."
+  status: draft
+- id: EV-SEC-04
+  title: "Pre-production AI security test"
+  description: "Sample three production systems. Confirm a security test was completed before release and that open findings have owners."
+  controls: [PAI-SEC-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-04."
+  status: draft
+- id: EV-SEC-05
+  title: "Vulnerability remediation record"
+  description: "Sample five vulnerabilities from the last two quarters. Confirm each was fixed or mitigated inside the policy time, or has an approved exception."
+  controls: [PAI-SEC-05]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-05."
+  status: draft
+- id: EV-SEC-06
+  title: "Environment separation for AI build and production"
+  description: "Inspect the environment design for one production model. Confirm development cannot write to the production model or the production data."
+  controls: [PAI-SEC-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-06."
+  status: draft
+- id: EV-SEC-07
+  title: "Model backup record"
+  description: "Confirm the latest backup of one production model includes the artefact and the configuration, and that the backup date is within the policy window."
+  controls: [PAI-SEC-07]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Recover function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-07."
+  status: draft
+- id: EV-SEC-08
+  title: "Model tamper-detection method"
+  description: "Ask for the detection method. Confirm it would show a change to the production model file, and that alerts go to a named role."
+  controls: [PAI-SEC-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-08."
+  status: draft
+- id: EV-SEC-09
+  title: "Secret-store record for an AI system"
+  description: "Search one AI code base and its deployment config for embedded secrets. Confirm secrets in use are referenced from the approved store."
+  controls: [PAI-SEC-09]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-09."
+  status: draft
+- id: EV-SEC-10
+  title: "Security review after an AI change"
+  description: "Sample two material changes. Confirm a security review was completed before the change remained in production."
+  controls: [PAI-SEC-10]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-10."
+  status: draft
+- id: EV-PRV-01
+  title: "Record of processing entries for AI systems"
+  description: "Compare the AI inventory with the record of processing. Confirm each AI system that uses personal data appears, with purpose and recipients."
+  controls: [PAI-PRV-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 30"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-01."
+  status: draft
+- id: EV-PRV-02
+  title: "Data protection impact assessment for an AI system"
+  description: "Ask for the list of AI processing marked high risk to people. Confirm an assessment exists and is dated before processing started."
+  controls: [PAI-PRV-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 35"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-02."
+  status: draft
+- id: EV-PRV-03
+  title: "Data-rights request involving an AI system"
+  description: "Sample three requests that touched an AI system. Confirm each was answered and that the AI stores in the organisation's control were included."
+  controls: [PAI-PRV-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-03."
+  status: draft
+- id: EV-PRV-04
+  title: "Privacy notice describing AI-assisted decisions"
+  description: "Read the notice used for two such systems. Confirm it says that AI is used and describes the decision."
+  controls: [PAI-PRV-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 13"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-04."
+  status: draft
+- id: EV-PRV-05
+  title: "Recorded basis for a solely automated decision"
+  description: "List such decisions. Confirm each has a recorded basis and a way for a person to intervene."
+  controls: [PAI-PRV-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-05."
+  status: draft
+- id: EV-PRV-06
+  title: "Processor contract for AI training or hosting"
+  description: "Sample two such processors. Confirm the contract sets the purpose, the instructions, and the duty to assist with data-rights requests."
+  controls: [PAI-PRV-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 28"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-06."
+  status: draft
+- id: EV-PRV-07
+  title: "Data-protection-by-design note for a new AI system"
+  description: "Sample two AI systems started in the last year. Confirm purpose, fields, and retention were recorded before build."
+  controls: [PAI-PRV-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 25"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-07."
+  status: draft
+- id: EV-PRV-08
+  title: "Training-purpose record"
+  description: "Sample two training runs that used personal data. Confirm the purpose was recorded first and that the run matches it."
+  controls: [PAI-PRV-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-08."
+  status: draft
+- id: EV-PRV-09
+  title: "Transfer assessment for an AI vendor"
+  description: "Sample two AI vendors that receive personal data. Confirm a transfer assessment exists and is dated before the first transfer."
+  controls: [PAI-PRV-09]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 28"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-09."
+  status: draft
+- id: EV-PRV-10
+  title: "Retention schedule for prompts, outputs, and extracts"
+  description: "Read the retention rules for prompts, outputs, and extracts. Sample one store and confirm data older than the period is not still held."
+  controls: [PAI-PRV-10]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-10."
+  status: draft
+- id: EV-RES-01
+  title: "Business continuity plan"
+  description: "Read the continuity plan. Confirm it names critical services and a response lead, and that it was reviewed in the last twelve months."
+  controls: [PAI-RES-01]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RES-01."
+  status: draft
+- id: EV-RES-02
+  title: "Recovery objectives for an AI service"
+  description: "Sample three depended-on AI services. Confirm each has an accepted recovery time and recovery point."
+  controls: [PAI-RES-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, ICT risk management and digital operational resilience"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RES-02."
+  status: draft
+- id: EV-RES-03
+  title: "Manual fallback for an AI system"
+  description: "Sample three depended-on systems. Confirm a manual or alternative path is written and that the operators know where it is."
+  controls: [PAI-RES-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, ICT risk management and digital operational resilience"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RES-03."
+  status: draft
+- id: EV-RES-04
+  title: "Resilience arrangement for AI logs"
+  description: "Read the resilience plan. Confirm AI logs are in scope and that a copy survives loss of the primary system."
+  controls: [PAI-RES-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RES-04."
+  status: draft
+- id: EV-RES-05
+  title: "AI vendor failure plan"
+  description: "Read the plan for one single-vendor AI service. Confirm it describes how the service continues or how it is stopped safely."
+  controls: [PAI-RES-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, ICT risk management and digital operational resilience"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RES-05."
+  status: draft
+- id: EV-RES-06
+  title: "Recovery test report"
+  description: "Read the latest recovery test. Confirm it is within the last twelve months and that failed steps have owners."
+  controls: [PAI-RES-06]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RES-06."
+  status: draft
+- id: EV-RES-07
+  title: "Model restore test"
+  description: "Read the latest restore test for one production model. Confirm the restored version matched the version that was backed up."
+  controls: [PAI-RES-07]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Recover function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RES-07."
+  status: draft
+- id: EV-RES-08
+  title: "AI service capacity plan"
+  description: "Read the capacity plan for one depended-on AI service. Confirm it states the peak it is built for and what happens when that peak is passed."
+  controls: [PAI-RES-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, ICT risk management and digital operational resilience"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RES-08."
+  status: draft
+- id: EV-ACC-01
+  title: "Role-based access grant"
+  description: "Sample five access grants from the last quarter. Confirm each maps to a role the person holds."
+  controls: [PAI-ACC-01]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-ACC-01."
+  status: draft
+- id: EV-ACC-02
+  title: "Access-removal record"
+  description: "Sample three leavers and two role changes. Confirm access was removed within the stated time."
+  controls: [PAI-ACC-02]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-ACC-02."
+  status: draft
+- id: EV-ACC-03
+  title: "Privileged-access review for models and training data"
+  description: "Read the latest review. Confirm it is less than six months old and that removals were carried out."
+  controls: [PAI-ACC-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-ACC-03."
+  status: draft
+- id: EV-ACC-04
+  title: "Authentication check for a production AI service"
+  description: "Sample three production AI endpoints. Confirm each requires authentication, or has an open exception that has not expired."
+  controls: [PAI-ACC-04]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-ACC-04."
+  status: draft
+- id: EV-ACC-05
+  title: "Separate administrative account for AI systems"
+  description: "Sample three administrators. Confirm their administrative actions use a separate account."
+  controls: [PAI-ACC-05]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-ACC-05."
+  status: draft
+- id: EV-ACC-06
+  title: "Access review record"
+  description: "Read the latest access review. Confirm it shows the date, the reviewer, and any accounts removed or kept with a reason."
+  controls: [PAI-ACC-06]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-ACC-06."
+  status: draft
+- id: EV-ACC-07
+  title: "AI tool account list"
+  description: "Sample the account list for two AI tools. Confirm there is no shared login for tools that handle personal data or production models, or that an exception is recorded."
+  controls: [PAI-ACC-07]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-ACC-07."
+  status: draft
+- id: EV-ACC-08
+  title: "Emergency access record for an AI system"
+  description: "Sample two emergency-access grants. Confirm each was approved, had an end time, and was removed."
+  controls: [PAI-ACC-08]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-ACC-08."
+  status: draft
+- id: EV-AUD-01
+  title: "AI governance decision trail"
+  description: "Trace three governance decisions from the minutes to the stored record. Confirm each shows the decision, the person, and the date."
+  controls: [PAI-AUD-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 17"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-AUD-01."
+  status: draft
+- id: EV-AUD-02
+  title: "AI log retention rule and configuration"
+  description: "Read the retention rule for AI logs. Confirm one live log store is configured for at least that period."
+  controls: [PAI-AUD-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-AUD-02."
+  status: draft
+- id: EV-AUD-03
+  title: "AI controls audit report"
+  description: "Read the latest AI audit. Confirm it is less than twelve months old and that findings have owners."
+  controls: [PAI-AUD-03]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-AUD-03."
+  status: draft
+- id: EV-AUD-04
+  title: "Trace from a decision to the model version"
+  description: "Pick three production decisions. Confirm each can be tied to a model version and an input class from the logs."
+  controls: [PAI-AUD-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-AUD-04."
+  status: draft
+- id: EV-AUD-05
+  title: "Control test record"
+  description: "Sample five control tests from the last year. Confirm each record has the date, the tester, the sample, and the result."
+  controls: [PAI-AUD-05]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-AUD-05."
+  status: draft
+- id: EV-AUD-06
+  title: "Protected AI audit log"
+  description: "Inspect the log store for one production system. Confirm operators cannot edit or delete the audit log without a separate privileged path that is itself logged."
+  controls: [PAI-AUD-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-AUD-06."
+  status: draft
+- id: EV-AUD-07
+  title: "Authority documentation pack"
+  description: "Ask for the documentation pack for one system placed on the market. Confirm it can be produced and that it matches the version on the market."
+  controls: [PAI-AUD-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 11"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-AUD-07."
+  status: draft
+- id: EV-AUD-08
+  title: "AI audit findings log"
+  description: "Read the findings log. Confirm each open finding has an owner and a due date, and that overdue findings were escalated."
+  controls: [PAI-AUD-08]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-AUD-08."
+  status: draft
+- id: EV-HR-01
+  title: "Pre-use assessment of recruitment AI"
+  description: "Sample the recruitment systems in the inventory. Confirm each assessment is dated before the first real application."
+  controls: [PAI-HR-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 9"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-HR-01."
+  status: draft
+- id: EV-HR-02
+  title: "Applicant notice for hiring AI"
+  description: "Read the applicant notice for each hiring system. Confirm it is shown before screening and that it names the use."
+  controls: [PAI-HR-02]
+  sources:
+    - type: official
+      cite: "New York City Local Law 144 of 2021, automated employment decision tools"
+      url: "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-HR-02."
+  status: draft
+- id: EV-HR-03
+  title: "Human review of a hiring recommendation"
+  description: "Walk through one hiring case. Confirm a person can see the recommendation and record a different outcome."
+  controls: [PAI-HR-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 14"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-HR-03."
+  status: draft
+- id: EV-HR-04
+  title: "Bias test for employment AI"
+  description: "Read the latest bias test for each employment system. Confirm one test predates deployment and that a later test exists on the stated cadence."
+  controls: [PAI-HR-04]
+  sources:
+    - type: official
+      cite: "New York City Local Law 144 of 2021, automated employment decision tools"
+      url: "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-HR-04."
+  status: draft
+- id: EV-HR-05
+  title: "Workplace emotion-recognition exception, if any"
+  description: "Search the inventory for emotion recognition in a workplace context. Confirm there is no such system, or that an approved exception is in force and not expired."
+  controls: [PAI-HR-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 5"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-HR-05."
+  status: draft
+- id: EV-HR-06
+  title: "Lawful-basis record for an employee-monitoring tool"
+  description: "Sample two monitoring tools. Confirm purpose and lawful basis were recorded before the tool was enabled."
+  controls: [PAI-HR-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 6"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-HR-06."
+  status: draft
+# Evidence for controls added in M5b.
+- id: EV-GOV-20
+  title: "Current AI objectives"
+  description: "Read the current objectives. Confirm each one is consistent with the AI policy, has a measure, an owner, and a review date."
+  controls: [PAI-GOV-20]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-20."
+  status: draft
+- id: EV-GOV-21
+  title: "Controlled AI document sample"
+  description: "Sample five controlled AI documents. Confirm each has an identifier, an approver, a version, and that the copy in use is the current one."
+  controls: [PAI-GOV-21]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-21."
+  status: draft
+- id: EV-RSK-20
+  title: "Approved statement of applicability"
+  description: "Read the statement of applicability. Confirm every control is marked included or excluded with a reason, and that the approval names a person and a date."
+  controls: [PAI-RSK-20]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-20."
+  status: draft
+- id: EV-RSK-21
+  title: "Environmental assessment of AI compute"
+  description: "Sample systems that train or serve models. Confirm each has an environmental assessment, or a written reason that the compute is not material, dated before the latest release."
+  controls: [PAI-RSK-21]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MEASURE 2.12"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-21."
+  status: draft
+- id: EV-RSK-22
+  title: "General-purpose model compute record"
+  description: "For each general-purpose model the organisation provides, read the compute record. Confirm it states the cumulative training compute and the threshold it was compared with."
+  controls: [PAI-RSK-22]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 51"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-22."
+  status: draft
+- id: EV-DEV-20
+  title: "Decommission record for a retired AI system"
+  description: "Sample two systems marked retired. Confirm a decommission record names what happened to the model, the data, access, and anyone still depending on the output."
+  controls: [PAI-DEV-20]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN 1.7"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-20."
+  status: draft
+- id: EV-DEV-21
+  title: "Generative-output screen"
+  description: "For each generative system in production, read the latest screen. Confirm it covers weapon assistance, violent or hateful content, and illegal sexual imagery, and that a failure blocks release."
+  controls: [PAI-DEV-21]
+  sources:
+    - type: official
+      cite: "NIST AI 600-1, July 2024, Section 2"
+      url: "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-21."
+  status: draft
+- id: EV-DEV-22
+  title: "Human-subject record for an AI evaluation"
+  description: "Sample evaluations that used people. Confirm consent or another recorded lawful basis, and that the write-up says who was included and who was not."
+  controls: [PAI-DEV-22]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MEASURE 2.2"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-22."
+  status: draft
+- id: EV-DEV-23
+  title: "Fairness evaluation before release"
+  description: "Sample three production systems. Confirm a bias evaluation predates release and names the metric, the groups compared, and the result."
+  controls: [PAI-DEV-23]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, MEASURE 2.11"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DEV-23."
+  status: draft
+- id: EV-INV-20
+  title: "Resource record for an AI system"
+  description: "Sample five systems. Confirm the record names tooling, computing, and the human roles, and that a supplier is named where the organisation does not provide them."
+  controls: [PAI-INV-20]
+  sources:
+    - type: official
+      cite: "ISO/IEC 42001:2023"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INV-20."
+  status: draft
+- id: EV-DAT-20
+  title: "Rights check for third-party data or a model"
+  description: "Sample three datasets or models from outside the organisation. Confirm a rights check, naming the source and the permitted use, was recorded before use."
+  controls: [PAI-DAT-20]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 53"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-DAT-20."
+  status: draft
+- id: EV-AUD-20
+  title: "Official registration receipt for a high-risk system"
+  description: "Sample high-risk systems placed on the market. Confirm each has a registration receipt dated before the market date, or a written reason that registration is not required."
+  controls: [PAI-AUD-20]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 49"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-AUD-20."
+  status: draft
+- id: EV-TPM-20
+  title: "Appointment of a Union representative"
+  description: "If the organisation is established outside the Union and places systems on the Union market, read the appointment. Confirm the representative, the mandate, and the date are recorded."
+  controls: [PAI-TPM-20]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 22"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-20."
+  status: draft
+- id: EV-TPM-21
+  title: "Pre-supply check of a high-risk system"
+  description: "Sample high-risk systems the organisation imported or supplied. Confirm a check of conformity documentation and instructions was recorded before supply."
+  controls: [PAI-TPM-21]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 23"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-21."
+  status: draft
+- id: EV-HR-20
+  title: "Record of who took an AI risk decision"
+  description: "Read the last two risk decisions that approved a system. Confirm the record names the disciplines present and is not a single author."
+  controls: [PAI-HR-20]
+  sources:
+    - type: official
+      cite: "NIST AI 100-1, GOVERN 3.1"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-HR-20."
+  status: draft
+- id: EV-TRN-20
+  title: "Notice to people exposed to emotion recognition or biometric categorisation"
+  description: "For each such system, read the notice. Confirm it tells the exposed person that the system is operating and that a copy of the notice is kept."
+  controls: [PAI-TRN-20]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 50(3)"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TRN-20."
+  status: draft
+# Evidence for controls added in M5c.
+- id: EV-SEC-40
+  title: "Site, endpoint, and disposal check"
+  description: "Walk one site and one endpoint build. Confirm entry is limited, malware protection is on, and a disposal record shows data was removed before the asset left."
+  controls: [PAI-SEC-40]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-40."
+  status: draft
+- id: EV-SEC-41
+  title: "Classification and transfer sample"
+  description: "Sample one classified data store and one transfer. Confirm the label, the protection in storage or transit, and that network access follows the written rule."
+  controls: [PAI-SEC-41]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-41."
+  status: draft
+- id: EV-SEC-42
+  title: "Change, log, restore, and vulnerability sample"
+  description: "Sample one change, one log source, one restore test, and one vulnerability. Confirm each was approved, retained, restored, or fixed inside the policy time."
+  controls: [PAI-SEC-42]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Protect, Detect, and Recover functions"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-SEC-42."
+  status: draft
+- id: EV-HR-40
+  title: "People-security file and hiring-tool audit"
+  description: "Sample one joiner and one leaver for screening, terms, training, and access removal. Where an automated employment tool is used in New York City, confirm the independent bias audit, the published summary, and the notice."
+  controls: [PAI-HR-40]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "New York City Local Law 144 of 2021"
+      url: "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-HR-40."
+  status: draft
+- id: EV-GOV-40
+  title: "Security management review pack"
+  description: "Read the scope, the asset list, the legal register, and the last management review. Confirm an internal audit was done on the plan and that open findings have owners."
+  controls: [PAI-GOV-40]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Govern function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-GOV-40."
+  status: draft
+- id: EV-RSK-40
+  title: "Information-security risk method and sample"
+  description: "Read the security risk method and sample five risks. Confirm each has an owner, a treatment, and a comparison with appetite."
+  controls: [PAI-RSK-40]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Identify function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-RSK-40."
+  status: draft
+- id: EV-INC-40
+  title: "Information-security incident file"
+  description: "Read the incident procedure and sample one closed incident. Confirm triage, containment, preserved evidence, and any notice the procedure required."
+  controls: [PAI-INC-40]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 23"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-INC-40."
+  status: draft
+- id: EV-TPM-40
+  title: "Supplier and cloud security file"
+  description: "Sample one critical supplier and one cloud service. Confirm due diligence, contract terms, a recent review, and an exit step for access and data."
+  controls: [PAI-TPM-40]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 28"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-TPM-40."
+  status: draft
+- id: EV-PRV-40
+  title: "Lawful-basis record and a rights-request file"
+  description: "Sample one processing activity and one rights request. Confirm the basis, the notice, the retention period, and that the request was answered or refused with a reason."
+  controls: [PAI-PRV-40]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 5 and Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: peritum-analysis
+      cite: "Artefact defined for PAI-PRV-40."
+  status: draft

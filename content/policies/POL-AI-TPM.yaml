@@ -1,0 +1,248 @@
+# Third-party AI procurement. status is draft.
+id: POL-AI-TPM
+title: Third-Party AI Procurement
+applies_when:
+  fact: org.has_ai_systems
+  eq: true
+owner_role: ai_governance_lead
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-AI-TPM-001
+        text: |
+          This policy states how {{org.name}} assesses, contracts, and exits AI systems and models it does not build alone.
+        plain: |
+          This policy says how {{org.name}} assesses, contracts, and exits AI systems and models it does not build alone.
+        implements: [PAI-TPM-01]
+        sources: ["nist-ai-rmf:GOVERN-6.1", "iso42001:A.10.3"]
+        status: draft
+      - id: POL-AI-TPM-002
+        text: |
+          The {{org.roles.ai_governance_lead}} shall apply this policy before {{org.name}} buys, subscribes to, or fine-tunes a third-party AI system.
+        plain: |
+          {{org.roles.ai_governance_lead}} must apply this policy before {{org.name}} buys, subscribes to, or adapts a third-party AI system.
+        implements: [PAI-TPM-01]
+        sources: ["iso42001:A.10.3", "nist-ai-rmf:MAP-4.1"]
+        when:
+          fact: system.origin
+          in: [vendor, vendor_finetuned, open_source]
+        status: draft
+
+  - id: before-purchase
+    heading: Before purchase
+    clauses:
+      - id: POL-AI-TPM-003
+        text: |
+          The {{org.roles.ai_governance_lead}} shall assess {{system.name}} before purchase.
+        plain: |
+          {{org.roles.ai_governance_lead}} must assess {{system.name}} before purchase.
+        implements: [PAI-TPM-01]
+        sources: ["nist-ai-rmf:GOVERN-6.1", "iso42001:A.10.3"]
+        when:
+          fact: system.origin
+          in: [vendor, vendor_finetuned]
+        status: draft
+      - id: POL-AI-TPM-004
+        text: |
+          The assessment of {{system.name}} shall record the vendor, the intended purpose, and the role {{org.name}} will have.
+        plain: |
+          The assessment of {{system.name}} must record the vendor, the intended purpose, and the role {{org.name}} will have.
+        implements: [PAI-TPM-01]
+        sources: ["nist-ai-rmf:MAP-4.1", "iso42001:A.10.2"]
+        when:
+          fact: system.origin
+          in: [vendor, vendor_finetuned]
+        status: draft
+      - id: POL-AI-TPM-005
+        text: |
+          The contract for {{system.name}} shall require notice of material model changes, access to logs the deployer needs, and the documentation this organisation must hold.
+        plain: |
+          The contract for {{system.name}} must require notice when the tool changes in an important way. It must give you the records you need. It must require the documents you must keep.
+        implements: [PAI-TPM-03]
+        sources: ["euaia:art-26", "iso42001:A.10.3"]
+        when:
+          fact: system.origin
+          in: [vendor, vendor_finetuned]
+        status: draft
+      - id: POL-AI-TPM-006
+        text: |
+          Staff shall use {{system.name}} only within the vendor's instructions.
+        plain: |
+          Your staff must use {{system.name}} only within the vendor's instructions.
+        implements: [PAI-TPM-02]
+        sources: ["euaia:art-26", "iso42001:A.9.4"]
+        when:
+          fact: system.origin
+          in: [vendor, vendor_finetuned]
+        status: draft
+
+  - id: open-source
+    heading: Open-source models
+    clauses:
+      - id: POL-AI-TPM-007
+        text: |
+          The system owner shall register {{system.name}} in the inventory before an open-source model is used.
+        plain: |
+          The system owner must register {{system.name}} in the inventory before an open-source model is used.
+        implements: [PAI-TPM-05]
+        sources: ["nist-ai-rmf:GOVERN-1.6", "iso42001:A.4.4"]
+        when:
+          fact: system.origin
+          eq: open_source
+        status: draft
+      - id: POL-AI-TPM-008
+        text: |
+          The system owner shall check the licence of {{system.name}} before that open-source model is shipped or offered.
+        plain: |
+          The system owner must check the licence of {{system.name}} before that open-source model is shipped or offered.
+        implements: [PAI-TPM-06]
+        sources: ["nist-ai-600-1:intellectual-property", "iso42001:A.7.3"]
+        when:
+          fact: system.open_source_licence
+          eq: true
+        status: draft
+
+  - id: during-use
+    heading: During use
+    clauses:
+      - id: POL-AI-TPM-009
+        text: |
+          The {{org.roles.ai_governance_lead}} shall reassess {{system.name}} when the vendor changes the model or {{org.name}} changes the use.
+        plain: |
+          {{org.roles.ai_governance_lead}} must reassess {{system.name}} when the vendor changes the model or {{org.name}} changes the use.
+        implements: [PAI-TPM-04]
+        sources: ["nist-ai-rmf:MEASURE-1.2", "iso42001:cl-6.3"]
+        when:
+          fact: system.origin
+          in: [vendor, vendor_finetuned]
+        status: draft
+      - id: POL-AI-TPM-010
+        text: |
+          The {{org.roles.ai_governance_lead}} shall record concentration in one AI vendor when several production systems depend on it.
+        plain: |
+          {{org.roles.ai_governance_lead}} must record it when several AI tools depend on one supplier.
+        implements: [PAI-TPM-07]
+        sources: ["nist-ai-rmf:GOVERN-6.2", "nist-ai-600-1:value-chain-and-component-integration"]
+        when:
+          fact: system.origin
+          in: [vendor, vendor_finetuned]
+        status: draft
+      - id: POL-AI-TPM-011
+        text: |
+          The {{org.roles.ciso}} shall assess a transfer of personal data to the vendor of {{system.name}} before the transfer starts.
+        plain: |
+          {{org.roles.ciso}} must assess a transfer of personal data to the vendor of {{system.name}} before the transfer starts.
+        implements: [PAI-PRV-09]
+        sources: ["gdpr:art-28-1", "nist-ai-rmf:MEASURE-2.10"]
+        when:
+          all:
+            - { fact: system.origin, in: [vendor, vendor_finetuned] }
+            - any:
+                - { fact: system.personal_data, eq: true }
+                - { fact: org.data.personal_data, eq: true }
+        status: draft
+
+  - id: exit
+    heading: Exit
+    clauses:
+      - id: POL-AI-TPM-012
+        text: |
+          The {{org.roles.ai_governance_lead}} shall plan an exit from a vendor that will not support the duties {{org.name}} has for {{system.name}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must plan an exit from a vendor that will not support the duties {{org.name}} has for {{system.name}}.
+        implements: [PAI-TPM-08]
+        sources: ["nist-ai-rmf:GOVERN-6.2", "iso42001:A.10.3"]
+        when:
+          fact: system.origin
+          in: [vendor, vendor_finetuned]
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-AI-TPM-013
+        text: |
+          The {{org.roles.ai_governance_lead}} shall own third-party AI assessments.
+        plain: |
+          {{org.roles.ai_governance_lead}} must own third-party AI assessments.
+        implements: [PAI-TPM-01]
+        sources: ["iso42001:A.3.2", "nist-ai-rmf:GOVERN-2.1"]
+        status: draft
+      - id: POL-AI-TPM-014
+        text: |
+          The system owner shall keep the vendor instructions for {{system.name}} with the inventory entry.
+        plain: |
+          The system owner must keep the vendor instructions for {{system.name}} with the inventory entry.
+        implements: [PAI-TPM-02]
+        sources: ["iso42001:A.8.2", "euaia:art-26"]
+        when:
+          fact: system.origin
+          in: [vendor, vendor_finetuned]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-AI-TPM-015
+        text: |
+          The {{org.roles.executive_owner}} shall approve any purchase of an AI system that skips the assessment this policy requires.
+        plain: |
+          {{org.roles.executive_owner}} must approve any purchase of an AI system that skips the assessment this policy requires.
+        implements: [PAI-GOV-10]
+        sources: ["nist-ai-rmf:GOVERN-1.3", "iso42001:A.10.3"]
+        status: draft
+      - id: POL-AI-TPM-016
+        text: |
+          No exception shall allow use of a vendor system outside its instructions where those instructions limit a legal duty.
+        plain: |
+          Where the vendor's instructions limit a legal duty, an exception must not allow use of that system outside those instructions.
+        implements: [PAI-TPM-02]
+        sources: ["euaia:art-26", "oecd-ai:1.5"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-AI-TPM-017
+        text: |
+          The {{org.roles.ai_governance_lead}} shall stop use of a third-party system that has no completed assessment.
+        plain: |
+          {{org.roles.ai_governance_lead}} must stop use of a third-party system that has no completed assessment.
+        implements: [PAI-GOV-09]
+        sources: ["iso42001:cl-10.2", "nist-ai-rmf:MANAGE-2.4"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-AI-TPM-018
+        text: |
+          The {{org.roles.ai_governance_lead}} shall review this policy at least every twelve months.
+        plain: |
+          {{org.roles.ai_governance_lead}} must review this policy at least every twelve months.
+        implements: [PAI-GOV-05]
+        sources: ["iso42001:A.2.4", "nist-ai-rmf:GOVERN-1.5"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-AI-TPM-019
+        text: |
+          The {{org.roles.ai_governance_lead}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        plain: |
+          {{org.roles.ai_governance_lead}} must issue this policy for {{org.name}} as version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-AUD-01]
+        sources: ["iso42001:cl-7.5.3", "iso42001:A.10.3"]
+        status: draft
+      - id: POL-AI-TPM-020
+        text: |
+          The {{org.roles.ai_governance_lead}} shall keep vendor assessments with the procurement record.
+        plain: |
+          {{org.roles.ai_governance_lead}} must keep vendor assessments with the procurement record.
+        implements: [PAI-AUD-05]
+        sources: ["iso42001:cl-7.5.2", "nist-ai-rmf:GOVERN-6.1"]
+        status: draft

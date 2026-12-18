@@ -1,0 +1,146 @@
+# monitoring controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-MON-01
+  title: "Define metrics for each production AI system"
+  objective: "Each production AI system has metrics that say whether it is still fit for its purpose, including performance and harm signals."
+  domain: monitoring
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five production systems. Confirm each has written metrics and a threshold that would trigger a review."
+  evidence: [EV-MON-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MEASURE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-MON-02
+  title: "Monitor production performance"
+  objective: "The metrics are collected while the system is in production and reviewed on the cadence the plan states."
+  domain: monitoring
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three systems. Confirm metric results exist for the latest review period and that a person reviewed them."
+  evidence: [EV-MON-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MEASURE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-MON-03
+  title: "Watch for drift in inputs and outputs"
+  objective: "The organisation watches for drift in the inputs and outputs of production systems and records when drift crosses a threshold."
+  domain: monitoring
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the drift method for two production systems. Confirm a threshold exists and that a breach would be recorded."
+  evidence: [EV-MON-03]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-MON-04
+  title: "Treat complaints and overrides as monitoring signals"
+  objective: "Complaints and overrides are counted as signals in the monitoring review, not kept in a separate unread list."
+  domain: monitoring
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the latest monitoring review. Confirm it includes complaint and override counts for the systems in scope."
+  evidence: [EV-MON-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MEASURE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-MON-05
+  title: "Set a post-market monitoring plan before release"
+  objective: "A system placed on the market has a post-market monitoring plan before it is released."
+  domain: monitoring
+  type: preventive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two systems placed on the market. Confirm the monitoring plan is dated on or before the release date."
+  evidence: [EV-MON-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 16"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-MON-06
+  title: "Investigate a metric that breaches its threshold"
+  objective: "A metric breach is investigated, and the investigation decides whether to continue, correct, or stop the system."
+  domain: monitoring
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two breaches. Confirm each has an investigation and a decision to continue, correct, or stop."
+  evidence: [EV-MON-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-MON-07
+  title: "Report monitoring results to the governance owner"
+  objective: "Monitoring results are reported to the AI governance lead on the agreed cadence."
+  domain: monitoring
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Confirm the latest report was sent to the governance lead and that it covers every production system in the inventory."
+  evidence: [EV-MON-07]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST AI 100-1, GOVERN function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-MON-08
+  title: "Stop or roll back a system that is causing unacceptable harm"
+  objective: "When monitoring shows harm outside appetite, the system is stopped or rolled back until the harm is addressed."
+  domain: monitoring
+  type: corrective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the stop rule. If a case exists, confirm the system was stopped or rolled back. If none exists, confirm the authority and the steps are written."
+  evidence: [EV-MON-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 72"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 15"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft

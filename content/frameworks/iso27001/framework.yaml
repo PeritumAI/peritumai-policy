@@ -1,0 +1,7 @@
+id: iso27001
+name: ISO/IEC 27001:2022
+type: standard
+licence: proprietary
+version: "2022"
+complete: true
+description: Requirements for an information security management system, clauses 4 to 10 plus Annex A controls.

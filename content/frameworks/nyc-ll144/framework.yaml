@@ -1,0 +1,11 @@
+id: nyc-ll144
+name: "NYC Local Law 144 (automated employment decision tools)"
+type: law
+licence: public
+version: "2021/144"
+url: "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"
+complete: true
+description: >
+  Bias-audit, publication and notice duties in N.Y.C. Admin. Code §§ 20-870 and 20-871,
+  added by Local Law 144 of 2021, plus the DCWP rules that spell out the audit, the
+  published summary and the notice methods. Day counts are flagged. Every requirement in this catalogue is mapped.

@@ -1,0 +1,200 @@
+# Access control policy. status is draft.
+id: POL-SEC-AC
+title: Access Control Policy
+owner_role: ciso
+review_cycle_months: 12
+status: draft
+sections:
+  - id: purpose
+    heading: Purpose and scope
+    clauses:
+      - id: POL-SEC-AC-001
+        text: |
+          This policy sets who may access information and systems at {{org.name}}, and how that access is removed.
+        implements: [PAI-ACC-01]
+        sources: ["iso27001:A.5.15", "nist-csf-2:PR.AA-05", "nis2:art-21-2-i"]
+        status: draft
+      - id: POL-SEC-AC-002
+        text: |
+          Staff and contractors shall use only the access {{org.name}} has granted to them.
+        implements: [PAI-ACC-01]
+        sources: ["iso27001:A.5.15", "soc2:CC6.1"]
+        status: draft
+
+  - id: grants
+    heading: Grants and removal
+    clauses:
+      - id: POL-SEC-AC-003
+        text: |
+          {{org.name}} shall grant access against a role the person holds, not as a standing personal exception.
+        implements: [PAI-ACC-01]
+        sources: ["iso27001:A.5.15", "soc2:CC6.3", "nist-csf-2:PR.AA-05"]
+        status: draft
+      - id: POL-SEC-AC-004
+        text: |
+          {{org.name}} shall limit each grant to what that role needs.
+        implements: [PAI-ACC-01]
+        sources: ["nist-csf-2:PR.AA-05", "soc2:CC6.3", "iso27001:A.5.18"]
+        status: draft
+      - id: POL-SEC-AC-005
+        text: |
+          {{org.name}} shall give each person a unique identity for systems that hold information.
+        implements: [PAI-ACC-01]
+        sources: ["iso27001:A.5.16", "nist-csf-2:PR.AA-01", "soc2:CC6.2"]
+        status: draft
+      - id: POL-SEC-AC-006
+        text: |
+          {{org.name}} shall remove access when a person leaves or changes role, within the time the access procedure states.
+        implements: [PAI-ACC-02]
+        sources: ["soc2:CC6.2", "iso27001:A.5.18", "iso27001:A.5.11"]
+        status: draft
+      - id: POL-SEC-AC-007
+        text: |
+          {{org.name}} shall record each access review with the date, the reviewer, and the accounts that were changed or kept.
+        implements: [PAI-ACC-06]
+        sources: ["iso27001:A.5.18", "soc2:CC6.3", "nist-csf-2:PR.AA-05"]
+        status: draft
+
+  - id: ai-access
+    heading: Access to AI systems
+    clauses:
+      - id: POL-SEC-AC-008
+        text: |
+          {{org.name}} shall review privileged access to production models and training data at least twice a year.
+        implements: [PAI-ACC-03]
+        sources: ["nist-csf-2:PR.AA-05", "iso27001:A.5.18"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-AC-009
+        text: |
+          {{org.name}} shall remove privileged access that the review finds is no longer needed.
+        implements: [PAI-ACC-03]
+        sources: ["nist-csf-2:PR.AA-05", "iso27001:A.5.18"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-AC-010
+        text: |
+          {{org.name}} shall require authentication before a person uses a production AI service, unless a written exception names the reason and the end date.
+        implements: [PAI-ACC-04]
+        sources: ["nist-csf-2:PR.AA-03", "iso27001:A.8.5"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-AC-011
+        text: |
+          {{org.name}} shall require more than a password alone for privileged access to a production AI service.
+        implements: [PAI-ACC-04]
+        sources: ["nis2:art-21-2-j", "iso27001:A.8.5", "nist-csf-2:PR.AA-03"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-AC-012
+        text: |
+          A person who administers an AI system shall use a separate administrative account, not an everyday account.
+        implements: [PAI-ACC-05]
+        sources: ["nist-csf-2:PR.AA-05", "iso27001:A.5.15"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-AC-013
+        text: |
+          Staff shall not share an account on an AI tool that can show or change personal data or a production model.
+        implements: [PAI-ACC-07]
+        sources: ["nist-csf-2:PR.AA-01", "iso27001:A.5.16", "nis2:art-21-2-i"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-AC-014
+        text: |
+          {{org.name}} shall approve emergency access to an AI system only for a stated end time before that access is used.
+        implements: [PAI-ACC-08]
+        sources: ["nist-csf-2:PR.AA-05", "iso27001:A.5.18"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+      - id: POL-SEC-AC-015
+        text: |
+          {{org.name}} shall remove emergency access to an AI system when the approved end time passes.
+        implements: [PAI-ACC-08]
+        sources: ["nist-csf-2:PR.AA-05", "iso27001:A.5.18"]
+        when:
+          fact: org.has_ai_systems
+          eq: true
+        status: draft
+
+  - id: roles
+    heading: Roles
+    clauses:
+      - id: POL-SEC-AC-016
+        text: |
+          The {{org.roles.ciso}} shall own this policy and answer questions about access.
+        implements: [PAI-ACC-01]
+        sources: ["iso27001:cl-5.3", "iso27001:A.5.15"]
+        status: draft
+      - id: POL-SEC-AC-017
+        text: |
+          The {{org.roles.executive_owner}} shall remain accountable for access control at {{org.name}}.
+        implements: [PAI-ACC-01]
+        sources: ["nis2:art-20-1", "iso27001:cl-5.2"]
+        status: draft
+
+  - id: exceptions
+    heading: Exceptions
+    clauses:
+      - id: POL-SEC-AC-018
+        text: |
+          The {{org.roles.executive_owner}} shall approve any waiver of this policy in writing before the waived access is used.
+        implements: [PAI-ACC-04]
+        sources: ["nist-csf-2:ID.RA-07", "iso27001:A.5.18"]
+        status: draft
+      - id: POL-SEC-AC-019
+        text: |
+          A waiver shall name an owner, a reason, an expiry date, and a compensating step.
+        implements: [PAI-ACC-06]
+        sources: ["nist-csf-2:ID.RA-07", "iso27001:A.5.18"]
+        status: draft
+
+  - id: enforcement
+    heading: Enforcement
+    clauses:
+      - id: POL-SEC-AC-020
+        text: |
+          The {{org.roles.executive_owner}} shall require any breach of this policy to be corrected.
+        implements: [PAI-ACC-02]
+        sources: ["iso27001:cl-10.2", "soc2:CC6.3"]
+        status: draft
+
+  - id: review
+    heading: Review
+    clauses:
+      - id: POL-SEC-AC-021
+        text: |
+          The {{org.roles.ciso}} shall review this policy at least every twelve months.
+        implements: [PAI-ACC-06]
+        sources: ["nist-csf-2:GV.PO-02", "iso27001:A.5.18"]
+        status: draft
+
+  - id: document-control
+    heading: Document control
+    clauses:
+      - id: POL-SEC-AC-022
+        text: |
+          The {{org.roles.ciso}} shall issue this policy for {{org.name}} as pack {{pack.id}} version {{pack.version}}, dated {{as_of}}.
+        implements: [PAI-ACC-01]
+        sources: ["iso27001:cl-7.5.2", "iso27001:A.5.15"]
+        status: draft
+      - id: POL-SEC-AC-023
+        text: |
+          Readers shall treat the copy held by the {{org.roles.ciso}} as the current version of this policy.
+        implements: [PAI-ACC-01]
+        sources: ["iso27001:cl-7.5.3", "nist-csf-2:PR.AA-05"]
+        status: draft

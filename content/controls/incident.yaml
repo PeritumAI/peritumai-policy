@@ -1,0 +1,168 @@
+# incident controls. status is draft.
+# Mappings to framework requirements are a later milestone.
+- id: PAI-INC-01
+  title: "Define an AI incident and a serious incident"
+  objective: "The organisation defines an AI incident and a serious incident in words staff can apply, including harm to people and loss of control of the system."
+  domain: incident
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the definitions. Confirm they cover harm to people and a system that can no longer be overseen, and that staff guidance uses the same words."
+  evidence: [EV-INC-01]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 23"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+- id: PAI-INC-02
+  title: "Give staff a way to report an AI incident"
+  objective: "Staff and contractors have a named channel to report an AI incident, and that channel is monitored."
+  domain: incident
+  type: directive
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Use the published channel and confirm a report is received. Confirm the channel is named in the staff guidance."
+  evidence: [EV-INC-02]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Respond function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-INC-03
+  title: "Triage AI incidents and name an owner"
+  objective: "Each reported AI incident is triaged, given a severity, and assigned an owner."
+  domain: incident
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample five reports. Confirm each has a severity, an owner, and a triage time."
+  evidence: [EV-INC-03]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Respond function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-INC-04
+  title: "Preserve logs and evidence after an AI incident"
+  objective: "After an AI incident, relevant logs, model version, and inputs are preserved so the event can be explained later."
+  domain: incident
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample two incidents. Confirm the model version and the relevant logs were preserved, and that the preservation time is recorded."
+  evidence: [EV-INC-04]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 12"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+- id: PAI-INC-05
+  title: "Notify the authority of a serious AI incident"
+  objective: "A serious incident is reported to the required authority within the time the law states, and the report is kept."
+  domain: incident
+  type: corrective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Read the notification procedure and any reports sent. Confirm the procedure names the authority and the clock, and that sent reports are filed."
+  evidence: [EV-INC-05]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 23"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+  status: draft
+- id: PAI-INC-06
+  title: "Correct or withdraw a system that is causing harm"
+  objective: "When an AI system is causing harm, the organisation corrects it, suspends it, or withdraws it, and records which it did."
+  domain: incident
+  type: corrective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample incidents marked as causing harm. Confirm each ended in a correction, a suspension, or a withdrawal, with a date."
+  evidence: [EV-INC-06]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Respond function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
+- id: PAI-INC-07
+  title: "Review the cause of an AI incident"
+  objective: "After an AI incident is closed, the organisation records the cause and the change that should stop it happening again."
+  domain: incident
+  type: detective
+  applies_when:
+    fact: org.has_ai_systems
+    eq: true
+  test_procedure: "Sample three closed incidents. Confirm each has a cause and a preventive change, or a written reason why no change was made."
+  evidence: [EV-INC-07]
+  sources:
+    - type: official
+      cite: "NIST CSF 2.0, Respond function"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+    - type: official
+      cite: "NIST AI 100-1, MANAGE function"
+      url: "https://doi.org/10.6028/NIST.AI.100-1"
+  status: draft
+- id: PAI-INC-08
+  title: "Tell affected people about an incident that puts them at risk"
+  objective: "When an AI incident creates a risk for identifiable people, those people are told in line with the privacy and incident rules."
+  domain: incident
+  type: directive
+  applies_when:
+    fact: org.data.personal_data
+    eq: true
+  test_procedure: "Sample incidents that were marked as a risk to people. Confirm a notice was sent or a written reason says a notice was not required."
+  evidence: [EV-INC-08]
+  sources:
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 33"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2024/1689, Art. 73"
+      url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+  status: draft
+# Added in M5c. IDs 40-59 are reserved for that milestone.
+- id: PAI-INC-40
+  title: "Manage information-security incidents and required notices"
+  objective: "Security events are reported, judged, contained, and investigated with evidence preserved. Authorities, customers, and affected people are notified when the law requires it, including the statutory clocks."
+  domain: incident
+  type: corrective
+  test_procedure: "Read the incident procedure and sample one closed incident. Confirm triage, containment, preserved evidence, and any notice that the procedure says was required."
+  evidence: [EV-INC-40]
+  sources:
+    - type: official
+      cite: "Directive (EU) 2022/2555, Art. 21(2)(b) and Art. 23"
+      url: "https://eur-lex.europa.eu/eli/dir/2022/2555/oj"
+    - type: official
+      cite: "Regulation (EU) 2016/679, Art. 33 and Art. 34"
+      url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    - type: official
+      cite: "Regulation (EU) 2022/2554, Art. 17 to Art. 19"
+      url: "https://eur-lex.europa.eu/eli/reg/2022/2554/oj"
+    - type: official
+      cite: "NIST CSF 2.0, Respond and Recover functions"
+      url: "https://doi.org/10.6028/NIST.CSWP.29"
+  status: draft
