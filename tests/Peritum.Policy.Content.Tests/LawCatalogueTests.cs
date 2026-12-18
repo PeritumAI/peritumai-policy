@@ -15,7 +15,7 @@ public class LawCatalogueTests
         AssertLaw(bundles["gdpr"], "2016/679", GdprIds());
         AssertLaw(bundles["nis2"], "2022/2555", Nis2Ids());
         AssertLaw(bundles["dora"], "2022/2554", DoraIds());
-        AssertLaw(bundles["co-aia"], "SB 24-205 / SB 26-189", ColoradoIds());
+        AssertLaw(bundles["co-aia"], "SB 26-189", ColoradoIds());
         AssertLaw(bundles["nyc-ll144"], "2021/144", NycIds());
         AssertLaw(bundles["ccpa"], "Civ. Code 1798.100", CcpaIds());
 
@@ -48,20 +48,26 @@ public class LawCatalogueTests
 
         var colorado = bundles["co-aia"];
         Assert.All(colorado.Requirements, item => AssertVerified(colorado, item.Id));
-        Assert.Contains("algorithmic discrimination", Text(colorado, "co-aia:crs-6-1-1702-1"), StringComparison.Ordinal);
-        Assert.Contains("February 1, 2026", Text(colorado, "co-aia:crs-6-1-1702-1"), StringComparison.Ordinal);
-        Assert.Contains("ninety days", Text(colorado, "co-aia:crs-6-1-1703-7"), StringComparison.Ordinal);
+        Assert.Contains("JANUARY 1, 2027", Text(colorado, "co-aia:crs-6-1-1702-1"), StringComparison.Ordinal);
+        Assert.Contains("THREE YEARS", Text(colorado, "co-aia:crs-6-1-1703"), StringComparison.Ordinal);
+        Assert.Contains("MEANINGFUL HUMAN REVIEW", Text(colorado, "co-aia:crs-6-1-1705-1"), StringComparison.Ordinal);
         Assert.Equal(["provider"], Roles(colorado, "co-aia:crs-6-1-1702-1"));
-        Assert.Equal(["deployer"], Roles(colorado, "co-aia:crs-6-1-1703-1"));
+        Assert.Equal(["deployer"], Roles(colorado, "co-aia:crs-6-1-1703"));
         var coloradoDate = SingleTimeline(colorado, "co_aia");
         Assert.Equal("2027-01-01", coloradoDate.AppliesFrom);
-        Assert.False(string.IsNullOrWhiteSpace(coloradoDate.ProposedChange));
+        Assert.Contains("30 June 2026", coloradoDate.VerifyNote, StringComparison.Ordinal);
+        Assert.Contains("not decided", coloradoDate.VerifyNote, StringComparison.Ordinal);
 
         var nyc = bundles["nyc-ll144"];
         Assert.Contains("one year", Text(nyc, "nyc-ll144:bias-audit"), StringComparison.Ordinal);
         Assert.Contains("ten business days", Text(nyc, "nyc-ll144:notice-use"), StringComparison.Ordinal);
         Assert.Contains("10 business days", Text(nyc, "nyc-ll144:notice-qualifications"), StringComparison.Ordinal);
         Assert.Contains("30 days", Text(nyc, "nyc-ll144:notice-data"), StringComparison.Ordinal);
+        Assert.Contains("more than one year", Text(nyc, "nyc-ll144:rcny-5-301"), StringComparison.Ordinal);
+        Assert.Contains("impact ratios", Text(nyc, "nyc-ll144:rcny-published-results"), StringComparison.Ordinal);
+        Assert.Contains("selection or scoring rates", Text(nyc, "nyc-ll144:rcny-published-results"), StringComparison.Ordinal);
+        Assert.Contains("U.S. mail", Text(nyc, "nyc-ll144:rcny-5-304"), StringComparison.Ordinal);
+        Assert.Contains("written policy", Text(nyc, "nyc-ll144:rcny-5-304"), StringComparison.Ordinal);
         Assert.Equal(["deployer"], Roles(nyc, "nyc-ll144:bias-audit"));
         AssertVerified(nyc, "nyc-ll144:bias-audit");
         AssertVerified(nyc, "nyc-ll144:notice-use");
@@ -183,11 +189,11 @@ public class LawCatalogueTests
 
     private static string[] ColoradoIds() =>
     [
-        "co-aia:crs-6-1-1702-1", "co-aia:crs-6-1-1702-2", "co-aia:crs-6-1-1702-3", "co-aia:crs-6-1-1702-4", "co-aia:crs-6-1-1702-5",
-        "co-aia:crs-6-1-1703-1", "co-aia:crs-6-1-1703-2", "co-aia:crs-6-1-1703-3", "co-aia:crs-6-1-1703-3-g",
-        "co-aia:crs-6-1-1703-4-a", "co-aia:crs-6-1-1703-4-b", "co-aia:crs-6-1-1703-5", "co-aia:crs-6-1-1703-7",
-        "co-aia:crs-6-1-1704-1",
-        "co-aia:sb26-189-effective-date", "co-aia:sb26-189-developer", "co-aia:sb26-189-deployer", "co-aia:sb26-189-correct-data",
+        "co-aia:crs-6-1-1702-1", "co-aia:crs-6-1-1702-2", "co-aia:crs-6-1-1702-4",
+        "co-aia:crs-6-1-1703",
+        "co-aia:crs-6-1-1704-1", "co-aia:crs-6-1-1704-2", "co-aia:crs-6-1-1704-3", "co-aia:crs-6-1-1704-8",
+        "co-aia:crs-6-1-1705-1",
+        "co-aia:crs-6-1-1708-1-b", "co-aia:crs-6-1-1708-3-c", "co-aia:crs-6-1-1708-3-d",
     ];
 
     private static string[] NycIds() =>

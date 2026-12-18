@@ -55,7 +55,7 @@
   status: draft
 - requirement: nyc-ll144:rcny-published-results
   controls: [PAI-HR-40, PAI-TRN-07]
-  coverage: full
-  rationale: "The bias-audit summary and the distribution date are published, and a copy of the notice is kept."
+  coverage: partial
+  rationale: "The bias-audit summary and the distribution date are published, and a copy is kept. The controls do not list every field in 6 RCNY § 5-303(a) or the six-month posting period."
   source: "peritum-analysis"
   status: draft

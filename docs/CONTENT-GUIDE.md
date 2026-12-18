@@ -15,7 +15,7 @@
 | `gdpr` | GDPR, Reg. (EU) 2016/679 | law | public | Controller/processor obligations incl. Art. 5, 6, 9, 13–15, 22, 24, 25, 28, 30, 32–37 | none |
 | `nis2` | NIS2, Dir. (EU) 2022/2555 | law | public | Art. 20, 21(2)(a)–(j), 23; scope via Art. 2–3 + Annex I/II | none |
 | `dora` | DORA, Reg. (EU) 2022/2554 | law | public | ICT risk mgmt, incident reporting, testing, third-party (Art. 5–30 selected) | none |
-| `co-aia` | Colorado AI Act (SB 24-205, as amended) | law | public | Developer + deployer duties | none, `verify` the effective date |
+| `co-aia` | Automated decision-making technology in consequential decisions (Colorado SB 26-189) | law | public | Developer documentation, deployer records and notices, consumer correction and human review | none, `verify` the gap before 2027-01-01 |
 | `nyc-ll144` | NYC Local Law 144 (AEDT) | law | public | Bias audit, notice, publication | none |
 | `ccpa` | CCPA/CPRA + CPPA regulations (incl. ADMT, risk assessment) | law | public | Applicability thresholds, ADMT/risk-assessment duties | none, `verify` the thresholds and dates |
 | `oecd-ai` | OECD AI Principles | principles | check OECD terms; summary only | 5 values + 5 recommendations | **10** |
@@ -47,13 +47,13 @@ requirements get the first paragraph. The validator checks every quote line agai
 | NIST CSF 2.0 | NIST CPRT JSON export | 106 subcategories + implementation examples |
 | NIST AI RMF 1.0, NIST AI 600-1 | NIST PDFs | AI RMF Playbook wording differs from AI 100-1; the PDF is authoritative |
 | CCPA statute + CPPA regulations | cppa.ca.gov PDFs | The regulations PDF is the Agency-approved text with "[OAL to fill in ...]" date placeholders |
-| NYC Local Law 144 | NYC Council Legistar PDF | The DCWP rules (6 RCNY 5-300 ff.) are not imported: the rules site blocks downloads |
-| Colorado AI Act | not imported | leg.colorado.gov blocks downloads; quotes stay AI-drafted and verify-flagged (backlog B3) |
+| NYC Local Law 144 and DCWP rules (6 RCNY 5-300 to 5-304) | NYC Council Legistar PDF, plus the DCWP notice of adoption read from the importer cache | rules.cityofnewyork.us blocks downloads; the rules PDF is not fetched |
+| Colorado SB 26-189 | Enrolled act read from the importer cache | leg.colorado.gov blocks downloads; the enrolled PDF is not fetched. New law is stored in the capitals the act prints |
 
 ## 3. Things that MUST carry `verify: true` until the reviewer checks them against the official source
 - Every EU AI Act date in `euaia/timeline.yaml`. The Digital Omnibus proposals may change high-risk
   application dates. Store the date in force on `law_as_of` and the proposal separately as `proposed_change`.
-- The Colorado AI Act effective date and duties (amended in 2025, may change again).
+- Whether any repealed SB 24-205 duty applied from 30 June 2026 through 31 December 2026. SB 26-189 applies to consequential decisions made on or after 1 January 2027 and does not decide that gap.
 - CCPA monetary thresholds (CPI-adjusted) and ADMT/risk-assessment regulation dates.
 - NIS2 national transposition differences (the engine only flags them as `needs_review`).
 - The GPAI systemic-risk threshold value and any Commission guideline references.

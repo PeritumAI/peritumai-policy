@@ -12,8 +12,9 @@ organization compliant with any law or standard.
 - **Law changes.** The content pack is dated "law as of 2026-10-01". The EU AI Act text is the consolidated version of
   27 July 2026. Dates for high-risk obligations may still change through the EU's Digital Omnibus proposal. Laws passed
   or changed after that date are not included.
-- **Colorado AI Act:** its requirement texts are drafts that have not been checked against the official text yet, and
-  the act was amended in 2026. Treat every Colorado item as "verify".
+- **Colorado SB 26-189:** the quotes are the enrolled act, which prints new law in capitals. The summaries are still
+  drafts. The act applies to consequential decisions made on or after 1 January 2027. Whether any repealed SB 24-205
+  duty applied from 30 June 2026 through 31 December 2026 is not decided. Treat every Colorado item as "verify".
 - **Official texts.** Law quotes are checked word for word against the official texts in `content/sources/`. For EU law,
   only the version published in the Official Journal of the European Union is authentic; a consolidated text is a
   documentation tool with no legal effect.

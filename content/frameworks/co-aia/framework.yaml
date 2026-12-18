@@ -1,14 +1,17 @@
 id: co-aia
-name: "Colorado AI Act (SB 24-205, as amended)"
+name: "Automated decision-making technology in consequential decisions"
 type: law
 licence: public
-version: "SB 24-205 / SB 26-189"
-url: "https://leg.colorado.gov/bills/SB24-205"
+version: "SB 26-189"
+url: "https://leg.colorado.gov/bills/sb26-189"
 complete: true
 description: >
-  Developer and deployer duties. Quotes of C.R.S. §§ 6-1-1702 to 6-1-1704 are the enrolled
-  text of Senate Bill 24-205 (approved 17 May 2024), rendered in sentence case from the
-  capitalised session law. The Colorado Attorney General states that Senate Bill 26-189,
-  signed in May 2026, repeals and reenacts those provisions, with an effective date of
-  1 January 2027. Every item is flagged. The SB 26-189 duties have no statutory quote yet.
-  Every requirement in this catalogue is mapped.
+  Senate Bill 26-189 repeals and reenacts C.R.S. title 6, article 1, part 17.
+  A developer doing business in Colorado documents a covered automated
+  decision-making technology for deployers and keeps records. A deployer keeps
+  records, gives notice before a consequential decision, including by a
+  point-of-interaction posting, discloses an adverse outcome, and provides a
+  way to correct inaccurate personal data and to obtain meaningful human review.
+  Quotes are the enrolled act, in the capitals the act prints. The act applies
+  to consequential decisions made on or after 1 January 2027. Every requirement
+  in this catalogue is mapped.

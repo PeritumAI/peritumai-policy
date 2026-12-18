@@ -32,7 +32,7 @@ Requirements: Windows 10 (version 1809 or later) or Windows 11, x64. The install
 
 Frameworks covered: EU AI Act, GDPR, NIS2, DORA, NIST CSF 2.0, NIST AI RMF 1.0, NIST AI 600-1, ISO/IEC 42001, 27001 and
 23894 and SOC 2 (identifiers and own-words summaries only, no text from the standards), OECD AI Principles (summary only),
-California CCPA/CPPA, Colorado AI Act and NYC Local Law 144.
+California CCPA/CPPA, Colorado SB 26-189 (automated decision-making technology) and NYC Local Law 144.
 
 ## Your documents
 

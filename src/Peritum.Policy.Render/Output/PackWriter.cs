@@ -494,7 +494,7 @@ public static class PackWriter
         ["gdpr"] = "GDPR",
         ["nis2"] = "NIS2",
         ["dora"] = "DORA",
-        ["co-aia"] = "Colorado AI Act",
+        ["co-aia"] = "Colorado ADMT",
         ["nyc-ll144"] = "NYC Local Law 144",
         ["ccpa"] = "CCPA",
         ["iso42001"] = "ISO/IEC 42001",

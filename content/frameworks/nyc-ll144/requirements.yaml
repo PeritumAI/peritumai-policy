@@ -131,7 +131,11 @@
 - id: nyc-ll144:rcny-5-301
   ref: "6 RCNY § 5-301(a)"
   title: Stop use when the bias audit is more than one year old
-  summary: Use must stop if more than one year has passed since the most recent bias audit.
+  # text: official wording from content/sources/nyc-ll144 (tools/sync_quotes.py)
+  text: |-
+    § 5-301 Bias Audit.
+    (a) An employer or employment agency may not use or continue to use an AEDT if more than one year has passed since the most recent bias audit of the AEDT.
+  summary: An employer or employment agency must not use or keep using an AEDT if more than one year has passed since its most recent bias audit.
   applies_to:
     roles: [deployer]
   timeline_group: nyc_ll144
@@ -141,27 +145,47 @@
       url: "https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-2/"
   status: draft
   verify: true
-  verify_note: "Quote removed 2026-10-09: the DCWP rules (6 RCNY 5-300 to 5-304) could not be imported (the site blocks automated downloads), so the AI-drafted wording could not be checked. Save the official text into the importer cache and re-run tools/import_sources.py, or paste the official wording here and run validate. Earlier note: Confirm the final rule section is 6 RCNY § 5-301(a) and that the one-year bar matches the adopted text, not only the notice of adoption."
+  verify_note: "Checked against the DCWP notice of adoption. The one-year bar is 6 RCNY § 5-301(a): an employer or employment agency may not use or continue to use an AEDT if more than one year has passed since the most recent bias audit."
 
 - id: nyc-ll144:rcny-published-results
-  ref: "6 RCNY published results"
+  ref: "6 RCNY § 5-303"
   title: What the published bias-audit summary must contain
-  summary: The published summary must include the date of the latest bias audit and a summary of the results, including the source and explanation of the data used.
+  # text: official wording from content/sources/nyc-ll144 (tools/sync_quotes.py)
+  text: |-
+    § 5-303 Published Results.
+    (a) Before the use of an AEDT, an employer or employment agency in the city must make the following publicly available on the employment section of their website in a clear and conspicuous manner:
+    (1) The date of the most recent bias audit of the AEDT and a summary of the results, which shall include the source and explanation of the data used to conduct the bias audit, the number of individuals the AEDT assessed that fall within an unknown category, and the number of applicants or candidates, the selection or scoring rates, as applicable, and the impact ratios for all categories; and,
+    (2) The distribution date of the AEDT.
+    (b) The requirements of subdivision (a) of this section may be met with an active hyperlink to a website containing the required summary of results and distribution date, provided that the link is clearly identified as a link to results of the bias audit.
+    (c) An employer or employment agency must keep the summary of results and distribution date posted for at least 6 months after its latest use of the AEDT for an employment decision.
+  summary: Before use, the employer or agency must post on the employment section of its website the date of the latest bias audit, the distribution date, and a summary with the data source and explanation, the count of people in an unknown category, the number of applicants or candidates, the selection or scoring rates, and the impact ratios. A clearly identified link can hold that posting. The summary and distribution date stay up for at least 6 months after the latest use.
   applies_to:
     roles: [deployer]
   timeline_group: nyc_ll144
   sources:
     - type: official
-      cite: "DCWP rules implementing Local Law 144, published-results provision, notice of adoption"
+      cite: "DCWP notice of adoption, 6 RCNY § 5-303"
       url: "https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-2/"
   status: draft
   verify: true
-  verify_note: "Quote removed 2026-10-09: the DCWP rules (6 RCNY 5-300 to 5-304) could not be imported (the site blocks automated downloads), so the AI-drafted wording could not be checked. Save the official text into the importer cache and re-run tools/import_sources.py, or paste the official wording here and run validate. Earlier note: The notice-of-adoption extract continued after 'bias audit' and was truncated. Confirm the final rule still requires headcounts by category, selection or scoring rates, and impact ratios, and confirm the section number. Drafts used § 5-302. Those fields are not in the quote until the final sentence is read."
+  verify_note: "Checked against the notice of adoption. The fields are in § 5-303(a), not § 5-302, which is the data-requirements rule. § 5-303(a)(1) requires the audit date, the source and explanation of the data, the unknown-category count, the number of applicants or candidates, the selection or scoring rates, and the impact ratios. § 5-303(a)(2) requires the distribution date. § 5-303(b) allows a clearly identified hyperlink. § 5-303(c) requires the posting to remain for at least 6 months after the latest use."
 
 - id: nyc-ll144:rcny-5-304
-  ref: "6 RCNY § 5-304"
+  ref: "6 RCNY § 5-304(a) to (c)"
   title: How to give the candidate and employee notice
-  summary: The use notice must explain how to request an alternative or accommodation if one is available, and it may be given on the careers site, in the posting, or by mail or email at least 10 business days before use.
+  # text: official wording from content/sources/nyc-ll144 (tools/sync_quotes.py)
+  text: |-
+    § 5-304 Notice to Candidates and Employees.
+    (a) The notice required by § 20-871(b)(1) of the Code must include instructions for how an individual can request an alternative selection process or a reasonable accommodation under other laws, if available. Nothing in this subchapter requires an employer or employment agency to provide an alternative selection process.
+    (b) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to a candidate for employment who resides in the city by doing any of the following:
+    (1) Provide notice on the employment section of its website in a clear and conspicuous manner at least 10 business days before use of an AEDT;
+    (2) Provide notice in a job posting at least 10 business days before use of an AEDT; or,
+    (3) Provide notice to candidates for employment via U.S. mail or e-mail at least 10 business days before use of an AEDT.
+    (c) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to an employee being considered for promotion who resides in the city by doing any of the following:
+    (1) Provide notice in a written policy or procedure that is provided to employees at least 10 business days before use of an AEDT;
+    (2) Provide notice in a job posting at least 10 business days before use of an AEDT; or,
+    (3) Provide notice via U.S. mail or e-mail at least 10 business days before use of an AEDT.
+  summary: The notice that the tool will be used must explain how to request an alternative selection process or a reasonable accommodation under other laws, if one is available. The rule does not itself require an alternative. For a resident candidate, the notice may be on the employment section of the website, in the job posting, or by U.S. mail or email, at least 10 business days before use. For a resident employee being considered for promotion, it may be in a written policy or procedure, in a job posting, or by U.S. mail or email, at least 10 business days before use.
   applies_to:
     roles: [deployer]
   timeline_group: nyc_ll144
@@ -171,4 +195,4 @@
       url: "https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-2/"
   status: draft
   verify: true
-  verify_note: "Quote removed 2026-10-09: the DCWP rules (6 RCNY 5-300 to 5-304) could not be imported (the site blocks automated downloads), so the AI-drafted wording could not be checked. Save the official text into the importer cache and re-run tools/import_sources.py, or paste the official wording here and run validate. Earlier note: Confirm the final section number. A comment draft called the notice rule § 5-303 and the notice of adoption called it § 5-304. Confirm the employee-promotion methods, which are not fully quoted here."
+  verify_note: "Checked against the notice of adoption. The notice rule is § 5-304. § 5-303 is the published-results rule. § 5-304(a) requires instructions for an alternative or accommodation if available, and says the subchapter does not require an alternative. § 5-304(b) lists the candidate methods. § 5-304(c) lists the promotion methods, including a written policy or procedure. § 5-304(d), on how to give the data notice in § 20-871(b)(3), is in the source text and is not part of this quote."

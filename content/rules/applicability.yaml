@@ -148,9 +148,9 @@ frameworks:
             - { fact: org.markets, contains: US-CO }
             - { fact: org.has_ai_systems, eq: true }
         result: needs_review
-        reason: "A Colorado market and at least one AI system are recorded. The Colorado AI Act uses its own high-risk test and has been amended. The engine does not decide whether it applies."
+        reason: "A Colorado market and at least one AI system are recorded. Senate Bill 26-189 governs a person doing business in Colorado that develops or deploys covered automated decision-making technology for a consequential decision. The engine does not decide whether a system is covered."
         verify: true
-        verify_note: "Confirm the Colorado Artificial Intelligence Act, SB 24-205 as amended, still governs developers and deployers that do business in Colorado, and confirm the effective date before any duty is treated as in force."
+        verify_note: "Senate Bill 26-189, signed 14 May 2026, repeals and reenacts C.R.S. title 6, article 1, part 17. It applies to consequential decisions made on or after 1 January 2027. This rule uses a Colorado market and an AI system. It does not record a covered domain or whether the technology materially influences a consequential decision, so the result stays needs_review."
       - id: co-aia-no-ai
         result: not_applicable
         reason: "A Colorado market is recorded, and the organisation has no AI system."

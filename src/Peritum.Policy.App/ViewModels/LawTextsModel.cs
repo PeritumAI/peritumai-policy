@@ -18,7 +18,7 @@ public sealed record LawRequirementLink(string Id, string Title);
 public sealed class LawTextsModel : Notify
 {
     private const int MaxSearchResults = 300;
-    private static readonly HashSet<string> BrowseKinds = ["article", "annex", "recital", "function", "category", "subcategory", "risk"];
+    private static readonly HashSet<string> BrowseKinds = ["article", "annex", "recital", "function", "category", "subcategory", "risk", "section"];
 
     private ContentPack? _pack;
     private LawSourceOption? _selectedSource;
@@ -169,6 +169,7 @@ public sealed class LawTextsModel : Notify
             "recital" => "Recital " + unit.Number,
             "example" => "Example " + unit.Id,
             "risk" => unit.Heading ?? unit.Id,
+            "section" => string.IsNullOrEmpty(unit.Heading) ? unit.Number : unit.Number + " · " + unit.Heading,
             _ => unit.Id.Replace('-', ' '),
         };
     }

@@ -140,17 +140,16 @@ sections:
     clauses:
       - id: POL-AI-IA-011
         text: |
-          Where Colorado high-risk AI duties apply to {{system.name}}, the system owner shall complete the impact assessment those duties require before the system is used.
+          Where Colorado automated decision-making duties apply to {{system.name}}, the system owner shall keep the records those duties require and give the notices those duties require before a consequential decision.
         plain: |
-          Where Colorado high-risk AI duties apply to {{system.name}}, the system owner must complete the impact assessment those duties require. Complete it before the system is used.
-        implements: [PAI-RSK-04]
-        sources: ["co-aia:sb26-189-deployer", "co-aia:crs-6-1-1703-1"]
+          Where Colorado automated decision-making duties apply to {{system.name}}, the system owner must keep the records those duties require and give the notices those duties require. Do both before a consequential decision.
+        implements: [PAI-AUD-02, PAI-TRN-01]
+        sources: ["co-aia:crs-6-1-1703", "co-aia:crs-6-1-1704-1"]
         when:
           all:
             - { fact: org.markets, contains: US-CO }
-            - { fact: system.annex_iii_listed, eq: true }
         verify: true
-        verify_note: "Confirm that SB26-189 and CRS 6-1-1703 still require a deployer impact assessment for this class of system."
+        verify_note: "SB 26-189 does not require the deployer impact assessment that SB 24-205 required. This clause follows the reenacted record-keeping and pre-decision notice duties. The when-clause is only a Colorado market. It does not test a covered domain or whether the technology materially influences a consequential decision. The duties apply to consequential decisions made on or after 1 January 2027."
         status: draft
       - id: POL-AI-IA-012
         text: |

@@ -17,6 +17,9 @@ import sys
 # Requirements whose id does not name a single unit: the units that make up the quote.
 COMPOSITE = {
     "euaia:art-5-omnibus": ["art-5-1-ba", "art-5-1-bb"],
+    # The published-results and notice duties are several subdivisions of one rule.
+    "nyc-ll144:rcny-published-results": ["rcny-5-303-a", "rcny-5-303-b", "rcny-5-303-c"],
+    "nyc-ll144:rcny-5-304": ["rcny-5-304-a", "rcny-5-304-b", "rcny-5-304-c"],
 }
 REF_UPDATES = {
     "euaia:art-5-omnibus": "Art. 5(1)(ba) and (bb)",
@@ -30,12 +33,10 @@ UNIT_MAP = {
     "nyc-ll144:notice-use": "adm-20-871-b-1",
     "nyc-ll144:notice-qualifications": "adm-20-871-b-2",
     "nyc-ll144:notice-data": "adm-20-871-b-3",
+    "nyc-ll144:rcny-5-301": "rcny-5-301-a",
 }
 # Requirements whose official text is not imported. Their AI-drafted quote is removed: a wrong quote is worse than none.
 UNVERIFIED = {
-    "nyc-ll144:rcny-5-301": "the DCWP rules (6 RCNY 5-300 to 5-304)",
-    "nyc-ll144:rcny-published-results": "the DCWP rules (6 RCNY 5-300 to 5-304)",
-    "nyc-ll144:rcny-5-304": "the DCWP rules (6 RCNY 5-300 to 5-304)",
 }
 UNVERIFIED_NOTE = ("Quote removed {date}: {what} could not be imported (the site blocks automated downloads), so the AI-drafted "
                    "wording could not be checked. Save the official text into the importer cache and re-run tools/import_sources.py, "

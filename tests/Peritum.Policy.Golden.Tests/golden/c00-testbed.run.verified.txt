@@ -304,7 +304,7 @@
     },
     {
       "id": "co-aia",
-      "name": "Colorado AI Act (SB 24-205, as amended)",
+      "name": "Automated decision-making technology in consequential decisions",
       "type": "law",
       "result": "not_applicable",
       "reason": "No Colorado market is recorded.",
@@ -35310,169 +35310,112 @@
     {
       "requirement_id": "co-aia:crs-6-1-1702-1",
       "framework_id": "co-aia",
-      "title": "Developer duty of reasonable care",
+      "title": "Developer documentation for deployers",
       "controls": [
-        "PAI-DEV-23",
-        "PAI-RSK-04",
-        "PAI-RSK-06"
+        "PAI-DAT-01",
+        "PAI-DEV-06",
+        "PAI-TRN-04"
       ]
     },
     {
       "requirement_id": "co-aia:crs-6-1-1702-2",
       "framework_id": "co-aia",
-      "title": "Developer statement of foreseeable and harmful uses",
+      "title": "Notice of material updates",
       "controls": [
-        "PAI-TRN-04",
-        "PAI-TRN-05"
-      ]
-    },
-    {
-      "requirement_id": "co-aia:crs-6-1-1702-3",
-      "framework_id": "co-aia",
-      "title": "Developer documentation for the deployer\u0027s impact assessment",
-      "controls": [
-        "PAI-DEV-06",
+        "PAI-DEV-03",
+        "PAI-DEV-07",
         "PAI-TRN-04"
       ]
     },
     {
       "requirement_id": "co-aia:crs-6-1-1702-4",
       "framework_id": "co-aia",
-      "title": "Developer public statement",
+      "title": "Developer records for three years",
       "controls": [
-        "PAI-TRN-05",
-        "PAI-TRN-07"
+        "PAI-AUD-02",
+        "PAI-DEV-07"
       ]
     },
     {
-      "requirement_id": "co-aia:crs-6-1-1702-5",
+      "requirement_id": "co-aia:crs-6-1-1703",
       "framework_id": "co-aia",
-      "title": "Developer disclosure of discovered discrimination risk",
+      "title": "Deployer records for three years",
       "controls": [
-        "PAI-INC-40",
-        "PAI-RSK-04"
-      ]
-    },
-    {
-      "requirement_id": "co-aia:crs-6-1-1703-1",
-      "framework_id": "co-aia",
-      "title": "Deployer duty of reasonable care",
-      "controls": [
-        "PAI-OVS-01",
-        "PAI-RSK-01",
-        "PAI-RSK-04"
-      ]
-    },
-    {
-      "requirement_id": "co-aia:crs-6-1-1703-2",
-      "framework_id": "co-aia",
-      "title": "Deployer risk management policy and program",
-      "controls": [
-        "PAI-RSK-01",
-        "PAI-RSK-02",
-        "PAI-RSK-40"
-      ]
-    },
-    {
-      "requirement_id": "co-aia:crs-6-1-1703-3",
-      "framework_id": "co-aia",
-      "title": "Deployer impact assessment",
-      "controls": [
-        "PAI-PRV-02",
-        "PAI-RSK-04",
-        "PAI-RSK-09"
-      ]
-    },
-    {
-      "requirement_id": "co-aia:crs-6-1-1703-3-g",
-      "framework_id": "co-aia",
-      "title": "Annual review for algorithmic discrimination",
-      "controls": [
-        "PAI-DEV-23",
-        "PAI-MON-02",
-        "PAI-RSK-03"
-      ]
-    },
-    {
-      "requirement_id": "co-aia:crs-6-1-1703-4-a",
-      "framework_id": "co-aia",
-      "title": "Notice before a consequential decision",
-      "controls": [
-        "PAI-TRN-01",
-        "PAI-TRN-06",
-        "PAI-TRN-07"
-      ]
-    },
-    {
-      "requirement_id": "co-aia:crs-6-1-1703-4-b",
-      "framework_id": "co-aia",
-      "title": "Notice of an adverse consequential decision",
-      "controls": [
-        "PAI-OVS-07",
-        "PAI-TRN-06",
-        "PAI-TRN-08"
-      ]
-    },
-    {
-      "requirement_id": "co-aia:crs-6-1-1703-5",
-      "framework_id": "co-aia",
-      "title": "Deployer website statement",
-      "controls": [
-        "PAI-TRN-05",
-        "PAI-TRN-07"
-      ]
-    },
-    {
-      "requirement_id": "co-aia:crs-6-1-1703-7",
-      "framework_id": "co-aia",
-      "title": "Deployer notice to the Attorney General",
-      "controls": [
-        "PAI-INC-40"
+        "PAI-AUD-02",
+        "PAI-AUD-04"
       ]
     },
     {
       "requirement_id": "co-aia:crs-6-1-1704-1",
       "framework_id": "co-aia",
-      "title": "Disclosure that a consumer is interacting with an AI system",
+      "title": "Notice before a consequential decision",
       "controls": [
-        "PAI-TRN-01"
+        "PAI-PRV-04",
+        "PAI-TRN-01",
+        "PAI-TRN-07"
       ]
     },
     {
-      "requirement_id": "co-aia:sb26-189-correct-data",
+      "requirement_id": "co-aia:crs-6-1-1704-2",
       "framework_id": "co-aia",
-      "title": "Request to correct inaccurate personal data used by ADMT",
+      "title": "Point-of-interaction public notice",
       "controls": [
-        "PAI-PRV-03",
-        "PAI-PRV-40"
+        "PAI-TRN-01",
+        "PAI-TRN-07"
       ]
     },
     {
-      "requirement_id": "co-aia:sb26-189-deployer",
+      "requirement_id": "co-aia:crs-6-1-1704-3",
       "framework_id": "co-aia",
-      "title": "Deployer duties for automated decision-making technology",
+      "title": "Disclosure after an adverse outcome",
       "controls": [
-        "PAI-OVS-01",
-        "PAI-RSK-01",
+        "PAI-TRN-06",
+        "PAI-TRN-08"
+      ]
+    },
+    {
+      "requirement_id": "co-aia:crs-6-1-1704-8",
+      "framework_id": "co-aia",
+      "title": "Notices people with disabilities and limited English can use",
+      "controls": [
+        "PAI-TRN-05"
+      ]
+    },
+    {
+      "requirement_id": "co-aia:crs-6-1-1705-1",
+      "framework_id": "co-aia",
+      "title": "Correction and meaningful human review",
+      "controls": [
+        "PAI-OVS-02",
+        "PAI-OVS-07",
+        "PAI-PRV-03"
+      ]
+    },
+    {
+      "requirement_id": "co-aia:crs-6-1-1708-1-b",
+      "framework_id": "co-aia",
+      "title": "Insurer notice when the insurance statute does not already cover the use",
+      "controls": [
         "PAI-TRN-06"
       ]
     },
     {
-      "requirement_id": "co-aia:sb26-189-developer",
+      "requirement_id": "co-aia:crs-6-1-1708-3-c",
       "framework_id": "co-aia",
-      "title": "Developer duties for automated decision-making technology",
+      "title": "Patient notice of advanced technologies",
       "controls": [
-        "PAI-DEV-06",
-        "PAI-RSK-06",
-        "PAI-TRN-04"
+        "PAI-PRV-04",
+        "PAI-TRN-01"
       ]
     },
     {
-      "requirement_id": "co-aia:sb26-189-effective-date",
+      "requirement_id": "co-aia:crs-6-1-1708-3-d",
       "framework_id": "co-aia",
-      "title": "Reenacted duties take effect",
+      "title": "Financial-assistance disclosures by a covered entity",
       "controls": [
-        "PAI-GOV-40"
+        "PAI-OVS-07",
+        "PAI-PRV-03",
+        "PAI-TRN-06"
       ]
     },
     {

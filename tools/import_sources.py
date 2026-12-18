@@ -649,13 +649,21 @@ def import_ccpa(repo, cache, retrieved):
 # ---------------------------------------------------------------- New York City (Local Law 144)
 
 NYC = {
-    "title": "New York City Local Law 144 of 2021 (Administrative Code §§ 20-870 to 20-874, automated employment decision tools)",
-    "edition": "Local Law No. 144 of 2021 as filed by the City Clerk (effective January 1, 2023). The DCWP rules (6 RCNY 5-300 to 5-304) are not imported: rules.cityofnewyork.us blocks automated downloads.",
+    "title": ("New York City Local Law 144 of 2021 (Administrative Code §§ 20-870 to 20-874) and DCWP rules on "
+              "automated employment decision tools (6 RCNY §§ 5-300 to 5-304)"),
+    "edition": ("Local Law No. 144 of 2021 as filed by the City Clerk (effective January 1, 2023), plus the DCWP notice of "
+                "adoption of 6 RCNY §§ 5-300 to 5-304. The rules PDF is read from the importer cache and is not downloaded: "
+                "rules.cityofnewyork.us blocks automated downloads."),
     "official_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=4344524&GUID=B051915D-A9AC-451E-81F8-6596032FA3F9",
-    "download_url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=10399761&GUID=F99584B7-57C8-469E-9637-46A0E780690E",
+    "pdf_url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=10399761&GUID=F99584B7-57C8-469E-9637-46A0E780690E",
+    "download_url": ("https://legistar.council.nyc.gov/View.ashx?M=F&ID=10399761&GUID=F99584B7-57C8-469E-9637-46A0E780690E"
+                     " ; https://rules.cityofnewyork.us/rule/automated-employment-decision-tools-2/"),
     "file": "nyc_ll144.pdf",
-    "attribution": ("The New York City Council, Local Law No. 144 of 2021 (legistar.council.nyc.gov). Government edicts are not "
-                    "subject to copyright. The official compilation is the New York City Administrative Code."),
+    "rules_file": "nyc_dcwp_aedt_rules.pdf",
+    "attribution": ("The New York City Council, Local Law No. 144 of 2021 (legistar.council.nyc.gov), and the Department of "
+                    "Consumer and Worker Protection notice of adoption of 6 RCNY §§ 5-300 to 5-304 "
+                    "(rules.cityofnewyork.us/rule/automated-employment-decision-tools-2/). Government edicts are not subject to "
+                    "copyright. The official compilations are the New York City Administrative Code and the Rules of the City of New York."),
 }
 
 
@@ -697,12 +705,355 @@ def nyc_units(text):
 
 
 def import_nyc(repo, cache, retrieved):
-    raw = fetch(NYC["download_url"], "application/pdf", cache, NYC["file"])
+    raw = fetch(NYC["pdf_url"], "application/pdf", cache, NYC["file"])
+    rules_raw = read_cached(cache, NYC["rules_file"])
     units = nyc_units(pdf_text(os.path.join(cache, NYC["file"]), layout=False))
+    units += rcny_units(pdf_text(os.path.join(cache, NYC["rules_file"]), layout=True))
     meta = {key: NYC[key] for key in ("title", "edition", "official_url", "download_url", "attribution")}
     meta["licence"] = "us-government-edict"
-    write_source(repo, "nyc-ll144", meta, units, raw, retrieved)
-    print(f"nyc-ll144: {len(units)} units")
+    write_source(repo, "nyc-ll144", meta, units, raw + rules_raw, retrieved)
+    print(f"nyc-ll144: {len(units)} units ({sum(1 for u in units if u['id'].startswith('rcny-'))} from 6 RCNY)")
+
+
+# ---------------------------------------------------------------- Colorado (SB 26-189) and NYC DCWP rules
+# These PDFs are read from the importer cache. The tools do not download them.
+
+CO_TOKEN = re.compile(r"\((?:[0-9]{1,2}|VIII|VII|VI|IV|IX|III|II|V|X|I|[a-z]|[A-Z])\)")
+CO_LEAD = re.compile(r"^((?:(?:" + CO_TOKEN.pattern + r")\s*)+)(.*)$")
+RCNY_ROMAN = re.compile(r"^(iii|ii|iv|ix|viii|vii|vi|v|x|i)\.\s+(.*)$")
+
+
+def read_cached(cache, name):
+    """Read a PDF the operator saved. Never downloads."""
+    path = os.path.join(cache, name)
+    if not os.path.isfile(path) or os.path.getsize(path) == 0:
+        raise RuntimeError(
+            f"Missing {name} in {cache}. This importer does not download that file. "
+            "Save the official PDF into the cache and re-run.")
+    with open(path, "rb") as fh:
+        return fh.read()
+
+
+def _caps(line):
+    letters = [c for c in line if c.isalpha()]
+    return bool(letters) and all(c.isupper() for c in letters)
+
+
+def _co_lines(text):
+    """Lines of the reenacted part. The second value is true when the line is indented.
+
+    Structural markers are indented. A citation wrapped onto the next line, such as
+    "(6)(a) OF THIS SECTION", starts at the left margin and is not a new subdivision.
+    """
+    start = text.index("6-1-1701.")
+    end = text.index("SECTION 2.")
+    lines = []
+    for raw in text[start:end].splitlines():
+        raw = raw.replace("\f", "")
+        indent = len(raw) - len(raw.lstrip(" "))
+        line = raw.strip()
+        if not line or re.match(r"PAGE \d+-SENATE BILL 26-189$", line):
+            continue
+        if line.startswith("Capital letters") or line.startswith("through words") or line == "the act.":
+            continue
+        if set(line) <= set("_"):
+            continue
+        line = re.sub(r"\)(?=[A-Za-z\"])", ") ", line)
+        line = re.sub(r"\s{2,}", " ", line).strip()
+        if line:
+            lines.append((indent >= 2, line))
+    return lines
+
+
+def _co_level(token, stack):
+    """(1) subsection, (a) paragraph, (I) subparagraph, (A) sub-subparagraph.
+
+    (I) is also the letter after (H) in an (A), (B), (C) list. A single capital that
+    continues that list stays at the letter level.
+    """
+    if token.isdigit():
+        return 1
+    if token.islower():
+        return 2
+    if len(token) == 1 and token.isupper() and stack and stack[-1][0] == 4:
+        prev = stack[-1][1]["number"]
+        if len(prev) == 1 and prev.isupper() and ord(token) == ord(prev) + 1:
+            return 4
+    if token in {"I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"}:
+        return 3
+    return 4
+
+
+def _act_headings(text):
+    """Section catchlines 6-1-1701..6-1-1709, in document order."""
+    lines = []
+    for raw in text.splitlines():
+        line = re.sub(r"\s{2,}", " ", raw.replace("\f", " ").strip())
+        if not line or re.match(r"PAGE \d+-SENATE BILL 26-189$", line):
+            continue
+        if line.startswith("Capital letters") or line.startswith("through words") or line == "the act.":
+            continue
+        if set(line) <= set("_ "):
+            continue
+        lines.append(line)
+    headings, i = [], 0
+    while i < len(lines):
+        match = re.match(r"6-1-170(\d)\.\s*(.*)$", lines[i])
+        if not match:
+            i += 1
+            continue
+        parts = [match.group(2)]
+        i += 1
+        while i < len(lines):
+            nxt = lines[i]
+            if re.match(r"6-1-170\d\.", nxt) or nxt.startswith("SECTION ") or nxt.startswith("(") or _caps(nxt):
+                break
+            parts.append(nxt)
+            i += 1
+        heading = re.sub(r"\s+", " ", " ".join(parts)).strip(" .")
+        headings.append((match.group(1), heading))
+    return headings
+
+
+def _heading_words(heading):
+    return re.findall(r"[A-Za-z0-9]+", heading.lower())[:3]
+
+
+def confirm_signed_scan(enrolled_text, signed_text):
+    """The signed scan is OCR. Confirm the same section catchlines in the same order. Do not import it."""
+    enrolled = _act_headings(enrolled_text)
+    signed = _act_headings(signed_text)
+    if [number for number, _ in enrolled] != [number for number, _ in signed]:
+        raise RuntimeError(
+            "Signed scan section order does not match the enrolled act.\n"
+            f"enrolled: {enrolled}\nsigned: {signed}")
+    for (number, left), (_, right) in zip(enrolled, signed):
+        if _heading_words(left) != _heading_words(right):
+            raise RuntimeError(
+                f"Signed scan heading for 6-1-170{number} does not match the enrolled act.\n"
+                f"enrolled: {left}\nsigned: {right}")
+    order = "; ".join(f"6-1-170{number} {heading.split(' - ')[0]}" for number, heading in enrolled)
+    print(f"co-aia: signed scan headings match the enrolled act, in this order: {order}")
+
+
+def colorado_units(text):
+    """C.R.S. 6-1-1701 to 6-1-1709 as printed (new law stays in capitals)."""
+    nodes, order, section, stack = {}, [], None, []
+
+    def add_sub(token, rest):
+        nonlocal stack
+        inner = token.strip("()")
+        level = _co_level(inner, stack)
+        while stack and stack[-1][0] >= level:
+            stack.pop()
+        parent = stack[-1][1] if stack else section
+        uid = f"{parent['id']}-{inner.lower()}"
+        if uid in nodes:
+            raise RuntimeError(f"Duplicate Colorado unit id {uid}")
+        own = f"({inner}) {rest}".strip() if rest else f"({inner})"
+        node = {"id": uid, "kind": "subdivision", "number": inner, "parent": parent["id"], "own": [own], "children": []}
+        nodes[uid] = node
+        order.append(uid)
+        parent["children"].append(uid)
+        stack.append((level, node))
+
+    for indented, line in _co_lines(text):
+        section_match = re.match(r"6-1-170(\d)\.\s*(.*)$", line)
+        if section_match:
+            number = section_match.group(1)
+            sid = f"crs-6-1-170{number}"
+            heading = section_match.group(2).strip(" .")
+            section = {"id": sid, "kind": "section", "number": f"6-1-170{number}", "heading": heading,
+                       "own": [f"6-1-170{number}. {heading}." if heading else f"6-1-170{number}."], "children": []}
+            nodes[sid] = section
+            order.append(sid)
+            stack = []
+            continue
+        if section is None:
+            continue
+        # A citation such as "section 8-4-101" / "(5)." is wrapped so the subsection number
+        # sits alone on the next line. It is not a new subdivision.
+        lead = CO_LEAD.match(line) if indented else None
+        if lead:
+            marks = CO_TOKEN.findall(lead.group(1))
+            rest = lead.group(2).strip()
+            for mark in marks[:-1]:
+                add_sub(mark, "")
+            add_sub(marks[-1], rest)
+            continue
+        if not stack and not _caps(line):
+            section["heading"] = (section["heading"] + " " + line).strip(" .")
+            section["own"][0] = f"{section['number']}. {section['heading']}."
+            continue
+        (stack[-1][1] if stack else section)["own"].append(line)
+
+    def joined(node):
+        text = ""
+        for part in node["own"]:
+            # A hyphen at the end of a PDF line is part of the word ("computer-" / "based").
+            if text.endswith("-") and part[:1].islower():
+                text += part
+            else:
+                text = (text + " " + part).strip()
+        return re.sub(r"\s+", " ", text).strip()
+
+    def full(node_id):
+        node = nodes[node_id]
+        parts = [joined(node)] + [full(child) for child in node["children"]]
+        return "\n".join(part for part in parts if part)
+
+    units = []
+    for node_id in order:
+        node = nodes[node_id]
+        unit = {"id": node_id, "kind": node["kind"], "number": node["number"], "text": full(node_id)}
+        if node["kind"] == "section":
+            unit["heading"] = node["heading"]
+        else:
+            unit["parent"] = node["parent"]
+            parent = nodes[node["parent"]]
+            if parent["kind"] == "subdivision":
+                lead_line = joined(parent)
+            else:
+                body = parent["own"][1:]
+                lead_line = re.sub(r"\s+", " ", " ".join(body)).strip() if body else None
+            if lead_line:
+                unit["lead"] = lead_line
+        units.append(unit)
+    expected = [f"crs-6-1-170{n}" for n in range(1, 10)]
+    found = [unit["id"] for unit in units if unit["kind"] == "section"]
+    if found != expected:
+        raise RuntimeError(f"Colorado sections parsed as {found}, expected {expected}")
+    return units
+
+
+def import_colorado(repo, cache, retrieved):
+    raw = read_cached(cache, "co_sb26_189_enrolled.pdf")
+    enrolled = pdf_text(os.path.join(cache, "co_sb26_189_enrolled.pdf"), layout=True)
+    signed = pdf_text(os.path.join(cache, "co_sb26_189.pdf"), layout=True)
+    confirm_signed_scan(enrolled, signed)
+    if "repeal and reenact" not in enrolled.lower() or "JANUARY 1, 2027" not in enrolled:
+        raise RuntimeError("Enrolled SB 26-189 text does not contain the repeal clause or the 1 January 2027 date.")
+    units = colorado_units(enrolled)
+    meta = {
+        "title": "Colorado Senate Bill 26-189, Automated decision-making technology in consequential decisions (C.R.S. §§ 6-1-1701 to 6-1-1709)",
+        "edition": ("Senate Bill 26-189, enrolled act, signed 14 May 2026. Takes effect 1 January 2027, except "
+                    "C.R.S. §§ 6-1-1704(4), 6-1-1705(3) and 6-1-1706(6), the insurance-rule amendment, the appropriation, "
+                    "the effective-date section and the safety clause, which take effect on passage. Applies to consequential "
+                    "decisions made on or after 1 January 2027. New law is stored in the capitals the act prints."),
+        "official_url": "https://leg.colorado.gov/bills/sb26-189",
+        "download_url": "https://leg.colorado.gov/bills/sb26-189",
+        "licence": "us-government-edict",
+        "attribution": ("Colorado General Assembly, Senate Bill 26-189 (leg.colorado.gov/bills/sb26-189). The stored text is the "
+                        "enrolled act. Government edicts are not subject to copyright. The official compilation is the Colorado "
+                        "Revised Statutes. The signed scan was used only to confirm it is the same act."),
+    }
+    write_source(repo, "co-aia", meta, units, raw, retrieved)
+    print(f"co-aia: {len(units)} units")
+
+
+def rcny_units(text):
+    """6 RCNY §§ 5-300 to 5-304 from the DCWP notice of adoption."""
+    start = text.index("§ 5-300")
+    lines = []
+    for raw in text[start:].splitlines():
+        line = raw.replace("\f", " ").strip()
+        if not line or re.fullmatch(r"\d{1,2}", line):
+            continue
+        line = re.sub(r"\s{2,}", " ", line).strip()
+        if line:
+            lines.append(line)
+
+    nodes, order, section, stack = {}, [], None, []
+
+    def add(uid, kind, number, parent, own, level=None):
+        if uid in nodes:
+            raise RuntimeError(f"Duplicate RCNY unit id {uid}")
+        node = {"id": uid, "kind": kind, "number": number, "own": [own], "children": []}
+        if parent is not None:
+            node["parent"] = parent["id"]
+            parent["children"].append(uid)
+        nodes[uid] = node
+        order.append(uid)
+        return node
+
+    for index, line in enumerate(lines):
+        section_match = re.match(r"§\s*5-30(\d)\.?\s+(.*)$", line)
+        if section_match:
+            number = section_match.group(1)
+            sid = f"rcny-5-30{number}"
+            heading = section_match.group(2).strip(" .")
+            section = add(sid, "section", f"§ 5-30{number}", None, f"§ 5-30{number} {heading}.", 0)
+            section["heading"] = heading
+            stack = [(0, section)]
+            continue
+        if section is None:
+            continue
+        roman = RCNY_ROMAN.match(line)
+        letter = re.match(r"^\(([a-z])\)\s*(.*)$", line)
+        digit = re.match(r"^\((\d+)\)\s*(.*)$", line)
+        definition = None
+        if section["id"] == "rcny-5-300" and not roman and not letter and not digit:
+            definition = re.match(r"^([A-Z][^.]{2,180})\.\s+(.*)$", line)
+            if definition:
+                window = line + " " + (lines[index + 1] if index + 1 < len(lines) else "")
+                if not re.search(r"\bmeans\b", window):
+                    definition = None
+        if roman or letter or digit or definition:
+            if roman:
+                token, rest, level = roman.group(1), roman.group(2), 3
+                own = f"{token}. {rest}".strip()
+            elif letter:
+                token, rest, level = letter.group(1), letter.group(2), 1
+                own = f"({token}) {rest}".strip()
+            elif digit:
+                token, rest, level = digit.group(1), digit.group(2), 2
+                own = f"({token}) {rest}".strip()
+            else:
+                token, rest, level = re.sub(r"[^a-z0-9]+", "-", definition.group(1).lower()).strip("-"), definition.group(2), 1
+                own = line
+            while stack and stack[-1][0] >= level:
+                stack.pop()
+            parent = stack[-1][1] if stack else section
+            kind = "definition" if definition else "subdivision"
+            node = add(f"{parent['id']}-{token}", kind, token if definition else token, parent, own)
+            if definition:
+                node["heading"] = definition.group(1)
+            stack.append((level, node))
+            continue
+        stack[-1][1]["own"].append(line)
+
+    def joined(node):
+        text = ""
+        for part in node["own"]:
+            # A hyphen at the end of a PDF line is part of the word ("computer-" / "based").
+            if text.endswith("-") and part[:1].islower():
+                text += part
+            else:
+                text = (text + " " + part).strip()
+        return re.sub(r"\s+", " ", text).strip()
+
+    def full(node_id):
+        node = nodes[node_id]
+        parts = [joined(node)] + [full(child) for child in node["children"]]
+        return "\n".join(part for part in parts if part)
+
+    units = []
+    for node_id in order:
+        node = nodes[node_id]
+        unit = {"id": node_id, "kind": node["kind"], "number": node["number"], "text": full(node_id)}
+        if node.get("heading"):
+            unit["heading"] = node["heading"]
+        if node.get("parent"):
+            unit["parent"] = node["parent"]
+            lead_line = joined(nodes[node["parent"]])
+            if lead_line:
+                unit["lead"] = lead_line
+        units.append(unit)
+    found = [unit["id"] for unit in units if unit["kind"] == "section"]
+    expected = [f"rcny-5-30{n}" for n in range(0, 5)]
+    if found != expected:
+        raise RuntimeError(f"RCNY sections parsed as {found}, expected {expected}")
+    return units
 
 
 # ---------------------------------------------------------------- io
@@ -779,6 +1130,9 @@ def main():
 
     if not args.only or "ccpa" in args.only:
         import_ccpa(repo, args.cache, args.retrieved)
+
+    if not args.only or "co-aia" in args.only:
+        import_colorado(repo, args.cache, args.retrieved)
 
     if not args.only or "nyc-ll144" in args.only:
         import_nyc(repo, args.cache, args.retrieved)

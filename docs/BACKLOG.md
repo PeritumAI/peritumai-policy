@@ -5,20 +5,6 @@ Read AGENTS.md first. Move an item to "Done" with the commit hash when it lands.
 
 ## Queue
 
-### B3. Colorado AI Act and NYC DCWP rules: official text (needs a manual download)
-**Why:** the official sites block automated downloads (leg.colorado.gov answers 403/406, rules.cityofnewyork.us answers 403).
-The tools must not get around that. The 18 Colorado quotes are AI-drafted and `verify: true`, and their notes say
-SB 26-189 (2026) repealed and re-enacted the provisions, so they may quote replaced text. The 3 DCWP-rule quotes were
-removed on 2026-10-09.
-**Owner step (2 minutes, in a normal browser):** save these PDFs into `%TEMP%\peritum-sources\`:
-1. Colorado SB 24-205 signed act, as `co_sb24_205.pdf` (leg.colorado.gov, bill SB24-205, "Signed Act").
-2. Colorado SB 26-189 signed act, as `co_sb26_189.pdf` (the 2026 repeal and re-enactment).
-3. NYC DCWP notice of adoption for AEDT rules (6 RCNY 5-300 to 5-304), as `nyc_dcwp_aedt_rules.pdf` (rules.cityofnewyork.us).
-**Agent step:** add Colorado and DCWP parsers to `tools/import_sources.py` that read those cached files (same pattern as
-`import_nyc`), extend `UNIT_MAP` in `tools/sync_quotes.py`, re-run both tools, and check the Colorado requirement list
-against SB 26-189: the provisions may have moved, so requirement ids, refs and summaries may need updating (status stays draft).
-**Done when:** validate and tests are green, and every Colorado and DCWP quote is official or explicitly removed with a reason.
-
 ### B4. IR pack: Incident Response Plan, reporting matrix, Respond profile export (feature)
 **Why:** the operational IR plan and a hand-off to PeritumAI Respond (the incident app), using the fact-checked shared
 regimes from `../peritumai-ir-guide/content/`. **Plan with milestone prompts R0–R3:** `docs/IR-PACK-PLAN.md`.
@@ -44,6 +30,9 @@ exact wording; the owner approves it. (2) Build it.
 **Depends on:** B3 (same importer and NYC source folder).
 
 ## Done
+
+### B3. Colorado ADMT law (SB 26-189) and NYC DCWP rules, official texts
+**Done:** the enrolled act of SB 26-189 is imported from the cache (the tools do not download it). The signed scan has the same section headings in the same order and is signed 14 May 2026. The co-aia catalogue is rebuilt on sections 6-1-1701 to 6-1-1709; the SB 24-205 items and the four placeholders are removed. The DCWP notice of adoption (6 RCNY 5-300 to 5-304) is imported beside Local Law 144. Whether any repealed SB 24-205 duty applied from 30 June 2026 through 31 December 2026 is `verify: true` and is not decided. The commit is the B3 commit.
 
 ### B5. Machinery is Annex I Section B (Digital Omnibus)
 **Done:** `f607b7ec30b5f2af243e3676684d7c6535b22b07`. Machinery is Annex I Section B under the Digital Omnibus on AI (Regulation (EU) 2026/1744). The Annex I step no longer returns tier high for machinery alone. The result is needs_review (Art. 2(2)), and later steps still run. A medical device with the same answers stays high.

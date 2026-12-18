@@ -145,5 +145,585 @@
   "number": "§ 20-874",
   "heading": "Construction",
   "text": "§ 20-874 Construction. The provisions of this subchapter shall not be construed to limit any right of any candidate or employee for an employment decision to bring a civil action in any court of competent jurisdiction, or to limit the authority of the commission on human rights to enforce the provisions of title 8, in accordance with law."
+ },
+ {
+  "id": "rcny-5-300",
+  "kind": "section",
+  "number": "§ 5-300",
+  "text": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:\nAutomated Employment Decision Tool. “Automated employment decision tool” or “AEDT” means “Automated employment decision tool” as defined by § 20-870 of the Code where the phrase “to substantially assist or replace discretionary decision making” means:\ni. to rely solely on a simplified output (score, tag, classification, ranking, etc.), with no other factors considered; or\nii. to use a simplified output as one of a set of criteria where the simplified output is weighted more than any other criterion in the set; or\niii. to use a simplified output to overrule conclusions derived from other factors including human decision-making.\nBias Audit. “Bias audit” means “Bias audit” as defined by § 20-870 of the Code.\nCandidate for Employment. “Candidate for employment” means a person who has applied for a specific employment position by submitting the necessary information or items in the format required by the employer or employment agency.\nCategory. “Category” means any component 1 category required to be reported by employers pursuant to subsection (c) of section 2000e-8 of title 42 of the United States Code as specified in part 1602.7 of title 29 of the Code of Federal Regulations, as designated on the Equal Employment Opportunity Commission Employer Information Report EEO-1.\nCode. “Code” means the Administrative Code of the City of New York.\nDistribution Date. “Distribution date” means the date the employer or employment agency began using a specific AEDT.\nEmployment Decision. “Employment decision” means “Employment decision” as defined by § 20-870 of the Code.\nEmployment Agency. “Employment agency” means “Employment agency” as defined by 6 RCNY § 5- 249.\nHistorical data. “Historical data” means data collected during an employer or employment agency’s use of an AEDT to assess candidates for employment or employees for promotion.\nIndependent Auditor. “Independent auditor” means a person or group that is capable of exercising objective and impartial judgment on all issues within the scope of a bias audit of an AEDT. An auditor is not an independent auditor of an AEDT if the auditor:\ni. is or was involved in using, developing, or distributing the AEDT;\nii. at any point during the bias audit, has an employment relationship with an employer or employment agency that seeks to use or continue to use the AEDT or with a vendor that developed or distributes the AEDT; or\niii. at any point during the bias audit, has a direct financial interest or a material indirect financial interest in an employer or employment agency that seeks to use or continue to use the AEDT or in a vendor that developed or distributed the AEDT.\nImpact Ratio. “Impact ratio” means either (1) the selection rate for a category divided by the selection rate of the most selected category or (2) the scoring rate for a category divided by the scoring rate for the highest scoring category. _________selection rate for a category________ Impact Ratio = selection rate of the most selected category OR ______scoring rate for a category__________ Impact Ratio = scoring rate of the highest scoring category\nMachine learning, statistical modeling, data analytics, or artificial intelligence. “Machine learning, statistical modeling, data analytics, or artificial intelligence” means a group of mathematical, computer-based techniques:\ni. that generate a prediction, meaning an expected outcome for an observation, such as an assessment of a candidate’s fit or likelihood of success, or that generate a classification, meaning an assignment of an observation to a group, such as categorizations based on skill sets or aptitude; and\nii. for which a computer at least in part identifies the inputs, the relative importance placed on those inputs, and, if applicable, other parameters for the models in order to improve the accuracy of the prediction or classification.\nScoring Rate. “Scoring Rate” means the rate at which individuals in a category receive a score above the sample’s median score, where the score has been calculated by an AEDT.\nScreen. “Screen” means to make a determination about whether a candidate for employment or employee being considered for promotion should be selected or advanced in the hiring or promotion process.\nSelection Rate. “Selection rate” means the rate at which individuals in a category are either selected to move forward in the hiring process or assigned a classification by an AEDT. Such rate may be calculated by dividing the number of individuals in the category moving forward or assigned a classification by the total number of individuals in the category who applied for a position or were considered for promotion. Example. If 100 Hispanic women apply for a position and 40 are selected for an interview after use of an AEDT, the selection rate for Hispanic women is 40/100 or 40%.\nSimplified output. “Simplified output” means a prediction or classification as specified in the definition for “machine learning, statistical modelling, data analytics, or artificial intelligence.” A simplified output may take the form of a score (e.g., rating a candidate’s estimated technical skills), tag or categorization (e.g., categorizing a candidate’s resume based on key words, assigning a skill or trait to a candidate), recommendation (e.g., whether a candidate should be given an interview), or ranking (e.g., arranging a list of candidates based on how well their cover letters match the job description). It does not refer to the output from analytical tools that translate or transcribe existing text, e.g., convert a resume from a PDF or transcribe a video or audio interview.\nTest data. “Test data” means data used to conduct a bias audit that is not historical data.",
+  "heading": "Definitions"
+ },
+ {
+  "id": "rcny-5-300-automated-employment-decision-tool",
+  "kind": "definition",
+  "number": "automated-employment-decision-tool",
+  "text": "Automated Employment Decision Tool. “Automated employment decision tool” or “AEDT” means “Automated employment decision tool” as defined by § 20-870 of the Code where the phrase “to substantially assist or replace discretionary decision making” means:\ni. to rely solely on a simplified output (score, tag, classification, ranking, etc.), with no other factors considered; or\nii. to use a simplified output as one of a set of criteria where the simplified output is weighted more than any other criterion in the set; or\niii. to use a simplified output to overrule conclusions derived from other factors including human decision-making.",
+  "heading": "Automated Employment Decision Tool",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-automated-employment-decision-tool-i",
+  "kind": "subdivision",
+  "number": "i",
+  "text": "i. to rely solely on a simplified output (score, tag, classification, ranking, etc.), with no other factors considered; or",
+  "parent": "rcny-5-300-automated-employment-decision-tool",
+  "lead": "Automated Employment Decision Tool. “Automated employment decision tool” or “AEDT” means “Automated employment decision tool” as defined by § 20-870 of the Code where the phrase “to substantially assist or replace discretionary decision making” means:"
+ },
+ {
+  "id": "rcny-5-300-automated-employment-decision-tool-ii",
+  "kind": "subdivision",
+  "number": "ii",
+  "text": "ii. to use a simplified output as one of a set of criteria where the simplified output is weighted more than any other criterion in the set; or",
+  "parent": "rcny-5-300-automated-employment-decision-tool",
+  "lead": "Automated Employment Decision Tool. “Automated employment decision tool” or “AEDT” means “Automated employment decision tool” as defined by § 20-870 of the Code where the phrase “to substantially assist or replace discretionary decision making” means:"
+ },
+ {
+  "id": "rcny-5-300-automated-employment-decision-tool-iii",
+  "kind": "subdivision",
+  "number": "iii",
+  "text": "iii. to use a simplified output to overrule conclusions derived from other factors including human decision-making.",
+  "parent": "rcny-5-300-automated-employment-decision-tool",
+  "lead": "Automated Employment Decision Tool. “Automated employment decision tool” or “AEDT” means “Automated employment decision tool” as defined by § 20-870 of the Code where the phrase “to substantially assist or replace discretionary decision making” means:"
+ },
+ {
+  "id": "rcny-5-300-bias-audit",
+  "kind": "definition",
+  "number": "bias-audit",
+  "text": "Bias Audit. “Bias audit” means “Bias audit” as defined by § 20-870 of the Code.",
+  "heading": "Bias Audit",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-candidate-for-employment",
+  "kind": "definition",
+  "number": "candidate-for-employment",
+  "text": "Candidate for Employment. “Candidate for employment” means a person who has applied for a specific employment position by submitting the necessary information or items in the format required by the employer or employment agency.",
+  "heading": "Candidate for Employment",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-category",
+  "kind": "definition",
+  "number": "category",
+  "text": "Category. “Category” means any component 1 category required to be reported by employers pursuant to subsection (c) of section 2000e-8 of title 42 of the United States Code as specified in part 1602.7 of title 29 of the Code of Federal Regulations, as designated on the Equal Employment Opportunity Commission Employer Information Report EEO-1.",
+  "heading": "Category",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-code",
+  "kind": "definition",
+  "number": "code",
+  "text": "Code. “Code” means the Administrative Code of the City of New York.",
+  "heading": "Code",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-distribution-date",
+  "kind": "definition",
+  "number": "distribution-date",
+  "text": "Distribution Date. “Distribution date” means the date the employer or employment agency began using a specific AEDT.",
+  "heading": "Distribution Date",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-employment-decision",
+  "kind": "definition",
+  "number": "employment-decision",
+  "text": "Employment Decision. “Employment decision” means “Employment decision” as defined by § 20-870 of the Code.",
+  "heading": "Employment Decision",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-employment-agency",
+  "kind": "definition",
+  "number": "employment-agency",
+  "text": "Employment Agency. “Employment agency” means “Employment agency” as defined by 6 RCNY § 5- 249.",
+  "heading": "Employment Agency",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-historical-data",
+  "kind": "definition",
+  "number": "historical-data",
+  "text": "Historical data. “Historical data” means data collected during an employer or employment agency’s use of an AEDT to assess candidates for employment or employees for promotion.",
+  "heading": "Historical data",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-independent-auditor",
+  "kind": "definition",
+  "number": "independent-auditor",
+  "text": "Independent Auditor. “Independent auditor” means a person or group that is capable of exercising objective and impartial judgment on all issues within the scope of a bias audit of an AEDT. An auditor is not an independent auditor of an AEDT if the auditor:\ni. is or was involved in using, developing, or distributing the AEDT;\nii. at any point during the bias audit, has an employment relationship with an employer or employment agency that seeks to use or continue to use the AEDT or with a vendor that developed or distributes the AEDT; or\niii. at any point during the bias audit, has a direct financial interest or a material indirect financial interest in an employer or employment agency that seeks to use or continue to use the AEDT or in a vendor that developed or distributed the AEDT.",
+  "heading": "Independent Auditor",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-independent-auditor-i",
+  "kind": "subdivision",
+  "number": "i",
+  "text": "i. is or was involved in using, developing, or distributing the AEDT;",
+  "parent": "rcny-5-300-independent-auditor",
+  "lead": "Independent Auditor. “Independent auditor” means a person or group that is capable of exercising objective and impartial judgment on all issues within the scope of a bias audit of an AEDT. An auditor is not an independent auditor of an AEDT if the auditor:"
+ },
+ {
+  "id": "rcny-5-300-independent-auditor-ii",
+  "kind": "subdivision",
+  "number": "ii",
+  "text": "ii. at any point during the bias audit, has an employment relationship with an employer or employment agency that seeks to use or continue to use the AEDT or with a vendor that developed or distributes the AEDT; or",
+  "parent": "rcny-5-300-independent-auditor",
+  "lead": "Independent Auditor. “Independent auditor” means a person or group that is capable of exercising objective and impartial judgment on all issues within the scope of a bias audit of an AEDT. An auditor is not an independent auditor of an AEDT if the auditor:"
+ },
+ {
+  "id": "rcny-5-300-independent-auditor-iii",
+  "kind": "subdivision",
+  "number": "iii",
+  "text": "iii. at any point during the bias audit, has a direct financial interest or a material indirect financial interest in an employer or employment agency that seeks to use or continue to use the AEDT or in a vendor that developed or distributed the AEDT.",
+  "parent": "rcny-5-300-independent-auditor",
+  "lead": "Independent Auditor. “Independent auditor” means a person or group that is capable of exercising objective and impartial judgment on all issues within the scope of a bias audit of an AEDT. An auditor is not an independent auditor of an AEDT if the auditor:"
+ },
+ {
+  "id": "rcny-5-300-impact-ratio",
+  "kind": "definition",
+  "number": "impact-ratio",
+  "text": "Impact Ratio. “Impact ratio” means either (1) the selection rate for a category divided by the selection rate of the most selected category or (2) the scoring rate for a category divided by the scoring rate for the highest scoring category. _________selection rate for a category________ Impact Ratio = selection rate of the most selected category OR ______scoring rate for a category__________ Impact Ratio = scoring rate of the highest scoring category",
+  "heading": "Impact Ratio",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-machine-learning-statistical-modeling-data-analytics-or-artificial-intelligence",
+  "kind": "definition",
+  "number": "machine-learning-statistical-modeling-data-analytics-or-artificial-intelligence",
+  "text": "Machine learning, statistical modeling, data analytics, or artificial intelligence. “Machine learning, statistical modeling, data analytics, or artificial intelligence” means a group of mathematical, computer-based techniques:\ni. that generate a prediction, meaning an expected outcome for an observation, such as an assessment of a candidate’s fit or likelihood of success, or that generate a classification, meaning an assignment of an observation to a group, such as categorizations based on skill sets or aptitude; and\nii. for which a computer at least in part identifies the inputs, the relative importance placed on those inputs, and, if applicable, other parameters for the models in order to improve the accuracy of the prediction or classification.",
+  "heading": "Machine learning, statistical modeling, data analytics, or artificial intelligence",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-machine-learning-statistical-modeling-data-analytics-or-artificial-intelligence-i",
+  "kind": "subdivision",
+  "number": "i",
+  "text": "i. that generate a prediction, meaning an expected outcome for an observation, such as an assessment of a candidate’s fit or likelihood of success, or that generate a classification, meaning an assignment of an observation to a group, such as categorizations based on skill sets or aptitude; and",
+  "parent": "rcny-5-300-machine-learning-statistical-modeling-data-analytics-or-artificial-intelligence",
+  "lead": "Machine learning, statistical modeling, data analytics, or artificial intelligence. “Machine learning, statistical modeling, data analytics, or artificial intelligence” means a group of mathematical, computer-based techniques:"
+ },
+ {
+  "id": "rcny-5-300-machine-learning-statistical-modeling-data-analytics-or-artificial-intelligence-ii",
+  "kind": "subdivision",
+  "number": "ii",
+  "text": "ii. for which a computer at least in part identifies the inputs, the relative importance placed on those inputs, and, if applicable, other parameters for the models in order to improve the accuracy of the prediction or classification.",
+  "parent": "rcny-5-300-machine-learning-statistical-modeling-data-analytics-or-artificial-intelligence",
+  "lead": "Machine learning, statistical modeling, data analytics, or artificial intelligence. “Machine learning, statistical modeling, data analytics, or artificial intelligence” means a group of mathematical, computer-based techniques:"
+ },
+ {
+  "id": "rcny-5-300-scoring-rate",
+  "kind": "definition",
+  "number": "scoring-rate",
+  "text": "Scoring Rate. “Scoring Rate” means the rate at which individuals in a category receive a score above the sample’s median score, where the score has been calculated by an AEDT.",
+  "heading": "Scoring Rate",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-screen",
+  "kind": "definition",
+  "number": "screen",
+  "text": "Screen. “Screen” means to make a determination about whether a candidate for employment or employee being considered for promotion should be selected or advanced in the hiring or promotion process.",
+  "heading": "Screen",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-selection-rate",
+  "kind": "definition",
+  "number": "selection-rate",
+  "text": "Selection Rate. “Selection rate” means the rate at which individuals in a category are either selected to move forward in the hiring process or assigned a classification by an AEDT. Such rate may be calculated by dividing the number of individuals in the category moving forward or assigned a classification by the total number of individuals in the category who applied for a position or were considered for promotion. Example. If 100 Hispanic women apply for a position and 40 are selected for an interview after use of an AEDT, the selection rate for Hispanic women is 40/100 or 40%.",
+  "heading": "Selection Rate",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-simplified-output",
+  "kind": "definition",
+  "number": "simplified-output",
+  "text": "Simplified output. “Simplified output” means a prediction or classification as specified in the definition for “machine learning, statistical modelling, data analytics, or artificial intelligence.” A simplified output may take the form of a score (e.g., rating a candidate’s estimated technical skills), tag or categorization (e.g., categorizing a candidate’s resume based on key words, assigning a skill or trait to a candidate), recommendation (e.g., whether a candidate should be given an interview), or ranking (e.g., arranging a list of candidates based on how well their cover letters match the job description). It does not refer to the output from analytical tools that translate or transcribe existing text, e.g., convert a resume from a PDF or transcribe a video or audio interview.",
+  "heading": "Simplified output",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-300-test-data",
+  "kind": "definition",
+  "number": "test-data",
+  "text": "Test data. “Test data” means data used to conduct a bias audit that is not historical data.",
+  "heading": "Test data",
+  "parent": "rcny-5-300",
+  "lead": "§ 5-300 Definitions. As used in this subchapter, the following terms have the following meanings:"
+ },
+ {
+  "id": "rcny-5-301",
+  "kind": "section",
+  "number": "§ 5-301",
+  "text": "§ 5-301 Bias Audit.\n(a) An employer or employment agency may not use or continue to use an AEDT if more than one year has passed since the most recent bias audit of the AEDT.\n(b) Where an AEDT selects candidates for employment or employees being considered for promotion to move forward in the hiring process or classifies them into groups, a bias audit must, at a minimum:\n(1) Calculate the selection rate for each category;\n(2) Calculate the impact ratio for each category;\n(3) Ensure that the calculations required in paragraphs (1) and (2) of this subdivision separately calculate the impact of the AEDT on:\ni. Sex categories (e.g., impact ratio for selection of male candidates vs female candidates),\nii. Race/Ethnicity categories (e.g., impact ratio for selection of Hispanic or Latino candidates vs Black or African American [Not Hispanic or Latino] candidates), and\niii. intersectional categories of sex, ethnicity, and race (e.g., impact ratio for selection of Hispanic or Latino male candidates vs. Not Hispanic or Latino Black or African American female candidates).\n(4) Ensure that the calculations in paragraphs (1), (2), and (3) of this subdivision are performed for each group, if an AEDT classifies candidates for employment or employees being considered for promotion into specified groups (e.g., leadership styles); and\n(5) Indicate the number of individuals the AEDT assessed that are not included in the required calculations because they fall within an unknown category. Example: An employer wants to use an AEDT to screen resumes and schedule interviews for a job posting. To do so, the employer must ensure that a bias audit of the AEDT was conducted no more than a year before the planned use of the AEDT. This bias audit is necessary even though the employer is not using the AEDT to make the final hiring decision, but only to screen at an early point in the application process. The employer asks the vendor for a bias audit. The vendor provides historical data regarding applicant selection that the vendor has collected from multiple employers to an independent auditor who will conduct a bias audit as follows: Sex Categories # of # Selection Impact Ratio Applicants Selected Rate Male 1390 667 48% 1.00 Female 1181 555 47% 0.979 Race/Ethnicity Categories # of # Selection Impact Applicants Selected Rate Ratio Hispanic or Latino 408 204 50% 0.97 White (Not Hispanic or Latino) 797 412 52% 1.00 Black or African American (Not Hispanic or Latino) 390 170 44% 0.84 Native Hawaiian or Pacific Islander (Not Hispanic or Latino) 119 52 44% 0.85 Asian (Not Hispanic or Latino) 616 302 49% 0.95 Native American or Alaska Native (Not Hispanic or Latino) 41 18 44% 0.85 Two or More Races (Not Hispanic or Latino) 213 96 45% 0.87 Intersectional Categories # of # Selection Impact Applicants Selected Rate Ratio Male 205 90 43.9% 0.841 Hispanic or Latino Female 190 82 43.2% 0.827 White 412 215 52.2% 1.000 Black or African American 226 95 42.0% 0.806 Native Hawaiian or Pacific 87 37 42.5% 0.815 Islander Male Asian 321 167 52.0% 0.997 Native American or Alaska 24 11 45.8% 0.878 Native Non/Hispanic or Two or More Races 115 52 45.2% 0.866 Latino White 385 197 51.2% 0.981 Black or African American 164 75 45.7% 0.876 Native Hawaiian or Pacific 32 15 46.9% 0.898 Islander Female Asian 295 135 45.8% 0.877 Native American or Alaska 17 7 41.2% 0.789 Native Two or More Races 98 44 44.9% 0.860 Note: The AEDT was also used to assess 250 individuals with an unknown sex or race/ethnicity category. Data on those individuals was not included in the calculations above.\n(c) Where an AEDT scores candidates for employment or employees being considered for promotion, a bias audit must, at a minimum:\n(1) Calculate the median score for the full sample of applicants;\n(2) Calculate the scoring rate for individuals in each category;\n(3) Calculate the impact ratio for each category;\n(4) Ensure that the calculations required in paragraphs (1), (2), and (3) of this subdivision separately calculate the impact of the AEDT on:\ni. Sex categories (i.e., impact ratio for selection of male candidates vs female candidates),\nii. Race/Ethnicity categories (e.g., impact ratio for selection of Hispanic or Latino candidates vs Black or African American [Not Hispanic or Latino] candidates), and\niii. intersectional categories of sex, ethnicity, and race (e.g., impact ratio for selection of Hispanic or Latino male candidates vs. Not Hispanic or Latino Black or African American female candidates); and\n(5) Indicate the number of individuals the AEDT assessed that are not included in the required calculations because they fall within an unknown category.\n(d) Notwithstanding the requirements of paragraphs (2) and (3) of subdivision (b) and paragraphs (3) and\n(4) of subdivision (c), an independent auditor may exclude a category that represents less than 2% of the data being used for the bias audit from the required calculations for impact ratio. Where such a category is excluded, the summary of results must include the independent auditor’s justification for the exclusion, as well as the number of applicants and scoring rate or selection rate for the excluded category. Example: An employer uses an AEDT to score applicants for “culture fit.” To do so, the employer must ensure that a bias audit of the AEDT was conducted no more than a year before the use of the AEDT. The employer provides historical data on “culture fit” score of applicants for each category to an independent auditor to conduct a bias audit as follows: Sex Categories # of Scoring Applicants Impact Ratio Rate Male 92 54.3% 1.00 Female 76 44.7% 0.82 Race/Ethnicity Categories # of Scoring Impact Applicants Rate Ratio Hispanic or Latino 28 64.2% 1.00 White (Not Hispanic or Latino) 40 37.5% 0.58 Black or African American (Not Hispanic or Latino) 32 50.0% 0.78 Native Hawaiian or Pacific Islander (Not Hispanic or Latino) 8 62.5% 0.97 Asian (Not Hispanic or Latino) 24 41.7% 0.65 Native American or Alaska Native (Not Hispanic or Latino) 16 62.5% 0.97 Two or More Races (Not Hispanic or Latino) 20 50.0% 0.78 Intersectional Categories # of Scoring Impact Applicants Rate Ratio Male 16 75% 1.00 Hispanic or Latino Female 12 50% 0.67 White 20 35% 0.47 Black or African American 20 50% 0.67 Native Hawaiian or Pacific Islander 4 75% 1.00 Male Asian 12 58.3% 0.78 Native American or Alaska Native 8 62.5 0.83 Non/Hispanic or Two or More Races 12 50% 0.67 Latino White 20 40% 0.53 Black or African American 12 50% .67 Native Hawaiian or Pacific Islander 4 50% 0.67 Female Asian 12 25% 0.33 Native American or Alaska Native 8 62.5% 0.83 Two or More Races 8 50% 0.67 Note: The AEDT was used to assess 15 individuals with an unknown sex or race/ethnicity category. Data on these individuals was not included in the calculations above.",
+  "heading": "Bias Audit"
+ },
+ {
+  "id": "rcny-5-301-a",
+  "kind": "subdivision",
+  "number": "a",
+  "text": "(a) An employer or employment agency may not use or continue to use an AEDT if more than one year has passed since the most recent bias audit of the AEDT.",
+  "parent": "rcny-5-301",
+  "lead": "§ 5-301 Bias Audit."
+ },
+ {
+  "id": "rcny-5-301-b",
+  "kind": "subdivision",
+  "number": "b",
+  "text": "(b) Where an AEDT selects candidates for employment or employees being considered for promotion to move forward in the hiring process or classifies them into groups, a bias audit must, at a minimum:\n(1) Calculate the selection rate for each category;\n(2) Calculate the impact ratio for each category;\n(3) Ensure that the calculations required in paragraphs (1) and (2) of this subdivision separately calculate the impact of the AEDT on:\ni. Sex categories (e.g., impact ratio for selection of male candidates vs female candidates),\nii. Race/Ethnicity categories (e.g., impact ratio for selection of Hispanic or Latino candidates vs Black or African American [Not Hispanic or Latino] candidates), and\niii. intersectional categories of sex, ethnicity, and race (e.g., impact ratio for selection of Hispanic or Latino male candidates vs. Not Hispanic or Latino Black or African American female candidates).\n(4) Ensure that the calculations in paragraphs (1), (2), and (3) of this subdivision are performed for each group, if an AEDT classifies candidates for employment or employees being considered for promotion into specified groups (e.g., leadership styles); and\n(5) Indicate the number of individuals the AEDT assessed that are not included in the required calculations because they fall within an unknown category. Example: An employer wants to use an AEDT to screen resumes and schedule interviews for a job posting. To do so, the employer must ensure that a bias audit of the AEDT was conducted no more than a year before the planned use of the AEDT. This bias audit is necessary even though the employer is not using the AEDT to make the final hiring decision, but only to screen at an early point in the application process. The employer asks the vendor for a bias audit. The vendor provides historical data regarding applicant selection that the vendor has collected from multiple employers to an independent auditor who will conduct a bias audit as follows: Sex Categories # of # Selection Impact Ratio Applicants Selected Rate Male 1390 667 48% 1.00 Female 1181 555 47% 0.979 Race/Ethnicity Categories # of # Selection Impact Applicants Selected Rate Ratio Hispanic or Latino 408 204 50% 0.97 White (Not Hispanic or Latino) 797 412 52% 1.00 Black or African American (Not Hispanic or Latino) 390 170 44% 0.84 Native Hawaiian or Pacific Islander (Not Hispanic or Latino) 119 52 44% 0.85 Asian (Not Hispanic or Latino) 616 302 49% 0.95 Native American or Alaska Native (Not Hispanic or Latino) 41 18 44% 0.85 Two or More Races (Not Hispanic or Latino) 213 96 45% 0.87 Intersectional Categories # of # Selection Impact Applicants Selected Rate Ratio Male 205 90 43.9% 0.841 Hispanic or Latino Female 190 82 43.2% 0.827 White 412 215 52.2% 1.000 Black or African American 226 95 42.0% 0.806 Native Hawaiian or Pacific 87 37 42.5% 0.815 Islander Male Asian 321 167 52.0% 0.997 Native American or Alaska 24 11 45.8% 0.878 Native Non/Hispanic or Two or More Races 115 52 45.2% 0.866 Latino White 385 197 51.2% 0.981 Black or African American 164 75 45.7% 0.876 Native Hawaiian or Pacific 32 15 46.9% 0.898 Islander Female Asian 295 135 45.8% 0.877 Native American or Alaska 17 7 41.2% 0.789 Native Two or More Races 98 44 44.9% 0.860 Note: The AEDT was also used to assess 250 individuals with an unknown sex or race/ethnicity category. Data on those individuals was not included in the calculations above.",
+  "parent": "rcny-5-301",
+  "lead": "§ 5-301 Bias Audit."
+ },
+ {
+  "id": "rcny-5-301-b-1",
+  "kind": "subdivision",
+  "number": "1",
+  "text": "(1) Calculate the selection rate for each category;",
+  "parent": "rcny-5-301-b",
+  "lead": "(b) Where an AEDT selects candidates for employment or employees being considered for promotion to move forward in the hiring process or classifies them into groups, a bias audit must, at a minimum:"
+ },
+ {
+  "id": "rcny-5-301-b-2",
+  "kind": "subdivision",
+  "number": "2",
+  "text": "(2) Calculate the impact ratio for each category;",
+  "parent": "rcny-5-301-b",
+  "lead": "(b) Where an AEDT selects candidates for employment or employees being considered for promotion to move forward in the hiring process or classifies them into groups, a bias audit must, at a minimum:"
+ },
+ {
+  "id": "rcny-5-301-b-3",
+  "kind": "subdivision",
+  "number": "3",
+  "text": "(3) Ensure that the calculations required in paragraphs (1) and (2) of this subdivision separately calculate the impact of the AEDT on:\ni. Sex categories (e.g., impact ratio for selection of male candidates vs female candidates),\nii. Race/Ethnicity categories (e.g., impact ratio for selection of Hispanic or Latino candidates vs Black or African American [Not Hispanic or Latino] candidates), and\niii. intersectional categories of sex, ethnicity, and race (e.g., impact ratio for selection of Hispanic or Latino male candidates vs. Not Hispanic or Latino Black or African American female candidates).",
+  "parent": "rcny-5-301-b",
+  "lead": "(b) Where an AEDT selects candidates for employment or employees being considered for promotion to move forward in the hiring process or classifies them into groups, a bias audit must, at a minimum:"
+ },
+ {
+  "id": "rcny-5-301-b-3-i",
+  "kind": "subdivision",
+  "number": "i",
+  "text": "i. Sex categories (e.g., impact ratio for selection of male candidates vs female candidates),",
+  "parent": "rcny-5-301-b-3",
+  "lead": "(3) Ensure that the calculations required in paragraphs (1) and (2) of this subdivision separately calculate the impact of the AEDT on:"
+ },
+ {
+  "id": "rcny-5-301-b-3-ii",
+  "kind": "subdivision",
+  "number": "ii",
+  "text": "ii. Race/Ethnicity categories (e.g., impact ratio for selection of Hispanic or Latino candidates vs Black or African American [Not Hispanic or Latino] candidates), and",
+  "parent": "rcny-5-301-b-3",
+  "lead": "(3) Ensure that the calculations required in paragraphs (1) and (2) of this subdivision separately calculate the impact of the AEDT on:"
+ },
+ {
+  "id": "rcny-5-301-b-3-iii",
+  "kind": "subdivision",
+  "number": "iii",
+  "text": "iii. intersectional categories of sex, ethnicity, and race (e.g., impact ratio for selection of Hispanic or Latino male candidates vs. Not Hispanic or Latino Black or African American female candidates).",
+  "parent": "rcny-5-301-b-3",
+  "lead": "(3) Ensure that the calculations required in paragraphs (1) and (2) of this subdivision separately calculate the impact of the AEDT on:"
+ },
+ {
+  "id": "rcny-5-301-b-4",
+  "kind": "subdivision",
+  "number": "4",
+  "text": "(4) Ensure that the calculations in paragraphs (1), (2), and (3) of this subdivision are performed for each group, if an AEDT classifies candidates for employment or employees being considered for promotion into specified groups (e.g., leadership styles); and",
+  "parent": "rcny-5-301-b",
+  "lead": "(b) Where an AEDT selects candidates for employment or employees being considered for promotion to move forward in the hiring process or classifies them into groups, a bias audit must, at a minimum:"
+ },
+ {
+  "id": "rcny-5-301-b-5",
+  "kind": "subdivision",
+  "number": "5",
+  "text": "(5) Indicate the number of individuals the AEDT assessed that are not included in the required calculations because they fall within an unknown category. Example: An employer wants to use an AEDT to screen resumes and schedule interviews for a job posting. To do so, the employer must ensure that a bias audit of the AEDT was conducted no more than a year before the planned use of the AEDT. This bias audit is necessary even though the employer is not using the AEDT to make the final hiring decision, but only to screen at an early point in the application process. The employer asks the vendor for a bias audit. The vendor provides historical data regarding applicant selection that the vendor has collected from multiple employers to an independent auditor who will conduct a bias audit as follows: Sex Categories # of # Selection Impact Ratio Applicants Selected Rate Male 1390 667 48% 1.00 Female 1181 555 47% 0.979 Race/Ethnicity Categories # of # Selection Impact Applicants Selected Rate Ratio Hispanic or Latino 408 204 50% 0.97 White (Not Hispanic or Latino) 797 412 52% 1.00 Black or African American (Not Hispanic or Latino) 390 170 44% 0.84 Native Hawaiian or Pacific Islander (Not Hispanic or Latino) 119 52 44% 0.85 Asian (Not Hispanic or Latino) 616 302 49% 0.95 Native American or Alaska Native (Not Hispanic or Latino) 41 18 44% 0.85 Two or More Races (Not Hispanic or Latino) 213 96 45% 0.87 Intersectional Categories # of # Selection Impact Applicants Selected Rate Ratio Male 205 90 43.9% 0.841 Hispanic or Latino Female 190 82 43.2% 0.827 White 412 215 52.2% 1.000 Black or African American 226 95 42.0% 0.806 Native Hawaiian or Pacific 87 37 42.5% 0.815 Islander Male Asian 321 167 52.0% 0.997 Native American or Alaska 24 11 45.8% 0.878 Native Non/Hispanic or Two or More Races 115 52 45.2% 0.866 Latino White 385 197 51.2% 0.981 Black or African American 164 75 45.7% 0.876 Native Hawaiian or Pacific 32 15 46.9% 0.898 Islander Female Asian 295 135 45.8% 0.877 Native American or Alaska 17 7 41.2% 0.789 Native Two or More Races 98 44 44.9% 0.860 Note: The AEDT was also used to assess 250 individuals with an unknown sex or race/ethnicity category. Data on those individuals was not included in the calculations above.",
+  "parent": "rcny-5-301-b",
+  "lead": "(b) Where an AEDT selects candidates for employment or employees being considered for promotion to move forward in the hiring process or classifies them into groups, a bias audit must, at a minimum:"
+ },
+ {
+  "id": "rcny-5-301-c",
+  "kind": "subdivision",
+  "number": "c",
+  "text": "(c) Where an AEDT scores candidates for employment or employees being considered for promotion, a bias audit must, at a minimum:\n(1) Calculate the median score for the full sample of applicants;\n(2) Calculate the scoring rate for individuals in each category;\n(3) Calculate the impact ratio for each category;\n(4) Ensure that the calculations required in paragraphs (1), (2), and (3) of this subdivision separately calculate the impact of the AEDT on:\ni. Sex categories (i.e., impact ratio for selection of male candidates vs female candidates),\nii. Race/Ethnicity categories (e.g., impact ratio for selection of Hispanic or Latino candidates vs Black or African American [Not Hispanic or Latino] candidates), and\niii. intersectional categories of sex, ethnicity, and race (e.g., impact ratio for selection of Hispanic or Latino male candidates vs. Not Hispanic or Latino Black or African American female candidates); and\n(5) Indicate the number of individuals the AEDT assessed that are not included in the required calculations because they fall within an unknown category.",
+  "parent": "rcny-5-301",
+  "lead": "§ 5-301 Bias Audit."
+ },
+ {
+  "id": "rcny-5-301-c-1",
+  "kind": "subdivision",
+  "number": "1",
+  "text": "(1) Calculate the median score for the full sample of applicants;",
+  "parent": "rcny-5-301-c",
+  "lead": "(c) Where an AEDT scores candidates for employment or employees being considered for promotion, a bias audit must, at a minimum:"
+ },
+ {
+  "id": "rcny-5-301-c-2",
+  "kind": "subdivision",
+  "number": "2",
+  "text": "(2) Calculate the scoring rate for individuals in each category;",
+  "parent": "rcny-5-301-c",
+  "lead": "(c) Where an AEDT scores candidates for employment or employees being considered for promotion, a bias audit must, at a minimum:"
+ },
+ {
+  "id": "rcny-5-301-c-3",
+  "kind": "subdivision",
+  "number": "3",
+  "text": "(3) Calculate the impact ratio for each category;",
+  "parent": "rcny-5-301-c",
+  "lead": "(c) Where an AEDT scores candidates for employment or employees being considered for promotion, a bias audit must, at a minimum:"
+ },
+ {
+  "id": "rcny-5-301-c-4",
+  "kind": "subdivision",
+  "number": "4",
+  "text": "(4) Ensure that the calculations required in paragraphs (1), (2), and (3) of this subdivision separately calculate the impact of the AEDT on:\ni. Sex categories (i.e., impact ratio for selection of male candidates vs female candidates),\nii. Race/Ethnicity categories (e.g., impact ratio for selection of Hispanic or Latino candidates vs Black or African American [Not Hispanic or Latino] candidates), and\niii. intersectional categories of sex, ethnicity, and race (e.g., impact ratio for selection of Hispanic or Latino male candidates vs. Not Hispanic or Latino Black or African American female candidates); and",
+  "parent": "rcny-5-301-c",
+  "lead": "(c) Where an AEDT scores candidates for employment or employees being considered for promotion, a bias audit must, at a minimum:"
+ },
+ {
+  "id": "rcny-5-301-c-4-i",
+  "kind": "subdivision",
+  "number": "i",
+  "text": "i. Sex categories (i.e., impact ratio for selection of male candidates vs female candidates),",
+  "parent": "rcny-5-301-c-4",
+  "lead": "(4) Ensure that the calculations required in paragraphs (1), (2), and (3) of this subdivision separately calculate the impact of the AEDT on:"
+ },
+ {
+  "id": "rcny-5-301-c-4-ii",
+  "kind": "subdivision",
+  "number": "ii",
+  "text": "ii. Race/Ethnicity categories (e.g., impact ratio for selection of Hispanic or Latino candidates vs Black or African American [Not Hispanic or Latino] candidates), and",
+  "parent": "rcny-5-301-c-4",
+  "lead": "(4) Ensure that the calculations required in paragraphs (1), (2), and (3) of this subdivision separately calculate the impact of the AEDT on:"
+ },
+ {
+  "id": "rcny-5-301-c-4-iii",
+  "kind": "subdivision",
+  "number": "iii",
+  "text": "iii. intersectional categories of sex, ethnicity, and race (e.g., impact ratio for selection of Hispanic or Latino male candidates vs. Not Hispanic or Latino Black or African American female candidates); and",
+  "parent": "rcny-5-301-c-4",
+  "lead": "(4) Ensure that the calculations required in paragraphs (1), (2), and (3) of this subdivision separately calculate the impact of the AEDT on:"
+ },
+ {
+  "id": "rcny-5-301-c-5",
+  "kind": "subdivision",
+  "number": "5",
+  "text": "(5) Indicate the number of individuals the AEDT assessed that are not included in the required calculations because they fall within an unknown category.",
+  "parent": "rcny-5-301-c",
+  "lead": "(c) Where an AEDT scores candidates for employment or employees being considered for promotion, a bias audit must, at a minimum:"
+ },
+ {
+  "id": "rcny-5-301-d",
+  "kind": "subdivision",
+  "number": "d",
+  "text": "(d) Notwithstanding the requirements of paragraphs (2) and (3) of subdivision (b) and paragraphs (3) and\n(4) of subdivision (c), an independent auditor may exclude a category that represents less than 2% of the data being used for the bias audit from the required calculations for impact ratio. Where such a category is excluded, the summary of results must include the independent auditor’s justification for the exclusion, as well as the number of applicants and scoring rate or selection rate for the excluded category. Example: An employer uses an AEDT to score applicants for “culture fit.” To do so, the employer must ensure that a bias audit of the AEDT was conducted no more than a year before the use of the AEDT. The employer provides historical data on “culture fit” score of applicants for each category to an independent auditor to conduct a bias audit as follows: Sex Categories # of Scoring Applicants Impact Ratio Rate Male 92 54.3% 1.00 Female 76 44.7% 0.82 Race/Ethnicity Categories # of Scoring Impact Applicants Rate Ratio Hispanic or Latino 28 64.2% 1.00 White (Not Hispanic or Latino) 40 37.5% 0.58 Black or African American (Not Hispanic or Latino) 32 50.0% 0.78 Native Hawaiian or Pacific Islander (Not Hispanic or Latino) 8 62.5% 0.97 Asian (Not Hispanic or Latino) 24 41.7% 0.65 Native American or Alaska Native (Not Hispanic or Latino) 16 62.5% 0.97 Two or More Races (Not Hispanic or Latino) 20 50.0% 0.78 Intersectional Categories # of Scoring Impact Applicants Rate Ratio Male 16 75% 1.00 Hispanic or Latino Female 12 50% 0.67 White 20 35% 0.47 Black or African American 20 50% 0.67 Native Hawaiian or Pacific Islander 4 75% 1.00 Male Asian 12 58.3% 0.78 Native American or Alaska Native 8 62.5 0.83 Non/Hispanic or Two or More Races 12 50% 0.67 Latino White 20 40% 0.53 Black or African American 12 50% .67 Native Hawaiian or Pacific Islander 4 50% 0.67 Female Asian 12 25% 0.33 Native American or Alaska Native 8 62.5% 0.83 Two or More Races 8 50% 0.67 Note: The AEDT was used to assess 15 individuals with an unknown sex or race/ethnicity category. Data on these individuals was not included in the calculations above.",
+  "parent": "rcny-5-301",
+  "lead": "§ 5-301 Bias Audit."
+ },
+ {
+  "id": "rcny-5-301-d-4",
+  "kind": "subdivision",
+  "number": "4",
+  "text": "(4) of subdivision (c), an independent auditor may exclude a category that represents less than 2% of the data being used for the bias audit from the required calculations for impact ratio. Where such a category is excluded, the summary of results must include the independent auditor’s justification for the exclusion, as well as the number of applicants and scoring rate or selection rate for the excluded category. Example: An employer uses an AEDT to score applicants for “culture fit.” To do so, the employer must ensure that a bias audit of the AEDT was conducted no more than a year before the use of the AEDT. The employer provides historical data on “culture fit” score of applicants for each category to an independent auditor to conduct a bias audit as follows: Sex Categories # of Scoring Applicants Impact Ratio Rate Male 92 54.3% 1.00 Female 76 44.7% 0.82 Race/Ethnicity Categories # of Scoring Impact Applicants Rate Ratio Hispanic or Latino 28 64.2% 1.00 White (Not Hispanic or Latino) 40 37.5% 0.58 Black or African American (Not Hispanic or Latino) 32 50.0% 0.78 Native Hawaiian or Pacific Islander (Not Hispanic or Latino) 8 62.5% 0.97 Asian (Not Hispanic or Latino) 24 41.7% 0.65 Native American or Alaska Native (Not Hispanic or Latino) 16 62.5% 0.97 Two or More Races (Not Hispanic or Latino) 20 50.0% 0.78 Intersectional Categories # of Scoring Impact Applicants Rate Ratio Male 16 75% 1.00 Hispanic or Latino Female 12 50% 0.67 White 20 35% 0.47 Black or African American 20 50% 0.67 Native Hawaiian or Pacific Islander 4 75% 1.00 Male Asian 12 58.3% 0.78 Native American or Alaska Native 8 62.5 0.83 Non/Hispanic or Two or More Races 12 50% 0.67 Latino White 20 40% 0.53 Black or African American 12 50% .67 Native Hawaiian or Pacific Islander 4 50% 0.67 Female Asian 12 25% 0.33 Native American or Alaska Native 8 62.5% 0.83 Two or More Races 8 50% 0.67 Note: The AEDT was used to assess 15 individuals with an unknown sex or race/ethnicity category. Data on these individuals was not included in the calculations above.",
+  "parent": "rcny-5-301-d",
+  "lead": "(d) Notwithstanding the requirements of paragraphs (2) and (3) of subdivision (b) and paragraphs (3) and"
+ },
+ {
+  "id": "rcny-5-302",
+  "kind": "section",
+  "number": "§ 5-302",
+  "text": "§ 5-302 Data Requirements.\n(a) Historical Data. A bias audit conducted pursuant to section 5-301 of this Chapter must use historical data of the AEDT. The historical data used to conduct a bias audit may be from one or more employers or employment agencies that use the AEDT. However, an individual employer or employment agency may rely on a bias audit of an AEDT that uses the historical data of other employers or employment agencies only in the following circumstances: if such employer or employment agency provided historical data from its own use of the AEDT to the independent auditor conducting the bias audit or if such employer or employment agency has never used the AEDT.\n(b) Test Data. Notwithstanding the requirements of subdivision (a) of this section, an employer or employment agency may rely on a bias audit that uses test data if insufficient historical data is available to conduct a statistically significant bias audit. If a bias audit uses test data, the summary of results of the bias audit must explain why historical data was not used and describe how the test data used was generated and obtained. Example 1: An employer is planning to use an AEDT for the first time. The employer may rely on a bias audit conducted using the historical data of other employers or employment agencies, or on a bias audit conducted using test data. Example 2: An employment agency has been using an AEDT for 6 months. The bias audit the employment agency relied on before its first use of the AEDT was conducted 10 months ago using test data. The employment agency will need an updated bias audit if it will continue to use the AEDT once 12 months have passed since the bias audit it first relied on was conducted. The employment agency’s data from 6 months of use of the AEDT is not sufficient on its own to conduct a statistically significant bias audit. The employment agency may rely on a bias audit using the historical data of other employers and employment agencies if it provides its 6 months of historical data to the independent auditor for use and consideration. The employment agency may also rely on a bias audit that uses test data. Example 3: An employer has been using an AEDT for 3 years and will soon need an updated bias audit. The employer has statistically significant data from its 3 years of use of the AEDT. The employer may rely on a bias audit conducted using historical data from multiple employers if it provides its 3 years of historical data to the independent auditor for use and consideration. The employer may also rely on a bias audit conducted using historical data from its own use of the AEDT, without any data from other employers or employment agencies. The employer may not rely on a bias audit conducted using test data.",
+  "heading": "Data Requirements"
+ },
+ {
+  "id": "rcny-5-302-a",
+  "kind": "subdivision",
+  "number": "a",
+  "text": "(a) Historical Data. A bias audit conducted pursuant to section 5-301 of this Chapter must use historical data of the AEDT. The historical data used to conduct a bias audit may be from one or more employers or employment agencies that use the AEDT. However, an individual employer or employment agency may rely on a bias audit of an AEDT that uses the historical data of other employers or employment agencies only in the following circumstances: if such employer or employment agency provided historical data from its own use of the AEDT to the independent auditor conducting the bias audit or if such employer or employment agency has never used the AEDT.",
+  "parent": "rcny-5-302",
+  "lead": "§ 5-302 Data Requirements."
+ },
+ {
+  "id": "rcny-5-302-b",
+  "kind": "subdivision",
+  "number": "b",
+  "text": "(b) Test Data. Notwithstanding the requirements of subdivision (a) of this section, an employer or employment agency may rely on a bias audit that uses test data if insufficient historical data is available to conduct a statistically significant bias audit. If a bias audit uses test data, the summary of results of the bias audit must explain why historical data was not used and describe how the test data used was generated and obtained. Example 1: An employer is planning to use an AEDT for the first time. The employer may rely on a bias audit conducted using the historical data of other employers or employment agencies, or on a bias audit conducted using test data. Example 2: An employment agency has been using an AEDT for 6 months. The bias audit the employment agency relied on before its first use of the AEDT was conducted 10 months ago using test data. The employment agency will need an updated bias audit if it will continue to use the AEDT once 12 months have passed since the bias audit it first relied on was conducted. The employment agency’s data from 6 months of use of the AEDT is not sufficient on its own to conduct a statistically significant bias audit. The employment agency may rely on a bias audit using the historical data of other employers and employment agencies if it provides its 6 months of historical data to the independent auditor for use and consideration. The employment agency may also rely on a bias audit that uses test data. Example 3: An employer has been using an AEDT for 3 years and will soon need an updated bias audit. The employer has statistically significant data from its 3 years of use of the AEDT. The employer may rely on a bias audit conducted using historical data from multiple employers if it provides its 3 years of historical data to the independent auditor for use and consideration. The employer may also rely on a bias audit conducted using historical data from its own use of the AEDT, without any data from other employers or employment agencies. The employer may not rely on a bias audit conducted using test data.",
+  "parent": "rcny-5-302",
+  "lead": "§ 5-302 Data Requirements."
+ },
+ {
+  "id": "rcny-5-303",
+  "kind": "section",
+  "number": "§ 5-303",
+  "text": "§ 5-303 Published Results.\n(a) Before the use of an AEDT, an employer or employment agency in the city must make the following publicly available on the employment section of their website in a clear and conspicuous manner:\n(1) The date of the most recent bias audit of the AEDT and a summary of the results, which shall include the source and explanation of the data used to conduct the bias audit, the number of individuals the AEDT assessed that fall within an unknown category, and the number of applicants or candidates, the selection or scoring rates, as applicable, and the impact ratios for all categories; and,\n(2) The distribution date of the AEDT.\n(b) The requirements of subdivision (a) of this section may be met with an active hyperlink to a website containing the required summary of results and distribution date, provided that the link is clearly identified as a link to results of the bias audit.\n(c) An employer or employment agency must keep the summary of results and distribution date posted for at least 6 months after its latest use of the AEDT for an employment decision.",
+  "heading": "Published Results"
+ },
+ {
+  "id": "rcny-5-303-a",
+  "kind": "subdivision",
+  "number": "a",
+  "text": "(a) Before the use of an AEDT, an employer or employment agency in the city must make the following publicly available on the employment section of their website in a clear and conspicuous manner:\n(1) The date of the most recent bias audit of the AEDT and a summary of the results, which shall include the source and explanation of the data used to conduct the bias audit, the number of individuals the AEDT assessed that fall within an unknown category, and the number of applicants or candidates, the selection or scoring rates, as applicable, and the impact ratios for all categories; and,\n(2) The distribution date of the AEDT.",
+  "parent": "rcny-5-303",
+  "lead": "§ 5-303 Published Results."
+ },
+ {
+  "id": "rcny-5-303-a-1",
+  "kind": "subdivision",
+  "number": "1",
+  "text": "(1) The date of the most recent bias audit of the AEDT and a summary of the results, which shall include the source and explanation of the data used to conduct the bias audit, the number of individuals the AEDT assessed that fall within an unknown category, and the number of applicants or candidates, the selection or scoring rates, as applicable, and the impact ratios for all categories; and,",
+  "parent": "rcny-5-303-a",
+  "lead": "(a) Before the use of an AEDT, an employer or employment agency in the city must make the following publicly available on the employment section of their website in a clear and conspicuous manner:"
+ },
+ {
+  "id": "rcny-5-303-a-2",
+  "kind": "subdivision",
+  "number": "2",
+  "text": "(2) The distribution date of the AEDT.",
+  "parent": "rcny-5-303-a",
+  "lead": "(a) Before the use of an AEDT, an employer or employment agency in the city must make the following publicly available on the employment section of their website in a clear and conspicuous manner:"
+ },
+ {
+  "id": "rcny-5-303-b",
+  "kind": "subdivision",
+  "number": "b",
+  "text": "(b) The requirements of subdivision (a) of this section may be met with an active hyperlink to a website containing the required summary of results and distribution date, provided that the link is clearly identified as a link to results of the bias audit.",
+  "parent": "rcny-5-303",
+  "lead": "§ 5-303 Published Results."
+ },
+ {
+  "id": "rcny-5-303-c",
+  "kind": "subdivision",
+  "number": "c",
+  "text": "(c) An employer or employment agency must keep the summary of results and distribution date posted for at least 6 months after its latest use of the AEDT for an employment decision.",
+  "parent": "rcny-5-303",
+  "lead": "§ 5-303 Published Results."
+ },
+ {
+  "id": "rcny-5-304",
+  "kind": "section",
+  "number": "§ 5-304",
+  "text": "§ 5-304 Notice to Candidates and Employees.\n(a) The notice required by § 20-871(b)(1) of the Code must include instructions for how an individual can request an alternative selection process or a reasonable accommodation under other laws, if available. Nothing in this subchapter requires an employer or employment agency to provide an alternative selection process.\n(b) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to a candidate for employment who resides in the city by doing any of the following:\n(1) Provide notice on the employment section of its website in a clear and conspicuous manner at least 10 business days before use of an AEDT;\n(2) Provide notice in a job posting at least 10 business days before use of an AEDT; or,\n(3) Provide notice to candidates for employment via U.S. mail or e-mail at least 10 business days before use of an AEDT.\n(c) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to an employee being considered for promotion who resides in the city by doing any of the following:\n(1) Provide notice in a written policy or procedure that is provided to employees at least 10 business days before use of an AEDT;\n(2) Provide notice in a job posting at least 10 business days before use of an AEDT; or,\n(3) Provide notice via U.S. mail or e-mail at least 10 business days before use of an AEDT.\n(d) To comply with § 20-871(b)(3) of the Code, an employer or employment agency must:\n(1) Provide information on the employment section of its website in a clear and conspicuous manner about its AEDT data retention policy, the type of data collected for the AEDT, and the source of the data;\n(2) Post instructions on the employment section of its website in a clear and conspicuous manner for how to make a written request for such information, and if a written request is received, provide such information within 30 days; and\n(3) Provide an explanation to a candidate for employment or employee being considered for promotion why disclosure of such information would violate local, state, or federal law, or interfere with a law enforcement investigation.",
+  "heading": "Notice to Candidates and Employees"
+ },
+ {
+  "id": "rcny-5-304-a",
+  "kind": "subdivision",
+  "number": "a",
+  "text": "(a) The notice required by § 20-871(b)(1) of the Code must include instructions for how an individual can request an alternative selection process or a reasonable accommodation under other laws, if available. Nothing in this subchapter requires an employer or employment agency to provide an alternative selection process.",
+  "parent": "rcny-5-304",
+  "lead": "§ 5-304 Notice to Candidates and Employees."
+ },
+ {
+  "id": "rcny-5-304-b",
+  "kind": "subdivision",
+  "number": "b",
+  "text": "(b) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to a candidate for employment who resides in the city by doing any of the following:\n(1) Provide notice on the employment section of its website in a clear and conspicuous manner at least 10 business days before use of an AEDT;\n(2) Provide notice in a job posting at least 10 business days before use of an AEDT; or,\n(3) Provide notice to candidates for employment via U.S. mail or e-mail at least 10 business days before use of an AEDT.",
+  "parent": "rcny-5-304",
+  "lead": "§ 5-304 Notice to Candidates and Employees."
+ },
+ {
+  "id": "rcny-5-304-b-1",
+  "kind": "subdivision",
+  "number": "1",
+  "text": "(1) Provide notice on the employment section of its website in a clear and conspicuous manner at least 10 business days before use of an AEDT;",
+  "parent": "rcny-5-304-b",
+  "lead": "(b) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to a candidate for employment who resides in the city by doing any of the following:"
+ },
+ {
+  "id": "rcny-5-304-b-2",
+  "kind": "subdivision",
+  "number": "2",
+  "text": "(2) Provide notice in a job posting at least 10 business days before use of an AEDT; or,",
+  "parent": "rcny-5-304-b",
+  "lead": "(b) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to a candidate for employment who resides in the city by doing any of the following:"
+ },
+ {
+  "id": "rcny-5-304-b-3",
+  "kind": "subdivision",
+  "number": "3",
+  "text": "(3) Provide notice to candidates for employment via U.S. mail or e-mail at least 10 business days before use of an AEDT.",
+  "parent": "rcny-5-304-b",
+  "lead": "(b) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to a candidate for employment who resides in the city by doing any of the following:"
+ },
+ {
+  "id": "rcny-5-304-c",
+  "kind": "subdivision",
+  "number": "c",
+  "text": "(c) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to an employee being considered for promotion who resides in the city by doing any of the following:\n(1) Provide notice in a written policy or procedure that is provided to employees at least 10 business days before use of an AEDT;\n(2) Provide notice in a job posting at least 10 business days before use of an AEDT; or,\n(3) Provide notice via U.S. mail or e-mail at least 10 business days before use of an AEDT.",
+  "parent": "rcny-5-304",
+  "lead": "§ 5-304 Notice to Candidates and Employees."
+ },
+ {
+  "id": "rcny-5-304-c-1",
+  "kind": "subdivision",
+  "number": "1",
+  "text": "(1) Provide notice in a written policy or procedure that is provided to employees at least 10 business days before use of an AEDT;",
+  "parent": "rcny-5-304-c",
+  "lead": "(c) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to an employee being considered for promotion who resides in the city by doing any of the following:"
+ },
+ {
+  "id": "rcny-5-304-c-2",
+  "kind": "subdivision",
+  "number": "2",
+  "text": "(2) Provide notice in a job posting at least 10 business days before use of an AEDT; or,",
+  "parent": "rcny-5-304-c",
+  "lead": "(c) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to an employee being considered for promotion who resides in the city by doing any of the following:"
+ },
+ {
+  "id": "rcny-5-304-c-3",
+  "kind": "subdivision",
+  "number": "3",
+  "text": "(3) Provide notice via U.S. mail or e-mail at least 10 business days before use of an AEDT.",
+  "parent": "rcny-5-304-c",
+  "lead": "(c) To comply with § 20-871(b)(1) and (2) of the Code, an employer or employment agency may provide notice to an employee being considered for promotion who resides in the city by doing any of the following:"
+ },
+ {
+  "id": "rcny-5-304-d",
+  "kind": "subdivision",
+  "number": "d",
+  "text": "(d) To comply with § 20-871(b)(3) of the Code, an employer or employment agency must:\n(1) Provide information on the employment section of its website in a clear and conspicuous manner about its AEDT data retention policy, the type of data collected for the AEDT, and the source of the data;\n(2) Post instructions on the employment section of its website in a clear and conspicuous manner for how to make a written request for such information, and if a written request is received, provide such information within 30 days; and\n(3) Provide an explanation to a candidate for employment or employee being considered for promotion why disclosure of such information would violate local, state, or federal law, or interfere with a law enforcement investigation.",
+  "parent": "rcny-5-304",
+  "lead": "§ 5-304 Notice to Candidates and Employees."
+ },
+ {
+  "id": "rcny-5-304-d-1",
+  "kind": "subdivision",
+  "number": "1",
+  "text": "(1) Provide information on the employment section of its website in a clear and conspicuous manner about its AEDT data retention policy, the type of data collected for the AEDT, and the source of the data;",
+  "parent": "rcny-5-304-d",
+  "lead": "(d) To comply with § 20-871(b)(3) of the Code, an employer or employment agency must:"
+ },
+ {
+  "id": "rcny-5-304-d-2",
+  "kind": "subdivision",
+  "number": "2",
+  "text": "(2) Post instructions on the employment section of its website in a clear and conspicuous manner for how to make a written request for such information, and if a written request is received, provide such information within 30 days; and",
+  "parent": "rcny-5-304-d",
+  "lead": "(d) To comply with § 20-871(b)(3) of the Code, an employer or employment agency must:"
+ },
+ {
+  "id": "rcny-5-304-d-3",
+  "kind": "subdivision",
+  "number": "3",
+  "text": "(3) Provide an explanation to a candidate for employment or employee being considered for promotion why disclosure of such information would violate local, state, or federal law, or interfere with a law enforcement investigation.",
+  "parent": "rcny-5-304-d",
+  "lead": "(d) To comply with § 20-871(b)(3) of the Code, an employer or employment agency must:"
  }
 ]

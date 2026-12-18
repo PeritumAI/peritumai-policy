@@ -187,13 +187,13 @@ sections:
         plain: |
           Where Colorado developer duties apply to {{system.name}}, the provider must give deployers the information those duties require.
         implements: [PAI-TRN-04]
-        sources: ["co-aia:sb26-189-developer", "co-aia:crs-6-1-1702-1"]
+        sources: ["co-aia:crs-6-1-1702-1", "co-aia:crs-6-1-1702-2"]
         when:
           all:
             - { fact: org.markets, contains: US-CO }
             - { fact: system.role, eq: provider }
         verify: true
-        verify_note: "Confirm the current Colorado developer notice duty before treating SB26-189 and CRS 6-1-1702 as both applying."
+        verify_note: "The provider role stands in for the statute's developer. SB 26-189 section 6-1-1702 requires documentation and update notices for a covered ADMT. Confirm this system is one before treating the clause as in force. The duty applies to consequential decisions on or after 1 January 2027."
         status: draft
 
   - id: roles
