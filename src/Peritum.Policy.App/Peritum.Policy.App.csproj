@@ -9,7 +9,7 @@
     <RootNamespace>Peritum.Policy.App</RootNamespace>
     <AssemblyName>Peritum.Policy.App</AssemblyName>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Product>PeritumAI Policy</Product>
     <Description>Facts in. Policy out.</Description>
     <ApplicationIcon Condition="Exists('PeritumAIPolicy.ico')">PeritumAIPolicy.ico</ApplicationIcon>

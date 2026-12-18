@@ -97,7 +97,7 @@ public class CliToolTests
             Assert.Equal(0, ToolWorkflow.Pack(content, left, writer));
             Assert.Equal(0, ToolWorkflow.Pack(content, right, writer));
             var hash = PackHasher.Compute(content);
-            var name = "peritum-core-0.1.0";
+            var name = "peritum-core-0.1.1";
             Assert.Equal(hash + "\n", File.ReadAllText(Path.Combine(left, name + ".sha256")));
             Assert.Equal(
                 File.ReadAllBytes(Path.Combine(left, name + ".zip")),

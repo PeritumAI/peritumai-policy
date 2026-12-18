@@ -4,7 +4,7 @@
   "fictional": true,
   "as_of": "2026-10-01",
   "pack_id": "peritum-core",
-  "pack_version": "0.1.0",
+  "pack_version": "0.1.1",
   "pack_hash": "<pack-hash>",
   "pack_law_as_of": "2026-10-01",
   "disclaimer": "A starting point for your own review. Not legal advice.",
@@ -304,7 +304,7 @@
     },
     {
       "id": "co-aia",
-      "name": "Automated decision-making technology in consequential decisions",
+      "name": "Colorado law on automated decision-making technology (SB 26-189)",
       "type": "law",
       "result": "not_applicable",
       "reason": "No Colorado market is recorded.",
@@ -10768,7 +10768,7 @@
             {
               "id": "POL-AI-AUP-027",
               "system_id": "",
-              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -11460,7 +11460,7 @@
             {
               "id": "POL-AI-DATA-019",
               "system_id": "",
-              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -12100,7 +12100,7 @@
             {
               "id": "POL-AI-DEV-024",
               "system_id": "",
-              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -12500,7 +12500,7 @@
             {
               "id": "POL-AI-GOV-020",
               "system_id": "",
-              "text": "The CEO shall issue this charter for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The CEO shall issue this charter for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -13214,7 +13214,7 @@
             {
               "id": "POL-AI-IA-020",
               "system_id": "",
-              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -13731,7 +13731,7 @@
             {
               "id": "POL-AI-INC-017",
               "system_id": "",
-              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -14462,7 +14462,7 @@
             {
               "id": "POL-AI-INV-020",
               "system_id": "",
-              "text": "The Head of Risk shall issue this procedure for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this procedure for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -14990,7 +14990,7 @@
             {
               "id": "POL-AI-LIT-015",
               "system_id": "",
-              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -15853,7 +15853,7 @@
             {
               "id": "POL-AI-OVS-019",
               "system_id": "",
-              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -16566,7 +16566,7 @@
             {
               "id": "POL-AI-PMM-021",
               "system_id": "",
-              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -17154,7 +17154,7 @@
             {
               "id": "POL-AI-RISK-020",
               "system_id": "",
-              "text": "The Head of Risk shall issue this procedure for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this procedure for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -17732,7 +17732,7 @@
             {
               "id": "POL-AI-TPM-019",
               "system_id": "",
-              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -18481,7 +18481,7 @@
             {
               "id": "POL-AI-TRN-021",
               "system_id": "",
-              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-AUD-01"
               ],
@@ -19039,7 +19039,7 @@
             {
               "id": "POL-PRV-DP-029",
               "system_id": "",
-              "text": "The DPO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The DPO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-PRV-07"
               ],
@@ -19419,7 +19419,7 @@
             {
               "id": "POL-RES-BCM-023",
               "system_id": "",
-              "text": "The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-RES-01"
               ],
@@ -19834,7 +19834,7 @@
             {
               "id": "POL-SEC-AC-022",
               "system_id": "",
-              "text": "The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-ACC-01"
               ],
@@ -20281,7 +20281,7 @@
             {
               "id": "POL-SEC-IR-025",
               "system_id": "",
-              "text": "The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-SEC-01"
               ],
@@ -20752,7 +20752,7 @@
             {
               "id": "POL-SEC-ISP-026",
               "system_id": "",
-              "text": "The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-SEC-01"
               ],
@@ -21176,7 +21176,7 @@
             {
               "id": "POL-SEC-TPRM-025",
               "system_id": "",
-              "text": "The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.",
+              "text": "The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.",
               "implements": [
                 "PAI-SEC-01"
               ],

@@ -27,7 +27,7 @@ public class ContentValidationTests
         var code = ContentRunner.Stats(RepoContent(), writer);
         var text = writer.ToString();
         Assert.Equal(0, code);
-        Assert.Contains("pack: peritum-core 0.1.0", text, StringComparison.Ordinal);
+        Assert.Contains("pack: peritum-core 0.1.1", text, StringComparison.Ordinal);
         Assert.Contains("framework nist-ai-600-1 requirements=12 draft=12 reviewed=0 approved=0 mapped=12 complete=true", text, StringComparison.Ordinal);
         Assert.Contains("framework nist-ai-rmf requirements=72 draft=72 reviewed=0 approved=0 mapped=72 complete=true", text, StringComparison.Ordinal);
         Assert.Contains("framework oecd-ai requirements=10 draft=10 reviewed=0 approved=0 mapped=10 complete=true", text, StringComparison.Ordinal);

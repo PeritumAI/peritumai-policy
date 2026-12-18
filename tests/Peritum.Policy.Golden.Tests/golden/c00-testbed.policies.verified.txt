@@ -7,7 +7,7 @@
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -201,7 +201,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-AUP-027 · Draft
 
-The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -217,7 +217,7 @@ Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-1.4
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-DATA.md
 # AI Data Governance
 
@@ -227,7 +227,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -567,7 +567,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-DATA-019 · Draft
 
-The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -583,7 +583,7 @@ Sources: euaia:art-10, iso42001:cl-7.5.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-DEV.md
 # AI Lifecycle and Development
 
@@ -593,7 +593,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -903,7 +903,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-DEV-024 · Draft
 
-The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -927,7 +927,7 @@ Sources: euaia:art-18, iso42001:cl-7.5.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-GOV.md
 # AI Governance Charter and Roles
 
@@ -937,7 +937,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| CEO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| CEO | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -1111,7 +1111,7 @@ Sources: iso42001:A.2.4, iso42001:cl-9.3.2
 
 ### POL-AI-GOV-020 · Draft
 
-The CEO shall issue this charter for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The CEO shall issue this charter for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -1127,7 +1127,7 @@ Sources: iso42001:cl-5.2, iso42001:cl-7.5.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-IA.md
 # AI Impact Assessment
 
@@ -1137,7 +1137,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -1487,7 +1487,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-IA-020 · Draft
 
-The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -1503,7 +1503,7 @@ Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-4.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-INC.md
 # AI Incident and Serious Incident Reporting
 
@@ -1513,7 +1513,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -1759,7 +1759,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-INC-017 · Draft
 
-The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -1775,7 +1775,7 @@ Sources: euaia:art-12, iso42001:cl-7.5.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-INV.md
 # AI Inventory and Classification Procedure
 
@@ -1785,7 +1785,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -2143,7 +2143,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-INV-020 · Draft
 
-The Head of Risk shall issue this procedure for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this procedure for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -2159,7 +2159,7 @@ Sources: iso42001:A.4.4, iso42001:cl-7.5.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-LIT.md
 # AI Literacy and Training
 
@@ -2169,7 +2169,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -2421,7 +2421,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-LIT-015 · Draft
 
-The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -2437,7 +2437,7 @@ Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-2.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-OVS.md
 # Human Oversight
 
@@ -2447,7 +2447,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -2877,7 +2877,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-OVS-019 · Draft
 
-The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -2925,7 +2925,7 @@ Sources: euaia:art-12, iso42001:cl-7.5.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-PMM.md
 # Post-Market Monitoring
 
@@ -2935,7 +2935,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -3253,7 +3253,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-PMM-021 · Draft
 
-The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -3277,7 +3277,7 @@ Sources: euaia:art-18, iso42001:cl-7.5.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-RISK.md
 # AI Risk Management Procedure
 
@@ -3287,7 +3287,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -3559,7 +3559,7 @@ Sources: iso23894:cl-5, iso42001:A.2.4
 
 ### POL-AI-RISK-020 · Draft
 
-The Head of Risk shall issue this procedure for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this procedure for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -3575,7 +3575,7 @@ Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-4.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-TPM.md
 # Third-Party AI Procurement
 
@@ -3585,7 +3585,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -3863,7 +3863,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-TPM-019 · Draft
 
-The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -3879,7 +3879,7 @@ Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-6.1
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-AI-TRN.md
 # Transparency and Disclosure
 
@@ -3889,7 +3889,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| Head of Risk | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| Head of Risk | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -4257,7 +4257,7 @@ Sources: iso42001:A.2.4, nist-ai-rmf:GOVERN-1.5
 
 ### POL-AI-TRN-021 · Draft
 
-The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The Head of Risk shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-AUD-01
 
@@ -4305,7 +4305,7 @@ Sources: iso42001:cl-7.5.2, nist-ai-rmf:GOVERN-4.2
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-PRV-DP.md
 # Data Protection Policy
 
@@ -4315,7 +4315,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| DPO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| DPO | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -4549,7 +4549,7 @@ Sources: gdpr:art-24-1, gdpr:art-32-1
 
 ### POL-PRV-DP-029 · Draft
 
-The DPO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The DPO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-PRV-07
 
@@ -4565,7 +4565,7 @@ Sources: gdpr:art-5-2, iso27001:cl-7.5.3
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-RES-BCM.md
 # Business Continuity and ICT Resilience Policy
 
@@ -4575,7 +4575,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| CISO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| CISO | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -4747,7 +4747,7 @@ Sources: iso27001:cl-9.3.1, nist-csf-2:GV.PO-02
 
 ### POL-RES-BCM-023 · Draft
 
-The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-RES-01
 
@@ -4763,7 +4763,7 @@ Sources: iso27001:cl-7.5.3, nist-csf-2:RC.RP-01
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-SEC-AC.md
 # Access Control Policy
 
@@ -4773,7 +4773,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| CISO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| CISO | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -4961,7 +4961,7 @@ Sources: iso27001:A.5.18, nist-csf-2:GV.PO-02
 
 ### POL-SEC-AC-022 · Draft
 
-The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-ACC-01
 
@@ -4977,7 +4977,7 @@ Sources: iso27001:cl-7.5.3, nist-csf-2:PR.AA-05
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-SEC-IR.md
 # Incident Response Policy
 
@@ -4987,7 +4987,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| CISO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| CISO | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -5193,7 +5193,7 @@ Sources: iso27001:A.5.27, nist-csf-2:GV.PO-02
 
 ### POL-SEC-IR-025 · Draft
 
-The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-SEC-01
 
@@ -5209,7 +5209,7 @@ Sources: iso27001:cl-7.5.3, nist-csf-2:RS.MA-01
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-SEC-ISP.md
 # Information Security Policy
 
@@ -5219,7 +5219,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| CISO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| CISO | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -5439,7 +5439,7 @@ Sources: iso27001:cl-9.3.1, nist-csf-2:GV.PO-02
 
 ### POL-SEC-ISP-026 · Draft
 
-The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-SEC-01
 
@@ -5455,7 +5455,7 @@ Sources: iso27001:A.5.1, iso27001:cl-7.5.3
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
 ===== POL-SEC-TPRM.md
 # Third-Party Risk Policy
 
@@ -5465,7 +5465,7 @@ Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
 
 | Owner | Version | Effective date | Review cycle | Status | Content pack |
 | --- | --- | --- | --- | --- | --- |
-| CISO | 0.1.0 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.0 <pack-hash> |
+| CISO | 0.1.1 | 2026-10-01 | 12 months | Draft | peritum-core 0.1.1 <pack-hash> |
 
 ## Purpose and scope
 
@@ -5661,7 +5661,7 @@ Sources: iso27001:A.5.22, nist-csf-2:GV.PO-02
 
 ### POL-SEC-TPRM-025 · Draft
 
-The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.0, dated 2026-10-01.
+The CISO shall issue this policy for Testbed Industries Ltd as pack peritum-core version 0.1.1, dated 2026-10-01.
 
 Implements: PAI-SEC-01
 
@@ -5677,4 +5677,4 @@ Sources: iso27001:A.5.19, iso27001:cl-7.5.3
 
 A starting point for your own review. Not legal advice.
 
-Pack peritum-core 0.1.0 <pack-hash> · as of 2026-10-01
+Pack peritum-core 0.1.1 <pack-hash> · as of 2026-10-01
